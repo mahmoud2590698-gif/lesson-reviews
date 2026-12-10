@@ -1,0 +1,12 @@
+[
+ {
+  "op": "replace",
+  "file": "publish/data/l/L953.json",
+  "field": "sec",
+  "index": 0,
+  "key": 5,
+  "old": "هذه المعية معيه عامة",
+  "new": "هذه المعية معية عامة",
+  "note": "L953-5: «معية»"
+ }
+]
