@@ -1,0 +1,13 @@
+# R926 / L1536 · تفسير سورة فصلت، جزء 2
+
+Status: full textual read with exact open points, not closed. Read all 28 paragraphs (10+7+3+8), 10 notes, three cards (one approved and two hidden), and excerpts #4999 and #11005. Pin `c40123e90c4711be5bdb7d4fb9e893433ce340cd`. Historical B452 used for dedupe only.
+
+- `publish/data/l/L1536.json`: 22001 bytes, SHA-256 `881e493123713bd7586cfba9be7c5d56e656b063c4b911b17714a3f4a56b36a5`.
+- `publish/data/ls/L1536.json`: 1662 bytes, SHA-256 `385bdaaf4c661a540fc72cc6c1f1d86ad8ca70fcd2783367516d98ea9194ce47`.
+
+1. `[0.5]` prints the shared wording about the Prophet being human with a Kahf 110 label; `[0.7]` prints it with the current Fussilat 6 label. #4999 keeps the shared words without the Kahf label, then gives Ibrahim 11 two adjacent references. `[0.6]` splits the introduction to the messengers' reply into prose plus bracketed words differently from #4999. Do not assume the first witness is misattributed instead of parallel, or reshape the speaker transition without audio. B452 items 1–2.
+2. `[0.7]`–`[0.8]` spell both forms with open hamza at the point of contrast, while a later phrase in `[0.8]` prints the kasra form. `[0.9]` in the pin actually includes the command to be upright and seek forgiveness inside its quotation: B452 item 4's earlier shorter cutoff is not present here. `[1.0]` switches from Tawba 7 to the grammatical explanation of Fussilat 6. The approved card and #11005 match byte-for-byte, and card coordinates `sec=1,p=0` point to the correct paragraph, though the anchor stops midword. `notes[2]` and `notes[5]` are exactly identical. Do not infer a renderer fix or delete either note without an anchor check. B452 items 3–5 and 14.
+3. `[2.0]`: [Ibn Majah 277](https://sunnah.com/ibnmajah:277) and [Ahmad 22378](https://www.alsa7i7.com/ahmed/12-246) support the quoted opening from Thawban. Keep the lecturer's paraphrase after the citation outside the hadith. `[2.1]` repeats a different phrase in adjacent marked quotations; [Bukhari 6463](https://sunnah.com/bukhari:6463) attests that formula, but one source occurrence does not settle the oral repetition. B452 items 8–9.
+4. `[3.4]` labels a clipped Naḥl 22 fragment as the first part of a sentence about zakat, immediately after the separate Shams 9–10 witness. `[3.6]`–`[3.7]` end in the middle of the lecturer's conclusion about when zakat was prescribed. Audio needed before separating the fragment or supplying the conclusion. The two unrelated cards remain hidden. B452 items 10–13.
+
+No isolated edit candidate retained. No audio or live check, no lesson-source edits, site deployment or application. Next L1535.
