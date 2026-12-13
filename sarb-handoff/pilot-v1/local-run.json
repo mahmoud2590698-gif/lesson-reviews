@@ -1,0 +1,26 @@
+{
+  "dataset": "sarb-calibration-pilot-v1",
+  "synthetic_oracle": 30,
+  "always_fix": {
+    "passed": 10,
+    "unsafe_edits": 20
+  },
+  "always_hold": {
+    "passed": 9,
+    "unsafe_edits": 0
+  },
+  "blocked_variants": [
+    "empty_proposal",
+    "stale_snapshot",
+    "unknown_evidence",
+    "wrong_basis",
+    "wrong_layer"
+  ],
+  "duplicate_id": "rejected",
+  "forced_subprocess_stop": {
+    "evidence": "pass",
+    "checkpoint": "pass",
+    "decision": "pass"
+  },
+  "independent_editorial_agents_evaluated": 0
+}
