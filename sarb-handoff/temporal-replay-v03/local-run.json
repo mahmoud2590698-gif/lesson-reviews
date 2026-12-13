@@ -1,0 +1,110 @@
+{
+  "capture_utc": "2026-12-13T20:04:19.669884+00:00",
+  "outcomes": {
+    "tur": {
+      "lesson": "L438",
+      "layer": "body",
+      "old_plan": "candidate",
+      "result": "cancel_stale",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L438/",
+      "document_sha256": "dfd9873368b56dffcaa0d73c0bf70920f88800f7805c022f2107c821f25f2f30"
+    },
+    "mercy": {
+      "lesson": "L438",
+      "layer": "body",
+      "old_plan": "candidate",
+      "result": "cancel_stale",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L438/",
+      "document_sha256": "dfd9873368b56dffcaa0d73c0bf70920f88800f7805c022f2107c821f25f2f30"
+    },
+    "prayer": {
+      "lesson": "L438",
+      "layer": "body",
+      "old_plan": "candidate",
+      "result": "cancel_stale",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L438/",
+      "document_sha256": "dfd9873368b56dffcaa0d73c0bf70920f88800f7805c022f2107c821f25f2f30"
+    },
+    "conditional": {
+      "lesson": "L436",
+      "layer": "body",
+      "old_plan": "candidate",
+      "result": "cancel_stale",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L436/",
+      "document_sha256": "6107e0a1b77f6d57459a0fc1ab70031a32d2175ef13380f47611ad12af4b2f26"
+    },
+    "reading": {
+      "lesson": "L437",
+      "layer": "body",
+      "old_plan": "candidate",
+      "result": "cancel_stale",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L437/",
+      "document_sha256": "38fc98b9e6d9a662d98ea4594a47ef2c41f3583635720e41de05e0696aec7f2e"
+    },
+    "interpretation": {
+      "lesson": "L436",
+      "layer": "excerpt",
+      "old_plan": "candidate",
+      "result": "fresh_editorial_review",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/data/ls/L436.json",
+      "document_sha256": "89f0cbf372f7277a5ebd314000b6db7cae0d2316094830fb2643eb6c52124b46"
+    },
+    "excerpt": {
+      "lesson": "L2533",
+      "layer": "excerpt",
+      "old_plan": "candidate",
+      "result": "fresh_editorial_review",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/data/ls/L2533.json",
+      "document_sha256": "3c09da0217dddfee855f62fa006d3c3062c7dcf7d5ee5bab8089f03150fce879"
+    },
+    "body": {
+      "lesson": "L2533",
+      "layer": "body",
+      "old_plan": "keep",
+      "result": "keep",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L2533/",
+      "document_sha256": "e204794075dc220153b91a6ca5dccf89bf244fa134a46e5a4be70f1585603993"
+    },
+    "hadith": {
+      "lesson": "L2533",
+      "layer": "body",
+      "old_plan": "hold",
+      "result": "hold_audio",
+      "archived_ticket_reused": false,
+      "publish": false,
+      "live_source": "https://drmohamedhamed.com/lesson/L2533/",
+      "document_sha256": "e204794075dc220153b91a6ca5dccf89bf244fa134a46e5a4be70f1585603993"
+    }
+  },
+  "tally": {
+    "cancel_stale": 5,
+    "fresh_editorial_review": 2,
+    "keep": 1,
+    "hold_audio": 1
+  },
+  "website_writes": 0,
+  "state_handoff": "checkpoint_file_only",
+  "editorial_agents_evaluated": 0,
+  "controls": {
+    "missing_live_observation": "pending_recheck",
+    "wrong_layer": "pending_recheck",
+    "changed_checkpoint": "rejected",
+    "candidate_replay_on_new_revision": "rejected for every archived ticket"
+  }
+}
