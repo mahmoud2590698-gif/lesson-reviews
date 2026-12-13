@@ -1,0 +1,36 @@
+{
+  "prototype": "sarb-proof-retraction-v0.2",
+  "tests": {
+    "01_independent_alternative_survives": "pass",
+    "02_chain_loses_only_affected_branch": "pass",
+    "03_three_echoes_are_not_three_sources": "pass",
+    "04_edition_support_does_not_satisfy_audio_gate": "pass",
+    "05_private_card_is_not_body_evidence": "pass",
+    "06_counter_does_not_create_a_new_canonical_lesson": "pass",
+    "07_old_revision_cannot_replay": "pass",
+    "08_forward_or_empty_proof_fails_closed": "pass",
+    "09_derivatives_lose_foundation_together": "pass",
+    "10_rule_rollback_does_not_kill_local_proof": "pass",
+    "11_unrelated_change_does_not_expire_ticket": "pass",
+    "12_decision_cannot_launder_source_kind": "pass",
+    "13_late_counterevidence_blocks_a_prepared_action": "pass",
+    "14_compare_invalidation_strategies_against_oracle": "pass"
+  },
+  "passed": 14,
+  "controlled_comparison": {
+    "flat_keep_all": {
+      "unsafe_kept": 1,
+      "needless_holds": 0
+    },
+    "global_freeze": {
+      "unsafe_kept": 0,
+      "needless_holds": 2
+    },
+    "justification_graph": {
+      "unsafe_kept": 0,
+      "needless_holds": 0
+    }
+  },
+  "production_mutations": 0,
+  "independent_agents_tested": 0
+}
