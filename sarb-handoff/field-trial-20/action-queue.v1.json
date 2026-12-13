@@ -1,0 +1,634 @@
+{
+  "schema": "sarb-editorial-queue/1",
+  "snapshot_utc": "2026-12-13T20:13:50.481711+00:00",
+  "source_trial_commit": "d429ca84fc327899572fb87f42d4916c4c802bfb",
+  "scope": "تحويل قرارات تجربة العشرين إلى سجل تسليم؛ ليس إعادة فحص حي، ولا رقعًا قابلة للتطبيق الآلي.",
+  "rules": [
+    "الحالة تخص الموضع والطبقة والادعاء المذكور فقط. لا تستخدم هذه القائمة لإغلاق درس أو إعادة فتح ملاحظة تاريخية شاملة.",
+    "قبل إعداد اقتراح تنفيذي جديد، أعد فتح الرابط الرسمي وتحقق من الفقرة أو البطاقة كاملة. لا تعتبر quote_from_trial نص استبدال كاملًا. إذا تغيّر موضع الشاهد أو وظيفته، أعد الحكم؛ لا تبحث وتستبدل.",
+    "افصل وجود الخلل عن الإجراء التحريري وعن شرط السماع. السماع يمنع تغيير ما نُسب للشيخ، لا توثيق عيب مستقل أو اقتراح حاشية منفصلة.",
+    "العزل هنا وسم مقترح في طبقة العرض مع حفظ الأصل، لا أمر حذف. لا تنفيذ ولا دمج ولا نشر من هذا الملف.",
+    "يُحفظ إغلاق الموضع عند ثبات شرطه في المصدر الحي فقط. لا تعني الحاشية السليمة أو نسخة البيانات السليمة وحدها أن ما يراه القارئ سليم."
+  ],
+  "cases": [
+    {
+      "id": "T01",
+      "lesson": "L304",
+      "location": {
+        "layer": "body",
+        "row": "1.9",
+        "scope": "حد الاقتباس عند «كفتاه» فقط؛ العزو إن كان منفصلاً خارج نطاق هذا البند"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L304/",
+        "snapshot_sha256": "6c48ec86f8a1731b484a3dd893d320f0c1c2dcc3d7191989e23a173da65b00f2",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "«من قراهما في ليله كفتاه» (رواه البخاري 4008، مسلم 1878)، أي: كفتاه من كل شر.",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "يقفل الحديث عند «كفتاه» ويأتي التفسير خارج الاقتباس؛ هذا هو الحد المفحوص."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T02",
+      "lesson": "L304",
+      "location": {
+        "layer": "body",
+        "row": "5.3",
+        "scope": "لفظ «إمام» المتعلق بالمدة"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L304/",
+        "snapshot_sha256": "6c48ec86f8a1731b484a3dd893d320f0c1c2dcc3d7191989e23a173da65b00f2",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "وآلاء غير الطلاق رجل يحلف على امرأته أَلَّا يقربها إمام أربعة أشهر.",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "«إمام» لا تستقيم في بيان المدة، ولا يثبت بديل منطوق من آية التربص وحدها."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": "تحقق من الكلمة الواقعة بين «يقربها» و«أربعة أشهر». آية التربص ليست دليلًا على اللفظ المنطوق.",
+        "status": "unresolved",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T03",
+      "lesson": "L305",
+      "location": {
+        "layer": "body",
+        "row": "6.4",
+        "scope": "موضع انتقال المتن إلى الصيام، لا موضع الوصية الأصلي"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L305/",
+        "snapshot_sha256": "a523f6e85ae813245ed8ddb19bb4511e68e46dd9d6b32ac9fcd6ff25684b3d11",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "«ثُمَّ جَاءَ بَعْدَ ذَلِكَ» الحديث عن الصيام يا أيها الذين آمنوا ﴿كُتِبَ عَلَيْكُمْ إِذَا حَضَرَ أَحَدَكُمُ ٱلْمَوْتُ إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ لِلْوَٰلِدَيْنِ وَٱلْأَقْرَبِينَ بِٱلْمَعْرُوفِ ۖ حَقًّا عَلَى ٱلْمُتَّقِينَ﴾ [البقرة: 180] الصيام.",
+        "references": [
+          "https://quran.com/2/180",
+          "https://quran.com/2/183"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "الانتقال إلى الصيام يتخلله نص البقرة 180، وتكرر الإدراج في المقابلة التالية قبل «الصيام» أيضًا؛ الشاهد الصحيح 183 موجود مستقلًا في آخر الفقرة."
+      },
+      "safe_editorial_action": {
+        "kind": "flag_display_only",
+        "proposal": "اعزل إقحامي الآية 180 في عبارتي الصيام، وأبق شاهد الوصية الأصلي. لا تعِد بناء المنطوق إلا بالسماع.",
+        "acceptance": "تحديد الإدراجين في جملة الصيام فقط، وإبقاء شاهد الوصية الصحيح وشاهد الصيام المستقل وسجل التفريغ.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": "اسمع الانتقال إلى الصيام قبل اقتراح أي استعادة للمنطوق.",
+        "status": "unresolved",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T04",
+      "lesson": "L305",
+      "location": {
+        "layer": "body",
+        "row": "2.1",
+        "scope": "الفرق بين اللفظين في المتن فقط"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L305/",
+        "snapshot_sha256": "a523f6e85ae813245ed8ddb19bb4511e68e46dd9d6b32ac9fcd6ff25684b3d11",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "﴿وَإِذْ قَالَ إِبْرَٰهِيمُ رَبِّ ٱجْعَلْ هَٰذَا بَلَدًا ءَامِنًۭا﴾ [البقرة: 126]، وفي سورة إبراهيم ﴿إِبْرَٰهِيمُ رَبِّ ٱجْعَلْ هَٰذَا ٱلْبَلَدَ ءَامِنًۭا﴾ [إبراهيم: 35]",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "لفظ البقرة نكرة ولفظ إبراهيم معرّف في شاهدَي المتن."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T05",
+      "lesson": "L306",
+      "location": {
+        "layer": "body",
+        "row": "1.7",
+        "scope": "الإقحام وحدود الإصلاح في جملة الميراث"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L306/",
+        "snapshot_sha256": "db12ce05a8c0b2fb28e88f4e7af62a898cea9602e717c0c0ce7c3f91bda6deae",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "وبناءً عليه ﴿فَلَيْسَ لَهُ ٱلْيَوْمَ هَٰهُنَا حَمِيمٌۭ﴾ [الحاقة: 35] من الميراث شيء.",
+        "references": [
+          "https://quran.com/69/35"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "الحاقة 35 مدرجة بين طرفي جملة الميراث ولا تتعلق بحجب ابن الابن. ليس هذا دليلًا على اللفظ المنطوق أو حكم عام للأحفاد."
+      },
+      "safe_editorial_action": {
+        "kind": "flag_display_only",
+        "proposal": "اعزل الشاهد القرآني الدخيل وعلّم فجوة التفريغ للسماع؛ لا تخمّن تتمة الجملة.",
+        "acceptance": "وسم موضع الإدراج والفجوة دون جملة بديلة أو حذف صامت أو تعميم فقهي.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": "اسمع تتمة الجملة الخاصة بالميراث؛ لا تستنتج حكمًا أو لفظًا من السياق.",
+        "status": "unresolved",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T06",
+      "lesson": "L307",
+      "location": {
+        "layer": "card",
+        "row": "card:1",
+        "scope": "حد بطاقة الطهارة، لا تعديل شاهد المتن السليم"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/data/l/L307.json",
+        "snapshot_sha256": "92eacdc3a16be31219fea4de2e2e2a7a40d2f3fc40cb7f2b26a81d815483babb",
+        "archived_review": "../../batch-151.md",
+        "archived_review_blob": "1d55f727a8c2aa475282ee763b666fef264a418e",
+        "quote_from_trial": "﴿إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ وَيُحِبُّ ٱلْمُتَطَهِّرِينَ نِسَآؤُكُمْ حَرْثٌۭ لَّكُمْ فَأْتُوا۟ حَرْثَكُمْ أَنَّىٰ شِئْتُمْ ۖ وَقَدِّمُوا۟ لِأَنفُسِكُمْ ۚ وَٱتَّقُوا۟ ٱللَّهَ وَٱعْلَمُوٓا۟ أَنَّكُم مُّلَٰقُوهُ ۗ وَبَشِّرِ ٱلْمُؤْمِنِينَ﴾",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "اتصلت «واتقوا» بلفظ الجلالة والتتمة داخل قوسَي الشاهد في البطاقة."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T07",
+      "lesson": "L321",
+      "location": {
+        "layer": "card",
+        "row": "card:2",
+        "scope": "الحكم على بقاء «يا أيها الرسول» داخل شاهد البطاقة؛ لا تكرر حكم «يس»"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/data/l/L321.json",
+        "snapshot_sha256": "6750067df115f00a5f197ca76df47b6964d650aac107e09e630dfc53ffea68e3",
+        "archived_review": "../../batch-155.md",
+        "archived_review_blob": "4ad628a7815fc40c0274ecb2577142b7cf22fc42",
+        "quote_from_trial": "فقال: سنقرئك أيها الرسول فلا تنسى",
+        "references": [
+          "https://quran.com/87/6"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "البطاقة لا تفصل «أيها الرسول» التفسيرية عن لفظ الأعلى: 6، وإن زالت «يا»."
+      },
+      "safe_editorial_action": {
+        "kind": "card_quote_boundary",
+        "proposal": "في البطاقة: ﴿سَنُقْرِئُكَ فَلَا تَنسَىٰ﴾؛ انقل «أيها الرسول» خارج الشاهد.",
+        "acceptance": "الشاهد في البطاقة وحدها يطابق الآية، والنداء التفسيري خارج علامتَي الاقتباس؛ المتن وبقية البطاقات دون تغيير.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T08",
+      "lesson": "L321",
+      "location": {
+        "layer": "body",
+        "row": "3.2",
+        "scope": "حد الحديث نفسه"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L321/",
+        "snapshot_sha256": "8e82a6b8f276c9c259c5287a730e28f47db20097826988b7cf90a61fb8fb49ca",
+        "archived_review": "../../batch-155.md",
+        "archived_review_blob": "4ad628a7815fc40c0274ecb2577142b7cf22fc42",
+        "quote_from_trial": "«يرحم الله فلانا لقد أذكرني آية كذا وكذا6 كنت أنسيتها»",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "«كنت أنسيتها» داخل الاقتباس قبل نهايته؛ رقم الحاشية داخلي لكن لا يقفل الاقتباس."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T09",
+      "lesson": "L322",
+      "location": {
+        "layer": "body",
+        "row": "4.1",
+        "scope": "حد الشرط والجواب في الدعاء"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L322/",
+        "snapshot_sha256": "0d0b450e6d6fee61210dfd9927b2954dbeedd779f9449a235ff7aa701ee4f2c2",
+        "archived_review": "../../batch-155.md",
+        "archived_review_blob": "4ad628a7815fc40c0274ecb2577142b7cf22fc42",
+        "quote_from_trial": "«اللهم إن تهلك هذه العصابة لا تعبد في الأرض»12 يعني: عصابه المؤمنين أهل الإيمان العصابة",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "الشرط بـ«إن» وجوابه داخل الاقتباس معًا؛ التفسير يبدأ بعده."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T10",
+      "lesson": "L322",
+      "location": {
+        "layer": "body",
+        "row": "5.1",
+        "scope": "العزو إلى الأنفال 17 فقط، لا صوغ الكلام المشوه المجاور"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L322/",
+        "snapshot_sha256": "0d0b450e6d6fee61210dfd9927b2954dbeedd779f9449a235ff7aa701ee4f2c2",
+        "archived_review": "../../batch-155.md",
+        "archived_review_blob": "4ad628a7815fc40c0274ecb2577142b7cf22fc42",
+        "quote_from_trial": "﴿وَمَا رَمَيْتَ إِذْ رَمَيْتَ﴾ [الأنفال: 17]",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "جميع شواهد العبارة في الفقرة معزوة للأنفال 17؛ لا حكم هنا على اللفظ المجاور."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T11",
+      "lesson": "L453",
+      "location": {
+        "layer": "body",
+        "row": "3.1",
+        "scope": "حد الاقتباس مقابل عبارة الدعاء"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L453/",
+        "snapshot_sha256": "a14a69fddf13fd7168acac3c7d406da627b2cbcea7cb70a2d21a8ac8a985c092",
+        "archived_review": "../../batch-187.md",
+        "archived_review_blob": "da2df6f177284d6a1f1607339699f6df05c8e620",
+        "quote_from_trial": "وَأَعْرَضَ عَنۢ بَعْضٍۢ﴾8 [التحريم: 3]. باسمه الكريم فقل يا كريم أكرمني",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "تتمة الآية قبل قفل الاقتباس، والدعاء بعد العزو ونقطة الفصل."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T12",
+      "lesson": "L453",
+      "location": {
+        "layer": "body",
+        "row": "2.2",
+        "scope": "تعدية الفعل في الفقرة"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L453/",
+        "snapshot_sha256": "a14a69fddf13fd7168acac3c7d406da627b2cbcea7cb70a2d21a8ac8a985c092",
+        "archived_review": "../../batch-187.md",
+        "archived_review_blob": "da2df6f177284d6a1f1607339699f6df05c8e620",
+        "quote_from_trial": "وهو قادر على أن يفتك به، وعلى أن يقضي عليه لكنه يمهل ويصبر",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "تعدّي «يفتك» بالباء قائم في النص الحالي."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T13",
+      "lesson": "L454",
+      "location": {
+        "layer": "body",
+        "row": "3.1",
+        "scope": "هل الشاهد داخل المثال في المتن، وما الذي يحتاج سماعًا؟"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L454/",
+        "snapshot_sha256": "24d60ca1278bd772b3b11f11bb8592dfcab43a369d7c9cde495bd78018f254f0",
+        "archived_review": "../../batch-187.md",
+        "archived_review_blob": "da2df6f177284d6a1f1607339699f6df05c8e620",
+        "quote_from_trial": "تقول أنا لا أعرف ﴿لَيْسَ لَهَا مِن دُونِ ٱللَّهِ كَاشِفَةٌ﴾8 [النجم: 58] مَنْ الذي كشفها، ومَنْ الذي يسرها",
+        "references": [
+          "https://quran.com/53/58"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "وسم النجم 58 موجود داخل المثال المكتوب ويقطع اتصاله، لكن لا يتبين من الكتابة وحدها هل تلا الشيخ الآية استشهادًا أم تولد الوسم بدل كلام آخر. لا يُجزم بحذف التلاوة أو باستعادة لفظها."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": "حدد هل تلا الشيخ النجم 58 في المثال أم لا. لا تحذف الوسم بناءً على الانقطاع السياقي وحده.",
+        "status": "unresolved",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T14",
+      "lesson": "L454",
+      "location": {
+        "layer": "body",
+        "row": "3.2",
+        "scope": "اللفظ المنطوق في المثال، لا مجرد تفضيل بلاغي"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L454/",
+        "snapshot_sha256": "24d60ca1278bd772b3b11f11bb8592dfcab43a369d7c9cde495bd78018f254f0",
+        "archived_review": "../../batch-187.md",
+        "archived_review_blob": "da2df6f177284d6a1f1607339699f6df05c8e620",
+        "quote_from_trial": "هو لو كان مع يعقوب وفضل مع يعقوب، ما كانش هيبقى فيه دخول مصر وكان هيبقى مصر تتمتع بالمتاع اللي تمتعت به وصارت بفضل الله عز وجل مصدرة للبلاد من حولها بهذه البركات والخيرات",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "الوجه السياقي يرجح أن بقاء يوسف مع يعقوب كان سيفوّت المنفعة، لكنه لا يثبت صيغة النفي التي قيلت."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": "حدد صيغة النفي قبل «مصر تتمتع» من التسجيل، بدل إعادة بناء المعنى من السياق.",
+        "status": "unresolved",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T15",
+      "lesson": "L457",
+      "location": {
+        "layer": "body",
+        "row": "1.6",
+        "scope": "اكتمال شاهد قول امرأة فرعون"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L457/",
+        "snapshot_sha256": "cf5d831bdbed6a4360cb307814ac403934adc139589fb1923fb3edd87b6d7a1b",
+        "archived_review": "../../batch-188.md",
+        "archived_review_blob": "38c04e975a3f9172d8fa5f4c1761096deb52489f",
+        "quote_from_trial": "﴿وَقَالَتِ ٱمْرَأَتُ فِرْعَوْنَ قُرَّتُ عَيْنٍۢ لِّى وَلَكَ ۖ لَا تَقْتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوْ نَتَّخِذَهُۥ وَلَدًۭا﴾9 [القصص: 9].",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "«ولدًا» داخل الاقتباس، ويتم بها الشاهد المقصود."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T16",
+      "lesson": "L458",
+      "location": {
+        "layer": "body",
+        "row": "1.3",
+        "scope": "حد آية غافر في المتن"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L458/",
+        "snapshot_sha256": "0b97ec12a466e19199e80928374b3c2a127ee6e15323872d80e5cb64535a091e",
+        "archived_review": "../../batch-188.md",
+        "archived_review_blob": "38c04e975a3f9172d8fa5f4c1761096deb52489f",
+        "quote_from_trial": "﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا وَيَوْمَ يَقُومُ ٱلْأَشْهَٰدُ﴾ [غافر: 51].",
+        "references": []
+      },
+      "observed_defect": {
+        "status": "not_present_in_tested_scope",
+        "reason": "«في الحياة الدنيا ويوم يقوم الأشهاد» داخل الاقتباس متصلة."
+      },
+      "safe_editorial_action": null,
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T17",
+      "lesson": "L2548",
+      "location": {
+        "layer": "body",
+        "row": "5.1",
+        "scope": "موضع النفي وإظهاره في الشاهد"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L2548/",
+        "snapshot_sha256": "6588aca42f51e8b9b503483e1dd1d6c343b98a968d57563ebb4e2d2146017e84",
+        "archived_review": "../../batch-640.md",
+        "archived_review_blob": "85e347b7a19e6dcc654904225ae468b1057f17cf",
+        "quote_from_trial": "لا ﴿أُرِيدُ أَنْ أَشُقَّ عَلَيْكَ﴾ [القصص: 27] أكثر من ذلك",
+        "references": [
+          "https://quran.com/28/27"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "في التكرار الجزئي خرج النفي من علامات الشاهد مع أن الاقتباس السابق يبين لفظ الآية الصحيح."
+      },
+      "safe_editorial_action": {
+        "kind": "editorial_quotation",
+        "proposal": "اجعل الشاهد المتكرر ﴿وَمَآ أُرِيدُ أَنْ أَشُقَّ عَلَيْكَ﴾ [القصص: 27]، وافصل بقية الشرح.",
+        "acceptance": "النفي داخل الشاهد المتكرر وحده، والشرح منفصل؛ لا يُعدّل الشاهد الصحيح السابق أو تُستبدل كل المطابقات.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T18",
+      "lesson": "L2577",
+      "location": {
+        "layer": "body",
+        "row": "1.2",
+        "scope": "التخريج الذي يجمع جابر مع 4696؛ لا تعدّل المنطوق"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L2577/",
+        "snapshot_sha256": "fc06af723641d9e72f445b89bed225537485a978a60f6f91d5b820d66c6d81d5",
+        "archived_review": "../../batch-647.md",
+        "archived_review_blob": "ca70db5b50893c50b6f4b8b0362521fa5715711d",
+        "quote_from_trial": "وأصل الحديث في النسائي 4696 من حديث جابر: رحم الله رجلًا سمحًا إذا باع، سمحًا إذا اشترى، سمحًا إذا قضى، سمحًا إذا اقتضى (رواه النسائي 4696).",
+        "references": [
+          "https://sunnah.com/nasai:4696",
+          "https://sunnah.com/bukhari:2076"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "النسائي 4696 حديث عثمان في دخول الجنة؛ البخاري 2076 حديث جابر بصيغة الرحمة ولا يتضمن «إذا قضى». الخلط في التخريج قائم."
+      },
+      "safe_editorial_action": {
+        "kind": "attribution_note_only",
+        "proposal": "افصل التخريج: النسائي 4696 لحديث عثمان، والبخاري 2076 لحديث جابر بلفظه؛ لا تنسب «إذا قضى» لهذا الطريق ولا تعدّل التفريغ.",
+        "acceptance": "التوثيق لا ينسب لفظ جابر للنسائي 4696 ولا «إذا قضى» للبخاري 2076؛ إذا لم ينفصل العزو عن كلام الشيخ تُستخدم ملاحظة مستقلة ولا يُمس المتن.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T19",
+      "lesson": "L2611",
+      "location": {
+        "layer": "body",
+        "row": "1.4",
+        "scope": "لفظ «وقب/وقع» في الحديث، وفصل الشرح غير المحسوم"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L2611/",
+        "snapshot_sha256": "b2020114c2b61411a13432a55762990d7d89d5e0788362fc431f93d52ffc16b8",
+        "archived_review": "../../batch-655.md",
+        "archived_review_blob": "49084844317cec5a5d25533d50094a1051af60fc",
+        "quote_from_trial": "استعيذي بال فإنه الغاسق إذا وقع قال",
+        "references": [
+          "https://sunnah.com/tirmidhi:3366"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "الترمذي 3366 يثبت «الغاسق إذا وقب»، وهي أيضًا في آية الفلق المطبوعة قبله؛ الشرح المجاور غير محقق."
+      },
+      "safe_editorial_action": {
+        "kind": "editorial_quotation",
+        "proposal": "اضبط الاقتباس الحديثي على الترمذي 3366 وفيه «الغاسق إذا وقب»؛ اترك نص الشرح المضطرب للسماع.",
+        "acceptance": "يثبت «وقب» في الاقتباس التحريري الموثق وحده. لا يعاد بناء «استعيذي بال» أو نص الشرح بوصفه منطوقًا.",
+        "scope_limit": "فرع الشرح المجاور خارج نطاق الرقعة؛ إن أريد تغييره، يُفتح له سماع مستقل، ولا يدخل في عدّ مواضع هذه الدفعة."
+      },
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    },
+    {
+      "id": "T20",
+      "lesson": "L2627",
+      "location": {
+        "layer": "body",
+        "row": "3.6",
+        "scope": "نسبة قول جندب في البخاري"
+      },
+      "evidence": {
+        "official_url": "https://drmohamedhamed.com/lesson/L2627/",
+        "snapshot_sha256": "f469bb746b31b4c2aaa3d177cd66c0c68383287b85013363f2891cbe33321e80",
+        "archived_review": "../../batch-659.md",
+        "archived_review_blob": "d274b999017dc6bc34781857c3b63ceab0f9f929",
+        "quote_from_trial": "واعلم أنّ أوّل ما ينتن من الإنسان بطنه1 كما جاء في البخاريّ عنه عليه الصلاة والسلام.",
+        "references": [
+          "https://sunnah.com/bukhari:7152"
+        ]
+      },
+      "observed_defect": {
+        "status": "present_in_snapshot",
+        "reason": "البخاري 7152 يوردها جواب جندب على «أوصنا»، لا ضمن ما قال إنه سمعه من النبي ﷺ."
+      },
+      "safe_editorial_action": {
+        "kind": "attribution_note_only",
+        "proposal": "في التوثيق: «وفي وصية جندب كما في البخاري 7152…»؛ لا تثبت رفعها بهذا المرجع.",
+        "acceptance": "التوثيق يميز وصية جندب, ولا يرفع هذا اللفظ إلى النبي ﷺ بناءً على البخاري 7152. إن لم ينفصل العزو عن المنطوق فالمخرج حاشية مستقلة فقط.",
+        "scope_limit": null
+      },
+      "audio_required": {
+        "for_transcript": null,
+        "status": "not_a_gate_for_the_scoped_action",
+        "timestamp": null
+      },
+      "application_status": "not_applied"
+    }
+  ],
+  "counts": {
+    "closed": 10,
+    "editorial_only": 5,
+    "editorial_and_audio": 2,
+    "audio_only": 3
+  }
+}
