@@ -1,0 +1,13 @@
+# R928 / L1534 · تفسير سورة فصلت، جزء 11
+
+Status: full textual read with open points, not closed. Read all 37 paragraphs (11+6+11+9), 15 notes, both approved cards, and three excerpts (#4992, #4993, #7775). Text pin `c40123e90c4711be5bdb7d4fb9e893433ce340cd`; historical B451 used for dedupe only.
+
+- `publish/data/l/L1534.json`: 25058 bytes, SHA-256 `54af641a154ec5c7676fd5187d1697b731089e7faabef0b068fdbcf2948b60f3`.
+- `publish/data/ls/L1534.json`: 2627 bytes, SHA-256 `025baf59e4c0f3ef763260b03c905ec71eb716d4072a26aeac8df36b2626e86a`.
+
+1. `[0.2]` closes the combined 49–50 opening witness before the end of verse 50, while `[2.8]` supplies its latter portion; `[2.9]` prints part of 50 and all of 51 in a joint unlabeled bracket immediately after Ibrahim 17. Separate the citations in any note and keep the body held until the intended spoken transitions are confirmed. #7775 stores only the opening clause of 49 without a label or the contrasting clause. B451 items 1, 14, 20.
+2. `[1.2]`: [Muslim 2999](https://sunnah.com/muslim:2999) verifies Suhayb's report, with small wording differences from the quoted lesson. Both card and #4992 omit the source attribution, and they do not match each other exactly: the card recasts part of the colloquial commentary while #4992 preserves that wording. Their quote is not an independent witness to the audio. The card's raw anchor does not point to the paragraph about patience and gratitude. B451 items 5–6, 18.
+3. `[1.4]`–`[1.5]` separate the speaker's characterization from its qualifying phrase, which follows the repeated negative wording. `[2.3]` moves from reported denial to commentary without a clear boundary; `[2.6]` contains garbled wording after the citation. `[2.8]` also has a negation near the contrast about punishment, whose scope could shift if punctuation alone were changed. Keep all four spans on audio hold. B451 items 7, 10, 12–13.
+4. The second approved card matches #4993 byte-for-byte; both paraphrase `[2.0]`–`[2.2]` rather than quote it verbatim, omit the body tag for Naml 40, and the card anchor refers to the general opening, not the subject paragraph. `[3.2]`: [Dorar's entry](https://dorar.net/h/yRZDl55P) attests the clause via other listed references including Tabarani's al-Dua 41, not the specific al-Kabir 11560 printed in the lesson. That printed reference's edition or full source text remains open; do not infer equivalence or merge the following commentary into the hadith. B451 items 9, 17, 19.
+
+No isolated candidate retained. No audio or live check; no lesson-source edit, deployment or application. Next L1533.
