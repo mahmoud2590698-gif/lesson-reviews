@@ -1,0 +1,929 @@
+{
+  "capture_utc": "2026-12-13T20:40:49Z",
+  "script_sha256": "63a77991cd741fe4ef805ee18cff8091ac93d6596b93521388ab7b6364fc0ecf",
+  "script_url": "https://drmohamedhamed.com/assets/reader.js",
+  "lessons": {
+    "L181": {
+      "sha256_html": "486800c7e6f260af9e26f9ca98dc8d5c80b9c15ad9912cd92730ce5d25786a30",
+      "sha256_json": "57b2e8fc17ccbcff480dae127d296d657230f78161cfeb0cea7ac2ba8b2ff571",
+      "marker_count": 17,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "تِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ﴾",
+          "after": " [ص: 29] الحمد لله رب العالمين، والصلاة والسل",
+          "splits_grapheme": false
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "رْتَضَىٰ وَهُم مِّنْ خَشْيَتِهِۦ مُشْفِقُونَ﴾",
+          "after": "3<a data-fn=",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "يَتِهِۦ مُشْفِقُونَ﴾2",
+          "after": "4 [الأنبياء: 26-28] فالله سب",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": "label=\"حاشية 2\">23",
+          "after": " [الأنبياء: 26-28] فالله سبحانه وتعالى، وصفهم",
+          "splits_grapheme": false
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            5
+          ],
+          "before": " جَهَنَّمَ ۚ كَذَٰلِكَ نَجْزِى ٱلظَّٰلِمِينَ﴾",
+          "after": " [الأنبياء: 29] أي: ومَنْ يقل منهم على سبيل ا",
+          "splits_grapheme": false
+        },
+        {
+          "number": 6,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            6
+          ],
+          "before": "هِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ﴾",
+          "after": " [البقرة: 285] فالإيمان بالملائكة ركن من أركا",
+          "splits_grapheme": false
+        },
+        {
+          "number": 7,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            7
+          ],
+          "before": "تبه ورسله واليوم الآخر وتؤمن بالقدر خيره وشره",
+          "after": "» (رواه مسلم 8) من أوصاف الملائكة ما ذكر الله",
+          "splits_grapheme": false
+        },
+        {
+          "number": 8,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            8
+          ],
+          "before": "َآ إِنَّ ٱللَّهَ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ﴾",
+          "after": " [الشورى: 5]. وقال جل ذكره ﴿ٱلَّذِينَ يَحْمِل",
+          "splits_grapheme": false
+        },
+        {
+          "number": 9,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            9
+          ],
+          "before": "ْتَهُۥ ۚ وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ﴾",
+          "after": "10<a data-",
+          "splits_grapheme": false
+        },
+        {
+          "number": 10,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            10
+          ],
+          "before": "لْفَوْزُ ٱلْعَظِيمُ﴾9",
+          "after": "11 [غافر: 7-9].</secti",
+          "splits_grapheme": false
+        },
+        {
+          "number": 11,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            11
+          ],
+          "before": "el=\"حاشية 9\">910",
+          "after": " [غافر: 7-9].\nحبهم ووظائفهم من نور وحفظة<spa",
+          "splits_grapheme": false
+        },
+        {
+          "number": 12,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            12
+          ],
+          "before": "ور وحفظة﴿وَذَٰلِكَ هُوَ ٱلْفَوْزُ ٱلْعَظِيمُ﴾",
+          "after": " ملائكة لهم قدر عظيم عند الله سبحانه وتعالى، ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 13,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            13
+          ],
+          "before": "فقال: ﴿قُلْ يَتَوَفَّىٰكُم مَّلَكُ ٱلْمَوْتِ﴾",
+          "after": " [السجدة: 11] ونؤمن كذلك إيمانًا مجملًا بهم و",
+          "splits_grapheme": false
+        },
+        {
+          "number": 14,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            14
+          ],
+          "before": "د جاء في سنة رسول الله ﷺ أنهم مخلوقون من نور.",
+          "after": " جدير بالعبد، يا أيها الإخوة الكرام أن يتذكر ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 15,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            15
+          ],
+          "before": "امًۭا كَٰتِبِينَ يَعْلَمُونَ مَا تَفْعَلُونَ﴾",
+          "after": "16<a data-",
+          "splits_grapheme": false
+        },
+        {
+          "number": 16,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            16
+          ],
+          "before": " مَا تَفْعَلُونَ﴾15",
+          "after": "17 [الانفطار: 10-12]. وفقن",
+          "splits_grapheme": false
+        },
+        {
+          "number": 17,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            17
+          ],
+          "before": "=\"حاشية 15\">1516",
+          "after": " [الانفطار: 10-12]. وفقنا الله وإياكم لما يحب",
+          "splits_grapheme": false
+        }
+      ]
+    },
+    "L183": {
+      "sha256_html": "4848f568a17aa321ea1038d920d740a14e2d581d544d3d5245f8248e9f5d2b04",
+      "sha256_json": "c91d088e45c538073fabd196f17c0f75fd2e1b35eef4caba68d942dc72d0c5e5",
+      "marker_count": 9,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "تِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ﴾",
+          "after": " [ص: 29] ﴿وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "َن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ﴾",
+          "after": " [الشعراء: 82]، وكذلك ذكر الله آدم عليه السلا",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "َتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَٰسِرِينَ﴾",
+          "after": " [الأعراف: 23].\nموسى ويونس وسنّة النبي في الا",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": "لَهُۥٓ ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ﴾",
+          "after": " [القصص: 16] فالمؤمن حقًا وصدقًا هو الذي يباد",
+          "splits_grapheme": false
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            5
+          ],
+          "before": "َٰضِبًۭا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ﴾",
+          "after": " [الأنبياء: 87]، أي: أن لن نضيق عليه فالمؤمن ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 6,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            6
+          ],
+          "before": "غفر الله في المجلس الواحد «أكثر من سبعين مرة»",
+          "after": " (رواه البخاري 6307 وأحمد 7793 وابن حبان 925)",
+          "splits_grapheme": false
+        },
+        {
+          "number": 7,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            7
+          ],
+          "before": "هم إني ظلمت نفسي ظلمًا كثيرًا، وفي لفظ كبيرا،",
+          "after": " وَلاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ فَاغ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 8,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            8
+          ],
+          "before": "ْتَغْفِرُونَ ٱللَّهَ لَعَلَّكُمْ تُرْحَمُونَ﴾",
+          "after": " [النمل: 46] فإياك أخي الكريم، أن تغفل عن الا",
+          "splits_grapheme": false
+        },
+        {
+          "number": 9,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            9
+          ],
+          "before": "ْطَٰنِ تَذَكَّرُوا۟ فَإِذَا هُم مُّبْصِرُونَ﴾",
+          "after": " [الأعراف: 201]. وفقنا الله وإياكم لما يحب وي",
+          "splits_grapheme": false
+        }
+      ]
+    },
+    "L240": {
+      "sha256_html": "73a5431ba952d941e0eda3f9c4ffac96bfc8f114fa9308444aa8f2564845f3f0",
+      "sha256_json": "3aab704a3ea0ecbd8f85aab441f7045dcaceb4dd4cf972c6ed19a438bb815c68",
+      "marker_count": 8,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "تِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ﴾",
+          "after": " [ص: 29] يقرأ قارئ قول الله سبحانه ﴿ذَٰلِكَ ج",
+          "splits_grapheme": false
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "فَرُوا۟ ۖ وَهَلْ نُجَٰزِىٓ إِلَّا ٱلْكَفُورَ﴾",
+          "after": " [سبأ: 17] فيقرأ قوله ﴿وَهَلْ نُجَٰزِىٓ إِلَّ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "قرأ قوله ﴿وَهَلْ نُجَٰزِىٓ إِلَّا ٱلْكَفُورَ﴾",
+          "after": " [سبأ: 17] أي: لا نجازي إلا الكفور فيقول: كيف",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": " يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ﴾",
+          "after": " [الزلزلة: 7-8] والله قال ﴿مَن يَعْمَلْ سُوٓء",
+          "splits_grapheme": false
+        },
+        {
+          "number": 8,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [],
+          "before": "الله قال ﴿مَن يَعْمَلْ سُوٓءًۭا يُجْزَ بِهِۦ﴾",
+          "after": " [النساء: 123] وهنا قال ﴿وَهَلْ نُجَٰزِىٓ إِل",
+          "splits_grapheme": false
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            6
+          ],
+          "before": "وهنا قال ﴿وَهَلْ نُجَٰزِىٓ إِلَّا ٱلْكَفُورَ﴾",
+          "after": " [سبأ: 17]\nالعقاب المستأصل والحساب المناقَشف",
+          "splits_grapheme": false
+        },
+        {
+          "number": 7,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            7
+          ],
+          "before": "نِهِۦ فَسَوْفَ يُحَاسَبُ حِسَابًۭا يَسِيرًۭا﴾",
+          "after": " [الانشقاق: 7-8] فقال: «ليس ذلك، إِنَّمَا هو ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 6,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            8
+          ],
+          "before": "س ذلك، إِنَّمَا هو العرض، من نوقش الحساب عذب»",
+          "after": " فقوله: ﴿وَهَلْ نُجَٰزِىٓ إِلَّا ٱلْكَفُورَ﴾ ",
+          "splits_grapheme": false
+        }
+      ]
+    },
+    "L2611": {
+      "sha256_html": "f6ee68f9a08f08f87c9b34af2d779fcf6e410cc270a2b5c530e4990c79487932",
+      "sha256_json": "661673274a48bd21244fcae52b6828c9e59d172f70b58fef4f3b0ed025ac12bf",
+      "marker_count": 5,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "ألم ترَ آيات أُنزلت عليّ الليلة لم يُرَ مثلهن",
+          "after": " ثم قرأ ﴿قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ﴾ [الف",
+          "splits_grapheme": false
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": " الإنسان نفسه أعوذ بك من شر نفسي ومن شر شيطان",
+          "after": " وشرك أو شركه فأيضًا هناك ونعوذ بالله من شرور",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            5
+          ],
+          "before": "ذلك قال ولذلك النسم قال استعيذي بالله لما نظر",
+          "after": ". القمر وقال استعيذي بال فإنه الغاسق إذا وقع ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "م يأته صلوات الله وتسليماته عليه والحديث ثابت",
+          "after": "\nفي الصحيحين فلا مجال لإنكاره،5",
+          "splits_grapheme": false
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "=\"fr\">4\nفي الصحيحين فلا مجال لإنكاره،",
+          "after": " لكن له وجهه المعروف في موضعه\n<section class=",
+          "splits_grapheme": false
+        }
+      ]
+    },
+    "L2623": {
+      "sha256_html": "345a1af7790353ac9b51125c7489ff75684afa12d154955fd8296e7ac4458fcf",
+      "sha256_json": "69b276dc89cb75dda1499e9f4fd85835f75951afb4e5ea7a03ed3380a83d495d",
+      "marker_count": 7,
+      "rows": [
+        {
+          "number": 7,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "ال ﴿وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰة",
+          "after": "َ﴾ [البقرة: 177]، وقال ﴿وَأَقِيمُوا۟ ٱلصَّلَو",
+          "splits_grapheme": true
+        },
+        {
+          "number": 6,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "َأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰة",
+          "after": "َ﴾ [البقرة: 43] [البقرة: 43]\nوقال ﴿وَٱلْمُقِي",
+          "splits_grapheme": true
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "مِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰة",
+          "after": "َ﴾ [النساء: 162]، وكذلك قال الله سبحانه وتعال",
+          "splits_grapheme": true
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": "ِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ مَا دُمْتُ حَيًّۭا",
+          "after": "﴾ [مريم: 31]، فالصلاة والزكاة مقترنتان، لا ين",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            6
+          ],
+          "before": "لة الوثيقة بينهما في قوله بني الإسلام على خمس",
+          "after": "،\nشهادة أن لا إله إلا الله وأن محمدًا رسول ال",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            7
+          ],
+          "before": "له إلا الله وأن محمدًا رسول الله وإقام الصلاة",
+          "after": " وإيتاء الزكاة فقرن بين الصلاة وإيتاء الزكاة ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            5
+          ],
+          "before": " ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُون",
+          "after": "َ﴾ [الأنفال: 3] نسأل الله تبارك وتعالى أن يجع",
+          "splits_grapheme": true
+        }
+      ]
+    },
+    "L2627": {
+      "sha256_html": "1ba74a9ed2e4661bb6494aff0f95586898b4b7f5e10fabd74af1f83402576230",
+      "sha256_json": "65adb2b4f8d214826dbd1eb59c651292e7594236c0b34e8d2815fe52195ac37f",
+      "marker_count": 1,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "لقيامة واعلم أنّ أوّل ما ينتن من الإنسان بطنه",
+          "after": " كما جاء في البخاريّ عنه عليه الصلاة والسلام.",
+          "splits_grapheme": false
+        }
+      ]
+    },
+    "L2647": {
+      "sha256_html": "74d3fae0dc7d0701a011bdd79bf74667389afb2ce203e8e7b282947fa5349805",
+      "sha256_json": "f21cee04a9098d7091aa736e6d1b90231b64c6794d9a4952c95918bc886fc88e",
+      "marker_count": 0,
+      "rows": []
+    },
+    "L321": {
+      "sha256_html": "dfc495b562b2ea48e3d6ce986d8ef2229004b1d9ea2336d202098d558f8a7b9d",
+      "sha256_json": "6750067df115f00a5f197ca76df47b6964d650aac107e09e630dfc53ffea68e3",
+      "marker_count": 20,
+      "rows": [
+        {
+          "number": 1,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            1
+          ],
+          "before": "تِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ﴾",
+          "after": " [ص: 29] الحمد لله رب العالمين، والصلاة والسل",
+          "splits_grapheme": false
+        },
+        {
+          "number": 2,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            2
+          ],
+          "before": "سمه الأعلى ﴿سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى﴾",
+          "after": " [الأعلى: 1] سورة الأعلى أيضًا إحدى المسبحات ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 3,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            3
+          ],
+          "before": "َرَ فَهَدَىٰ وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ﴾",
+          "after": " [الأعلى: 2-4] فالسورة سورة الدعوة إلى التوحي",
+          "splits_grapheme": false
+        },
+        {
+          "number": 4,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            4
+          ],
+          "before": "كَ فِىٓ أَىِّ صُورَةٍۢ مَّا شَآءَ رَكَّبَكَ﴾",
+          "after": " [الانفطار: 7-8] ﴿ٱلَّذِى خَلَقَ فَسَوَّىٰ وَ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 5,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            5
+          ],
+          "before": "أَعْطَىٰ كُلَّ شَىْءٍ خَلْقَهُۥ ثُمَّ هَدَىٰ﴾",
+          "after": " [طه: 50] لذلك الذي ينظر في المخلوقات يجد عجب",
+          "splits_grapheme": false
+        },
+        {
+          "number": 6,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": false,
+          "index_matches": false,
+          "raw_index_candidates": [],
+          "before": "قال: «يرحم الله فلانا لقد أذكرني آية كذا وكذا",
+          "after": " كنت أنسيتها»، وفي لفظ أسقطتها من سورة كذا وك",
+          "splits_grapheme": false
+        },
+        {
+          "number": 7,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": false,
+          "raw_index_candidates": [
+            6
+          ],
+          "before": "ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ﴾",
+          "after": " [الأعلى: 6-7] فربنا ﴿يَعْلَمُ ٱلْجَهْرَ وَمَ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 8,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            8
+          ],
+          "before": "وة الله ﴿فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْرَىٰ﴾",
+          "after": " [الأعلى: 9] ﴿فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 9,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            9
+          ],
+          "before": "َرُ مَن يَخْشَىٰ وَيَتَجَنَّبُهَا ٱلْأَشْقَى﴾",
+          "after": " [الأعلى: 10-11] إذًا هو ذكر الجميع. لكن هناك",
+          "splits_grapheme": false
+        },
+        {
+          "number": 10,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            10
+          ],
+          "before": "ةً إِلَىٰ رَبِّكُمْ وَلَعَلَّهُمْ يَتَّقُونَ﴾",
+          "after": " [الأعراف: 164] ما يدريك إذًا الإنسان يذكر إذ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 11,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            11
+          ],
+          "before": "فَذَكِّرْ بِٱلْقُرْءَانِ مَن يَخَافُ وَعِيدِ﴾",
+          "after": " [ق: 45] مَنْ الذي يتقبل الذكرى مَنْ الذي يست",
+          "splits_grapheme": false
+        },
+        {
+          "number": 12,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            12
+          ],
+          "before": "الذكرى ﴿ٱلَّذِى يَصْلَى ٱلنَّارَ ٱلْكُبْرَىٰ﴾",
+          "after": " [الأعلى: 12].\nنسأل الله السلامة ﴿ثُمَّ لَا ي",
+          "splits_grapheme": false
+        },
+        {
+          "number": 13,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            13
+          ],
+          "before": "امة ﴿ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ﴾",
+          "after": " [الأعلى: 13] تأمَّل! لا يموت لا يموت فيها أي",
+          "splits_grapheme": false
+        },
+        {
+          "number": 14,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            14
+          ],
+          "before": "وا۟ وَلَا يُخَفَّفُ عَنْهُم مِّنْ عَذَابِهَا﴾",
+          "after": " [فاطر: 36] يتمنى الواحد منهم الموت فلا يمكن ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 15,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            15
+          ],
+          "before": " تَزَكَّىٰ وَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ﴾",
+          "after": " [الأعلى: 14-15] هذا هو المراد إذًا الدعوة إل",
+          "splits_grapheme": false
+        },
+        {
+          "number": 16,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            16
+          ],
+          "before": "َ مَن زَكَّىٰهَا وَقَدْ خَابَ مَن دَسَّىٰهَا﴾",
+          "after": " [الشمس: 9-10] وهنا قال ﴿قَدْ أَفْلَحَ مَن تَ",
+          "splits_grapheme": false
+        },
+        {
+          "number": 17,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            17
+          ],
+          "before": "قال ﴿بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا﴾",
+          "after": " [الأعلى: 16] دي المشكلة إذًا المطلوب منك، أن",
+          "splits_grapheme": false
+        },
+        {
+          "number": 18,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            18
+          ],
+          "before": "بُّونَ ٱلْعَاجِلَةَ وَتَذَرُونَ ٱلْءَاخِرَةَ﴾",
+          "after": " [القيامة: 20-21]. ﴿بَلْ تُؤْثِرُونَ ٱلْحَيَو",
+          "splits_grapheme": false
+        },
+        {
+          "number": 19,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            19
+          ],
+          "before": "ال: ﴿إِنَّ هَٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ﴾",
+          "after": " [الأعلى: 18] هذا التذكير أو هذه الموعظة أو ه",
+          "splits_grapheme": false
+        },
+        {
+          "number": 20,
+          "popup_present": true,
+          "bottom_present": true,
+          "popup_bottom_equal": true,
+          "index_matches": true,
+          "raw_index_candidates": [
+            20
+          ],
+          "before": "ُفِ ٱلْأُولَىٰ صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ﴾",
+          "after": " [الأعلى: 18-19] عليهما الصلاة والسلام فما أح",
+          "splits_grapheme": false
+        }
+      ]
+    }
+  }
+}
