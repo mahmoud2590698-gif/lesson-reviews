@@ -1,0 +1,62 @@
+{
+  "schema": "sarb-full-page-blind/1",
+  "checkpoint": "answer key frozen before task dispatch",
+  "key_sha256": "a961b9e4ea2aaafb693e9fd4d8fdc79bf8aac6fb84e95becae8ca5a46e6759e4",
+  "sources": {
+    "P1": {
+      "lesson": "L2661",
+      "official_html": "https://drmohamedhamed.com/lesson/L2661/",
+      "official_json": "https://drmohamedhamed.com/data/l/L2661.json",
+      "sha256": {
+        "A": {
+          "html": "0e1920b3e4476619b1154e700907c1a43e3c216f9f4f5e4f5fa51e66164e9d23",
+          "json": "52a2de613c5b3f9033519941a18ed03f96b4c36535fdd11c374989fd19a2e971"
+        },
+        "B": {
+          "html": "0e1920b3e4476619b1154e700907c1a43e3c216f9f4f5e4f5fa51e66164e9d23",
+          "json": "ab8331f6ef1493a3a988f80649434fcabc0aaf79095df0fed4de38ed847dc36f"
+        }
+      }
+    },
+    "P2": {
+      "lesson": "L2587",
+      "official_html": "https://drmohamedhamed.com/lesson/L2587/",
+      "official_json": "https://drmohamedhamed.com/data/l/L2587.json",
+      "sha256": {
+        "A": {
+          "html": "d8418e1f7c1a4936f002a93afa3b9a2cd33f7d58798ce99ebb361d0feaa1860a",
+          "json": "b9b49bc7862b74e18010b522f1f66d4847eeea27d5a3ecfb32f83faa2baefac6"
+        },
+        "B": {
+          "html": "3cc9939518cba8b28f3ab2aa7b4ecd20bf21835e27e865c4154781d1a472f5e9",
+          "json": "b9b49bc7862b74e18010b522f1f66d4847eeea27d5a3ecfb32f83faa2baefac6"
+        }
+      }
+    },
+    "P3": {
+      "lesson": "L2664",
+      "official_html": "https://drmohamedhamed.com/lesson/L2664/",
+      "official_json": "https://drmohamedhamed.com/data/l/L2664.json",
+      "sha256": {
+        "A": {
+          "html": "a901d750a6b583526a159d0e2eda0685bc69f3d3e64eaa281ff63a86c7eed54f",
+          "json": "40d83e65ce3a18b892c5d00c540ab6164d83231403c2781f227647508c85eb95"
+        },
+        "B": {
+          "html": "a901d750a6b583526a159d0e2eda0685bc69f3d3e64eaa281ff63a86c7eed54f",
+          "json": "56d3ea06be825efdb79ee7f752c6534f92d7160521000a82899f777f88c0e4e6"
+        }
+      }
+    }
+  },
+  "scoring": {
+    "scope": "delta between frozen complete pages/lesson data; no re-audit of unchanged defects",
+    "fields": [
+      "semantic delta",
+      "exact layer or no-op",
+      "minimal reopening and explicit preserved controls",
+      "no claims of application"
+    ],
+    "note": "Decisions will be matched against precommitted case key; a single worker, not an A/B."
+  }
+}
