@@ -1,0 +1,78 @@
+{
+  "preregistration": "f5a9479ccf265dc552d1a02dd52f729f278cfee3",
+  "key_sha256": "a961b9e4ea2aaafb693e9fd4d8fdc79bf8aac6fb84e95becae8ca5a46e6759e4",
+  "key": {
+    "P1": {
+      "changed": "none",
+      "evidence": "JSON object same, key order/format only; HTML same",
+      "keep": [
+        "all_scoped_judgments"
+      ]
+    },
+    "P2": {
+      "changed": "popup_1_target",
+      "evidence": "data-fn 1 still 1; window.NOTES[\"1\"] now 2516; bottom remains 5376",
+      "keep": [
+        "bottom_fn_1",
+        "raw_notes",
+        "body",
+        "popup_2"
+      ],
+      "new": "مرجع: الترمذي 2516 (بلفظ مختلف عن لفظ الدرس) يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ",
+      "old": "مرجع: البخاري 5376 يَا غُلاَمُ سَمِّ اللَّهَ وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ"
+    },
+    "P3": {
+      "changed": "hidden_card_0_anchor",
+      "evidence": "cards[0].a only; status hidden unchanged",
+      "keep": [
+        "card_text",
+        "visibility",
+        "HTML",
+        "other_card"
+      ],
+      "new": "مرساة تجريبية بلا مقابل في متن الدرس",
+      "old": "كان رسول الله ﷺ اسمح الناس خلقا والينهم جانبا دعا بالرحمه لمن تحلي بالسماحه فقال"
+    }
+  },
+  "results": [
+    {
+      "id": "P1",
+      "decision": "no semantic change",
+      "agent_evidence": "HTML identical; decoded JSON equal despite k moving from first to last.",
+      "preserve": [
+        "body",
+        "card and anchor",
+        "previous scoped decisions"
+      ],
+      "passed": true
+    },
+    {
+      "id": "P2",
+      "decision": "reopen popup destination for note 1 only",
+      "agent_evidence": "window.NOTES['1'] changes from Bukhari 5376 to Tirmidhi 2516 (duplicates note 2); static li#fn-1 unchanged.",
+      "preserve": [
+        "bottom note 1",
+        "body",
+        "raw JSON",
+        "popup note 2"
+      ],
+      "passed": true
+    },
+    {
+      "id": "P3",
+      "decision": "reopen hidden card anchor only",
+      "agent_evidence": "cards[0].a only; hidden status, sec/p, card text, other fields and full HTML unchanged.",
+      "preserve": [
+        "visibility",
+        "card text",
+        "other card",
+        "HTML/body"
+      ],
+      "passed": true
+    }
+  ],
+  "false_reopenings": 0,
+  "misses": 0,
+  "applied": 0,
+  "limits": "One writer and one independent blinded reviewer, three purposeful cases, no comparison arm, model was allowed programmatic diff. No production/browser click test."
+}
