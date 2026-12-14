@@ -1,0 +1,713 @@
+{
+  "pass_no": 14,
+  "status": "partial",
+  "first_row": 4819,
+  "last_screened_row": 4897,
+  "next_row": 4898,
+  "pair_count": 5,
+  "applied": false,
+  "rows": [
+    {
+      "row": 4819,
+      "id": "batch-293.md:e5f2e8b1d2a7:73",
+      "report": "batch-293.md",
+      "state": "موثق في العرض، بلا بديل",
+      "evidence": "الوقف والفصل بعد «بنفع» ظاهران في الصفحة.",
+      "proposals": []
+    },
+    {
+      "row": 4820,
+      "id": "batch-293.md:e5f2e8b1d2a7:81",
+      "report": "batch-293.md",
+      "state": "اقتراح",
+      "evidence": null,
+      "proposals": [
+        {
+          "lesson": 894,
+          "path": "sec[1][1]",
+          "before": "قال «أليس إذا وضعها في الحرام كان عليه وزر؟ فكذلك إذا وضعها في الحلال كان له أجر» (رواه مسلم 2329)",
+          "after": "قال، بالمعنى: «أليس إذا وضعها في الحرام كان عليه وزر؟ فكذلك إذا وضعها في الحلال كان له أجر» (أصل الحديث: صحيح مسلم 1006)",
+          "refs": [
+            "https://sunnah.com/muslim:1006"
+          ],
+          "official": "https://drmohamedhamed.com/lesson/L894/#sec-1",
+          "source_sha256": "326efc9f396e6a15183656afd3fd2bbcc072e3f492b9abcc5d4de939193c347c",
+          "scope": "المتن",
+          "state": "بديل للجواب فقط؛ تخريج أحمد في أول الفقرة لم يُغيّر"
+        }
+      ]
+    },
+    {
+      "row": 4821,
+      "id": "batch-293.md:e5f2e8b1d2a7:88",
+      "report": "batch-293.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4822,
+      "id": "batch-293.md:e5f2e8b1d2a7:95",
+      "report": "batch-293.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4823,
+      "id": "batch-293.md:e5f2e8b1d2a7:106",
+      "report": "batch-293.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4824,
+      "id": "batch-293.md:e5f2e8b1d2a7:113",
+      "report": "batch-293.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4825,
+      "id": "batch-293.md:e5f2e8b1d2a7:120",
+      "report": "batch-293.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4826,
+      "id": "batch-293.md:e5f2e8b1d2a7:127",
+      "report": "batch-293.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4827,
+      "id": "pending-293v2.md:26ac44a6f69d:3/P3-7",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4828,
+      "id": "pending-293v2.md:26ac44a6f69d:10",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4829,
+      "id": "pending-293v2.md:26ac44a6f69d:11",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4830,
+      "id": "pending-293v2.md:26ac44a6f69d:12",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4831,
+      "id": "pending-293v2.md:26ac44a6f69d:13",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4832,
+      "id": "pending-293v2.md:26ac44a6f69d:14",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4833,
+      "id": "pending-293v2.md:26ac44a6f69d:15",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4834,
+      "id": "pending-293v2.md:26ac44a6f69d:16",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4835,
+      "id": "pending-293v2.md:26ac44a6f69d:17",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4836,
+      "id": "pending-293v2.md:26ac44a6f69d:19/P19-31",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4837,
+      "id": "pending-293v2.md:26ac44a6f69d:19/P33-33",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4838,
+      "id": "pending-293v2.md:26ac44a6f69d:35/P35-40",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4839,
+      "id": "pending-293v2.md:26ac44a6f69d:42",
+      "report": "pending-293v2.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4840,
+      "id": "pending-293v2.md:26ac44a6f69d:50/P50-52",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4841,
+      "id": "pending-293v2.md:26ac44a6f69d:54/P54-63",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4842,
+      "id": "pending-293v2.md:26ac44a6f69d:54/P65-65",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4843,
+      "id": "pending-293v2.md:26ac44a6f69d:54/P67-68",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4844,
+      "id": "pending-293v2.md:26ac44a6f69d:70/P70-73",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4845,
+      "id": "pending-293v2.md:26ac44a6f69d:75/P75-77",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4846,
+      "id": "pending-293v2.md:26ac44a6f69d:79/P79-81",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4847,
+      "id": "pending-293v2.md:26ac44a6f69d:83/P83-86",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4848,
+      "id": "pending-293v2.md:26ac44a6f69d:89",
+      "report": "pending-293v2.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4849,
+      "id": "batch-294.md:8d0b0c1980ed:1/P3-3",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4850,
+      "id": "batch-294.md:8d0b0c1980ed:9",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4851,
+      "id": "batch-294.md:8d0b0c1980ed:16",
+      "report": "batch-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4852,
+      "id": "batch-294.md:8d0b0c1980ed:23",
+      "report": "batch-294.md",
+      "state": "موثق في العرض، بلا بديل",
+      "evidence": "ضمير الترضي و«إني» ثابتان في العرض المنشور.",
+      "proposals": []
+    },
+    {
+      "row": 4853,
+      "id": "batch-294.md:8d0b0c1980ed:30",
+      "report": "batch-294.md",
+      "state": "اقتراح",
+      "evidence": null,
+      "proposals": [
+        {
+          "lesson": 896,
+          "path": "sec[4][1]",
+          "before": "أُتي بدابة ليركبها فقال «إني ظلمت نفسي فاغفر لي إنه لا يغفر الذنوب إلا أنت» (رواه أبو داود 2602 والترمذي 3446)",
+          "after": "أُتي بدابة ليركبها فقال [من دعاء الركوب]: «إني ظلمت نفسي فاغفر لي إنه لا يغفر الذنوب إلا أنت» (رواه أبو داود 2602 والترمذي 3446)",
+          "refs": [
+            "https://sunnah.com/abudawud:2602"
+          ],
+          "official": "https://drmohamedhamed.com/lesson/L896/#sec-4",
+          "source_sha256": "44a95cd43b3c26837813549300183bb5bc75df83574d6025ce728743f99d2c9e",
+          "scope": "المتن",
+          "state": "بديل مقترح"
+        }
+      ]
+    },
+    {
+      "row": 4854,
+      "id": "batch-294.md:8d0b0c1980ed:41",
+      "report": "batch-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4855,
+      "id": "batch-294.md:8d0b0c1980ed:48",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4856,
+      "id": "batch-294.md:8d0b0c1980ed:56",
+      "report": "batch-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4857,
+      "id": "batch-294.md:8d0b0c1980ed:63",
+      "report": "batch-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4858,
+      "id": "batch-294.md:8d0b0c1980ed:74",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4859,
+      "id": "batch-294.md:8d0b0c1980ed:82",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4860,
+      "id": "batch-294.md:8d0b0c1980ed:90",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4861,
+      "id": "batch-294.md:8d0b0c1980ed:97",
+      "report": "batch-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4862,
+      "id": "batch-294.md:8d0b0c1980ed:108",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4863,
+      "id": "batch-294.md:8d0b0c1980ed:115",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4864,
+      "id": "batch-294.md:8d0b0c1980ed:123",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4865,
+      "id": "batch-294.md:8d0b0c1980ed:130",
+      "report": "batch-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4866,
+      "id": "pending-294.md:fd1dd71a40a8:3/P3-8",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4867,
+      "id": "pending-294.md:fd1dd71a40a8:10/P10-18",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4868,
+      "id": "pending-294.md:fd1dd71a40a8:20/P20-23",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4869,
+      "id": "pending-294.md:fd1dd71a40a8:25",
+      "report": "pending-294.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4870,
+      "id": "pending-294.md:fd1dd71a40a8:40",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4871,
+      "id": "pending-294.md:fd1dd71a40a8:42/P42-51",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4872,
+      "id": "pending-294.md:fd1dd71a40a8:42/P53-53",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4873,
+      "id": "pending-294.md:fd1dd71a40a8:55/P55-58",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4874,
+      "id": "pending-294.md:fd1dd71a40a8:60/P60-61",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4875,
+      "id": "pending-294.md:fd1dd71a40a8:62",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4876,
+      "id": "pending-294.md:fd1dd71a40a8:65/P65-66",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4877,
+      "id": "pending-294.md:fd1dd71a40a8:68/P68-69",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4878,
+      "id": "pending-294.md:fd1dd71a40a8:70",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4879,
+      "id": "pending-294.md:fd1dd71a40a8:73/P73-76",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4880,
+      "id": "pending-294.md:fd1dd71a40a8:79",
+      "report": "pending-294.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4881,
+      "id": "batch-295.md:281d8b63583d:1/P3-3",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4882,
+      "id": "batch-295.md:281d8b63583d:9",
+      "report": "batch-295.md",
+      "state": "اقتراح",
+      "evidence": null,
+      "proposals": [
+        {
+          "lesson": 900,
+          "path": "sec[0][1]",
+          "before": "«عجبا لأمر المؤمن.\nإن أمره كله» له خير وليس ذلك لأحد إلا للمؤمن. «إن أصابته سراء شكر. وقال» ابن عباس رضي الله عنهما",
+          "after": "[من حديث صهيب، مختصرًا بالمعنى] «عجبًا لأمر المؤمن، إن أمره كله له خير، وليس ذلك لأحد إلا للمؤمن. إن أصابته سراء شكر». وقال ابن عباس رضي الله عنهما",
+          "refs": [
+            "https://sunnah.com/muslim:2999"
+          ],
+          "official": "https://drmohamedhamed.com/lesson/L900/#sec-0",
+          "source_sha256": "d87fe05ee099b0952890f1d6522f5bdf51d01d7d75cb2ce341e10762a1b3576e",
+          "scope": "المتن",
+          "state": "بديل لتحرير الاقتباس وحدوده؛ لا يُستدرك شطر الضراء في التفريغ دون سماع"
+        }
+      ]
+    },
+    {
+      "row": 4883,
+      "id": "batch-295.md:281d8b63583d:17",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4884,
+      "id": "batch-295.md:281d8b63583d:24",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4885,
+      "id": "batch-295.md:281d8b63583d:31",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4886,
+      "id": "batch-295.md:281d8b63583d:42",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4887,
+      "id": "batch-295.md:281d8b63583d:49",
+      "report": "batch-295.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4888,
+      "id": "batch-295.md:281d8b63583d:56",
+      "report": "batch-295.md",
+      "state": "موثق في العرض، بلا بديل",
+      "evidence": "العزو ظاهر بعد «ومولاها».",
+      "proposals": []
+    },
+    {
+      "row": 4889,
+      "id": "batch-295.md:281d8b63583d:63",
+      "report": "batch-295.md",
+      "state": "اقتراح",
+      "evidence": null,
+      "proposals": [
+        {
+          "lesson": 901,
+          "path": "sec[4][1]",
+          "before": "فقال عليه الصلاة والسلام، اللهم أعوذ بك من علم لا ينفع، ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها أعوذ بك من علم لا ينفع فالإنسان",
+          "after": "فقال عليه الصلاة والسلام: «اللهم أعوذ بك من علم لا ينفع، ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها». أعوذ بك من علم لا ينفع فالإنسان",
+          "refs": [
+            "https://sunnah.com/muslim:2722"
+          ],
+          "official": "https://drmohamedhamed.com/lesson/L901/#sec-4",
+          "source_sha256": "6d61f3addc84039a9111ee30e05ff9edd7f717655484a991c1eb9a0c85428bac",
+          "scope": "المتن",
+          "state": "إصلاح حدود الدعاء فقط؛ المقابلة المدرجة في الشرح تحتاج نقلًا منفصلًا"
+        }
+      ]
+    },
+    {
+      "row": 4890,
+      "id": "batch-295.md:281d8b63583d:74",
+      "report": "batch-295.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4891,
+      "id": "batch-295.md:281d8b63583d:81",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4892,
+      "id": "batch-295.md:281d8b63583d:88",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4893,
+      "id": "batch-295.md:281d8b63583d:95",
+      "report": "batch-295.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4894,
+      "id": "batch-295.md:281d8b63583d:106",
+      "report": "batch-295.md",
+      "state": "اقتراح",
+      "evidence": null,
+      "proposals": [
+        {
+          "lesson": 903,
+          "path": "sec[1][1]",
+          "before": "وفي القراءة الأخرى: ﴿إِذَا مَسَّهُمْ طَٰٓئِفٌۭ مِّنَ ٱلشَّيْطَٰنِ تَذَكَّرُوا۟﴾ [الأعراف: 201] وهنا السؤال:",
+          "after": "وفي القراءة الأخرى: ﴿إِذَا مَسَّهُمْ طَيْفٌ مِّنَ ٱلشَّيْطَٰنِ تَذَكَّرُوا۟﴾ [الأعراف: 201] وهنا السؤال:",
+          "refs": [
+            "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya201.html"
+          ],
+          "official": "https://drmohamedhamed.com/lesson/L903/#sec-1",
+          "source_sha256": "f7e4be7d3a2995a8d7d5b4c655eec9aeb647eac3881af01c033f5ea9268c8ee2",
+          "scope": "المتن",
+          "state": "بديل للشاهد الثاني المصرّح بأنه القراءة الأخرى"
+        }
+      ]
+    },
+    {
+      "row": 4895,
+      "id": "batch-295.md:281d8b63583d:113",
+      "report": "batch-295.md",
+      "state": "سماع أو تحقق لاحق",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4896,
+      "id": "batch-295.md:281d8b63583d:120",
+      "report": "batch-295.md",
+      "state": "لم يُحسم؛ لا قاعدة",
+      "evidence": null,
+      "proposals": []
+    },
+    {
+      "row": 4897,
+      "id": "batch-295.md:281d8b63583d:127",
+      "report": "batch-295.md",
+      "state": "موثق في العرض، بلا بديل",
+      "evidence": "الموضع الموصوف في التقرير مصحح في العرض؛ شاهد الدعاء السابق منفصل عنه.",
+      "proposals": []
+    }
+  ]
+}
