@@ -1,0 +1,136 @@
+{
+  "metrics": {
+    "scenarios": 7,
+    "scoped_checks_full_rescan": 23,
+    "scoped_checks_incremental": 7,
+    "changed_judgments": 6,
+    "unchanged_judgments": 17,
+    "missed_changes_keep_everything": 6,
+    "extraneous_rechecks_full_rescan": 16
+  },
+  "results": [
+    {
+      "id": "F1",
+      "changed": [],
+      "checked": [],
+      "unchanged": [
+        "route",
+        "bottom",
+        "body",
+        "boundary"
+      ],
+      "all": 4
+    },
+    {
+      "id": "F2",
+      "changed": [
+        {
+          "id": "route",
+          "from": true,
+          "to": false
+        }
+      ],
+      "checked": [
+        "route"
+      ],
+      "unchanged": [
+        "bottom",
+        "body",
+        "boundary"
+      ],
+      "all": 4
+    },
+    {
+      "id": "F3",
+      "changed": [
+        {
+          "id": "popup_reference",
+          "from": true,
+          "to": false
+        }
+      ],
+      "checked": [
+        "popup_reference",
+        "same_witness"
+      ],
+      "unchanged": [
+        "same_witness",
+        "bottom_reference"
+      ],
+      "all": 3
+    },
+    {
+      "id": "F4",
+      "changed": [
+        {
+          "id": "boundary",
+          "from": true,
+          "to": false
+        }
+      ],
+      "checked": [
+        "boundary"
+      ],
+      "unchanged": [
+        "route",
+        "bottom"
+      ],
+      "all": 3
+    },
+    {
+      "id": "C1",
+      "changed": [
+        {
+          "id": "anchor",
+          "from": false,
+          "to": true
+        }
+      ],
+      "checked": [
+        "anchor"
+      ],
+      "unchanged": [
+        "vocative_present",
+        "visibility"
+      ],
+      "all": 3
+    },
+    {
+      "id": "C2",
+      "changed": [
+        {
+          "id": "excerpt_quote",
+          "from": false,
+          "to": true
+        }
+      ],
+      "checked": [
+        "excerpt_quote"
+      ],
+      "unchanged": [
+        "anchor",
+        "visibility"
+      ],
+      "all": 3
+    },
+    {
+      "id": "C3",
+      "changed": [
+        {
+          "id": "publication_scope",
+          "from": true,
+          "to": false
+        }
+      ],
+      "checked": [
+        "publication_scope"
+      ],
+      "unchanged": [
+        "same_excerpt",
+        "same_anchor_text"
+      ],
+      "all": 3
+    }
+  ],
+  "negative_controls_rejected": 3
+}
