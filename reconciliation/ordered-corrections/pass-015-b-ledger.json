@@ -5,7 +5,7 @@
   "first_row": 5451,
   "last_screened_row": 5725,
   "next_row": 5726,
-  "pair_count": 39,
+  "pair_count": 40,
   "cumulative_pair_count": 50,
   "applied": false,
   "delivery_ready": true,
@@ -3026,6 +3026,18 @@
           "data": "https://drmohamedhamed.com/data/l/L958.json",
           "refs": [],
           "why": "تصحيح تحريري في الموضع المحدد."
+        },
+        {
+          "row": 5705,
+          "lesson": "L958",
+          "old": "وقد جاء أن ﷺ كان إذا رأى الهلال",
+          "new": "وقد جاء أن النبي ﷺ كان إذا رأى الهلال",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L958/",
+          "data": "https://drmohamedhamed.com/data/l/L958.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
         }
       ]
     },
@@ -3267,6 +3279,12 @@
           "why": "تصحيح تحريري في الموضع المحدد."
         }
       ]
+    }
+  ],
+  "not_in_copy_list": [
+    {
+      "row": 5422,
+      "reason": "تغيير مرساة وإحداثيات بطاقة وليس استبدالًا في المتن. محفوظ في سجل الجزء الأول."
     }
   ]
 }
