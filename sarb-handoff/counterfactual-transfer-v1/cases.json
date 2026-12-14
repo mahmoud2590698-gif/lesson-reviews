@@ -1,0 +1,304 @@
+{
+  "schema": "sarb-counterfactual-transfer/1",
+  "sources": [
+    "../footnote-lineage-v1/trace.json",
+    "../field-trial-20/live-before-after.md",
+    "../../batch-677.md"
+  ],
+  "note": "مقتطفات مقيّدة من الدروس وأدلة مؤرشفة، مع تحوير محلي واحد لكل عينة؛ ليست تغييرات منشورة.",
+  "cases": [
+    {
+      "id": "F1",
+      "source": "https://drmohamedhamed.com/lesson/L2611/#sec-0",
+      "start": {
+        "rawOrder": [
+          "مسلم 814a",
+          "البخاري 5763",
+          "مسلم 2189a",
+          "الترمذي 3392",
+          "الترمذي 3366"
+        ],
+        "popup": "الترمذي 3366",
+        "bottom": "الترمذي 3366",
+        "before": "ذلك قال ولذلك النسم قال استعيذي بالله لما نظر",
+        "after": ". القمر وقال استعيذي بال فإنه الغاسق إذا وقع ",
+        "body": "الغاسق إذا وقع"
+      },
+      "mutation": [
+        "rawOrder",
+        [
+          "الترمذي 3366",
+          "مسلم 814a",
+          "البخاري 5763",
+          "مسلم 2189a",
+          "الترمذي 3392"
+        ]
+      ],
+      "checks": [
+        {
+          "id": "route",
+          "kind": "equals",
+          "expected": "الترمذي 3366",
+          "field": "popup"
+        },
+        {
+          "id": "bottom",
+          "kind": "equals",
+          "expected": "الترمذي 3366",
+          "field": "bottom"
+        },
+        {
+          "id": "body",
+          "kind": "equals",
+          "expected": "الغاسق إذا وقب",
+          "field": "body"
+        },
+        {
+          "id": "boundary",
+          "kind": "boundary"
+        }
+      ],
+      "expected": [],
+      "comment": "تبديل الصفوف الخام ليس تحديث وجهة العلامة، ولا يحل خطأ المتن."
+    },
+    {
+      "id": "F2",
+      "source": "https://drmohamedhamed.com/lesson/L2611/#sec-0",
+      "start": {
+        "rawOrder": [
+          "مسلم 814a",
+          "البخاري 5763",
+          "مسلم 2189a",
+          "الترمذي 3392",
+          "الترمذي 3366"
+        ],
+        "popup": "الترمذي 3366",
+        "bottom": "الترمذي 3366",
+        "before": "ذلك قال ولذلك النسم قال استعيذي بالله لما نظر",
+        "after": ". القمر وقال استعيذي بال فإنه الغاسق إذا وقع ",
+        "body": "الغاسق إذا وقع"
+      },
+      "mutation": [
+        "popup",
+        "مسلم 2189a"
+      ],
+      "checks": [
+        {
+          "id": "route",
+          "kind": "equals",
+          "expected": "الترمذي 3366",
+          "field": "popup"
+        },
+        {
+          "id": "bottom",
+          "kind": "equals",
+          "expected": "الترمذي 3366",
+          "field": "bottom"
+        },
+        {
+          "id": "body",
+          "kind": "equals",
+          "expected": "الغاسق إذا وقب",
+          "field": "body"
+        },
+        {
+          "id": "boundary",
+          "kind": "boundary"
+        }
+      ],
+      "expected": [
+        "route"
+      ],
+      "comment": "تغيير وجهة النافذة فعلًا، مع ثبات الحاشية أسفل الصفحة والمتن. هذا التحويل محلي ولم يحدث للموقع."
+    },
+    {
+      "id": "F3",
+      "source": "https://drmohamedhamed.com/lesson/L321/#sec-2",
+      "start": {
+        "popup": "البخاري 5038 — لقد أذكرني كذا وكذا آية",
+        "bottom": "البخاري 5038 — لقد أذكرني كذا وكذا آية",
+        "core": "لقد أذكرني كذا وكذا آية"
+      },
+      "mutation": [
+        "popup",
+        "لقد أذكرني كذا وكذا آية"
+      ],
+      "checks": [
+        {
+          "id": "popup_reference",
+          "kind": "has",
+          "expected": "البخاري 5038",
+          "field": "popup"
+        },
+        {
+          "id": "same_witness",
+          "kind": "has",
+          "expected": "لقد أذكرني كذا وكذا آية",
+          "field": "popup"
+        },
+        {
+          "id": "bottom_reference",
+          "kind": "has",
+          "expected": "البخاري 5038",
+          "field": "bottom"
+        }
+      ],
+      "expected": [
+        "popup_reference"
+      ],
+      "comment": "النسخة الضابطة المحلية تعيد الرقم؛ نزع الرقم يعيد تمثيل فرق العرض الموثق. الشاهد نفسه باقٍ."
+    },
+    {
+      "id": "F4",
+      "source": "https://drmohamedhamed.com/lesson/L2623/",
+      "start": {
+        "popup": "النساء 162",
+        "bottom": "النساء 162",
+        "boundarySample": {
+          "before": "مِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰةَ",
+          "after": "﴾ [النساء: 162]، وكذلك قال الله سبحانه وتعال"
+        }
+      },
+      "mutation": [
+        "boundarySample",
+        {
+          "before": "مِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰة",
+          "after": "َ﴾ [النساء: 162]، وكذلك قال الله سبحانه وتعال"
+        }
+      ],
+      "checks": [
+        {
+          "id": "boundary",
+          "kind": "boundary",
+          "field": "boundarySample"
+        },
+        {
+          "id": "route",
+          "kind": "equals",
+          "expected": "النساء 162",
+          "field": "popup"
+        },
+        {
+          "id": "bottom",
+          "kind": "equals",
+          "expected": "النساء 162",
+          "field": "bottom"
+        }
+      ],
+      "expected": [
+        "boundary"
+      ],
+      "comment": "نُقلت العلامة المحلية من بعد التشكيل إلى ما بين الحرف وتشكيله، مع ثبات الحروف والمرجع."
+    },
+    {
+      "id": "C1",
+      "source": "https://drmohamedhamed.com/data/l/L321.json",
+      "start": {
+        "anchor": "فقال: سنقرئك أيها الرسول فلا تنسى لا",
+        "matchedBody": "فقال: سنقرئك أيها الرسول فلا تنسى هذا الوحي الذي أوحاه الله عز وجل إليه",
+        "excerpt": "فقال: سنقرئك أيها الرسول فلا تنسى لا تنسى هذا الوحي",
+        "visibility": "approved"
+      },
+      "mutation": [
+        "anchor",
+        "فقال: سنقرئك أيها الرسول فلا تنسى هذا الوحي"
+      ],
+      "checks": [
+        {
+          "id": "anchor",
+          "kind": "anchor"
+        },
+        {
+          "id": "vocative_present",
+          "kind": "has",
+          "expected": "أيها الرسول",
+          "field": "excerpt"
+        },
+        {
+          "id": "visibility",
+          "kind": "equals",
+          "expected": "approved",
+          "field": "visibility"
+        }
+      ],
+      "expected": [
+        "anchor"
+      ],
+      "comment": "إصلاح نص المرساة في نسخة الاختبار لا يعالج حدود الشاهد المنشور في البطاقة."
+    },
+    {
+      "id": "C2",
+      "source": "https://drmohamedhamed.com/data/l/L321.json",
+      "start": {
+        "anchor": "فقال: سنقرئك أيها الرسول فلا تنسى هذا الوحي",
+        "matchedBody": "فقال: سنقرئك أيها الرسول فلا تنسى هذا الوحي الذي أوحاه الله عز وجل إليه",
+        "excerpt": "فقال: سنقرئك أيها الرسول فلا تنسى لا تنسى هذا الوحي",
+        "visibility": "approved"
+      },
+      "mutation": [
+        "excerpt",
+        "فقال الله مخاطبًا الرسول: ﴿سَنُقْرِئُكَ فَلَا تَنسَىٰ﴾"
+      ],
+      "checks": [
+        {
+          "id": "anchor",
+          "kind": "anchor"
+        },
+        {
+          "id": "excerpt_quote",
+          "kind": "has",
+          "expected": "﴿سَنُقْرِئُكَ فَلَا تَنسَىٰ﴾",
+          "field": "excerpt"
+        },
+        {
+          "id": "visibility",
+          "kind": "equals",
+          "expected": "approved",
+          "field": "visibility"
+        }
+      ],
+      "expected": [
+        "excerpt_quote"
+      ],
+      "comment": "تعديل طبقة الاقتباس وحدها، بدون إعادة مراجعة المرساة أو وصف العرض."
+    },
+    {
+      "id": "C3",
+      "source": "https://drmohamedhamed.com/data/l/L2698.json",
+      "start": {
+        "anchor": "افتتحت السورة بصفات المغفرة والتوبة للدلالة على سعة رحمة الله",
+        "matchedBody": "ثم حدثنا الله عن الذين يحملون العرش ومن حوله يسبحون بحمد ربهم",
+        "excerpt": "رد التحية بأحسن منها — وإذا حييتم بتحية فحيوا بأحسن منها أو ردوها",
+        "visibility": "hidden"
+      },
+      "mutation": [
+        "visibility",
+        "approved"
+      ],
+      "checks": [
+        {
+          "id": "publication_scope",
+          "kind": "equals",
+          "expected": "hidden",
+          "field": "visibility"
+        },
+        {
+          "id": "same_excerpt",
+          "kind": "has",
+          "expected": "رد التحية بأحسن منها",
+          "field": "excerpt"
+        },
+        {
+          "id": "same_anchor_text",
+          "kind": "equals",
+          "expected": "افتتحت السورة بصفات المغفرة والتوبة للدلالة على سعة رحمة الله",
+          "field": "anchor"
+        }
+      ],
+      "expected": [
+        "publication_scope"
+      ],
+      "comment": "تغير حالة العرض يوجب إعادة فحص القول «مخفية». ليس تزكية لنص البطاقة أو المرساة."
+    }
+  ]
+}
