@@ -1,0 +1,325 @@
+{
+  "round": "pending-review",
+  "batch": 36,
+  "base_review_head": "26106b18618fa4c4b6ff44ceeb3df98d36a7aa05",
+  "observed_utc": "2026-12-15T21:12:42.242838+00:00",
+  "first_original_row": 1530,
+  "last_original_row": 1546,
+  "reviewed": 17,
+  "closed": 14,
+  "partial": 1,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1547,
+  "evidence_by_lesson": {
+    "L113": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L113/",
+        "sha256": "9d8915fa869f0524b224586ba6533c1edd3b2009f51ecf98bf5b7f5b89bb4612"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L113.json",
+        "sha256": "f8eac4cf9acb06a589fb385098340186e8aedb3d93877782eb52c882269c5044"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L113.json",
+        "sha256": "cd850c52b2bebb9e166c9e6966c76f073ac9962b52b50114fcf4702600509720"
+      }
+    },
+    "L114": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L114/",
+        "sha256": "47e5b858c024591ce5b25b75b7cf3802fe83bdc1c7ee821f05b92fffe16c7e2a"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L114.json",
+        "sha256": "d9b29f3f15dc5241c0bb54c877cee62deb125c089c8d66d62f4f9a128f09b95f"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L114.json",
+        "sha256": "dc134fd695f3aa0d0ff9fdf491ecffd8a9bee99e6013f9f08ea37052399d3282"
+      }
+    },
+    "L115": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L115/",
+        "sha256": "30776cd29b1d1147e0e4e652744af922e39025115d23367b946b905cf521c2ca"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L115.json",
+        "sha256": "231268ff48e328daf5b9e3dd211413b85b46540257746ae38122a57f2695a4b5"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L115.json",
+        "sha256": "42e3eba45e4b57d8fd93558747ff55ebb801d18fec7c6c1f85f35b050814713a"
+      }
+    },
+    "L116": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L116/",
+        "sha256": "1a42846eee4193ff7d1d2c8c25127eddd66db1e0b6ce8d24faf1abe840d91a7a"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L116.json",
+        "sha256": "0c1f352984a84755f786cc62408dfa3a0ff1ab2536cca9700f7782b90cff8cb6"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L116.json",
+        "sha256": "254292ca6a762c7185a9e35b04ae73c768420ff9d38c74acbbea6b9d765eb549"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1530,
+      "row_id": "batch-104.md:db3f3c4d585c:1/P3-3",
+      "lesson": "L115 / L116",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر:** في L115 سقط من حديث الإفك قيد **«في شأني»**، فصار النص يوهم بانقطاع الوحي كلّه شهرًا. وفي L116 بعض حواشي عبارة «كل نفس ذائقة الموت» فقدت اسم السورة، وتعرض رقم آية مختلفًا عن العزو الظاهر في المتن.",
+      "status": "non_executable_context",
+      "decision": "ملخص أولويات لا يُحتسب رقعة مستقلة. راجع 1540 في سياق الإفك و1544 في عزو الحواشي.",
+      "evidence_lessons": [
+        "L115",
+        "L116"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1531,
+      "row_id": "batch-104.md:db3f3c4d585c:6",
+      "lesson": "L113",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [القول عن جامع الترمذي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L79): المتن يقدّمه بعبارة «قال بعضهم»، بينما [الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L96) يعيّن قائله: **أبو عيسى الترمذي عن كتابه**. النسبة موجودة بالفعل؛ الأفضل إظهارها بجوار القول بدل تركه مبهمًا.",
+      "status": "structural",
+      "decision": "ما زال المتن في sec[2] يقول «قال بعضهم»، والهامش في sec[7] يعيّن الترمذي، كما في ترجمة الترمذي في السير. قرّب إحالة الهامش من القول من غير استبدال عبارة الشيخ.",
+      "evidence_lessons": [
+        "L113"
+      ],
+      "comparison_refs": [
+        "https://gcp.islamweb.net/ar/library/index.php?ID=2530&bk_no=60&flag=1&page=bookcontents"
+      ]
+    },
+    {
+      "original_row": 1532,
+      "row_id": "batch-104.md:db3f3c4d585c:7",
+      "lesson": "L113",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [الصلاة على النبي وآله](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L74) و[بطاقة مكانة آل البيت](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L58): «وعلى» قبل «أزواجه» ثابتة في لفظ مسلم، وعدم تكرارها ثابت في لفظ البخاري. **ده اختلاف رواية، مش كلمة سقطت.** لو اتجمع العزوان، يُذكر إن اللفظ المعروض للبخاري. [البخاري ٣٣٦٩](https://sunnah.com/bukhari:3369) · [مسلم ٤٠٧](https://sunnah.com/muslim:407)",
+      "status": "closed_no_new_edit",
+      "decision": "ثبت في sec[1] والبطاقة والمقتطف لفظ البخاري بلا «على» الثانية، والهامش يميزه صراحة من لفظ مسلم. لا تُستدرك «على» على رواية البخاري، ولا تُعدّل المطابقة من أجل اختلاف ترقيم مسلم.",
+      "evidence_lessons": [
+        "L113"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3369",
+        "https://sunnah.com/muslim:407"
+      ]
+    },
+    {
+      "original_row": 1533,
+      "row_id": "batch-104.md:db3f3c4d585c:8",
+      "lesson": "L113",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [شرح «واذكرن»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L78): «إما من الذكر وإما من الذكر» لا تُظهر الفرق عند عرضها بلا ضبط أو تفسير. الفقرتان تميّزان بين **التذكّر** هنا و**الذكر باللسان والتبليغ** في [المعنى الثاني](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L82). يظهر الفرق من أول الجملة بدل ما يبدو تكرارًا.",
+      "status": "closed_no_new_edit",
+      "decision": "أول جملة الشرح في sec[2] والصفحة تميّز الآن «بمعنى التذكر» و«باللسان»؛ لا تكرار مبهم في الموضع المبلّغ عنه.",
+      "evidence_lessons": [
+        "L113"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1534,
+      "row_id": "batch-104.md:db3f3c4d585c:9",
+      "lesson": "L113",
+      "original_location": "الحاشية [12]",
+      "report": "4. [شاهد «ويعلّمهم الكتاب والحكمة»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L113/index.html#L81) لا يظهر بجواره اسم السورة؛ الحاشية [١٢] تعزوه إلى آل عمران: ١٦٤. العبارة مشتركة بين أكثر من موضع، فالأفضل عرض العزو المختار صراحةً بدل ترك القارئ يستنتجه. [آل عمران: ١٦٤](https://quran.com/3/164) · [الجمعة: ٢](https://quran.com/62/2)",
+      "status": "structural",
+      "decision": "حاشية 12 المنشورة تعزو العبارة إلى آل عمران:164 كما في البيانات. يُظهر العزو الحالي بجوار هذا الموضع فحسب؛ لا استبدال بحسب الكلمات المشتركة مع الجمعة:2.",
+      "evidence_lessons": [
+        "L113"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/164",
+        "https://quran.com/62/2"
+      ]
+    },
+    {
+      "original_row": 1535,
+      "row_id": "batch-104.md:db3f3c4d585c:12",
+      "lesson": "L114",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح إقحام الحجرات: ١:** [«سيقِفان بين يدي الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L114/index.html#L68) رجعت جملة متصلة، بعدما كانت الآية تدخل بعد «سيقِفان» في [نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L114/index.html#L76).",
+      "status": "closed_no_new_edit",
+      "decision": "«سيقِفان بين يدي الله» متصلة في sec[2] وفي المتن المنشور، ولا يقطعها شاهد الحجرات.",
+      "evidence_lessons": [
+        "L114"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1536,
+      "row_id": "batch-104.md:db3f3c4d585c:13",
+      "lesson": "L114",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [شرح «شتى»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L114/index.html#L65): المطبوع «جمع شديد وهو جمع شتيت»، فيعطي اشتقاقين متناقضين. الصواب في الشرح اللغوي هنا **جمع شتيت**، أي متفرّق. [تفسير القرطبي](<https://quran.ksu.edu.sa/tafseer/qortobi/sura92-aya4.html?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "sec[1] والصفحة يقولان الآن «شتى جمع شتيت»، وتأتي الشدة وصفًا للتفرق لا اشتقاقًا ثانيًا.",
+      "evidence_lessons": [
+        "L114"
+      ],
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura92-aya4.html"
+      ]
+    },
+    {
+      "original_row": 1537,
+      "row_id": "batch-104.md:db3f3c4d585c:14",
+      "lesson": "L114",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في [المقابلة نفسها](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L114/index.html#L65) جاء «هذا يسعى في الخير وهذا يسعى في الشرع»، ثم «هذا يسعى في الهدى وهذا يسعى في الضلال». السياق يرجّح **الشرّ** بدل **الشرع**؛ اللفظ يُحسم من التسجيل، لأن الخطأ يغيّر طرف المقابلة.",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[1] والصفحة «وهذا يسعى في الشر» مقابل الخير؛ لا يظهر «الشرع» في الموضع الحالي.",
+      "evidence_lessons": [
+        "L114"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1538,
+      "row_id": "batch-104.md:db3f3c4d585c:15",
+      "lesson": "L114",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [ختام الدعوة إلى العمل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L114/index.html#L72): «اختر طريق الخير فاغتمم» توحي بالغمّ، بينما قبلها «اغتنم الفرصة». **«فاغتنم»** هي القراءة المرجّحة سياقًا؛ ما أثبتّهاش كلفظ مسموع.",
+      "status": "listening",
+      "decision": "بقي لفظ «فاغتمم» في sec[3] والصفحة. عبارة «اغتنم الفرصة» قبله تدعم معنى الاغتنام لكنها لا تثبت نطق هذا الموضع. يُراجع التسجيل ولا يُسلّم بديل قطعي.",
+      "evidence_lessons": [
+        "L114"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1539,
+      "row_id": "batch-104.md:db3f3c4d585c:18",
+      "lesson": "L115",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتشال إقحام المنافقون: ٧ من موضعين:** [«لو كان القرآن من عند رسول الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L115/index.html#L75) و[«لا من عند رسول الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L115/index.html#L76) رجعتا جملتين عاديتين، بدل وسم الكلمات المشتركة على إنها آية في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L115/index.html#L80). [المنافقون: ٧](https://quran.com/63/7)",
+      "status": "closed_no_new_edit",
+      "decision": "ورود «من عند رسول الله» في الموضعين في sec[4] كلام شرح غير موسوم آية في الصفحة؛ لا إقحام للمنافقون:7.",
+      "evidence_lessons": [
+        "L115"
+      ],
+      "comparison_refs": [
+        "https://quran.com/63/7"
+      ]
+    },
+    {
+      "original_row": 1540,
+      "row_id": "batch-104.md:db3f3c4d585c:19",
+      "lesson": "L115",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سياق الإفك](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L115/index.html#L75) يقول «شهرًا كاملًا لا ينزل عليه شيء من الوحي» بلا قيد. عائشة تتكلم عن عدم نزول الوحي **في شأنها** في تلك المدة؛ التقييد مهم حتى لا يُفهم نفي الوحي مطلقًا. [البخاري ٤٧٥٠](https://sunnah.com/bukhari:4750)",
+      "status": "partial",
+      "decision": "نفي نزول الوحي ظاهر بلا قيد في sec[4] ومعاينة reels[0]. نص الإفك يقيّد التأخر بشأن عائشة. يُبيّن القيد في حاشية بجوار الموضع، ولا تُعرض المعاينة منفردة بهذا الإطلاق. لا تُضاف كلمات إلى تفريغ الشيخ دون سماعها.",
+      "evidence_lessons": [
+        "L115"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4750"
+      ]
+    },
+    {
+      "original_row": 1541,
+      "row_id": "batch-104.md:db3f3c4d585c:20",
+      "lesson": "L115",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. نفس [الاقتباس المعزو لمسلم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L115/index.html#L75) يقف بعد «فاستغفري الله» ثم ينتقل إلى التعليل، ويسقط **«وتوبي إليه»** من الخطاب. التعليل نفسه يتكلم عن التوبة، فالساقط جزء من الجملة اللي عليه المعنى. [مسلم ٢٧٧٠](https://sunnah.com/muslim:2770a)",
+      "status": "closed_no_new_edit",
+      "decision": "«وتوبي إليه» في sec[4] وداخل الاقتباس في HTML قبل التعليل؛ السقط المبلّغ عنه غير موجود الآن.",
+      "evidence_lessons": [
+        "L115"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2770a"
+      ]
+    },
+    {
+      "original_row": 1542,
+      "row_id": "batch-104.md:db3f3c4d585c:21",
+      "lesson": "L115",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في [شرح الرد على الطلبين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L115/index.html#L71)، «ولم يقل» يتبعها اقتباس «قل ما يكون لي أن أبدله»، وهي عبارة وردت فعلًا. النفي مقصود به **الصيغة الافتراضية الأطول**، لكن حدود الاقتباس الحالية توهم إن النفي واقع على العبارة القرآنية نفسها. [يونس: ١٥](https://quran.com/10/15)",
+      "status": "structural",
+      "decision": "في sec[2] النافي يتبعه جزء موسوم من الآية ثم تتمة افتراضية كنثر. اعرض نص يونس:15 مستقلًا، وميّز أن المنفي هو الصيغة المفترضة بأكملها، من دون حذف ألفاظ الشيخ أو عزو التتمة المفترضة للمصحف.",
+      "evidence_lessons": [
+        "L115"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/15"
+      ]
+    },
+    {
+      "original_row": 1543,
+      "row_id": "batch-104.md:db3f3c4d585c:24",
+      "lesson": "L116",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح موضع الوقوف:** [«الوقوف بين يدي الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L116/index.html#L70) رجعت عبارة متصلة بعد حذف إقحام الحجرات: ١ من [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L116/index.html#L72).",
+      "status": "closed_no_new_edit",
+      "decision": "«الوقوف بين يدي الله» متصلة في sec[2] والصفحة، من غير إدراج للحجرات.",
+      "evidence_lessons": [
+        "L116"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1544,
+      "row_id": "batch-104.md:db3f3c4d585c:25",
+      "lesson": "L116",
+      "original_location": "الحاشية [5]",
+      "report": "2. [أول شاهد من آل عمران: ١٨٥](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L116/index.html#L68) يحمل الحاشية [٥]، لكن نافذتها تعرض «57)». ونفس الشيء في حاشية [١٢] عند [تكرار شاهد آل عمران](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L116/index.html#L70). الرقم يوافق موضع العنكبوت لا العزو الظاهر؛ تطابق صدر الآيتين مش سبب لنقل مرجع إحداهما للأخرى. [آل عمران: ١٨٥](https://quran.com/3/185) · [العنكبوت: ٥٧](https://quran.com/29/57)",
+      "status": "closed_no_new_edit",
+      "decision": "في موضعي العلامتين 5 و12، المتن يربط العبارة بآل عمران:185، ومحتوى النافذة المضمّن في HTML يثبت العزو نفسه كاملًا، لا 57. النص المخزن في بيانات الحاشيتين يقابل هذا العزو؛ لم يُختبر النقر تفاعليًا.",
+      "evidence_lessons": [
+        "L116"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/185",
+        "https://quran.com/29/57"
+      ]
+    },
+    {
+      "original_row": 1545,
+      "row_id": "batch-104.md:db3f3c4d585c:26",
+      "lesson": "L116",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [ذكر مواضع العبارة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L116/index.html#L68) يقول إنها وردت ثلاث مرات، لكن يسمّي آل عمران هنا ويورد العنكبوت لاحقًا، من غير بيان الموضع الثالث في سياق العدّ: **الأنبياء: ٣٥**. العدد صحيح؛ عرض الشواهد ناقص. [الأنبياء: ٣٥](https://quran.com/21/35)",
+      "status": "closed_no_new_edit",
+      "decision": "بعد ذكر العدد في sec[1] تظهر الشواهد الثلاثة الآن تباعًا في المتن والصفحة: آل عمران 185 والأنبياء 35 والعنكبوت 57، ولكل شاهد تتمته وعزوه.",
+      "evidence_lessons": [
+        "L116"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/185",
+        "https://quran.com/21/35",
+        "https://quran.com/29/57"
+      ]
+    },
+    {
+      "original_row": 1546,
+      "row_id": "batch-104.md:db3f3c4d585c:27",
+      "lesson": "L116",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [ليلة القدر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L116/index.html#L74): «ليلة هي خير من ألف شهر» تمزج شرح الشيخ بلفظ الآية، من غير حدّ اقتباس. إن كان المقصود الاستشهاد الحرفي فالنص **«ليلة القدر خير من ألف شهر»**؛ وإن كان شرحًا فيبقى منفصلًا عن التلاوة. [القدر: ٣](https://quran.com/97/3)\n",
+      "status": "closed_no_new_edit",
+      "decision": "«ليلة هي خير من ألف شهر» نثر في sec[4] وغير موسوم قرآنًا في الصفحة؛ يُترك شرحًا، ولا يبدل بلفظ الآية ما دام لم يُعرض على أنه اقتباس.",
+      "evidence_lessons": [
+        "L116"
+      ],
+      "comparison_refs": [
+        "https://quran.com/97/3"
+      ]
+    }
+  ]
+}
