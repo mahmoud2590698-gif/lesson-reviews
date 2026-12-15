@@ -1,0 +1,752 @@
+{
+  "round": "partial-closeout",
+  "batch": "005",
+  "base_review_head": "cb31fbb4c79a35d855b017a9e943fc4e021cf7e4",
+  "observed_utc": "2026-12-15T12:16:30+00:00",
+  "source_partial_count": 241,
+  "rechecked": 36,
+  "resolved_ready": 32,
+  "site_applied": 0,
+  "remaining_partial": 135,
+  "not_yet_rechecked": 113,
+  "status_counts": {
+    "blocked_audio": 3,
+    "resolved_disposition": 22,
+    "resolved_ready_structural": 2,
+    "resolved_ready": 7,
+    "blocked_source": 1,
+    "resolved_reused": 1
+  },
+  "new_occurrences": 8,
+  "new_scoped_rules": 8,
+  "sequential_checkpoint_unchanged": 1048,
+  "rows": [
+    {
+      "original_row": 459,
+      "row_id": "batch-037.md:12c92b5d2aa7:24",
+      "lesson": "L148",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "«ولكني على ما أشاء قادر» ثابتة، وملاحظة التحقيق خرجت من الأصل المقتبس. 463 إحالة طبعية محتملة، فيمكن إلحاق رابط مسلم 187 من دون حذفها. لكن انتقال «فهنا قيت» لا يعيّن السياق لفظه، ويُبقى للسماع وحده.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L148/": "4a1b501003dfb886433785b256be09b022db66ddaeb51a774043bda276e122ed",
+        "https://drmohamedhamed.com/data/l/L148.json": "b94e52faeb8485ca1d977689ada71503b21aff97d0e77a15adfe2de1832b637b",
+        "https://drmohamedhamed.com/data/ls/L148.json": "08d7d1da0e5ed48b9d5c7acf7d902d877af62e6441d9b3356ae97a93806ae6dd"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:187"
+      ]
+    },
+    {
+      "original_row": 462,
+      "row_id": "batch-037.md:12c92b5d2aa7:27",
+      "lesson": "L148",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا «حقيقة علم عد الآي» و«دلالة تسمية القرآن بالكتاب» موجودتان hidden. لا تُعادان إلى فوائد L148 بناءً على مرساة من تفسير العبادة؛ تبقى فوائد العد والتسمية منفصلة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L148/": "4a1b501003dfb886433785b256be09b022db66ddaeb51a774043bda276e122ed",
+        "https://drmohamedhamed.com/data/l/L148.json": "b94e52faeb8485ca1d977689ada71503b21aff97d0e77a15adfe2de1832b637b",
+        "https://drmohamedhamed.com/data/ls/L148.json": "08d7d1da0e5ed48b9d5c7acf7d902d877af62e6441d9b3356ae97a93806ae6dd"
+      },
+      "hidden_cards_protected": [
+        "حقيقة علم عد الآي",
+        "دلالة تسمية القرآن بالكتاب"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 467,
+      "row_id": "batch-038.md:0d6f87afb3c6:9",
+      "lesson": "L141",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«حكمة وقود النار بالحجارة» مخفية تحت L141، والشاهد والشرح المنسوبان يرجعان إلى L142. يمنع عرضها كفائدة هذا المجلس من غير حذف بطاقة أو تغيير متن.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L141/": "4a625fcaf450584fcc324779dc3783636d696ea0fede4b750d16ae1c7ca159a3",
+        "https://drmohamedhamed.com/data/l/L141.json": "4b688586495c77c027fe9121b7d115964a481a22b5ca19ce7853943a8009adc0",
+        "https://drmohamedhamed.com/data/ls/L141.json": "a1f7d1a90c3e80dcfb6627f5b75cb867ff4fa7899705657eee0a0f1c3a873adc"
+      },
+      "hidden_cards_protected": [
+        "حكمة وقود النار بالحجارة"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 471,
+      "row_id": "batch-038.md:0d6f87afb3c6:15",
+      "lesson": "L142",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«دلالة نزول ماء السماء» و«الروايات في تفسير الرعد» مخفيتان في L142؛ لا تعتمدا تحت هذا المجلس، ويُوثّق الأصل من L143 إن تقرر استخدامها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L142/": "8eaf1498b54e05e950d9d4fba00129421d81191ac89500da38b80e746ffb9681",
+        "https://drmohamedhamed.com/data/l/L142.json": "57992f4c7c75f379f938961cdddd8ac0ae69c5586f795b2ba317c6ef827c73ea",
+        "https://drmohamedhamed.com/data/ls/L142.json": "42986250eae28952fcc29b28ece4df80fa3c3d09e9f9cc925a27d0bf5ba01e3c"
+      },
+      "hidden_cards_protected": [
+        "دلالة نزول ماء السماء",
+        "الروايات في تفسير الرعد"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 479,
+      "row_id": "batch-038.md:0d6f87afb3c6:27",
+      "lesson": "L144",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقتان موضع البلاغ بقيتا في البيانات المخفية تحت L144. لا تُعرضان كفوائد محلية، وتُراجعان في مادة L145 عند إعادة الربط. لا تعديل على نص الدرس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L144/": "9db83c11da6bf5e3d9bcafc68dfdde32906d22f0d965ef75cf4227476b419a32",
+        "https://drmohamedhamed.com/data/l/L144.json": "5ab98f766a3572a3d7c7d377d5cf6f7d8dbae6fa280fcbc5b2c3974ac5a58809",
+        "https://drmohamedhamed.com/data/ls/L144.json": "aedd65ad828608b8a16e9329e0c3c6dc8eece8510b750607c289cefdc7989427"
+      },
+      "hidden_cards_protected": [
+        "تعطيل آلات الإدراك غفلة",
+        "بلاغة ترك العطف بالصفات"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 483,
+      "row_id": "batch-039.md:454e8cff52fb:8",
+      "lesson": "L137",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "النساء: 162 لم تعد مدسوسة، لكن الشاهد في sec[3] يُغلق عند «بما أُنزل» قبل تتمة الشرح. تُوسم الآية الكاملة [البقرة: 4] مرجعًا منفصلًا ويُعرض الطرف المكرر كتلاوة جزئية ثم «الله على رسوله…» شرحًا خارج القوس؛ لا استكمال تفريغ بالتخمين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L137/": "f9e095e1ba34232342c4ffe60dd7ecce7d6a841ded385e61009904a87e77629c",
+        "https://drmohamedhamed.com/data/l/L137.json": "c3380fb31febe4b02e39aaf5107590215f9c7494c21e01c4120662dc80cd7123",
+        "https://drmohamedhamed.com/data/ls/L137.json": "bc489754d50b2ead23c8a4876d9c0de55c0f9d58dcfc206640079c3df655194e"
+      },
+      "comparison_refs": [
+        "https://quran.com/2/4"
+      ],
+      "structured_proposal": {
+        "scope": "L137 sec[3]",
+        "action": "علّم «بما أُنزل» جزءًا من الشاهد، واترك «الله على رسوله…» خارج الاقتباس. أرفق الآية 4 مستقلّة من مصحف المرجع، ولا تكمل التفريغ."
+      }
+    },
+    {
+      "original_row": 484,
+      "row_id": "batch-039.md:454e8cff52fb:9",
+      "lesson": "L137",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«التقوى الشاملة غاية العبادة» و«نسيان حظ من الميثاق» مخفيتان في L137، ولا يُعاد عرضهما كفوائد للمجلس الذي يتناول الهداية والإنفاق.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L137/": "f9e095e1ba34232342c4ffe60dd7ecce7d6a841ded385e61009904a87e77629c",
+        "https://drmohamedhamed.com/data/l/L137.json": "c3380fb31febe4b02e39aaf5107590215f9c7494c21e01c4120662dc80cd7123",
+        "https://drmohamedhamed.com/data/ls/L137.json": "bc489754d50b2ead23c8a4876d9c0de55c0f9d58dcfc206640079c3df655194e"
+      },
+      "hidden_cards_protected": [
+        "التقوى الشاملة غاية العبادة",
+        "نسيان حظ من الميثاق"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 488,
+      "row_id": "batch-039.md:454e8cff52fb:15",
+      "lesson": "L138",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة «القراءات المتواترة تثري التفسير» مخفية في L138 ومادتها عن القراءة ومقابلها في L139. لا تُستعمل كشرح لاعتراض فرعون في هذا الموضع.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L138/": "8fffae3b9e1fd00c58e39d747f4a6be5c789e782191776348948d217b7bc0785",
+        "https://drmohamedhamed.com/data/l/L138.json": "7edbb0adb1bd62eba708dafc25e285162431be4410ba74f7340475a4e68db312",
+        "https://drmohamedhamed.com/data/ls/L138.json": "7a274333fc4f0452bc33604f3fd40e5e93b53c99f3008ce8bcc3fc67eef785ad"
+      },
+      "hidden_cards_protected": [
+        "القراءات المتواترة تثري التفسير"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 491,
+      "row_id": "batch-039.md:454e8cff52fb:20",
+      "lesson": "L139",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "صارت «ولعبدي ما سأل» في المتن. 878 لا يُحذف لعدم تحقق نظامه، ويضاف الرقم الشائع مسلم 395a بجوار العزو المطبوع عند الموضعين لتسهيل الرجوع؛ لا تعديل للنص المقتبس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L139/": "69bed567b8bb6016862419a9d638a38f99cb0d3d28b4c22196182324d83d2053",
+        "https://drmohamedhamed.com/data/l/L139.json": "becf41f5a222429316a0eafc009dec1b2f49660c956e0b0a8766a86d908fbada",
+        "https://drmohamedhamed.com/data/ls/L139.json": "aa61a178683e84ccf72fb97384644a37e9eea4f8116abd98288c7f8f40358e3a"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:395a"
+      ],
+      "proposals": [
+        {
+          "scope": "L139 sec[3][1]",
+          "before": "العبد الحمد لله رب العالمين» (رواه مسلم 878)،",
+          "after": "العبد الحمد لله رب العالمين» (رواه مسلم 878، ويقابله 395a في الترقيم الشائع)،",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L139 sec[3][1]",
+          "before": "ولعبدي ما سأل» (رواه مسلم 878 وأبو داود",
+          "after": "ولعبدي ما سأل» (رواه مسلم 878، ويقابله 395a في الترقيم الشائع، وأبو داود",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 492,
+      "row_id": "batch-039.md:454e8cff52fb:21",
+      "lesson": "L139",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "«ولا الضالين» في الاقتباس الآن، لكن وسم الجزأين بالفاتحة 7 لا يميز مذهب العد الذي يفصل بينهما في الشرح. تضاف ملاحظة «رقم الآية بحسب العد المعروض، والشرح يعرض عدًّا آخر» بجوار التكرار ولا يُغيَّر رقم من مواضع المصحف.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L139/": "69bed567b8bb6016862419a9d638a38f99cb0d3d28b4c22196182324d83d2053",
+        "https://drmohamedhamed.com/data/l/L139.json": "becf41f5a222429316a0eafc009dec1b2f49660c956e0b0a8766a86d908fbada",
+        "https://drmohamedhamed.com/data/ls/L139.json": "aa61a178683e84ccf72fb97384644a37e9eea4f8116abd98288c7f8f40358e3a"
+      },
+      "comparison_refs": [
+        "https://quran.com/1/7"
+      ],
+      "structured_proposal": {
+        "scope": "L139 sec[3]",
+        "action": "أضف إلى الشاهدين المتجاورين بعد «صراط الذين أنعمت عليهم» و«غير المغضوب عليهم ولا الضالين» تنبيهًا تحريريًا واحدًا يفرق رقم المصحف المعروض عن العدّ الجاري شرحه."
+      }
+    },
+    {
+      "original_row": 496,
+      "row_id": "batch-039.md:454e8cff52fb:27",
+      "lesson": "L140",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا رعاية المفسر للقراءات والإصلاح مخفيتان. لا تُعادان تحت المادة حتى تثبت المرساة؛ فرق مدّ وأمدّ لا يُنتزع من موضوعه لإسناد البطاقة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L140/": "e6cd3dd9fe876f7fbfa7bf41a11c35dba9178ff1d8379eddbe3aee5bae69229a",
+        "https://drmohamedhamed.com/data/l/L140.json": "e744e57ef108df53c995ab7810703cc6b11ca25679fa5fba669c6841c411e416",
+        "https://drmohamedhamed.com/data/ls/L140.json": "19a8514651112e47a6aae30732b8fe0b938d3547ee84ed9525f7454faf7d6230"
+      },
+      "hidden_cards_protected": [
+        "رعاية المفسر للقراءات المتواترة",
+        "الإصلاح حقيقة لا ادعاء"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 500,
+      "row_id": "batch-040.md:de1bb3d5bd64:8",
+      "lesson": "L133",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "في sec[5] يقول إن الوجه الثاني يخالف ما بدأ به، لكن طبعه مثل الأول. الرسم الذي يثبت الألف في الموضع الثاني هو «يُخَادِعُونَ»؛ يُصلح هذا الموضع وحده، ولا ينقل رسم القراءة إلى كل تكرار في الصفحة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L133/": "3a187e3495ba7921af6c8165e07624e46955ccfc7af75ab8531110904d352a18",
+        "https://drmohamedhamed.com/data/l/L133.json": "7b50948fe09639496081e13751735f8641a12ec637eea7e3d51b47963e272a84",
+        "https://drmohamedhamed.com/data/ls/L133.json": "2e63ec4e0f91815fc7372eb6304982a5b59ef662a35d877dcb05d79f894b1b68"
+      },
+      "comparison_refs": [
+        "https://quran.com/ar/2:9/tafsirs/ar-tafsir-jalalayn",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya9.html"
+      ],
+      "proposals": [
+        {
+          "scope": "L133 sec[5][1]",
+          "before": "القراءة التي اعتمدها السيوطي هنا قراءة ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9] فهي التي بدأ بها. ولذلك في آخر كلامه قال وفي قراءة ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9]. إذن القراءة التي بدأ بها هي قراءة ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9]. وهذا مما جعل العلماء يرجحون، أن القراءة التي اعتمدها السيوطي ليست قراءة عاصم لأنَّ عاصم يقرأ وما يخدع.\nلكن الذين يقرؤون ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9] ليس منهم عاصم وإنَّما الذين يقرؤون ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9] نافع وابن كثير وأبو عمرو وأصحاب سماء أو أهل سماء فهم يقولون ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9]. ولذلك بعضهم قال: إن القراءة التي اعتمدها السيوطي قراءة أبي عمرو البصري، ومنهم من قال هذا على الأغلب. لكن ليس على الاطراد أيا ما كان. الأمر فهو بدأ بقراءة ﴿وَمَا يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ﴾ [البقرة: 9] ثم ثنى بقراءة ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9].",
+          "after": "القراءة التي اعتمدها السيوطي هنا قراءة ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9] فهي التي بدأ بها. ولذلك في آخر كلامه قال وفي قراءة ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9]. إذن القراءة التي بدأ بها هي قراءة ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9]. وهذا مما جعل العلماء يرجحون، أن القراءة التي اعتمدها السيوطي ليست قراءة عاصم لأنَّ عاصم يقرأ وما يخدع.\nلكن الذين يقرؤون ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9] ليس منهم عاصم وإنَّما الذين يقرؤون ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9] نافع وابن كثير وأبو عمرو وأصحاب سماء أو أهل سماء فهم يقولون ﴿وَمَا يُخَٰدِعُونَ﴾ [البقرة: 9]. ولذلك بعضهم قال: إن القراءة التي اعتمدها السيوطي قراءة أبي عمرو البصري، ومنهم من قال هذا على الأغلب. لكن ليس على الاطراد أيا ما كان. الأمر فهو بدأ بقراءة ﴿وَمَا يُخَٰدِعُونَ إِلَّآ أَنفُسَهُمْ﴾ [البقرة: 9] ثم ثنى بقراءة ﴿وَمَا يَخْدَعُونَ﴾ [البقرة: 9].",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 501,
+      "row_id": "batch-040.md:de1bb3d5bd64:9",
+      "lesson": "L133",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة التعليل القرآني مخفية، و«سواء عليهم لا عليك» معتمدة ومن المتن المحلي. لا يُعاد إظهار الأولى على أنها من المجلس. عنوان مقصد إبراهيم ليس بطاقة قائمة هنا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L133/": "3a187e3495ba7921af6c8165e07624e46955ccfc7af75ab8531110904d352a18",
+        "https://drmohamedhamed.com/data/l/L133.json": "7b50948fe09639496081e13751735f8641a12ec637eea7e3d51b47963e272a84",
+        "https://drmohamedhamed.com/data/ls/L133.json": "2e63ec4e0f91815fc7372eb6304982a5b59ef662a35d877dcb05d79f894b1b68"
+      },
+      "hidden_cards_protected": [
+        "تفسير لعل بالتعليل بالقرآن"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 507,
+      "row_id": "batch-040.md:de1bb3d5bd64:19",
+      "lesson": "L135",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "نص الجلالين يبدأ «مَلِكِ» ثم «ومن قرأ مالك». أول الشرح يطبع «مالك يوم الدين لم يقل مالك» رغم صحة الفصل في النقل اللاحق. يُضبط «مَلِكِ» في أول هذه الجملة تحديدًا، وتبقى قراءة «مالك» الثانية.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L135/": "91b6bb12a0b27ee31aff82a874aa2ef6bf7bf318adcfb05a2552a7d9a542ad46",
+        "https://drmohamedhamed.com/data/l/L135.json": "e1ac5418d65178b7588563d002159c071e6803ce4e97e7acb020f328c70ca61d",
+        "https://drmohamedhamed.com/data/ls/L135.json": "4a5641d9726e98e8848cd18073c4e7eca0d5c2da2faca63892aee3fd3f8930c2"
+      },
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/jalalayn/sura1-aya4.html"
+      ],
+      "proposals": [
+        {
+          "scope": "L135 sec[2][1]",
+          "before": "يقول هنا مالك يوم الدين لم يقل مالك",
+          "after": "يقول هنا مَلِكِ يوم الدين لم يقل مَالِكِ",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 513,
+      "row_id": "batch-040.md:de1bb3d5bd64:27",
+      "lesson": "L136",
+      "previous_batch": "010",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بيانات بطاقات L136 فارغة وفوائده المحلية محفوظة في الملف التكميلي. البطاقتان المخفيتان في L135 لا تُعادان بوصفهما من المتن المحلي؛ لا تغيير للجمل السليمة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L136/": "50148e77d7221596cec5306e0c19b3dbe2f23a45667abb7fa47c5cd2b7dbc3e3",
+        "https://drmohamedhamed.com/data/l/L136.json": "9a57e5abec2453ac7a2a07af302871423dd30e97689a448a8f2b2b4bb4e04612",
+        "https://drmohamedhamed.com/data/ls/L136.json": "1292ab88bd02aea787b08d05278d2f53c07a37add4fcac26727bc70cb6444844"
+      },
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 518,
+      "row_id": "batch-041.md:cb0cdec0ffef:9",
+      "lesson": "L129",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا «وجوب التواضع للوالدين بالبر» و«التواضع عزة لا مهانة» مخفيتان في L129، ويطابق مضمونهما موضوع L130. قرار العرض: لا اعتماد لهما تحت L129 بمرساتهما الحالية.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L129/": "aeb53459f4d822f483b753fe17e70af47f4c85c0ad9bb00dc6c1ca827b4c4e01",
+        "https://drmohamedhamed.com/data/l/L129.json": "9b9f6d7226593419f13123ea6b7a3c38645aa68e483feed15b7547e7eee04f1e",
+        "https://drmohamedhamed.com/data/ls/L129.json": "6f88f0e9d6919471a791dffb279fd5bf7a872f1575bcaba9a95141f2ac0f620f"
+      },
+      "hidden_cards_protected": [
+        "وجوب التواضع للوالدين بالبر",
+        "التواضع عزة لا مهانة"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 522,
+      "row_id": "batch-041.md:cb0cdec0ffef:15",
+      "lesson": "L130",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "blocked_source",
+      "decision": "المقترح السابق يصحح «المحلس» في العنوان. ثلاث بطاقات ما زالت مخفية ومنها اقتباس يبدأ في وسط كلمة. لا تُعاد للنشر في هذا المجلس؛ استعادة بداية اقتباس الحج المقتطع تحتاج ربطه بموضع مطابق قبل تحرير البطاقة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L130/": "1bdeef9a73553aa94f14dfd46d00cdbb733bb456c12a29502e2346b74e69c0f4",
+        "https://drmohamedhamed.com/data/l/L130.json": "74f1a0ebe84898634236097d1ad49f396b3573b04bd649f033a4d61bede11f22",
+        "https://drmohamedhamed.com/data/ls/L130.json": "71ea605b2f2616e647b268a31298e9c28da5ee05cbb44c1afc09f5c0d670af26"
+      },
+      "retains_earlier_rules": true,
+      "hidden_cards_protected": [
+        "الانتفاع بهدايات القرآن الكريم",
+        "الشدة لا تدوم أبدا",
+        "تولي الشيطان وعاقبته"
+      ]
+    },
+    {
+      "original_row": 523,
+      "row_id": "batch-041.md:cb0cdec0ffef:18",
+      "lesson": "L131",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«منهج اختصار تفسير الجلالين» مخفية في مجلس التدبر. لا إعادة إظهار على هذا الرابط، ولا تعديل في اسمي الكتاب أو المتن من أجلها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L131/": "e5257fa89e81e7a933c0213b0db772c6686f9eda59f74af99f976cf83550b9e6",
+        "https://drmohamedhamed.com/data/l/L131.json": "ccebbf2f815adca9a7e434e335d42aaa5c3285f542b849b5cc929b91fdcb9af9",
+        "https://drmohamedhamed.com/data/ls/L131.json": "c388f9f325977d2ee2ec03ce83b313d1d53472bf73a0cd8278f95b1b43d4af67"
+      },
+      "hidden_cards_protected": [
+        "منهج اختصار تفسير الجلالين"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 527,
+      "row_id": "batch-041.md:cb0cdec0ffef:24",
+      "lesson": "L132",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "اسم المحقق ثابت من بيانات الطبعة وله اقتراح سابق. تكرار «ستمائة» قبل الاستقرار عند 680 جزء من سرد شفهي محتمل؛ لا حذف أو دمج حتى سماع الموضع.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L132/": "fafc96bcce31cc15bd5529064455ee2e29ae7eb4acd2a646dadb0575b23f8968",
+        "https://drmohamedhamed.com/data/l/L132.json": "845b24b5432297a881ce4a2caed0595212356fb25bf3d537a6e4ea314eed9b3d",
+        "https://drmohamedhamed.com/data/ls/L132.json": "aa453dc543a7d9947a928782fea50576e2858b5e86a8c709c903520eca011a76"
+      },
+      "retains_earlier_rules": true
+    },
+    {
+      "original_row": 530,
+      "row_id": "batch-041.md:cb0cdec0ffef:27",
+      "lesson": "L132",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«أثر القراءات في التفسير» و«واجب البلاغ والتوفيق لله» مخفيتان في البيانات، ولا بطاقة ظاهرة للصلاح والفساد في القائمة الحالية. عدم نشر المادتين على موضع غير مثبت قرار العرض، لا إعادة كتابة للدرس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L132/": "fafc96bcce31cc15bd5529064455ee2e29ae7eb4acd2a646dadb0575b23f8968",
+        "https://drmohamedhamed.com/data/l/L132.json": "845b24b5432297a881ce4a2caed0595212356fb25bf3d537a6e4ea314eed9b3d",
+        "https://drmohamedhamed.com/data/ls/L132.json": "aa453dc543a7d9947a928782fea50576e2858b5e86a8c709c903520eca011a76"
+      },
+      "hidden_cards_protected": [
+        "أثر القراءات في التفسير",
+        "واجب البلاغ والتوفيق لله"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 532,
+      "row_id": "batch-042.md:fe12f2492c98:5",
+      "lesson": "L125",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "لفظ مسلم في جواب المفردين يثبت الذاكرين والذاكرات. الترمذي 3596 شاهد لحديث المفردين بلفظ مستقل، فلا تُسوى ألفاظه بلفظ مسلم. تبيّن الإحالتان في هامش الموضع ويحفظ متن الشيخ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L125/": "c8f8477a5aa6c5caf3b02b40cd5de46cab299a982b39e974bfc16a386aa02e82",
+        "https://drmohamedhamed.com/data/l/L125.json": "6d7529e0366c6fcb862502cd0ebd97897c50097f6200549fe406ff33e787ec98",
+        "https://drmohamedhamed.com/data/ls/L125.json": "c046c4ff971943eaad5f72e865fe225e1557c084c158cfb55ba6cdcf95eb25d8"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2676",
+        "https://sunnah.com/tirmidhi:3596"
+      ],
+      "proposals": [
+        {
+          "scope": "L125 sec[5][1]",
+          "before": "وحديث «سبق المفردون» رواه الترمذي 3596. وتمام جواب الحديث عند مسلم 6808:",
+          "after": "وحديث «سبق المفردون» عند الترمذي 3596 بلفظ «المستهترون في ذكر الله». ولفظ الجواب عند مسلم 6808 (2676 بالترقيم الشائع):",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 535,
+      "row_id": "batch-042.md:fe12f2492c98:8",
+      "lesson": "L125",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة «الحطمة جزاء الهمزة» مخفية في L125. لا تظهر بوصفها من درس الذكر والخشية؛ الفائدة المحلية مستقلة في سجلها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L125/": "c8f8477a5aa6c5caf3b02b40cd5de46cab299a982b39e974bfc16a386aa02e82",
+        "https://drmohamedhamed.com/data/l/L125.json": "6d7529e0366c6fcb862502cd0ebd97897c50097f6200549fe406ff33e787ec98",
+        "https://drmohamedhamed.com/data/ls/L125.json": "c046c4ff971943eaad5f72e865fe225e1557c084c158cfb55ba6cdcf95eb25d8"
+      },
+      "hidden_cards_protected": [
+        "الحطمة جزاء الهمزة"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 543,
+      "row_id": "batch-042.md:fe12f2492c98:20",
+      "lesson": "L127",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "النصيحة والشكر محفوظتان في بطاقتين مخفيتين، و«الهداية بإذن الله» لا تظهر كعنوان قائم بهذا الاسم. لا إعادة اعتماد للإحالة الأجنبية من مرساة هذا الدرس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L127/": "d22b22c2251b349a75ed894a4e5a68161736bddd69880231df48afd972fad4f5",
+        "https://drmohamedhamed.com/data/l/L127.json": "28df0eec835cafe0ffed4ddc7aae806751d41274e13e516c8a0ca96df46af407",
+        "https://drmohamedhamed.com/data/ls/L127.json": "f1c8b57c2607f0a10876b24466412692bd8a631bce0908929798f36f88bb7be2"
+      },
+      "hidden_cards_protected": [
+        "بذل النصيحة رغم العجز",
+        "شكر المحسن والتغاضي بالخلق"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 544,
+      "row_id": "batch-042.md:fe12f2492c98:23",
+      "lesson": "L128",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_reused",
+      "decision": "متن التوبة: 92 كامل وسليم. تم تحديد زوج الوصف وحده في الدفعة 011 لإدخال «ألا يجدوا ما ينفقون» في تمام الشاهد؛ يُعاد استخدامه ولا يكرر التصدير ولا يعدل المتن.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L128/": "d8569a4960261d914fb4166a096454f903e3bb06c0ad04f6cde164d86c418f5d",
+        "https://drmohamedhamed.com/data/l/L128.json": "d36c69e570c88b3c3a7340ec47b08deb996e41de354ff1bd1edfa237052d80c6",
+        "https://drmohamedhamed.com/data/ls/L128.json": "48c0a9cbecfbf47a0239491fe652c9897d63200d364ae0857a205caf297ae01d"
+      },
+      "retains_earlier_rules": true,
+      "comparison_refs": [
+        "https://quran.com/9/92"
+      ]
+    },
+    {
+      "original_row": 547,
+      "row_id": "batch-042.md:fe12f2492c98:26",
+      "lesson": "L128",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا «التواضع وترك العلو بالأرض» و«نعمة التواضع ولين الجانب» مخفيتان في L128. لا تظهران كفوائد مجلس الوفاء؛ الفائدة المحلية مستقلة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L128/": "d8569a4960261d914fb4166a096454f903e3bb06c0ad04f6cde164d86c418f5d",
+        "https://drmohamedhamed.com/data/l/L128.json": "d36c69e570c88b3c3a7340ec47b08deb996e41de354ff1bd1edfa237052d80c6",
+        "https://drmohamedhamed.com/data/ls/L128.json": "48c0a9cbecfbf47a0239491fe652c9897d63200d364ae0857a205caf297ae01d"
+      },
+      "hidden_cards_protected": [
+        "التواضع وترك العلو بالأرض",
+        "نعمة التواضع ولين الجانب"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 550,
+      "row_id": "batch-043.md:04bb6924fc6d:7",
+      "lesson": "L121",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "المذكرة الطويلة خرجت، وبقي «رواه مسلم 6960» في صلب «بأرض فلاة في … صحراء». يُنقل الرقم إلى الحاشية عقب الاقتباس ولا تُبدّل صيغة الشرح؛ رابط مسلم 2747a مرجع موازٍ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L121/": "6f3715fd58d462a0e6d23afed75ebf1f34348d42cb9d365758aac06f0b9f7cfe",
+        "https://drmohamedhamed.com/data/l/L121.json": "5aabd7766233873608d01a366ed57cc43feeae1938b567344077d769ade02e8f",
+        "https://drmohamedhamed.com/data/ls/L121.json": "a81b26716c763d090dc4fa6eb7e87bd4b946dcf07d2d6cb74248336d49563079"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2747a"
+      ],
+      "proposals": [
+        {
+          "scope": "L121 sec[5][1]",
+          "before": "بأرض فلاة في (رواه مسلم 6960) صحراء وَمَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فانفلتت منه راحلته وعليها طعامه وشرابه فأيس منها فأتى شجرة فضجع في ظلها وقد أيس منها أيس من أن تعود إليه دابته وذهب الطعام والشراب ينتظر الموت فبينما هو كذلك إذا هو بها قائمة عنده فأخذ بخطامها. ثم قال من شدة الفرح: اللهم أنت عبدي وأنا ربك»",
+          "after": "بأرض فلاة في صحراء وَمَعَهُ رَاحِلَتُهُ عَلَيْهَا طَعَامُهُ وَشَرَابُهُ فانفلتت منه راحلته وعليها طعامه وشرابه فأيس منها فأتى شجرة فضجع في ظلها وقد أيس منها أيس من أن تعود إليه دابته وذهب الطعام والشراب ينتظر الموت فبينما هو كذلك إذا هو بها قائمة عنده فأخذ بخطامها. ثم قال من شدة الفرح: اللهم أنت عبدي وأنا ربك» (رواه مسلم 6960؛ ويُنظر 2747a).",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 552,
+      "row_id": "batch-043.md:04bb6924fc6d:9",
+      "lesson": "L121",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا التقرير باقية في المخزون المخفي. قرار هذه الصفحة عدم اعتمادهما بصفتهما فائدتين محليتين؛ لا حذف من البيانات أو نقل تخميني.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L121/": "6f3715fd58d462a0e6d23afed75ebf1f34348d42cb9d365758aac06f0b9f7cfe",
+        "https://drmohamedhamed.com/data/l/L121.json": "5aabd7766233873608d01a366ed57cc43feeae1938b567344077d769ade02e8f",
+        "https://drmohamedhamed.com/data/ls/L121.json": "a81b26716c763d090dc4fa6eb7e87bd4b946dcf07d2d6cb74248336d49563079"
+      },
+      "hidden_cards_protected": [
+        "الإدماج بين التوحيد والبعث",
+        "الشورى أصلت، والزخرف عللت"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 553,
+      "row_id": "batch-043.md:04bb6924fc6d:12",
+      "lesson": "L122",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "نُصّ «المُرسَل» على النبي ﷺ في المتن، لكن آية البقرة 269 بين «الحكمة» و«جوامع الكلم». يمكن فصلها في العرض، أما وصل تشابك كلام الشيخ فيلزم له سماع sec[3]؛ الصف ليس مغلقًا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L122/": "0fb5c054d4e7706da9b51852e746e0a05f1b73916276c67a3ee9455d6acba5a7",
+        "https://drmohamedhamed.com/data/l/L122.json": "70e6fc05749a16bd4db1a287721cc38cfe75522a056900afd24082e075f2943a",
+        "https://drmohamedhamed.com/data/ls/L122.json": "6829fdb1ff9bf0f3811b193eacee256c7aeec6d123c9a4a8c7969bbb3d3b5a06"
+      }
+    },
+    {
+      "original_row": 556,
+      "row_id": "batch-043.md:04bb6924fc6d:15",
+      "lesson": "L122",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "مادتا الصلاة والخشوع مخفيتان تحت L122 والفوائد المقابلة في L123. لا تُظهرا كفوائد لهذا المجلس؛ لا تعديل بنص الشيخ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L122/": "0fb5c054d4e7706da9b51852e746e0a05f1b73916276c67a3ee9455d6acba5a7",
+        "https://drmohamedhamed.com/data/l/L122.json": "70e6fc05749a16bd4db1a287721cc38cfe75522a056900afd24082e075f2943a",
+        "https://drmohamedhamed.com/data/ls/L122.json": "6829fdb1ff9bf0f3811b193eacee256c7aeec6d123c9a4a8c7969bbb3d3b5a06"
+      },
+      "hidden_cards_protected": [
+        "الحاجة الدائمة لخشوع القلب",
+        "الخشوع بوابة كل خير"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 560,
+      "row_id": "batch-043.md:04bb6924fc6d:21",
+      "lesson": "L123",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الشكر وزوال النعم hidden في L123 ومادتهما في فوائد L124. قرار العرض عدم اعتمادهما تحت L123.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L123/": "df77b03d7a86f41d8c4b03679409bb4373a70d8f40609058e41aa58e60fe085a",
+        "https://drmohamedhamed.com/data/l/L123.json": "828640850e8577a8a8e8c7e56f23515065b9a6b5b9f9b8aaf61e0eeca6cbd301",
+        "https://drmohamedhamed.com/data/ls/L123.json": "0ab978cbc06ae1dcf16c97d7d0b749d2af1154a972ceda9d04157d7612ad00c1"
+      },
+      "hidden_cards_protected": [
+        "الشكر قيد النعم وبقاؤها",
+        "شؤم المعاصي بزوال النعم"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 569,
+      "row_id": "batch-044.md:480b4ca784a3:9",
+      "lesson": "L117",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقة المخزنة تتناول القول والطلاق، والبطاقتان في التقرير مخفيتان. لا يُستدل من وجودهما في البيانات على صحة نسبتهما؛ تتركان خارج قائمة الفوائد حتى يتحدد مصدرهما.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L117/": "8180203288c9e94036455b23b42cb01a58685a41894b9bb81ae9d81e32821901",
+        "https://drmohamedhamed.com/data/l/L117.json": "64a5810f56df696606f1fe861cb58ecd44dc7d660a6f8a85f770a0766000d326",
+        "https://drmohamedhamed.com/data/ls/L117.json": "ae2b9b5baa572ebb3b00ce2c197255fce9611c1f892408b718d07c0301c1db27"
+      },
+      "hidden_cards_protected": [
+        "لقول رسول كريم",
+        "الطلاق مرتان لا طلقتان"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 573,
+      "row_id": "batch-044.md:480b4ca784a3:15",
+      "lesson": "L118",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا اتباع رضوان الله وعبادته مخفيتان في L118 ومرساتاهما من درس الدخان. لا تُعتمدا عليه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L118/": "ca731990c5c2130fc908463556337547b1e82ef299258e1cba74bbcaa9db080d",
+        "https://drmohamedhamed.com/data/l/L118.json": "3a3e86d23213faa26fbde589f7eb9ebb50360cec39edde5744ffd058db5cbc4c",
+        "https://drmohamedhamed.com/data/ls/L118.json": "8cf91e509d2b0aa5511cf3e78df68f304ac3b717781a7037ab6a3ca4133f66fb"
+      },
+      "hidden_cards_protected": [
+        "لزوم اتباع رضوان الله",
+        "أعبد الناس بإرضاء الله"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 577,
+      "row_id": "batch-044.md:480b4ca784a3:21",
+      "lesson": "L119",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا تقدير الرزق والمنع مخفيتان، وبطاقة الصلب والترائب لا تظهر في cards الحالية. لا إعادة نشر للمخفي تحت موضع غير مطابق.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L119/": "cfcefec4187e50166b00ee29b4e3c4a98a16093d1d50c535f6a1535c27067433",
+        "https://drmohamedhamed.com/data/l/L119.json": "4af84a110dba58c02c1b84ff99db1a9289b17dd602c01dac96bb96b07003c235",
+        "https://drmohamedhamed.com/data/ls/L119.json": "622703d2616462964256a1b8f9c950c87511269056c73729dbaa8ab151ead578"
+      },
+      "hidden_cards_protected": [
+        "جريان الأرزاق بتقدير الله",
+        "منع الله عين العطاء"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 579,
+      "row_id": "batch-044.md:480b4ca784a3:25",
+      "lesson": "L120",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "«يدي الحلق» صارت موافقة للمتن، ووصف المقطع يقف عند «وهذا خطأ». تُلحق خلاصة الحجة من sec[4] في سطر منفصل: من لا يرضى تسوية مملوكه به لا يسوي الخلق بالخالق. لا تغيير للمثل أو نسبة لفظ مستحدث للشيخ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L120/": "e7a3f5b3909171d077064219bc22f138be8bb98981a0f406326843810e600f73",
+        "https://drmohamedhamed.com/data/l/L120.json": "c1ee41881bf12dbeb8fbc8f60ca50112c5442fe8d10b0ac755ac9341171079db",
+        "https://drmohamedhamed.com/data/ls/L120.json": "08a262f78f9ae64f6c989caca02ecb556af0a54d17884bf792035e43058d6fdc"
+      },
+      "comparison_refs": [
+        "https://quran.com/16/71"
+      ],
+      "proposals": [
+        {
+          "scope": "L120 reels[2][1]",
+          "before": "لكن بعض الناس لا يعي ذلك وربما يجري على ألسنة بعض الناس كلام لا يليق فمن الأمثلة الشائعة عند الناس وهو مثل باطل لا يليق، ولا يصلح يقول يدي الحلق للي بلا ودان أو بلا أذنين. وهذا خطأ",
+          "after": "لكن بعض الناس لا يعي ذلك وربما يجري على ألسنة بعض الناس كلام لا يليق فمن الأمثلة الشائعة عند الناس وهو مثل باطل لا يليق، ولا يصلح يقول يدي الحلق للي بلا ودان أو بلا أذنين. وهذا خطأ.\nخلاصة الاستدلال في الدرس: إذا كان الإنسان لا يرضى أن يساويه مملوكه، فلا يُسوّى الخلق بالخالق [النحل: 71].",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 581,
+      "row_id": "batch-044.md:480b4ca784a3:27",
+      "lesson": "L120",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا التوبة مخفيتان في L120، ومتن المجلس يشرح النحل: 71. قرار هذا المجلس الحفاظ على الإخفاء وعدم نسبتهما إليه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L120/": "e7a3f5b3909171d077064219bc22f138be8bb98981a0f406326843810e600f73",
+        "https://drmohamedhamed.com/data/l/L120.json": "c1ee41881bf12dbeb8fbc8f60ca50112c5442fe8d10b0ac755ac9341171079db",
+        "https://drmohamedhamed.com/data/ls/L120.json": "08a262f78f9ae64f6c989caca02ecb556af0a54d17884bf792035e43058d6fdc"
+      },
+      "hidden_cards_protected": [
+        "دعوة العصاة لرحمة الله",
+        "توبة العبد بتوفيق الله"
+      ],
+      "disposition": "عدم اعتماد المادة في فوائد هذا المجلس؛ لا حذف ولا نقل للمادة من دون مصدر موثق"
+    },
+    {
+      "original_row": 585,
+      "row_id": "batch-045.md:9b64899fce6b:8",
+      "lesson": "L113",
+      "previous_batch": "011",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "المطبوع يطابق لفظ البخاري 3369 في حذف «على» الثانية. مسلم 407 يثبتها قبل «أزواجه». يعيّن العزو لفظ البخاري أولًا ثم «وبلفظٍ آخر عند مسلم»، وتبقى الروايتان كما وردتا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L113/": "e9f58b98b5790247a4e5a91c46f9968d167f23c496ea9fdab58792ba21205915",
+        "https://drmohamedhamed.com/data/l/L113.json": "f8eac4cf9acb06a589fb385098340186e8aedb3d93877782eb52c882269c5044",
+        "https://drmohamedhamed.com/data/ls/L113.json": "cd850c52b2bebb9e166c9e6966c76f073ac9962b52b50114fcf4702600509720"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3369",
+        "https://sunnah.com/muslim:407"
+      ],
+      "proposals": [
+        {
+          "scope": "L113 sec[1][1]",
+          "before": "وأزواجه وذريته» (متفق عليه: البخاري 3369، مسلم 911)",
+          "after": "وأزواجه وذريته» (لفظ البخاري 3369؛ وعند مسلم 407: «وعلى أزواجه وذريته»)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    }
+  ]
+}
