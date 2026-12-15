@@ -1,0 +1,711 @@
+{
+  "round": "partial-closeout",
+  "batch": "007",
+  "base_review_head": "47218ab96c1ae33d1d1d754638a4244c9f0a6f51",
+  "observed_utc": "2026-12-15T12:22:47+00:00",
+  "source_partial_count": 241,
+  "rechecked": 40,
+  "resolved_ready": 34,
+  "site_applied": 0,
+  "remaining_partial": 69,
+  "not_yet_rechecked": 37,
+  "status_counts": {
+    "resolved_disposition": 25,
+    "resolved_ready_structural": 4,
+    "blocked_audio": 4,
+    "resolved_no_edit": 5,
+    "blocked_layer": 1,
+    "blocked_attribution": 1
+  },
+  "new_occurrences": 0,
+  "new_scoped_rules": 0,
+  "sequential_checkpoint_unchanged": 1048,
+  "rows": [
+    {
+      "original_row": 741,
+      "row_id": "batch-054.md:c258bd27cded:9",
+      "lesson": "L77",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الحج hidden، مرساتها في لعب الحبشة. لا تعتمد البطاقة بعنوانها ومرساتها الحاليين في هذا المجلس، ولا تنقلها إلى درس آخر بلا إثبات.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L77/": "f52e0c6551e65de04009734879c5bca161339cff4ad6f349df4c6ff43cc69507",
+        "https://drmohamedhamed.com/data/l/L77.json": "deada0d230461ed200d67a52c358dcd828a3558fb7ec41237e00b8c60c30e167",
+        "https://drmohamedhamed.com/data/ls/L77.json": "6a99bf311a44d353fa240cb8c8a573145cbe702e7f3475a086006abc6acc8495"
+      },
+      "hidden_cards_protected": [
+        "تحصيل التقوى بمناسك الحج"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 742,
+      "row_id": "batch-054.md:c258bd27cded:12",
+      "lesson": "L78",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "الفائدة 265 تبدأ بعبارة الأولاد بلا شظية هود. أبق بدايتها الحالية، وافصلها في الفهرسة عن بطاقة نسيان النفس؛ اجعل رابط الفائدة عند بدايتها الفعلية، ولا تستعد المثال السابق كجزء منها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L78/": "785f6dff6657736491d5f11784eb01f50e17a1095c4014322786714ba067ff45",
+        "https://drmohamedhamed.com/data/l/L78.json": "1e6072e6dd9bec3c4851f738826716cfa63f5ce9c9391bccda7a056e58b07a27",
+        "https://drmohamedhamed.com/data/ls/L78.json": "1f71a0d003d4bc974f5921ca12bea2e74df9b53f3ce4efd9beea2020bdf77a5c"
+      }
+    },
+    {
+      "original_row": 745,
+      "row_id": "batch-054.md:c258bd27cded:15",
+      "lesson": "L78",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقتان linked في البيانات إلى سياق الأولاد وفوات الحج، لا إلى عنوانيهما. تبقيان خارج العرض؛ غياب عنوان مالك يوم الدين لا يبرر إنشاء بطاقة أو تغيير المتن.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L78/": "785f6dff6657736491d5f11784eb01f50e17a1095c4014322786714ba067ff45",
+        "https://drmohamedhamed.com/data/l/L78.json": "1e6072e6dd9bec3c4851f738826716cfa63f5ce9c9391bccda7a056e58b07a27",
+        "https://drmohamedhamed.com/data/ls/L78.json": "1f71a0d003d4bc974f5921ca12bea2e74df9b53f3ce4efd9beea2020bdf77a5c"
+      },
+      "hidden_cards_protected": [
+        "معصية الله نسيان للنفس",
+        "مقاصد إنزال القرآن العظيم"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 752,
+      "row_id": "batch-054.md:c258bd27cded:26",
+      "lesson": "L80",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "ثبت زوال الإقحام؛ الباقي إعادة «وقنا عذاب النار» في sec[7] بين الدعاء الأول و«اللهم اجعلنا». السياق لا يفرق بين التكرار الشفهي والنسخ التحريري؛ يلزم سماع هذا الانتقال وحده.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L80/": "ed3908d8b51a3b6d675819af6b7d337a924499279024856e717d805e1ab6c93f",
+        "https://drmohamedhamed.com/data/l/L80.json": "0135af11592b013d437bd71e1b990431fbf9b4b9ac6e3d41b40f2fb49169f2b4",
+        "https://drmohamedhamed.com/data/ls/L80.json": "d553d165cd52e4ca5941826d58be47ce02db0290ed9a74b651d4a811dcae321d"
+      },
+      "verified_anchor": {
+        "field": "sec[7][1]",
+        "text": "وقنا عذاب النار",
+        "occurrences": 2
+      }
+    },
+    {
+      "original_row": 753,
+      "row_id": "batch-054.md:c258bd27cded:27",
+      "lesson": "L80",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد البطاقتين عن العبودية والمحبة تحت مرساتَي البر والشهوات؛ الإبقاء خارج العرض قرار مستقل ولا يثبت مكان نقلهما.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L80/": "ed3908d8b51a3b6d675819af6b7d337a924499279024856e717d805e1ab6c93f",
+        "https://drmohamedhamed.com/data/l/L80.json": "0135af11592b013d437bd71e1b990431fbf9b4b9ac6e3d41b40f2fb49169f2b4",
+        "https://drmohamedhamed.com/data/ls/L80.json": "d553d165cd52e4ca5941826d58be47ce02db0290ed9a74b651d4a811dcae321d"
+      },
+      "hidden_cards_protected": [
+        "الإنسان مفطور على العبودية",
+        "موجبات محبة الله العظيمة"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 754,
+      "row_id": "batch-055.md:d762a394d922:1/P3-3",
+      "lesson": "L76",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_no_edit",
+      "decision": "صف تجميعي لا يُشتق منه استبدال. سجلت رابط التبعية للصف 768 وموضع السحور في L74؛ لا تُغلق قضية الجمع بين القضاء والفدية بقرار هذا الملخص.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L76/": "23ed31d28ad1c4bb98fbfd019d91d7ea1f3f793327dbb55bc51ad83e02fdd433",
+        "https://drmohamedhamed.com/data/l/L76.json": "e3dfab66cf96d865cf3ebeeb96fdb209f4072041e32b7c0d1c15fa94b491a420",
+        "https://drmohamedhamed.com/data/ls/L76.json": "8e4c0f72e23b0d785b4e6a743a729b4a989614a89dd96c04f6814cbb73235112"
+      },
+      "cross_reference_rows": [
+        768
+      ]
+    },
+    {
+      "original_row": 755,
+      "row_id": "batch-055.md:d762a394d922:6",
+      "lesson": "L73",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "في sec[0] فصلُ التخريج التحريري هو الآمن: البخاري 6057 له لفظه، وأبو داود 2362 له لفظه المختلف؛ لا تلصق «واللفظ له» بالاقتباس المركب ولا تبدل شرح الشيخ. يُعرض اللفظان في الحاشية كلٌّ تحت مصدره.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L73/": "3869aa5ccecbc8bb0195253ea8009be39ea8864ff1d1d75ab3dc16d525ef964c",
+        "https://drmohamedhamed.com/data/l/L73.json": "7ea8a362b42831a0ff2dcda6613adcdae249c5b7b8d02bde4d7c405dd705d0b5",
+        "https://drmohamedhamed.com/data/ls/L73.json": "23cce5f32fcdf630403d21cc47717d0661153a37ce366a5a2f8c0cded44fef88"
+      },
+      "retains_earlier_rules": true,
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6057",
+        "https://sunnah.com/abudawud:2362"
+      ],
+      "verified_anchor": {
+        "field": "sec[0][1]",
+        "text": "واللفظ له",
+        "occurrences": 1
+      }
+    },
+    {
+      "original_row": 756,
+      "row_id": "batch-055.md:d762a394d922:7",
+      "lesson": "L73",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد البطاقة المخفية بصفتها حكمًا مستقلًا ما دام المقصد الاحتياطي غير مفصول عن صحة الصوم في سياق الدرس. لا تغيير لفقرة الشيخ أو إضافة حكم إلى الفائدة المنشورة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L73/": "3869aa5ccecbc8bb0195253ea8009be39ea8864ff1d1d75ab3dc16d525ef964c",
+        "https://drmohamedhamed.com/data/l/L73.json": "7ea8a362b42831a0ff2dcda6613adcdae249c5b7b8d02bde4d7c405dd705d0b5",
+        "https://drmohamedhamed.com/data/ls/L73.json": "23cce5f32fcdf630403d21cc47717d0661153a37ce366a5a2f8c0cded44fef88"
+      },
+      "retains_earlier_rules": true,
+      "hidden_cards_protected": [
+        "حكم الحجامة للصائم شرعا"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 766,
+      "row_id": "batch-055.md:d762a394d922:21",
+      "lesson": "L75",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "اكتمل نص الشاهد في وصف البطاقة؛ لا تعتمد ربط بطاقة العذاب بمرساة حديث التقرب، ولا تستعد فائدة 8972 من الوصف أو تعد اختفاءها إصلاحًا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L75/": "ece9c3438fadabe88e28679cc1e45839519ad258f7769474dd3681d149eebb10",
+        "https://drmohamedhamed.com/data/l/L75.json": "151203b734ec43f44b971b208156f920ec5781b7624dfd3cded836e54eca808e",
+        "https://drmohamedhamed.com/data/ls/L75.json": "8932f9e66f1c735ae1a9f27c994ac80357e0ee31ca0f44c8511fbf5ca2c48970"
+      },
+      "hidden_cards_protected": [
+        "عذاب الآخرة وهلاك الأمم"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 767,
+      "row_id": "batch-055.md:d762a394d922:22",
+      "lesson": "L75",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تُعرض بطاقة صيام السفر عند حديث تفاوت الصلاح؛ لا يُعدّل لفظ الحديث بسبب خلل الموقع.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L75/": "ece9c3438fadabe88e28679cc1e45839519ad258f7769474dd3681d149eebb10",
+        "https://drmohamedhamed.com/data/l/L75.json": "151203b734ec43f44b971b208156f920ec5781b7624dfd3cded836e54eca808e",
+        "https://drmohamedhamed.com/data/ls/L75.json": "8932f9e66f1c735ae1a9f27c994ac80357e0ee31ca0f44c8511fbf5ca2c48970"
+      },
+      "hidden_cards_protected": [
+        "فقه حديث صيام السفر"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 775,
+      "row_id": "batch-056.md:8141d4805344:8",
+      "lesson": "L69",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقتي نقد الرواة وتفسير الروايات عند مرساتَي الأجر ومحل النية ولا تغيّر متن الدرس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L69/": "96c2e7c9b2cc2a26cb8e2015e49e2ff076b4f81d101938799371c6265ac8466a",
+        "https://drmohamedhamed.com/data/l/L69.json": "0a12d32afd113444f37cd23d98ce2ffa8d74bb458eb7ed6657ad10a7d2d2afc0",
+        "https://drmohamedhamed.com/data/ls/L69.json": "54dd3f0cc2cae88279650743ff8e5525c08f282eb49134c713ab404d192ad4d4"
+      },
+      "hidden_cards_protected": [
+        "تجرد المحدثين بنقد الرواة",
+        "تفسير الروايات بعضها ببعض"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 780,
+      "row_id": "batch-056.md:8141d4805344:15",
+      "lesson": "L70",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "أبق البطاقات الخمس غير معروضة بمواضعها الحالية. فائدة 3583 مستقلة عنها، فلا تنقل بطاقة إلى مرساتها أو تغييرها لمعالجة خلل مستقل.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L70/": "5986eb9bfcf1e8ef91b3f798cec73b67dceb776f6f7276d1d94c145849194282",
+        "https://drmohamedhamed.com/data/l/L70.json": "509cd90db95ed8d37908fda75d39b7c1c3d051b0abdf971c473429a33d6f8966",
+        "https://drmohamedhamed.com/data/ls/L70.json": "5486f58cb02b1a9789b6028fd9c8256363272772f5c84c378678d7c32f593116"
+      },
+      "hidden_cards_protected": [
+        "تعهد الله بحفظ الذكر",
+        "معنى الإيمان باليوم الآخر",
+        "صيانة المرأة وسترها بالقرآن",
+        "لطف الله بنبيه يوسف",
+        "التذكير والإنذار في ص"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 788,
+      "row_id": "batch-056.md:8141d4805344:27",
+      "lesson": "L72",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_no_edit",
+      "decision": "تعداد الأوتار في الدرس تام، والإعادة في سياق القول بالتنقل تسوق أمثلة. يحفظ كلام الشيخ ويمنع اعتبار المثال حصرًا عند قصه؛ لا يُزاد «التاسع» داخل الإعادة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L72/": "b31d3d5a97c64d81173cee6414936023352158b9df9449a2bc331d9d0916ea6e",
+        "https://drmohamedhamed.com/data/l/L72.json": "6fd18fb2207cc579245338f17799ea6cf2a2e06b7a79a7a9035ef7175b99924f",
+        "https://drmohamedhamed.com/data/ls/L72.json": "4a752fee6fe91aabfd0815e6bc217a1f2b09e2ef8474404f3faaae2d71159b3b"
+      }
+    },
+    {
+      "original_row": 792,
+      "row_id": "batch-057.md:d840b4c169aa:8",
+      "lesson": "L65",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "العبارة في النقل الأول صارت متصلة؛ يسمع فقط ما بين إعادة السؤال و«نعم» وبداية شرح العمرة لتعيين حد الإعادة. لا نعيد ترتيب النقل الثاني اعتمادًا على الأول.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L65/": "1bd6abc99069a25077ef375a8e08c127849d5d98061b22d43c1eb6ec9ccf1915",
+        "https://drmohamedhamed.com/data/l/L65.json": "3d714a9aab7e3b1da5928773668ee2d466e3c2d6efeb732f42284262aab5ef65",
+        "https://drmohamedhamed.com/data/ls/L65.json": "35ff20b966718c226f54988c898719e54af31221255b78382ffd3d50b7ca0b62"
+      }
+    },
+    {
+      "original_row": 793,
+      "row_id": "batch-057.md:d840b4c169aa:9",
+      "lesson": "L65",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "فائدة إقامة الصلاة 216 تبقى؛ لا تعتمد بطاقة حفظ السنة في مرساة تعريف الصيام. لا علاقة بين الإجراءين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L65/": "1bd6abc99069a25077ef375a8e08c127849d5d98061b22d43c1eb6ec9ccf1915",
+        "https://drmohamedhamed.com/data/l/L65.json": "3d714a9aab7e3b1da5928773668ee2d466e3c2d6efeb732f42284262aab5ef65",
+        "https://drmohamedhamed.com/data/ls/L65.json": "35ff20b966718c226f54988c898719e54af31221255b78382ffd3d50b7ca0b62"
+      },
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 797,
+      "row_id": "batch-057.md:d840b4c169aa:15",
+      "lesson": "L66",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة نية الصيام مربوطة بفقرة تبويب صحيح مسلم؛ يحفظ المتن والبطاقة خارج العرض حتى يكون الربط مثبتًا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L66/": "f4b381bdcf5ad133c61ae340a5d192e99f43c685d74ff563eb66c5ef35e4b643",
+        "https://drmohamedhamed.com/data/l/L66.json": "6b3d7e618af0295ff50b1bb118aede2bd542cfab1a4ec6668c19e8d88acb2a52",
+        "https://drmohamedhamed.com/data/ls/L66.json": "50a858c4148d8b75ade1af8157c4bca3ca8acf1eb18c036e28001c60c6e2780d"
+      },
+      "hidden_cards_protected": [
+        "اشتراط نية التعبد بالصيام"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 801,
+      "row_id": "batch-057.md:d840b4c169aa:21",
+      "lesson": "L67",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "قيد غير الحاج مثبت في البطاقة؛ لا تعتمدها منفردة لتقرير تكفير جميع الذنوب بلا بيان، ولا يضاف قيد إلى لفظ الشيخ. تظل مخفية بالنسخة الحالية حتى تعاد صياغة العرض مع عزوه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L67/": "a91c3eca9138de7bfb7abeb3f55ae86d0d3c3db45d03b046001288c221661f05",
+        "https://drmohamedhamed.com/data/l/L67.json": "40eb29955f118aa35e9a1c6053273a476e19f6cd43444ff059f3d78c51ff8912",
+        "https://drmohamedhamed.com/data/ls/L67.json": "7c13d55c17b5af7a3af0ede4453e7c2834e4ba5de27ab47e0d3e3de7c37dac99"
+      },
+      "hidden_cards_protected": [
+        "فضل صيام يوم عرفة"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 802,
+      "row_id": "batch-057.md:d840b4c169aa:24",
+      "lesson": "L68",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تُنشر البطاقة المخفية كحكم عام يصلح للفرض والتطوع مع اختلافهما. أي تحرير لاحق للبطاقة يُجمع من فقه المجلس بمصدره ولا يعمم على المتن.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L68/": "de8a8e6d4c28e44a7dd1e76bcbe6f4687bfdcd7afb23b19efa34dfcdbd94b8ea",
+        "https://drmohamedhamed.com/data/l/L68.json": "9afa1046262d8d4f3c1dfb1e244b368f010cebe5589fef72a0a5521091b45e78",
+        "https://drmohamedhamed.com/data/ls/L68.json": "f8c4a8d81e5b18d288610c6a81369b38f6726b91bb6eb0c9aaceccf78ec57083"
+      },
+      "hidden_cards_protected": [
+        "اقتران النية بأول العمل"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 804,
+      "row_id": "batch-057.md:d840b4c169aa:26",
+      "lesson": "L68",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "بقي بدء الحوار «له الم أخبر» بعد فصل الشرح. المطلوب سماع بدء الحوار قبل «يعني: كلت وضعفت»؛ السياق يعين وظيفته لا ألفاظه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L68/": "de8a8e6d4c28e44a7dd1e76bcbe6f4687bfdcd7afb23b19efa34dfcdbd94b8ea",
+        "https://drmohamedhamed.com/data/l/L68.json": "9afa1046262d8d4f3c1dfb1e244b368f010cebe5589fef72a0a5521091b45e78",
+        "https://drmohamedhamed.com/data/ls/L68.json": "f8c4a8d81e5b18d288610c6a81369b38f6726b91bb6eb0c9aaceccf78ec57083"
+      }
+    },
+    {
+      "original_row": 807,
+      "row_id": "batch-058.md:0e45308445bc:6",
+      "lesson": "L61",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "خاتمة الاقتباس مستعادة؛ لا يُحذف أو يستبدل تفريغ «أن ابن أبيديث أبي أيوب» إلا بسماع انتقال الشيخ بعد نهاية الحديث، فالاسم وحدود الإسناد غير ثابتة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L61/": "c9c37b8e10d2cff6554f9c494bdd890da350b54f4edcef5a42cb930087492c08",
+        "https://drmohamedhamed.com/data/l/L61.json": "24e0ceadc764e942ee528377d95c53287e76cdecf589850dd900367d9b4cdaa4",
+        "https://drmohamedhamed.com/data/ls/L61.json": "58a04f8db5d5f58332c3c5dd5c2d7b3b84b14d470705265bc64d2cb0ccaf9737"
+      }
+    },
+    {
+      "original_row": 814,
+      "row_id": "batch-058.md:0e45308445bc:15",
+      "lesson": "L62",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة البشارة بالعذاب عند مرساة إشكال الرؤية. لا حاجة لتغيير النص أو تخريج الشاهد لعزل البطاقة الخاطئة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L62/": "0b6dd4a4b5b88ea4214a2be300c0de02d7d7326b8521f74328fd16a34a185ad3",
+        "https://drmohamedhamed.com/data/l/L62.json": "fe05469ba3fc2de3b9daf5e6e527876a2d07e230160970f510b4f407066853c4",
+        "https://drmohamedhamed.com/data/ls/L62.json": "69b3b09bb326b8bcb0a46ea510d99b9fd0bee1d62ad90abae5bfb015279a361b"
+      },
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 822,
+      "row_id": "batch-058.md:0e45308445bc:27",
+      "lesson": "L64",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة «إطلاق لفظ المجرم بالقرآن» تحت افتتاح النجم؛ بطاقة المقابلة المحلية مستقلة عنها. لا تعاد بطاقة الرأفة المحذوفة من هذه الملاحظة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L64/": "b99214be9d47a5322a7f2eed0201612daf3ef0eb05f8d88280e8c066c1ec6f6a",
+        "https://drmohamedhamed.com/data/l/L64.json": "de6effffc3c1ca5bc457b8cbcb681980e9de39a6da3a1aaed85bfee773718306",
+        "https://drmohamedhamed.com/data/ls/L64.json": "2b7d38fa5d2311d23d4ca53df93dfa994eaf5a2635425f16eab1a722b19add35"
+      },
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 828,
+      "row_id": "batch-059.md:820f5d5b8a80:9",
+      "lesson": "L57",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "تُستبعد بطاقة شعبة من عرض مراتب الدين، دون تعديل المجلس أو تعيين وجهة بلا شاهد.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L57/": "8d66aaa69b30c339aec90cf4ee1fec9640aa661dd941cd587047547f4be97819",
+        "https://drmohamedhamed.com/data/l/L57.json": "7e55e1af5d09abc18e7c854e5b822d849e1ed2dee0d766c23fbfcfa588e4e7ab",
+        "https://drmohamedhamed.com/data/ls/L57.json": "a84a7469d7208afc515d7fd406f8f499f7fea07ad17488b1fcf0a544d5e9275b"
+      },
+      "hidden_cards_protected": [
+        "مكانة شعبة بالحديث والجرح"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 833,
+      "row_id": "batch-059.md:820f5d5b8a80:16",
+      "lesson": "L58",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقة لا تزال موجودة بعنوان «حكم الشهادة بجنة ونار» في البيانات المخفية ومرساتها مقدمة في علم الحديث. لا تعتمد هذه النسبة أو تستعد مادة القبيصة القديمة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L58/": "3746c3ad42d71877cdc781f627afe6461419732e68381ccaabeb8e8f4336d22f",
+        "https://drmohamedhamed.com/data/l/L58.json": "9cb4091f6b5f431c2124d35333135043e49621579ce76bb712426c3fe35e65a0",
+        "https://drmohamedhamed.com/data/ls/L58.json": "4eb66ad3461fb4125afbdc32d20e5bc85a586a0799e4ab748cdf8d66d1e5b7fb"
+      },
+      "hidden_cards_protected": [
+        "حكم الشهادة بجنة ونار"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 839,
+      "row_id": "batch-059.md:820f5d5b8a80:24",
+      "lesson": "L59",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "blocked_layer",
+      "decision": "فصل الروايتين في بطاقة L59 لا يصحح مرساتها «فقال أبو هريرة». لا رقم فقرة بديل ثابت في الأدلة الحالية؛ لا يُعلن تصحيح الربط حتى يطابق بدء الرواية ملف العرض.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L59/": "97a455477bc3f63e708a9f31a0868df6c0c47004a2c6c6edf6d06ff857aec4c3",
+        "https://drmohamedhamed.com/data/l/L59.json": "442ca62cb7c124c48e642a2b6c9a4f4e071e0307351dc1711efc4ba9faa3dbfb",
+        "https://drmohamedhamed.com/data/ls/L59.json": "3c7a885e3d55e9a7af67c93a6000a7e42fc785754ffdeda3af65a3652b5d6b50"
+      }
+    },
+    {
+      "original_row": 850,
+      "row_id": "batch-060.md:14a89a2d7147:10",
+      "lesson": "L53",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد البطاقة المبتورة بعنوان «مرجع الضمير في فطرهن» عند «الأمر أُنُف»؛ لاستعادتها يلزم توثيق موضعها ونقل التتمة من أصلها، لا استكمالها هنا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L53/": "f2267043b92bc9664e036a36f059d093c5c3ba8f119c8445c4bad3d897b60bdf",
+        "https://drmohamedhamed.com/data/l/L53.json": "e98be7dfb169de4a60e632b245073a910ebd0cb8d27f149c03a9eeba93f96b94",
+        "https://drmohamedhamed.com/data/ls/L53.json": "f3dc3f8b5973cb7db9ae092a5785dd460d250a282421dcba45f4c19abf1cf5e3"
+      },
+      "hidden_cards_protected": [
+        "مرجع الضمير في فطرهن"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 860,
+      "row_id": "batch-060.md:14a89a2d7147:24",
+      "lesson": "L55",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة حفظ القرآن عند مرساة فضيلة الصدق؛ قرار عدم النشر لا يفترض أي تغيير في المحتوى.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L55/": "e760cbfb5e46480320c12aa95485304cdad1f513e6692f8bac39b7db6b58af06",
+        "https://drmohamedhamed.com/data/l/L55.json": "4dc181d44b99004351edc9cbd91cd8117d512c9088d99138b3c7f097b72dc31d",
+        "https://drmohamedhamed.com/data/ls/L55.json": "dfefef0007b3af90639af1019b6e6202f4a3365d5316c14aec13f4ff5560f3ad"
+      },
+      "hidden_cards_protected": [
+        "تكفل الله بحفظ القرآن"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 865,
+      "row_id": "batch-060.md:14a89a2d7147:31",
+      "lesson": "L56",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "تبقى بطاقتا الفرق والمراتب خارج العرض تحت المرستين الحاليتين؛ لا تغيّر كلام الشيخ لتوافق العناوين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L56/": "83c5c7f4c337a045bf4eff073fd8dc43f3eacd6be69f5e9fc6da072eb2a0fe83",
+        "https://drmohamedhamed.com/data/l/L56.json": "9d4e241dcf387e12e5fbd1bbd39e9d95ed236552f142e87f2e8e74e9155676d1",
+        "https://drmohamedhamed.com/data/ls/L56.json": "b683c2d73a2db692813ed9ec1ac5b6c37dcdcb9a60bc8f70c5644a3a49d69b30"
+      },
+      "hidden_cards_protected": [
+        "الفرق بين الإسلام والإيمان",
+        "مراتب الدين الثلاث العظمى"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 867,
+      "row_id": "batch-061.md:800ffb7cba61:6",
+      "lesson": "L49",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_no_edit",
+      "decision": "لا يُدرج ما بين «عن يحيى بن يعمر» و«فسألناه» داخل القراءة الأولى على أنه منطوق؛ مادة الرحلة مذكورة لاحقًا. إن عرض المصدر كاملًا يوضع مستقلًا مع عزوه، لا كاستبدال.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L49/": "925697a1c489e54d7e90132e4af4a0f94c0b880ad83ef21f9fb4b6996a568d3f",
+        "https://drmohamedhamed.com/data/l/L49.json": "959f0fda85e13986b11578458b6e10555acc1ad4e0e38caa1c0579330985894b",
+        "https://drmohamedhamed.com/data/ls/L49.json": "8b72cd829b621008743f217802b9595274d2a60fb63e76cd3567176b3d92a4fa"
+      }
+    },
+    {
+      "original_row": 868,
+      "row_id": "batch-061.md:800ffb7cba61:7",
+      "lesson": "L49",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_no_edit",
+      "decision": "يحفظ مختصر القراءة كما عُرض، ولا يُنسَخ جواب ابن عمر من الشرح اللاحق إلى موضع «حدثني أبي» على أنه من الصوت.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L49/": "925697a1c489e54d7e90132e4af4a0f94c0b880ad83ef21f9fb4b6996a568d3f",
+        "https://drmohamedhamed.com/data/l/L49.json": "959f0fda85e13986b11578458b6e10555acc1ad4e0e38caa1c0579330985894b",
+        "https://drmohamedhamed.com/data/ls/L49.json": "8b72cd829b621008743f217802b9595274d2a60fb63e76cd3567176b3d92a4fa"
+      }
+    },
+    {
+      "original_row": 871,
+      "row_id": "batch-061.md:800ffb7cba61:10",
+      "lesson": "L49",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة التردد عند ختام حديث جبريل؛ لا يغيّر الحديث ولا يوسم آخره بموضوع البطاقة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L49/": "925697a1c489e54d7e90132e4af4a0f94c0b880ad83ef21f9fb4b6996a568d3f",
+        "https://drmohamedhamed.com/data/l/L49.json": "959f0fda85e13986b11578458b6e10555acc1ad4e0e38caa1c0579330985894b",
+        "https://drmohamedhamed.com/data/ls/L49.json": "8b72cd829b621008743f217802b9595274d2a60fb63e76cd3567176b3d92a4fa"
+      },
+      "hidden_cards_protected": [
+        "توجيه حديث تردد الرب"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 874,
+      "row_id": "batch-061.md:800ffb7cba61:15",
+      "lesson": "L50",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "دعاء 771a وبيان طريق 1812 يبقيان في حاشية الدعاء؛ يُنشأ مدخل مستقل في فهرس الشواهد لحديث جبريل والإيمان بالقدر في موضعه، لا بتبديل أرقام حاشية الدعاء.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L50/": "069dc49f282f89436505a5763d99add5863b464c7d986bca3dd9e15f7301e9f1",
+        "https://drmohamedhamed.com/data/l/L50.json": "f89af90e517adf007c05db0d8e04e38f65dae54ac8f69ba0f0c93617a9748b5f",
+        "https://drmohamedhamed.com/data/ls/L50.json": "cabfc0f627913338f9975d730dfbbf4b20545b0bae38771069eb878169a964e4"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:771a"
+      ]
+    },
+    {
+      "original_row": 875,
+      "row_id": "batch-061.md:800ffb7cba61:16",
+      "lesson": "L50",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة عناية الآباء لا تعتمد عند مرساة شرح نسبة الشر؛ لا تمس الفقرة الصحيحة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L50/": "069dc49f282f89436505a5763d99add5863b464c7d986bca3dd9e15f7301e9f1",
+        "https://drmohamedhamed.com/data/l/L50.json": "f89af90e517adf007c05db0d8e04e38f65dae54ac8f69ba0f0c93617a9748b5f",
+        "https://drmohamedhamed.com/data/ls/L50.json": "cabfc0f627913338f9975d730dfbbf4b20545b0bae38771069eb878169a964e4"
+      },
+      "hidden_cards_protected": [
+        "عناية الآباء بتعليم الأبناء"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 879,
+      "row_id": "batch-061.md:800ffb7cba61:22",
+      "lesson": "L51",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_no_edit",
+      "decision": "يثبت ترتيب الجلوس والركبتين في النقل الأول، ولا يعاد ترتيب وصف الشيخ اللاحق الذي يعيد عرض المشهد. مسار العرض يفصل النقل عن الشرح، وليس هناك تصحيح لفظي هنا.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L51/": "14e10265155511ebd67f8f958e97b4869454d06ac517e41cab47e8503afe4935",
+        "https://drmohamedhamed.com/data/l/L51.json": "f9134ce254e7fd63ec841e753083c18d5e513d6c848e1890653b0680a600a4c4",
+        "https://drmohamedhamed.com/data/ls/L51.json": "43f2be3441798822280e486cbd147dfcf0650345e6751b4fe09e24e2135ec577"
+      }
+    },
+    {
+      "original_row": 880,
+      "row_id": "batch-061.md:800ffb7cba61:23",
+      "lesson": "L51",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تُقتطع البطاقة بصورتها الحالية؛ البدء بالسكوت بدون السؤال ومرساة حديث جبريل لا يثبتان سياق حديث الحج. لا إعادة نشر قبل تعيين السؤال وموقعه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L51/": "14e10265155511ebd67f8f958e97b4869454d06ac517e41cab47e8503afe4935",
+        "https://drmohamedhamed.com/data/l/L51.json": "f9134ce254e7fd63ec841e753083c18d5e513d6c848e1890653b0680a600a4c4",
+        "https://drmohamedhamed.com/data/ls/L51.json": "43f2be3441798822280e486cbd147dfcf0650345e6751b4fe09e24e2135ec577"
+      },
+      "hidden_cards_protected": [
+        "الحكمة في ترك السؤال"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 881,
+      "row_id": "batch-061.md:800ffb7cba61:24",
+      "lesson": "L51",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "اسم آزر لا يُصحَّح من هذا البلاغ؛ الخلل مرساة الافتتاح. استبعد البطاقة من العرض في الموضع الحالي إلى أن يثبت مصدرها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L51/": "14e10265155511ebd67f8f958e97b4869454d06ac517e41cab47e8503afe4935",
+        "https://drmohamedhamed.com/data/l/L51.json": "f9134ce254e7fd63ec841e753083c18d5e513d6c848e1890653b0680a600a4c4",
+        "https://drmohamedhamed.com/data/ls/L51.json": "43f2be3441798822280e486cbd147dfcf0650345e6751b4fe09e24e2135ec577"
+      },
+      "hidden_cards_protected": [
+        "إثبات اسم والد إبراهيم"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 884,
+      "row_id": "batch-061.md:800ffb7cba61:29",
+      "lesson": "L52",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "blocked_attribution",
+      "decision": "الحاشية تكفي لتمييز لفظ المصدر عن الموجود بالدرس، لكنها لا تثبت أن القسم داخل القوس من لفظ الشيخ أو من عمل التحرير. لا تسمه نقلًا بالمعنى على جهة القطع إلا بعد إثبات الأصل أو السماع.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L52/": "7c63741c75a4dfe07d41d85b0ab4406c10effdc12ab32141dabeb5875c0a5284",
+        "https://drmohamedhamed.com/data/l/L52.json": "1122b343d84a7c801a84406725cc2bec87aa1094aede16c82441ba0ea25de12c",
+        "https://drmohamedhamed.com/data/ls/L52.json": "08e93eece7e1e8f328e1fa81e847c5eaf400795afedfaf44455e093360f2ce4a"
+      }
+    },
+    {
+      "original_row": 891,
+      "row_id": "batch-062.md:3e80c194ef7a:9",
+      "lesson": "L45",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد مادة إسلام أبي هريرة عند فقرة أمارات الساعة؛ ليس تعديلًا لمتن الشرح.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L45/": "e40bcfc6fae481a6f2a2ed895f7c1d40181089893387e1eaa3f468a6a488095e",
+        "https://drmohamedhamed.com/data/l/L45.json": "f1870761cd016c5bff79df47e81d1e55be32442bbc645b2c618b2f958cef228a",
+        "https://drmohamedhamed.com/data/ls/L45.json": "3066a59a86772785685abb75f6c36a3095f3bf6af133af8042d016873cca9e61"
+      },
+      "hidden_cards_protected": [
+        "إسلام أبي هريرة وهجرته"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 901,
+      "row_id": "batch-062.md:3e80c194ef7a:23",
+      "lesson": "L47",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لا تعتمد بطاقة الأدب في نسبة الأفعال عند حديث جبر التطوع للقصور. لا تغيير للحديث.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L47/": "029e1f7dc5d871e738c844e3fd2e2a26a4dd444a3e0f8d235472dbf71fcdbeb1",
+        "https://drmohamedhamed.com/data/l/L47.json": "b818001bb4f8afc27c2b7ac5e9fccf4a145fb1919993af250edc68215cc668a1",
+        "https://drmohamedhamed.com/data/ls/L47.json": "9705b1f47ad34612617e36462b31ce3492aad91083e2abcb6cce48c90dfcd3e9"
+      },
+      "hidden_cards_protected": [
+        "الأدب بنسبة أفعال الله"
+      ],
+      "disposition": "لا يُعتمد نشر البطاقة بصورتها أو بموضعها الحالي؛ لا حذف ولا نقل للنص بلا سند"
+    },
+    {
+      "original_row": 908,
+      "row_id": "batch-063.md:7eb61a0341b8:6",
+      "lesson": "L41",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "في sec[0] ينقل الاستدراك الذي يبدأ «في الأصل — أبو يعلى 1586:» إلى حاشية مستقلة فقط؛ تبقى إعادة «الناس وأفتوك» خارج الاستدراك كما هي (لا يُحذف صوت محتمل).",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L41/": "a8542e7e4a282aae9fa04fd85c07eed7d29d066d96b47bda6cdc8d52b13f40d7",
+        "https://drmohamedhamed.com/data/l/L41.json": "133f14abd9ab9fa03820bdd28bee3e814ad0ad905da765ebc68e038d62df8035",
+        "https://drmohamedhamed.com/data/ls/L41.json": "e4d8d5b1fd5fee2d1ed114e3e49c7c01965411fc88e1d76496dd49a518bcaf08"
+      },
+      "verified_anchor": {
+        "field": "sec[0][1]",
+        "text": "في الأصل — أبو يعلى 1586:",
+        "occurrences": 1
+      }
+    }
+  ]
+}
