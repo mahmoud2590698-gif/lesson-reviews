@@ -1,0 +1,217 @@
+{
+  "round": "pending-review",
+  "batch": "018",
+  "scope": "صفوف متتابعة من قائمة المعلقات بعد نهاية الاستدراك المستقل",
+  "first_original_row": 1048,
+  "last_original_row": 1064,
+  "base_review_head": "a492f5832aae1254d3c0c32ee4d58eeed580afb8",
+  "observed_utc": "2026-12-15T12:41:24+00:00",
+  "reviewed": 11,
+  "closed": 6,
+  "partial": 4,
+  "still_open": 1,
+  "listening": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1066,
+  "evidence_by_lesson": {
+    "L12": {
+      "https://drmohamedhamed.com/lesson/L12/": "213c0868bd91f7a7f039a23da426858aee560774d948ce14032d178cdae567c3",
+      "https://drmohamedhamed.com/data/l/L12.json": "1d7b5eada88286e22a374d23d82bcc7f78349a62ae196467d31de6a26678b46a",
+      "https://drmohamedhamed.com/data/ls/L12.json": "91b34e99d278a055c4f552f402bc3f936148ca1eab0a0ce4fb86075c620f6995"
+    },
+    "L14": {
+      "https://drmohamedhamed.com/lesson/L14/": "fe22a3d013f50dbcf666c4c7064a1eccf332e14eae786a511b1e6db7b5632163",
+      "https://drmohamedhamed.com/data/l/L14.json": "e280a7ef5e111b10ae4788f51a55a741f44b5da343f0c7fab78695e9d74e0962",
+      "https://drmohamedhamed.com/data/ls/L14.json": "95d6f60119ba8005cc2803a19100206e5b214113c7c38ab5f3041f9c07e7c9d4"
+    },
+    "L15": {
+      "https://drmohamedhamed.com/lesson/L15/": "36c1803fde314ec3fdf4bcc0237c2d719f59b3c751ba953e3bcdd26c173280ee",
+      "https://drmohamedhamed.com/data/l/L15.json": "23ec4f6d90a5303716b9ff88b1fe5ad515b7b789305ebb9d1d652f317e1e2656",
+      "https://drmohamedhamed.com/data/ls/L15.json": "2670c11ec613e3ff69227e6731304f9cee2122119542e24c857903b061344a5e"
+    },
+    "L16": {
+      "https://drmohamedhamed.com/lesson/L16/": "bc0d02c5b583c7cf77dd37cd936c920047b5fd50005c707d55f1ae8a6ef64d9b",
+      "https://drmohamedhamed.com/data/l/L16.json": "2ffad31b5c5f5196727895c45c8d59393f400b32a5b8da9c91ca34cd514b1943",
+      "https://drmohamedhamed.com/data/ls/L16.json": "7dc6556d77632d106f85cf30099dca625def47aa481da0490ecb2924caced9d8"
+    },
+    "L17": {
+      "https://drmohamedhamed.com/lesson/L17/": "9cd1d38ddf6c40777a0c67e69188b8f50184f721b20c81cc2b1d634fa0f539eb",
+      "https://drmohamedhamed.com/data/l/L17.json": "60c2367f7936ee27dbcc0864ba7a4209242c7ac184bcb2126038d1aa1e1edf74",
+      "https://drmohamedhamed.com/data/ls/L17.json": "6ea4c29c2da3a0111ae182f86a7665551f4c0787b3e514059cff5597e0680107"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1048,
+      "row_id": "batch-070.md:9bb29c134db1:6",
+      "lesson": "L14",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "في sec[0] الترمذي 2516 أصبح مذكورًا بعد الاقتباس، وابن عباس مسمّى قبله، والمذكرة التي تعترض على غياب الاسم غير موجودة في تلك الفقرة. لا يزال «في سننه. وقال عنه حسن صحيح» عقب قائمة مراجع أخرى؛ يُنسب الحكم في حاشية مستقلة إلى الترمذي، ويفصل عزو الرواية الأخرى. لا يُحذف كلام الشيخ ولا يُسوّى اللفظان.",
+      "evidence_lessons": [
+        "L14"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2516"
+      ]
+    },
+    {
+      "original_row": 1049,
+      "row_id": "batch-070.md:9bb29c134db1:7",
+      "lesson": "L14",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 7–7",
+      "status": "partial",
+      "decision": "العزو للبخاري 2856 في sec[3] أصبح بعد الشاهد المسمّى عن معاذ، فلا يُنقل منه. لفظ «كنت رديف النبي» المنسوب إلى ابن عباس قبل الانتقال إلى معاذ ما زال يذكر «بعض روايات الحديث» بلا تعيين للطريق؛ الترمذي 2516 يثبت «كنت خلف» فقط. لا ننفي ثبوت طريق آخر ولا نخترع عزوه.",
+      "evidence_lessons": [
+        "L14"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2856",
+        "https://sunnah.com/tirmidhi:2516"
+      ]
+    },
+    {
+      "original_row": 1050,
+      "row_id": "batch-070.md:9bb29c134db1:8",
+      "lesson": "L14",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 8–8",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[5] انتهى الاقتباس الأول قبل عزوه، وجاء «كاد قلبي أن يطير» مقتبسًا مستقلًا. يثبت البخاري 4854 هذه العبارة عند بلوغ آيات الطور؛ يُستدرك رقم 4854 على الاقتباس الثاني وحده، وتظل جملة سبب إسلامه خارج الاقتباس باعتبارها شرحًا. إغلاق تحريري، لا تطبيق.",
+      "evidence_lessons": [
+        "L14"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4854"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1051,
+      "row_id": "batch-070.md:9bb29c134db1:9",
+      "lesson": "L14",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 9–10",
+      "status": "closed_no_new_edit",
+      "decision": "شرح حفظ الله موجود في sec[6]، والفائدة 104 موجودة في ملف فوائد L14، ولا تظهر بطاقة معتمدة بهذا العنوان في أي من L12 أو L14. البلاغ القديم لا يبرر نقل بطاقة بين الدرسين الآن؛ عند طلب إظهار الفائدة يُستخدم سجل 104 من L14 لا نسخة من L12.",
+      "evidence_lessons": [
+        "L14",
+        "L12"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "no_change"
+    },
+    {
+      "original_row": 1055,
+      "row_id": "batch-070.md:9bb29c134db1:15",
+      "lesson": "L15",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 15–16",
+      "status": "partial",
+      "decision": "البطاقة في L15 cards[3] مخفية، وما زالت تفصل آخر الآية 61 وتبدأ القوس في وسط الآية 60. قبل اعتمادها يُعرض شاهد مريم 59–61 مستقلًا من المصحف مع فصل أي شرح مختصر عنه. المرساة الحالية في سياق الضمان والدية ولا تُستعمل لنشر البطاقة؛ موضع المصدر الصحيح غير مثبت.",
+      "evidence_lessons": [
+        "L15"
+      ],
+      "comparison_refs": [
+        "https://quran.com/19/59-61"
+      ]
+    },
+    {
+      "original_row": 1056,
+      "row_id": "batch-070.md:9bb29c134db1:18",
+      "lesson": "L16",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 18–18",
+      "status": "closed_no_new_edit",
+      "decision": "افتتاح L16 sec[0] ومقتطف الفائدة 3640 يعرضان نقلًا مختصرًا. يوسم الافتتاح والمقتطف بأنهما مختصران، مع إحالتين إلى شرح الأركان في sec[3] وملاك الأمر في sec[6]. لا يُدرج لفظ من المصدر داخل كلام الشيخ ولا تُستعاد الجمل في التفريغ بلا سماع. إغلاق تحريري لطريقة العرض فقط.",
+      "evidence_lessons": [
+        "L16"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2616"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1058,
+      "row_id": "batch-070.md:9bb29c134db1:20",
+      "lesson": "L16",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[4] تظهر كتلة «في الأصل» بين «عندنا نبي» و«الله داود». في المصدر المسموع المحتمل لا نزيد كلامًا؛ في العرض فقط تُفصل كتلة مقابلة الرواية في حاشية وتُوصل الكلمات المنشورة «عندنا نبي الله داود». يُحفظ استقلال حديث صفة القيام عن الحث على قيام الليل. إغلاق تحريري، لا تطبيق.",
+      "evidence_lessons": [
+        "L16"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1159b"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1060,
+      "row_id": "batch-070.md:9bb29c134db1:24",
+      "lesson": "L12",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 24–24",
+      "status": "listening",
+      "decision": "عنوان L12 لا يزال في القدر وموضوع النص في الحج. فقرة الصفا المشتركة مع L17 ثابتة ومعرّفا الفيديو مختلفان. سماع افتتاح التسجيلين ومشهد الصفا لتعيين أي تفريغ يطابق تسجيله؛ لا تغيير عنوان أو نقل متن من التشابه وحده.",
+      "evidence_lessons": [
+        "L12",
+        "L17"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1061,
+      "row_id": "batch-070.md:9bb29c134db1:25",
+      "lesson": "L12",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 25–25",
+      "status": "partial",
+      "decision": "في L12 sec[0] وفي افتتاح L17 يبقى عرض نداء مشترك قبل الشاهد، مع عزو البقرة 278. النداء نفسه وارد في الآيتين؛ سياق «حق تقاته» من آل عمران 102. يُعرض شاهد آل عمران كاملًا مرة في طبقة الاستشهاد، ولا يُحذف تكرار مسموع محتمل من التفريغ قبل سماع الوصل.",
+      "evidence_lessons": [
+        "L12",
+        "L17"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/102",
+        "https://quran.com/2/278"
+      ]
+    },
+    {
+      "original_row": 1063,
+      "row_id": "batch-070.md:9bb29c134db1:27",
+      "lesson": "L12",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 27–27",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة «التلبية والتوحيد» المعتمدة في L12 تقف قبل الاستثناء، بينما يتميز كلام المشركين به داخل sec[1] ويؤيده مسلم 1185. يُستكمل عرض البطاقة من سياق الفقرة إلى نهاية الاستثناء أو تُعرض صيغتا التلبية بحدودهما منفصلتين؛ لا تغيير لعبارة المتن. إغلاق تحريري، لا تطبيق.",
+      "evidence_lessons": [
+        "L12"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1185"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1064,
+      "row_id": "batch-070.md:9bb29c134db1:28",
+      "lesson": "L12",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-070.md، أسطر 28–30",
+      "status": "closed_no_new_edit",
+      "decision": "«حتى أنحر الهدي» متصلة الآن في L12 sec[1] وفي HTML نفسه. L17 شاهد موازٍ لا يُستورد نصّه ولا يُستخدم لتغيير بقية اختلافات التفريغ. لا تعديل لهذا البند.",
+      "evidence_lessons": [
+        "L12",
+        "L17"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "no_change"
+    }
+  ]
+}
