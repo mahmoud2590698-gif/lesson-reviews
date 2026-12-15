@@ -1,0 +1,388 @@
+{
+  "round": "pending-review",
+  "batch": 41,
+  "base_review_head": "dd0f4e2bc168efe1a56ff4ecab995a0915a52638",
+  "observed_utc": "2026-12-15T23:43:35.523177+00:00",
+  "first_original_row": 1624,
+  "last_original_row": 1644,
+  "reviewed": 19,
+  "closed": 12,
+  "partial": 3,
+  "listening": 3,
+  "non_executable_context": 1,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 1645,
+  "evidence_by_lesson": {
+    "L135": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L135/",
+        "sha256": "68c2d3d1c2803ab4abee45b711087fce4cac3d63ce282b9bbe3794151f9737be"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L135.json",
+        "sha256": "2bcd358c0bf4e2d9f4380ae996b21edf22c00d1792eb1caadc1c3db28e3c701d"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L135.json",
+        "sha256": "4a5641d9726e98e8848cd18073c4e7eca0d5c2da2faca63892aee3fd3f8930c2"
+      }
+    },
+    "L136": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L136/",
+        "sha256": "23c2fa016e1e0823981aea6fe883fee5a706716119c93e74eeac765ac5ba1942"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L136.json",
+        "sha256": "2090dc1ed02fcf4ffa3cdbf16de39d861b0593fbad7a399e214485cac20516e3"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L136.json",
+        "sha256": "1292ab88bd02aea787b08d05278d2f53c07a37add4fcac26727bc70cb6444844"
+      }
+    },
+    "L137": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L137/",
+        "sha256": "49af4668984a2e110684387447a3f4aa670d53de10c50ac3f6f896c4035d123c"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L137.json",
+        "sha256": "f873018d53c08cb8b2cf8f82516bb4ec0b6727ab3bb888d21e348b0e82bd642f"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L137.json",
+        "sha256": "bc489754d50b2ead23c8a4876d9c0de55c0f9d58dcfc206640079c3df655194e"
+      }
+    },
+    "L138": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L138/",
+        "sha256": "1797fcb60ebe84f896e7df547496585a5294ce212bfd4e03701f590ab9947e5c"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L138.json",
+        "sha256": "7edbb0adb1bd62eba708dafc25e285162431be4410ba74f7340475a4e68db312"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L138.json",
+        "sha256": "7a274333fc4f0452bc33604f3fd40e5e93b53c99f3008ce8bcc3fc67eef785ad"
+      }
+    },
+    "L139": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L139/",
+        "sha256": "f04c028f0bcb9821c965de6bc9068c1dd5e809605a8dae8ed5a71c02eab223c4"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L139.json",
+        "sha256": "a387be84577cd97726051f8e56e1e390b00a7affcb109e26361c4e9ad0541771"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L139.json",
+        "sha256": "aa61a178683e84ccf72fb97384644a37e9eea4f8116abd98288c7f8f40358e3a"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1624,
+      "row_id": "batch-109.md:37933a76348b:18",
+      "lesson": "L135",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L135/index.html#L105) البداية اتصلحت إلى «مَلِكِ، ومن قرأ مالك»، لكن السطر بعد كده يقول «قراءة مالك كونها نعت لا إشكال فيها» ثم «لكن إشكالية في مالك». الأولى **مَلِك** كما يبين [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L135/index.html#L102)؛ الثانية **مَالِك**، وهي اللي عليها بحث اسم الفاعل.",
+      "status": "closed_new_confirmed",
+      "decision": "المتن وsec[3] يطبعان «قراءة مالك كونها نعت» ثم يشرحان إشكال اسم الفاعل «مالك». المقابلة في الأقسام نفسها تثبت أن قراءة النعت هنا مَلِك، وتُحفظ مَالِك في الجملة التالية؛ الرقعة محلية.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/ashour/sura1-aya4.html"
+      ],
+      "evidence_lessons": [
+        "L135"
+      ],
+      "proposals": [
+        {
+          "scope": "L135 sec[3][1] جملة النعت وحدها",
+          "before": "لأنَّ قراءة مالك كونها نعت لا إشكال فيها.",
+          "after": "لأنَّ قراءة مَلِك كونها نعت لا إشكال فيها.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1625,
+      "row_id": "batch-109.md:37933a76348b:19",
+      "lesson": "L135",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س98](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L135/index.html#L98) في نقل ابن عاشور، «دون شهرها مشارك» تحريف لـ«دون شبهة مشارك». والسطر نفسه يطبع «مالك ومالك» بدل إظهار الفرق بين القراءتين. [التحرير والتنوير، الفاتحة: 4](https://quran-tafsir.net/ashour/sura1-aya4.html)",
+      "status": "partial",
+      "decision": "«دون شبهة مشارك» مثبتة في المتن والبيانات؛ لا تُعاد هذه الرقعة. التقديم يطبع «مالك ومالك» في موضعين، بينما نص ابن عاشور في المقطع يميّز «ملك أو مالك». يُوضح اختلافهما من المصدر في النص المنقول، ويبقى ترتيب لفظ الشيخ في الجمل التمهيدية للسماع.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/ashour/sura1-aya4.html"
+      ],
+      "evidence_lessons": [
+        "L135"
+      ]
+    },
+    {
+      "original_row": 1626,
+      "row_id": "batch-109.md:37933a76348b:20",
+      "lesson": "L135",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س56](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L135/index.html#L56) والمقتطف **11014** يعرضان «أليس الله مالك كل شيء الجواب لا». ده يوهم نفي المعنى اللي الدرس يثبته صراحةً في [س101](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L135/index.html#L101). المقتطف ما ينفعش يُنشر مستقلًا بالشكل ده؛ موضع الوقف وصيغة السؤال يرجع فيهما للتسجيل. [البيانات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L135.json)",
+      "status": "listening",
+      "decision": "المقتطف fw 11014 والبطاقة المقابلة يعرضان السؤال وجواب «لا» متتابعين بلا الحد الفاصل الذي يوضح أن التالي يتحدث عن الصياغة الواردة. لا يُعتمد المقتطف منفردًا قبل التحقق من السؤال والوقف من التسجيل؛ لا قلب الجواب بالتخمين.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L135"
+      ]
+    },
+    {
+      "original_row": 1628,
+      "row_id": "batch-109.md:37933a76348b:24",
+      "lesson": "L136",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L75) عزو «خالدين فيها أبدًا» إلى [النساء: 57](https://quran.com/4/57) غير صحيح في سياق النار. [س113](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L113) يذكر المواضع الصحيحة: [النساء: 169](https://quran.com/4/169)، [الأحزاب: 65](https://quran.com/33/65)، [الجن: 23](https://quran.com/72/23). يُرفع العزو الخاطئ، لكن ما ننسبش للشيخ اختيار آية بعينها من غير دليل.",
+      "status": "closed_no_new_edit",
+      "decision": "لم يعد المتن المنشور يعزو العبارة إلى النساء 57. العلامة 5 على الشاهد تحيل إلى حاشية تذكر النساء 169 والأحزاب 65 والجن 23 دون تعيين واحدة على لسان الشيخ.",
+      "comparison_refs": [
+        "https://quran.com/4/169",
+        "https://quran.com/33/65",
+        "https://quran.com/72/23"
+      ],
+      "evidence_lessons": [
+        "L136"
+      ]
+    },
+    {
+      "original_row": 1629,
+      "row_id": "batch-109.md:37933a76348b:25",
+      "lesson": "L136",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح موضع من اللي اتكلمنا عنه قبل كده:** [س95](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L95) صار فيه «وأمن ممن يخافه» بدل «وأمن ما يخافه». [س97](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L97) و[س99](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L99) لسه فيهما «وأمن ما يخاف»؛ لو المقصود تكرار لفظ [الجلالين](https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=17&FromMainTafsir=1&LanguageID=1&MadhabNo=1&SoraNo=2&TafsirNo=8) يُطابق، ولو شرح بالمعنى يُفصل عنه.",
+      "status": "partial",
+      "decision": "النقل المصرَّح به عن الجلالين والحاشية مطابقان «وأمن ممن يخافه». أما المرتان بـ«وأمن ما يخاف» فتقعان ضمن إعادة الشرح؛ لا توحِّدهما نصيًا قبل تمييز التكرار الحرفي من شرح الشيخ.",
+      "comparison_refs": [
+        "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=17&FromMainTafsir=1&LanguageID=1&SoraNo=2&TafsirNo=8"
+      ],
+      "evidence_lessons": [
+        "L136"
+      ]
+    },
+    {
+      "original_row": 1630,
+      "row_id": "batch-109.md:37933a76348b:26",
+      "lesson": "L136",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س100](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L136/index.html#L100) بدأ بافتراض «لو قيل ذهب الله بضوئهم»، ثم أعاده بصيغة «فلما ذهب الله بضوئهم» كأنه واقع. يُحافظ على صيغة الافتراض عشان ما تختلطش باللفظ القرآني «ذهب الله بنورهم».",
+      "status": "closed_no_new_edit",
+      "decision": "السياق المنشور يصرح «ولم يقل ذهب الله بضوئهم» ثم «فلو قيل» قبل المثال؛ الإعادة «فلما ذهب الله بضوئهم» استمرار لجواب الافتراض، بلا أقواس أو وسم قرآني، ويتلوها تصريح بالمقابلة مع «ذهب الله بنورهم». لا مبرر لتغيير كلام الشيخ.",
+      "comparison_refs": [
+        "https://quran.com/2/17"
+      ],
+      "evidence_lessons": [
+        "L136"
+      ]
+    },
+    {
+      "original_row": 1631,
+      "row_id": "batch-109.md:37933a76348b:27",
+      "lesson": "L136",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [البيانات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L136.json) تحفظ خمس بطاقات مخفية، ولا واحدة منها عن المثل أو شراء الضلالة بالهدى. الفائدتان المطابقتان للدرس موجودتان فعلًا في [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L136.json): معنى «استوقد» والفرق بين نفي العام ونفي الخاص. ده خلل إسناد في البيانات، مش بطاقات ظاهرة للقارئ.",
+      "status": "closed_no_new_edit",
+      "decision": "بيانات L136 الحالية cards فارغة، وفائدتا 482 و483 موجودتان في ls وتطابقان موضوع المثل. اعتراض البطاقات الخمس لا ينطبق على الإصدار المتاح.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L136"
+      ]
+    },
+    {
+      "original_row": 1632,
+      "row_id": "batch-110.md:fcb97a9c5f8c:1/P3-3",
+      "lesson": "L137 / L138",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر:** في افتتاح L137، «الله رب العالمين» محاطة بقوسَي آية من غير «الحمد لله». وفي L138 نُسب كتاب *نواهد الأبكار* إلى تفسير الجلالين، مع أنه حاشية على البيضاوي. الاتنين موجودين في النسخة السابقة، مش أخطاء ثبت إن التصحيح الأخير أدخلها.",
+      "status": "non_executable_context",
+      "decision": "مقدمة تجمع بندين: افتتاح L137 يُحسم في الصف 1633؛ متن L138 يسمي البيضاوي صراحة، ولكن في مرساة notes[4][1] بقايا لفظ «تفسير الجلالين» القديم. يُسجَّل فرق المرساة منفصلًا عن المتن ولا يُحسب حكمًا على صف غير موجود في الدفعة.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L137",
+        "L138"
+      ]
+    },
+    {
+      "original_row": 1633,
+      "row_id": "batch-110.md:fcb97a9c5f8c:6",
+      "lesson": "L137",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س66](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L66) افتتاح الحمد يظهر ﴿الله رب العالمين﴾. لو المقصود إثبات شاهد الفاتحة فالنص هو ﴿الحمد لله رب العالمين﴾. ولو هو كلام افتتاحي لا تلاوة، يُفصل عن الآيات. [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L137/index.html#L75) · [الفاتحة: 2](https://quran.com/1/2)",
+      "status": "listening",
+      "decision": "ما زالت صيغة «ٱللَّهِ رَبِّ ٱلْعَـٰلَمِينَ» بين قوسَي آية في بداية sec[0]. السابق شاهد ص واللاحق صلاة على النبي؛ السياق لا يجزم هل خرجت «الحمد لله» من التفريغ أو كانت العبارة جزءًا من الحمد الافتتاحي. سماع قبل إكمال الآية أو إعادة الوسم.",
+      "comparison_refs": [
+        "https://quran.com/1/2"
+      ],
+      "evidence_lessons": [
+        "L137"
+      ]
+    },
+    {
+      "original_row": 1634,
+      "row_id": "batch-110.md:fcb97a9c5f8c:7",
+      "lesson": "L137",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح جزئيًا:** اتشال إقحام [فصلت: 30](https://quran.com/41/30) من أربع مرات في [س103](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L103)–[س106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L106). لكن «كفروا» لسه خارج قوس الآية في المواضع الأربعة، مع إنها أصل الشرح. الصيغة متصلة في [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L102). [البقرة: 6](https://quran.com/2/6)",
+      "status": "closed_no_new_edit",
+      "decision": "المواضع الأربعة في sec[4] وsec[5] المتصلة بالشرح تعرض «إن الذين كفروا» داخل حدود الشاهد. لا تعاد رقعة الحذف التاريخية ولا تغيير في كلام الشرح.",
+      "comparison_refs": [
+        "https://quran.com/2/6",
+        "https://quran.com/41/30"
+      ],
+      "evidence_lessons": [
+        "L137"
+      ]
+    },
+    {
+      "original_row": 1635,
+      "row_id": "batch-110.md:fcb97a9c5f8c:8",
+      "lesson": "L137",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س83](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L83) استعاد «ومما رزقناهم ينفقون» بعد ما كانت «ومما» وحدها في القوس ثم «رزقناه المنفقون». لكن [س81](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L81) لسه فيه «قوله سبحانه مما رزقناه منفقون». يُميَّز بين لفظ الآية الثابت وشرحها. [البقرة: 3](https://quran.com/2/3)",
+      "status": "partial",
+      "decision": "الشاهد الكامل مثبت في المتن، لكن عبارة «في المراد بقوله سبحانه مما رزقناه منفقون» تطبع تقريرًا يوهم النقل القرآني مع اختلاف الصيغة. يوضَّح النص القرآني المرجعي وعزوه خارج هذه العبارة، ويُترك تحديد لفظ الشيخ للسماع.",
+      "comparison_refs": [
+        "https://quran.com/2/3"
+      ],
+      "evidence_lessons": [
+        "L137"
+      ]
+    },
+    {
+      "original_row": 1636,
+      "row_id": "batch-110.md:fcb97a9c5f8c:9",
+      "lesson": "L137",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س101](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L101) بيت لبيد مطبوع «ولقد أفلح من كان عقلًا»، بينما [الطبري](<https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya5.html?utm_source=chatgpt.com>) يورده «ولقد أفلح من كان عَقَلْ»، والهامش [س110](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L137/index.html#L110) يذكر الصواب بالفعل. اختلاف المتن والحاشية باقٍ.",
+      "status": "closed_new_confirmed",
+      "decision": "الموضع نقلٌ صريح لبيت لبيد؛ «عقلًا» تصحيف في sec[4][1] والمتن. نص البيت في الديوان، وتعقيب الموقع، يثبتان الشطر «ولقد أفلح من كان عَقَلْ».",
+      "comparison_refs": [
+        "https://najafdesertlibrary.com/book/%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D9%84%D8%A8%D9%8A%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A8%D9%8A%D8%B9%D8%A9/v/1/p/91",
+        "https://ablibrary.net/book_content/b/12391/50?lang=ar"
+      ],
+      "evidence_lessons": [
+        "L137"
+      ],
+      "proposals": [
+        {
+          "scope": "L137 sec[4][1] شطر بيت لبيد وحده",
+          "before": "ولقد أفلح من كان عقلًا.",
+          "after": "ولقد أفلح من كان عَقَلْ.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1638,
+      "row_id": "batch-110.md:fcb97a9c5f8c:13",
+      "lesson": "L138",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س81](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L138/index.html#L81) «تقوى بمعنى خاص» يتبعها في الحال «التقوى الشاملة» والاستدلال بالتعميم. المقتطف **490** يكرر التضاد نفسه. يُراجع الانتقال من التسجيل؛ ما نضيفش «غير» بالتخمين. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L138.json)",
+      "status": "listening",
+      "decision": "«تقوى بمعنى خاص التقوى الشاملة» قائمة في sec[3] وفي المقتطف 490. السياق يبيّن أن الجملة التالية في التعميم لكنه لا يثبت حرف النفي ولا موضع الوقف؛ سماع لا تخمين.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L138"
+      ]
+    },
+    {
+      "original_row": 1639,
+      "row_id": "batch-110.md:fcb97a9c5f8c:14",
+      "lesson": "L138",
+      "original_location": "الحاشية [13]",
+      "report": "3. [س99](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L138/index.html#L99) الحاشية [13] عن *النهاية* لابن الأثير تقع بين «ابن» و«منظور»، فتقطع الاسم وتوهم أن الكتاب له. موضعها بعد «لابن الأثير» أو بعد تمام جملة النسبة.",
+      "status": "closed_no_new_edit",
+      "decision": "علامة 13 في HTML مرتبطة بـ«النهاية في غريب الحديث» بعد اسم ابن الأثير وقبل «وتابعه ابن منظور». لم تعد تقطع اسم ابن منظور.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L138"
+      ]
+    },
+    {
+      "original_row": 1640,
+      "row_id": "batch-110.md:fcb97a9c5f8c:15",
+      "lesson": "L138",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. المقتطف **492** يقرر أن حمل «لعل» على التحقيق غير مطّرد، لكنه يقف قبل الدليل الذي يوضّح الاعتراض مباشرةً: خطاب موسى وهارون لفرعون في [س104](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L138/index.html#L104). إظهار الشاهد أهم هنا من وصف القول وحده. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L138.json) · [طه: 44](https://quran.com/20/44)",
+      "status": "structural",
+      "decision": "المقتطف 492 ينتهي قبل دليل الاعتراض. يُوسَّع في طبقة المقتطف من الفقرة نفسها في sec[6] ليشمل شاهد طه 44 وبيان أن الترجي بالنسبة إلى موسى وهارون؛ لا تغيير في المتن.",
+      "comparison_refs": [
+        "https://quran.com/20/44"
+      ],
+      "evidence_lessons": [
+        "L138"
+      ]
+    },
+    {
+      "original_row": 1641,
+      "row_id": "batch-110.md:fcb97a9c5f8c:18",
+      "lesson": "L139",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** [س70](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L139/index.html#L70) يفرّق الآن بين **يَكْذِبُون** و**يُكَذِّبُون** بعد توحيد رسمهما في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L139/index.html#L78). بقيت حاشية [3] تعرض «10)» فقط بدل اسم السورة ورقم الآية.",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يميّز القراءتين؛ الحاشية الظاهرة 3 وبيانات نافذتها: «(البقرة: 10)»، وليست «10)» وحدها. لا دمج للقراءتين.",
+      "comparison_refs": [
+        "https://quran.com/2/10"
+      ],
+      "evidence_lessons": [
+        "L139"
+      ]
+    },
+    {
+      "original_row": 1642,
+      "row_id": "batch-110.md:fcb97a9c5f8c:19",
+      "lesson": "L139",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س96](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L139/index.html#L96) في شرح العدّ الذي لا يعدّ البسملة، النظام أعاد وصل «غير المغضوب عليهم» بـ«ولا الضالين» بعد فصل غير صحيح بينهما. لكن المقطعين الأخيرين ما زالا موسومين «الفاتحة: 7» معًا. لازم يتصرّح بأن الترقيم المعروض غير العدّ الجاري شرحه. [البيان في عدّ آي القرآن للداني](<https://usul.ai/ar/t/bayan-fi-cadd-ayy-quran/93?utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "شرح العدّ الذي لا يعد البسملة يذكر «أنعمت عليهم» نهاية السادسة؛ ثم يوسم نظام العرض القطعة بالفاتحة 7 كما في العدّ الكوفي. يوضع توضيح أن الرقم المعروض وفق العدّ الكوفي، لا تُغيّر حدود الآيات أو الترقيم العام.",
+      "comparison_refs": [
+        "https://usul.ai/ar/t/bayan-fi-cadd-ayy-quran/93"
+      ],
+      "evidence_lessons": [
+        "L139"
+      ]
+    },
+    {
+      "original_row": 1643,
+      "row_id": "batch-110.md:fcb97a9c5f8c:20",
+      "lesson": "L139",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س95](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L139/index.html#L95) ملاحظة «في الأصل — البيهقي 2400» دخلت في المتن بين رواية «قسمت الصلاة» وتتمة الاستدلال، وكررت نص الدرس. الأفضل خارج الاقتباس، خصوصًا إن رواية [مسلم 395a](https://sunnah.com/muslim:395a) تثبت لفظ «نصفين» اللي أورده المتن.",
+      "status": "closed_no_new_edit",
+      "decision": "نص «قسمت الصلاة… نصفين» في المتن متصل دون تعليق البيهقي؛ المقارنة محفوظة في الحاشية المنشورة 5 لا داخل الحديث. يبقى «نصفين» كما في مسلم.",
+      "comparison_refs": [
+        "https://sunnah.com/muslim:395a"
+      ],
+      "evidence_lessons": [
+        "L139"
+      ]
+    },
+    {
+      "original_row": 1644,
+      "row_id": "batch-110.md:fcb97a9c5f8c:21",
+      "lesson": "L139",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س84](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L139/index.html#L84) اتشال وسم التوبة: 126 من عبارة الشرح «مرة أو مرتين ثم»، لكن العبارة بقيت مشكولة كأنها مقتبسة، ومنها «مَّرَّةً» بميم مشددة. إزالة الوسم نجحت؛ تنظيف أثره في النص لسه باقي.",
+      "status": "structural",
+      "decision": "العبارة «مرة أو مرتين ثم» في sec[1] غير معزوة للتوبة، لكن HTML ما زال يلفها داخل span.q، ولو بلا أقواس. تُزال صفة عرض القرآن عن هذا الموضع من طبقة العرض، لا يُبدل كلام الشيخ.",
+      "comparison_refs": [
+        "https://quran.com/9/126"
+      ],
+      "evidence_lessons": [
+        "L139"
+      ]
+    }
+  ]
+}
