@@ -1,0 +1,747 @@
+{
+  "round": "pending-review",
+  "batch": "005",
+  "continuation_of_triage": "004",
+  "reviewed": 50,
+  "closed": 22,
+  "partial": 8,
+  "next_live_review_row": 159,
+  "new_occurrences": 7,
+  "evidence_by_lesson": {
+    "L287": {
+      "page": "https://drmohamedhamed.com/lesson/L287/",
+      "data": "https://drmohamedhamed.com/data/l/L287.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L287.json",
+      "sha256": [
+        "cd91ff43980e10ba3b52215271a8b0c0fa75788b7b40b4931e9ad3200b63cd37",
+        "70db8256a8c6566c9bc010a12c14d1abd1fa5bfaaea1ba712db7cc66dc7c8cb6",
+        "0c06f2cb96485857fe2f12da0b48b86cff05842d8fcd56a6a8227b514dc15eef"
+      ]
+    },
+    "L288": {
+      "page": "https://drmohamedhamed.com/lesson/L288/",
+      "data": "https://drmohamedhamed.com/data/l/L288.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L288.json",
+      "sha256": [
+        "7716d72a8c1f28d2a48d578edf06af4c8e6984af703aebbd06fa7eed92b896bb",
+        "1d0443d3aa5450589c10dcee384c21c005ac5bf28ae0d616e4a1744d699ad611",
+        "02165578f7ee7edcf1da478b41a6dc5c19864a3e429bd99bf18ce7a241e38d8e"
+      ]
+    },
+    "L289": {
+      "page": "https://drmohamedhamed.com/lesson/L289/",
+      "data": "https://drmohamedhamed.com/data/l/L289.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L289.json",
+      "sha256": [
+        "95378ecc949f67235fed284c1a72c2f2c222f7f786fac95894865c9151414c2b",
+        "46bbf7f701b2d993deddfdbe68043ae596f5585dd9ac70cd64e34a9944bfbd11",
+        "01c44ec99b0ba66cb3255548c16ff88dfc5617828cf7e720d1e0453da44afcb8"
+      ]
+    },
+    "L290": {
+      "page": "https://drmohamedhamed.com/lesson/L290/",
+      "data": "https://drmohamedhamed.com/data/l/L290.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L290.json",
+      "sha256": [
+        "19d2288be8f74387883f5cb6067d9cbfa50f6c421491f2b0898acd9eda789d70",
+        "8711efbdd5537ae19133a9f43d5522170d96b073f16308b0760a29b0c79e9fe6",
+        "b8cfcdb8dc618c5583398306ff0e6f426ed04e69e35075baf6aa2d5741880deb"
+      ]
+    },
+    "L291": {
+      "page": "https://drmohamedhamed.com/lesson/L291/",
+      "data": "https://drmohamedhamed.com/data/l/L291.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L291.json",
+      "sha256": [
+        "618256108e27459cdafc7a1cd66aa69c3985b84dbd8917671f02726f4777d706",
+        "d18b44d1402e71c11bf5528d94ae6d7e4f7962932fde8b4775b0e69ff6e42335",
+        "764f4b1574cd076a68287c597cf31d1a5b7bda1252153f35866141ebffae3f5e"
+      ]
+    },
+    "L292": {
+      "page": "https://drmohamedhamed.com/lesson/L292/",
+      "data": "https://drmohamedhamed.com/data/l/L292.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L292.json",
+      "sha256": [
+        "b7164e58c6cc64baf71cb9f762455a1486bef310824af4e3a81b14cae4cb47e4",
+        "7ce1fe245902fc5068be0aa188205321b2712fd8514090f133cd746562da2497",
+        "e4d505be15ee8e2abfcd79e92476006fe3abaa236827d249d50fba28d406e88d"
+      ]
+    },
+    "L293": {
+      "page": "https://drmohamedhamed.com/lesson/L293/",
+      "data": "https://drmohamedhamed.com/data/l/L293.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L293.json",
+      "sha256": [
+        "5bea8af29f0de2807722383b35dc12d590f1fa9fc650911a88e5eba887b82d96",
+        "34857eeeb8b98af094c8ecdd90b0bed959b0d71c6bd9f6f855a04f972a989fb3",
+        "19d9d72983de5e490dd8fa04e620cb0a07d22ec21181c81e48f1462ed44719ba"
+      ]
+    },
+    "L294": {
+      "page": "https://drmohamedhamed.com/lesson/L294/",
+      "data": "https://drmohamedhamed.com/data/l/L294.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L294.json",
+      "sha256": [
+        "769e2ebb9d4e167dc21a6e7bf0e9fc12e683894ef05d3187bdbf2d656323fa48",
+        "5bfcc2be3dfd6d720db2b17ab60fe4dee6a96594c915a4c973ae0da6602b6fa5",
+        "b8db120c294317d94f216399cf4d5cc7e2f6dbd4d792c9cef3fd9a9d21e73cfe"
+      ]
+    },
+    "L297": {
+      "page": "https://drmohamedhamed.com/lesson/L297/",
+      "data": "https://drmohamedhamed.com/data/l/L297.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L297.json",
+      "sha256": [
+        "2b55d7acb425529079bc46afa761a6f2e0a6d872c4070c70c2359fe72c276777",
+        "3c6abe5cfbef818289f8421762f23180b849cbdbb0a7b55db9fb8c52d3da9ce9",
+        "742016129d0897a8c4023c948bc3da7b9b9d2b044915256d0ce1766391530a7f"
+      ]
+    },
+    "L350": {
+      "page": "https://drmohamedhamed.com/lesson/L350/",
+      "data": "https://drmohamedhamed.com/data/l/L350.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L350.json",
+      "sha256": [
+        "ffc5b472f86cea2ea984a8f0ed2ab1f1a2be77d6364287a7c2afc431379156dd",
+        "8b257824b41a77c3674f265218e37843c7ba37f5358439b1bfb403ff185d37f5",
+        "4abf76b9fbcefd50cda6555f3fa92ccb5549d677cdd8f891bdcb6bc2c62d2ae2"
+      ]
+    },
+    "L360": {
+      "page": "https://drmohamedhamed.com/lesson/L360/",
+      "data": "https://drmohamedhamed.com/data/l/L360.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L360.json",
+      "sha256": [
+        "4eba2406e37aedba5ccf0b9f0553319d22ca799e39abb56accf6a78539781a07",
+        "ce80e75cde4f32828ffaa4b002682e850b2588c8b2cfa478fe463fb3d60c5594",
+        "a76b908688dfc37592879e765c7c55be96fc212cd8b8d6fae5c3a8c256cd9e28"
+      ]
+    },
+    "L365": {
+      "page": "https://drmohamedhamed.com/lesson/L365/",
+      "data": "https://drmohamedhamed.com/data/l/L365.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L365.json",
+      "sha256": [
+        "ddc7f8b24498fc38a1f4c51101ee9aa06603286f59c44b7a97f46efe88ae4653",
+        "9607ad4296e47c29d3cc6dce1e8122e32ab867cf107a5e217eb8f5ca001e470d",
+        "32c80c9bce915523bcbf160df28276c8faa02b1d0503fb59a7b9732cd3ca4fb3"
+      ]
+    },
+    "L366": {
+      "page": "https://drmohamedhamed.com/lesson/L366/",
+      "data": "https://drmohamedhamed.com/data/l/L366.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L366.json",
+      "sha256": [
+        "8a71dd02555bf2051f16b7149a5da3394981d17a943198acf430e20a79937795",
+        "0d4ee0a150323afb45fd09d2ee19eab3381477cf80f1661a6cfe8a0eaf360ddf",
+        "2b53ed34897f68f18315e04583884aa05efa955716ee1ecb895ac155d23d9a60"
+      ]
+    },
+    "L395": {
+      "page": "https://drmohamedhamed.com/lesson/L395/",
+      "data": "https://drmohamedhamed.com/data/l/L395.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L395.json",
+      "sha256": [
+        "f8b03ef86953ada3d73133f5b782bfeef52d12a6e195f623771120709b5b7182",
+        "236b66da553e92d09dea67ff5f00595aee14e5c78d538793b33d54306c185e6b",
+        "a1a00b63cc9f534a51d238c6a97fae35068a33229713315ce66ada748dc95075"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "row": 99,
+      "row_id": "batch-016.md:6b023017cf85:18",
+      "lesson": "L366",
+      "status": "اتحسم • لا تعديل",
+      "decision": "HTML يعرض «سُودٌ﴾» كاملًا ثم الحاشية 15 خارج القوس؛ الضبط لم يعد منقسمًا.",
+      "references": [
+        "https://quran.com/35/27"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 100,
+      "row_id": "batch-016.md:6b023017cf85:19",
+      "lesson": "L366",
+      "status": "سماع",
+      "decision": "«الصوف الملون» صحيح في أول الشرح، ثم يبقى «المنفوش الذي فيه لون أحمر». الطبري يفرق بين العهن المصبوغ وهيئة النفش؛ لا يثبت بذلك لفظ الشيخ.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura101-aya5.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 101,
+      "row_id": "batch-016.md:6b023017cf85:20",
+      "lesson": "L366",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "sec[2] يورد فرخ الجراد وينفي إرادة الفراش المعروف ضمن سياق نسبة قول. لا يُعاد تحرير القول بعنوان عام يوهم الإجماع؛ توثَّق أوجه التفسير منفصلة بعد مقابلة البطاقة والمقتطفين.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura101-aya4.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 102,
+      "row_id": "batch-016.md:6b023017cf85:21",
+      "lesson": "L366",
+      "status": "سماع",
+      "decision": "«مش يبدأ برأسه ينزل على طول يكف يخر» باقية في sec[4]؛ لا يثبت التصويب الصوتي من اختلاف الوجهين.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura101-aya9.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 104,
+      "row_id": "batch-017.md:efa3a8853c86:6",
+      "lesson": "L365",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "«ولا ثبت حديث صحيح» لا تزال في المتن والحاشية. مسلم يثبت أن الله حبس الفيل عن مكة، لكن هذا لا يصحح تفاصيل قصة أبرهة كلها. يفصل تنبيه تحريري عن لفظ الشيخ.",
+      "references": [
+        "https://sunnah.com/muslim:1355"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 105,
+      "row_id": "batch-017.md:efa3a8853c86:7",
+      "lesson": "L365",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "الوقف بعد «لا يقولون» يفصل مقول القول في المتن والبطاقة ومقتطفين. اقتُرح وصل الجملة بعلامات ترقيم فقط دون حذف أو زيادة لفظ.",
+      "references": [],
+      "corrections": [
+        {
+          "lesson": "L365",
+          "scope": "data/l:sec[4][1]",
+          "before": "لذلك هؤلاء لا يقولون.\nإن سبب نزول سورة الفيل قصة أبرهة",
+          "after": "لذلك هؤلاء لا يقولون إن سبب نزول سورة الفيل قصة أبرهة",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L365",
+          "scope": "data/l:cards[3].q",
+          "before": "لذلك هؤلاء لا يقولون.\nإن سبب نزول سورة الفيل قصة أبرهة",
+          "after": "لذلك هؤلاء لا يقولون إن سبب نزول سورة الفيل قصة أبرهة",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L365",
+          "scope": "data/ls:fw[0].t",
+          "before": "لذلك هؤلاء لا يقولون.\nإن سبب نزول سورة الفيل قصة أبرهة",
+          "after": "لذلك هؤلاء لا يقولون إن سبب نزول سورة الفيل قصة أبرهة",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L365",
+          "scope": "data/ls:mf[5].text",
+          "before": "لذلك هؤلاء لا يقولون.\nإن سبب نزول سورة الفيل قصة أبرهة",
+          "after": "لذلك هؤلاء لا يقولون إن سبب نزول سورة الفيل قصة أبرهة",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 106,
+      "row_id": "batch-017.md:efa3a8853c86:8",
+      "lesson": "L365",
+      "status": "اتحسم جزئيًا",
+      "decision": "نهاية البطاقة والمقتطف الحاليين لا تقف عند «لا يقولون»؛ بقي الوقف المضلل داخل النص، موثّق في الصف 105 ولا يُكرّر تصدير الزوج. يلزم تأكيد الوصف بعد أي إعادة توليد.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 107,
+      "row_id": "batch-017.md:efa3a8853c86:9",
+      "lesson": "L365",
+      "status": "اتحسم • لا تعديل",
+      "decision": "شاهد فرعون متصل وعزوه الزخرف 51، ولا يظهر شاهد الحشر عند هذا الموضع في المتن المنشور.",
+      "references": [
+        "https://quran.com/43/51"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 108,
+      "row_id": "batch-017.md:efa3a8853c86:12",
+      "lesson": "L360",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الشاهد التكميلي 3279 يبدأ «فقال ‹اقرأ›» بلا التغابن. المتن والقطعة المعنية لم يعودا يحتويان هذا الإقحام.",
+      "references": [
+        "https://sunnah.com/bukhari:3"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 109,
+      "row_id": "batch-017.md:efa3a8853c86:13",
+      "lesson": "L360",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الصفحة تغلق الحديث بعد «عضوا عضوا» وتعرض «سندع الزبانية» في قوس قرآني مستقل.",
+      "references": [
+        "https://sunnah.com/muslim:2797"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 110,
+      "row_id": "batch-017.md:efa3a8853c86:14",
+      "lesson": "L360",
+      "status": "سماع",
+      "decision": "«لا ندفعنه بناصية براس مقدم رأسه» باقية بعد شاهد العلق. لا يُخمّن فعل الشرح.",
+      "references": [
+        "https://quran.com/96/15"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 112,
+      "row_id": "batch-017.md:efa3a8853c86:18",
+      "lesson": "L395",
+      "status": "سماع",
+      "decision": "«الماء» باقية في التشبيه في المتن والوصف. لفظ «الباب» في سياق الإغلاق قرينة وليس إثباتًا للسماع.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 113,
+      "row_id": "batch-017.md:efa3a8853c86:19",
+      "lesson": "L395",
+      "status": "سماع",
+      "decision": "الآية كاملة، و«لا تطلع» باقية بعدها قبل تفسير بلوغ الفؤاد. إثبات النبرة وحد الكلام يحتاج التسجيل.",
+      "references": [
+        "https://quran.com/104/7"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 114,
+      "row_id": "batch-017.md:efa3a8853c86:20",
+      "lesson": "L395",
+      "status": "اتحسم • لا تعديل",
+      "decision": "لم يظهر تعريف النبأ في موارد صفحة الهمزة ولا في cards ولا fw/mf لهذا الدرس؛ قائمة التفاصيل الحالية من الهمزة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 115,
+      "row_id": "batch-017.md:efa3a8853c86:21",
+      "lesson": "L395",
+      "status": "اتحسم • لا تعديل",
+      "decision": "المتن يميز عَمَد وعُمُد، وصفحة الدرس تعرض 6514 و2960 لحديث ما يتبع الميت.",
+      "references": [
+        "https://sunnah.com/bukhari:6514",
+        "https://sunnah.com/muslim:2960"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 116,
+      "row_id": "batch-017.md:efa3a8853c86:24",
+      "lesson": "L350",
+      "status": "اتحسم • لا تعديل",
+      "decision": "cards[4] وfw[0] يحفظان «من الناس من آمن بالبينة، ومن الناس من كفر بالبينة» دون إقحام آية 253.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 117,
+      "row_id": "batch-017.md:efa3a8853c86:25",
+      "lesson": "L350",
+      "status": "اتحسم • لا تعديل",
+      "decision": "النص الحالي «ومن عمل الشر ولو كان حقيرًا»، لا «الشرع»، في شرح مثقال الذرة.",
+      "references": [
+        "https://quran.com/99/8"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 118,
+      "row_id": "batch-017.md:efa3a8853c86:26",
+      "lesson": "L350",
+      "status": "اتحسم جزئيًا",
+      "decision": "حُذف تكرار «تحقرن» وحدّ مسلم ينتهي عند «وجه طلق». بقي «أو طليق» خارج الاقتباس؛ يلزم توثيق الطريق إن أُبقيت نسبة الصيغة إلى بعض الألفاظ.",
+      "references": [
+        "https://sunnah.com/muslim:2626"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 119,
+      "row_id": "batch-017.md:efa3a8853c86:27",
+      "lesson": "L350",
+      "status": "اتحسم جزئيًا",
+      "decision": "الحُمُر صحيحة الآن. عبارة «ولفظ الرواية في الدرس» ما زالت في سرد حديث القراءة، فلا يغلق هذا الجزء قبل فصل الرواية عن المقارنة التحريرية.",
+      "references": [
+        "https://sunnah.com/abudawud:816"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 121,
+      "row_id": "batch-018.md:c0685c8ecbd0:6",
+      "lesson": "L287",
+      "status": "اتحسم • لا تعديل",
+      "decision": "reels[2] يعرض «فذكّر إنما أنت مذكّر» كاملة داخل القوس في موضعي الخاتمة، بمطابقة المتن في الحد المقصود.",
+      "references": [
+        "https://quran.com/88/21"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 122,
+      "row_id": "batch-018.md:c0685c8ecbd0:7",
+      "lesson": "L287",
+      "status": "اتحسم • لا تعديل",
+      "decision": "sec[1] يغلق كل شاهد من حديث القراءة، ولفظ الرواية المقارن في notes[61]، لا وسط كلام الشيخ كما في وصف المشكلة.",
+      "references": [
+        "https://sunnah.com/muslim:878"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 123,
+      "row_id": "batch-018.md:c0685c8ecbd0:8",
+      "lesson": "L287",
+      "status": "اتحسم • لا تعديل",
+      "decision": "بطاقة القمر التي كانت في فوائد الغاشية لا تظهر في قائمة البطاقات الحالية ولا في موضع فوائد الصفحة.",
+      "references": [
+        "https://quran.com/54/1-2"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 124,
+      "row_id": "batch-018.md:c0685c8ecbd0:9",
+      "lesson": "L287",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "النسخة الحالية فيها 41 رقم إحالة فريدًا في HTML و62 قيدًا في بيانات الدرس؛ الجرد القديم 40/61 ليس الحالي. فحص محتويات المنبثقات وتعيين المرجع لكل رقم ما زال مفتوحًا.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 126,
+      "row_id": "batch-018.md:c0685c8ecbd0:13",
+      "lesson": "L288",
+      "status": "سماع",
+      "decision": "النفي الظاهر «لا ينبغي أن يكون أشدّ رحمة» باقٍ؛ لا يحوَّل التقرير إلى استفهام بلا سماع النبرة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 127,
+      "row_id": "batch-018.md:c0685c8ecbd0:14",
+      "lesson": "L288",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«في الأصل» ليست داخل شاهد فجر الجمعة الحالي، والمقتطف mf[0] فيه افتتاح الحديث وإغلاقه. نقل اختلاف الرواية ظاهر في الحواشي.",
+      "references": [
+        "https://sunnah.com/bukhari:891"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 129,
+      "row_id": "batch-018.md:c0685c8ecbd0:18",
+      "lesson": "L289",
+      "status": "اتحسم • لا تعديل",
+      "decision": "شاهد هلاك الأولين معزوّ إلى 16–18، والوجهان «فَقَدَرْنَا / فَقَدَّرْنَا» مثبتان في sec[3]. فساد الجملة التالية مستقل في 131.",
+      "references": [
+        "https://quran.com/77/16-18",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura77-aya23.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 130,
+      "row_id": "batch-018.md:c0685c8ecbd0:19",
+      "lesson": "L289",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "«بحسب في الأصل — أحمد 10010» لا يزال يقطع جملة sec[5]، بينما mf[6] يحفظ «بحسب الأعمال». لا يُحذف التكرار من المتن حتى تُعزل المقارنة التحريرية عن شرح الشيخ.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 131,
+      "row_id": "batch-018.md:c0685c8ecbd0:20",
+      "lesson": "L289",
+      "status": "سماع",
+      "decision": "«وأن يومئذ المؤتمر الذي خلقك منفه» لا تزال في sec[3] بعد القراءتين. يُراجع التسجيل بلا اقتراح لفظ.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 132,
+      "row_id": "batch-018.md:c0685c8ecbd0:21",
+      "lesson": "L289",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة «الخلة والشفاعة» عن البقرة ما زالت في البيانات لكنها مخفية، فلا تُحسب فائدة ظاهرة على الصفحة. يبقى قرار فصلها كإحالة أو إعادة نسبتها.",
+      "references": [
+        "https://quran.com/2/254"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 133,
+      "row_id": "batch-018.md:c0685c8ecbd0:24",
+      "lesson": "L290",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "جملة «ثم ثبت في العلم الحديث» لا تزال في المتن. حديث البخاري دليل الرواية لا دراسة جيولوجية؛ يبقى طلب المصدر العلمي أو إضافة تنبيه تحريري مستقل دون تغيير لفظ الشيخ.",
+      "references": [
+        "https://sunnah.com/bukhari:4864"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 134,
+      "row_id": "batch-018.md:c0685c8ecbd0:25",
+      "lesson": "L290",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "المتن مضبوط بعزو هود 50 و61؛ المقتطفان mf[2] وmf[7] يمزجان الشاهدين ويطبعان «هودٍ». فُصلا وطُوبقا مع شاهدَي المتن في المقترح فقط.",
+      "references": [
+        "https://quran.com/11/50",
+        "https://quran.com/11/61"
+      ],
+      "corrections": [
+        {
+          "lesson": "L290",
+          "scope": "data/ls:mf[2].text",
+          "before": "وَإِلَىٰ عَادٍ أَخَاهُمْ ﴿هُودٍ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا﴾",
+          "after": "﴿وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا﴾ [هود: 50] ﴿وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا﴾ [هود: 61]",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L290",
+          "scope": "data/ls:mf[7].text",
+          "before": "وَإِلَىٰ عَادٍ أَخَاهُمْ ﴿هُودٍ وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَـٰلِحًا﴾",
+          "after": "﴿وَإِلَىٰ عَادٍ أَخَاهُمْ هُودًا﴾ [هود: 50] ﴿وَإِلَىٰ ثَمُودَ أَخَاهُمْ صَٰلِحًا﴾ [هود: 61]",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 136,
+      "row_id": "batch-018.md:c0685c8ecbd0:27",
+      "lesson": "L290",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "«من أول ما نزل» لا تزال في سرد خبر عائشة، والرواية التي أُحيل إليها تقول إنها كانت جارية تلعب؛ لا تثبت وحدها ترتيب الآية. فصل الاستنتاج عن العزو لا يعني حذف كلام الشيخ.",
+      "references": [
+        "https://sunnah.com/bukhari:4876"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 139,
+      "row_id": "batch-019.md:6a26c58edfc6:7",
+      "lesson": "L291",
+      "status": "اتحسم • لا تعديل",
+      "decision": "في الموضعين ترد عبارة «تعبد من دون الله» في الشرح دون وسم اقتباس النمل 43 أو عزوه.",
+      "references": [
+        "https://quran.com/27/43"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 140,
+      "row_id": "batch-019.md:6a26c58edfc6:8",
+      "lesson": "L291",
+      "status": "اتحسم جزئيًا",
+      "decision": "المتن يصرح بأن المرئي جبريل. الوجه المخفف ظاهر في الشاهد، لكن لا أُغلق شق تمييز المشدد بمجرد ثبوت تعيين جبريل؛ يلزم فحص موضع شرح القراءة الأخرى وضبطها.",
+      "references": [
+        "https://quran.com/53/11-13"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 141,
+      "row_id": "batch-019.md:6a26c58edfc6:9",
+      "lesson": "L291",
+      "status": "سماع",
+      "decision": "«اضحك واك» باقية في تكرار الشرح بعد تلاوة صحيحة؛ لا تُعاد كتابة اللفظ قبل السماع.",
+      "references": [
+        "https://quran.com/53/43-44"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 143,
+      "row_id": "batch-019.md:6a26c58edfc6:13",
+      "lesson": "L292",
+      "status": "سماع",
+      "decision": "«الظهارة، يعني: البطانة» باقية في الشرح. شاهد الرحمن يثبت البطانة لا لفظ الانتقال في التسجيل.",
+      "references": [
+        "https://quran.com/55/54"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 144,
+      "row_id": "batch-019.md:6a26c58edfc6:14",
+      "lesson": "L292",
+      "status": "اتحسم • لا تعديل",
+      "decision": "reels[0] يحوي جواب الجن و«فلك الحمد» بعد «أحسن جوابًا وردًا»؛ المطلوب في البند موجود في الوصف الحالي.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 145,
+      "row_id": "batch-019.md:6a26c58edfc6:15",
+      "lesson": "L292",
+      "status": "اتحسم • لا تعديل",
+      "decision": "صيغة الأمر في النحل صحيحة في المتن، والأقدام ثابتة في التلاوة والشرح.",
+      "references": [
+        "https://quran.com/16/90",
+        "https://quran.com/55/41"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 146,
+      "row_id": "batch-019.md:6a26c58edfc6:18",
+      "lesson": "L293",
+      "status": "اتحسم جزئيًا",
+      "decision": "أبو داود 499 ثابت في المتن؛ «المؤذن اشهده فح» باقية وتحتاج سماعًا.",
+      "references": [
+        "https://sunnah.com/abudawud:499"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 147,
+      "row_id": "batch-019.md:6a26c58edfc6:19",
+      "lesson": "L293",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "يُغلق الحديث عند الفرج، ثم تأتي واو قبل القوس القرآني في المتن والوصف. وجود العبارة في بعض طرق الحديث لا يثبت أن الشيخ أراد إكمالها هنا؛ يثبت الانتقال من التسجيل أو بوسم تحريري.",
+      "references": [
+        "https://quran.com/94/6"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 148,
+      "row_id": "batch-019.md:6a26c58edfc6:20",
+      "lesson": "L293",
+      "status": "سماع",
+      "decision": "«الذي اشترى هو الذي باع» باقية أيضًا في mf[1]. السياق يوضح أن المثال عن عين الكتاب؛ تحديد صيغة الجملة المسموعة يبقى قبل أي تعديل.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 149,
+      "row_id": "batch-019.md:6a26c58edfc6:21",
+      "lesson": "L293",
+      "status": "اتحسم • لا تعديل",
+      "decision": "العزو المجرد «صحيح مسلم (849)» لا يظهر في الحواشي المنشورة الحالية ولا في بيانات الدرس. لا ينقل إلى شاهد آخر.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 150,
+      "row_id": "batch-019.md:6a26c58edfc6:24",
+      "lesson": "L294",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "صيغة الجمع «بلى ونحن» باقية بين علامتي اقتباس. طريق الترمذي بالمفرد؛ لا يُحوّل كلام المجيب إلى مفرد باسم الشيخ. فصل الوسم والعزو أولى.",
+      "references": [
+        "https://sunnah.com/tirmidhi:3347"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 151,
+      "row_id": "batch-019.md:6a26c58edfc6:25",
+      "lesson": "L294",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "المتن يذكر انتكاس الفطرة بعد شرح الهرم، ويصرح بعدها أن أجر المؤمن محفوظ ولو هرم. تفريق المعنيين تحريري دون فرض إعادة صياغة على الشرح.",
+      "references": [
+        "https://quran.com/95/5-6"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 152,
+      "row_id": "batch-019.md:6a26c58edfc6:26",
+      "lesson": "L294",
+      "status": "اتحسم • لا تعديل",
+      "decision": "النفي «لا» داخل قوس الرعد 41 فعليًا في المتن وreels[0]. لا تعديل على شاهد الرعد الآخر غير المقصود.",
+      "references": [
+        "https://quran.com/13/41"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 153,
+      "row_id": "batch-019.md:6a26c58edfc6:27",
+      "lesson": "L294",
+      "status": "اتحسم جزئيًا",
+      "decision": "البطاقتان المتعلقتان بالبقرة موجودتان في البيانات لكن كلتاهما مخفية. لا تغلق مسألة تصنيفهما كإحالات إن تقرر استعمالهما لاحقًا.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 155,
+      "row_id": "batch-020.md:860728235924:6",
+      "lesson": "L297",
+      "status": "اتحسم جزئيًا",
+      "decision": "سبأ 21 يقفل قبل خاتمته. يُرد «حفيظ» داخل الاقتباس مع فصل «قدير سبحانه جل وعلا» ترقيميًا، ولا يُحذف كلام الشيخ دون سماع.",
+      "references": [
+        "https://quran.com/34/21"
+      ],
+      "corrections": [
+        {
+          "lesson": "L297",
+          "scope": "data/l:sec[7][1]",
+          "before": "﴿وَرَبُّكَ عَلَىٰ كُلِّ شَىْءٍ﴾ [سبأ: 21] قدير سبحانه جل وعلا",
+          "after": "﴿وَرَبُّكَ عَلَىٰ كُلِّ شَىْءٍ حَفِيظٌ﴾ [سبأ: 21]. قدير سبحانه جل وعلا",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 156,
+      "row_id": "batch-020.md:860728235924:7",
+      "lesson": "L297",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "HTML يضع data-fn=104 بين «هُو» والفتحة، مع صحة الكلمة في JSON. المطلوب نقل مرساة الحاشية خارج الشاهد في العرض، لا تعديل حرف في الآية أو تبديل نصي عام.",
+      "references": [
+        "https://quran.com/6/59"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 157,
+      "row_id": "batch-020.md:860728235924:8",
+      "lesson": "L297",
+      "status": "اتحسم • لا تعديل",
+      "decision": "reels[0] يحفظ الفرق: «ينهون عنه الناس» و«وينأون عنه يبتعدون هم»، ولم تبق «يبتعدونهم».",
+      "references": [
+        "https://quran.com/6/26"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 158,
+      "row_id": "batch-020.md:860728235924:9",
+      "lesson": "L297",
+      "status": "اتحسم • لا تعديل",
+      "decision": "بطاقة «تأييد الله وإهلاك أعدائه» لا تظهر ضمن بطاقات هذا الدرس الحالية ولا في قائمة فوائده المنشورة.",
+      "references": [],
+      "corrections": []
+    }
+  ],
+  "site_modified": false
+}
