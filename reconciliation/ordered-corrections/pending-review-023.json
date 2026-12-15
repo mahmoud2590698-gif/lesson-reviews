@@ -1,0 +1,266 @@
+{
+  "round": "pending-review",
+  "batch": "023",
+  "base_review_head": "c788c8885fa405a05fa506cd04faadd0e50d1977",
+  "observed_utc": "2026-12-15T14:41:37.548Z",
+  "first_original_row": 1247,
+  "last_original_row": 1266,
+  "reviewed": 15,
+  "closed": 13,
+  "partial": 1,
+  "listening": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1267,
+  "evidence_by_lesson": {
+    "L45": {
+      "https://drmohamedhamed.com/lesson/L45/": "31c33bd208c3f22814f2b2b1cb4a6c243ab27c218a419ca3007e2540e07fd30e",
+      "https://drmohamedhamed.com/data/l/L45.json": "f1870761cd016c5bff79df47e81d1e55be32442bbc645b2c618b2f958cef228a"
+    },
+    "L46": {
+      "https://drmohamedhamed.com/lesson/L46/": "59e18bf8784a2f660c582a3b832802fba83ff5ad7466fd8194fc7a84faa2841b",
+      "https://drmohamedhamed.com/data/l/L46.json": "b8fef7513896563d1b52065f6a65b661b2601c2c1c9e57891734fa7f3c8e844c"
+    },
+    "L47": {
+      "https://drmohamedhamed.com/lesson/L47/": "5e4f1e46268a2a055f6f296f0f6bffc57b99e1dd67d831073ba85139a4407b69",
+      "https://drmohamedhamed.com/data/l/L47.json": "b818001bb4f8afc27c2b7ac5e9fccf4a145fb1919993af250edc68215cc668a1"
+    },
+    "L48": {
+      "https://drmohamedhamed.com/lesson/L48/": "2a8696bf6ce2859043877ce0677cf2cbcb26d670153bec4a84af4b864ef09b12",
+      "https://drmohamedhamed.com/data/l/L48.json": "a87419e74d45ddbcfb5689b5cbeceda1c039348f1a8c3477c511023d8fb5f9ac"
+    },
+    "L49": {
+      "https://drmohamedhamed.com/lesson/L49/": "1be677f3a1bce99387783f6f0cfc7090e3a19211f8f936d158d3f5fe2dc702ae",
+      "https://drmohamedhamed.com/data/l/L49.json": "959f0fda85e13986b11578458b6e10555acc1ad4e0e38caa1c0579330985894b"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1247,
+      "row_id": "batch-087.md:02c6fcb973bf:7",
+      "lesson": "L45",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 7–7",
+      "status": "closed_no_new_edit",
+      "decision": "في المتن المنشور sec[4] البخاري 5967 ملحق بالسؤالين عن الحق، وحديث المفلس له عزوه المستقل مسلم 2581. لا تعديل.",
+      "evidence_lessons": [
+        "L45"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:5967"
+      ]
+    },
+    {
+      "original_row": 1248,
+      "row_id": "batch-087.md:02c6fcb973bf:8",
+      "lesson": "L45",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 8–8",
+      "status": "structural",
+      "decision": "في sec[3] ثبت أمر الرد، لكن عبارة تعريف السائل قريبة من خاتمة طريق عمر. يميّز العرض طريق عمر عن طريق أبي هريرة، ويثبت لفظ خاتمة الثاني في حاشية مستقلة من مسلم 10؛ لا يستبدل المنطوق.",
+      "evidence_lessons": [
+        "L45"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://sunnah.com/muslim:10"
+      ]
+    },
+    {
+      "original_row": 1249,
+      "row_id": "batch-087.md:02c6fcb973bf:9",
+      "lesson": "L45",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 9–10",
+      "status": "listening",
+      "decision": "الاستثناء «إلا أن تكون هذه المرة» ظاهر بعد انتهاء الاقتباس في sec[3]؛ تحديد نهاية الاقتباس المنطوق يحتاج طريقًا مطابقًا أو تسجيلًا. لا تمدّ القوس بالتخمين.",
+      "evidence_lessons": [
+        "L45"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1251,
+      "row_id": "batch-087.md:02c6fcb973bf:13",
+      "lesson": "L46",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 13–13",
+      "status": "structural",
+      "decision": "في sec[0] لا وقف بين نهاية الرواية و«نعم بارك الله فيكم». يفصل كلام المحاضر بفقرة مستقلة؛ العزو لا يعود إلى الترحّم. عزو مسلم موجود عند تكرار الرواية في sec[4].",
+      "evidence_lessons": [
+        "L46"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:10"
+      ]
+    },
+    {
+      "original_row": 1253,
+      "row_id": "batch-087.md:02c6fcb973bf:15",
+      "lesson": "L46",
+      "original_location": "الحاشية [4]",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "المتن والحاشية الرابعة والصفحة تثبت «فهابوه»؛ لا وجود للسقط المبلّغ عنه في الحاشية الحالية.",
+      "evidence_lessons": [
+        "L46"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:10"
+      ]
+    },
+    {
+      "original_row": 1254,
+      "row_id": "batch-087.md:02c6fcb973bf:18",
+      "lesson": "L47",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 18–18",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] ينتهي الاقتباس بالفعل عند «أفلح إن صدق»، ثم يبتدئ إسناد الطريق الثاني باسم يحيى بن أيوب متصلًا. لا استبدال.",
+      "evidence_lessons": [
+        "L47"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:11a",
+        "https://sunnah.com/muslim:11b"
+      ]
+    },
+    {
+      "original_row": 1255,
+      "row_id": "batch-087.md:02c6fcb973bf:19",
+      "lesson": "L47",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 19–19",
+      "status": "closed_no_new_edit",
+      "decision": "الموضع الحالي من sec[0] خالٍ من ملاحظة ابن خزيمة ومن عبارة «ولفظ الرواية في الدرس» المتداخلة؛ لا إعادة تحرير لبند النسخة القديمة.",
+      "evidence_lessons": [
+        "L47"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:11a",
+        "https://sunnah.com/muslim:11b"
+      ]
+    },
+    {
+      "original_row": 1256,
+      "row_id": "batch-087.md:02c6fcb973bf:20",
+      "lesson": "L47",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 20–20",
+      "status": "structural",
+      "decision": "متن sec[1] خالٍ من الإدراج، لكن notes[10] تعرض «وفي الأصل» مع شاهد يبدأ من آخر الآية ويمتد إلى وصف الرجل. افصل شاهد الآية عن شاهد الحديث، واقتصر في حاشية «أشعث أغبر» على الجملة المقصودة من المصدر أو اعرض كامل النص برابط مستقل. لا تغيير للمتن.",
+      "evidence_lessons": [
+        "L47"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1015"
+      ]
+    },
+    {
+      "original_row": 1257,
+      "row_id": "batch-087.md:02c6fcb973bf:21",
+      "lesson": "L47",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 21–22",
+      "status": "partial",
+      "decision": "الاقتباس الحالي لعبارة السؤال «أعلى أفقر مني؟» تام، لكن عبارة الأسرة بعدها ترد في شرح غير مطابق حرفيًا لرواية البخاري. لا تكملها داخل المتن من المصدر؛ ضبط حد النقل يتطلب سماعًا، ويصلح بيان اللفظ الثابت في الحاشية.",
+      "evidence_lessons": [
+        "L47"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1936"
+      ]
+    },
+    {
+      "original_row": 1258,
+      "row_id": "batch-087.md:02c6fcb973bf:24",
+      "lesson": "L48",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 24–24",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] وHTML يُغلق نص الجواب عند «ليدخلن الجنة» قبل ذكر عبد الله بن هاشم العبدي؛ الاسم خارج الاقتباس كما في الطريق الثاني.",
+      "evidence_lessons": [
+        "L48"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:12a",
+        "https://sunnah.com/muslim:12b"
+      ]
+    },
+    {
+      "original_row": 1261,
+      "row_id": "batch-087.md:02c6fcb973bf:27",
+      "lesson": "L48",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-087.md، أسطر 27–29",
+      "status": "structural",
+      "decision": "داخل sec[0] لا وسم قرآني؛ لكنه باقٍ في cards[1] «أسئلة السائل عن الرسالة»، مع بقاء شاهد منفصل في الشرح. يعامل قول السائل في البطاقة بوصفه من سياق الرواية، لا شاهدًا قرآنيًا. القاعدة المناظرة موجودة في المرور الأول؛ لا تصدير جديد ولا تعميم على الشاهد المستقل.",
+      "evidence_lessons": [
+        "L48"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:12a"
+      ]
+    },
+    {
+      "original_row": 1263,
+      "row_id": "batch-088.md:a73da6a21b93:6",
+      "lesson": "L49",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 6–6",
+      "status": "structural",
+      "decision": "sec[0] ينتقل إلى رواية عمر بلا جواب ابن عمر الموجود عند مسلم. علّم موضع الاختصار أدبيًا وأحل إلى مسلم 8a، ولا تستعد نصًا داخل التفريغ دون تسجيل.",
+      "evidence_lessons": [
+        "L49"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1264,
+      "row_id": "batch-088.md:a73da6a21b93:7",
+      "lesson": "L49",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 7–7",
+      "status": "structural",
+      "decision": "حاء التحويل غائبة في عرض sec[0] وموجودة في شرح sec[3]. إن عُرض سند مسلم مستقلًا تثبت الحاء عند الفصل بين الطريقين؛ لا ادعاء أنها سقطت من نطق الشيخ.",
+      "evidence_lessons": [
+        "L49"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1265,
+      "row_id": "batch-088.md:a73da6a21b93:8",
+      "lesson": "L49",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 8–8",
+      "status": "structural",
+      "decision": "«وهذا حديثه» في شرح sec[4] لا في عرض sec[0]. في شاهد السند المستقل تُثبت نسبة اللفظ إلى طريق عبيد الله من مسلم 8a، دون حقنها في التفريغ.",
+      "evidence_lessons": [
+        "L49"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1266,
+      "row_id": "batch-088.md:a73da6a21b93:9",
+      "lesson": "L49",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 9–10",
+      "status": "disposition",
+      "decision": "البطاقة المعتمدة «هيبة حديث جبريل» تبدأ بمقالة منقولة دون اسم قائلها وتقفز فوق رد ابن عمر. لا تصلح للنشر كمقتطف مستقل على هذا الوضع. يُعاد إعداد مقتطف يعرّف القائل ويبيّن الاختصار قبل اعتماده.",
+      "evidence_lessons": [
+        "L49"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    }
+  ]
+}
