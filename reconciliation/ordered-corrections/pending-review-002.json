@@ -1,0 +1,199 @@
+{
+  "round": "pending-review",
+  "batch": "002",
+  "rows": [
+    {
+      "row": 3,
+      "row_id": "batch-001.md:5ddbbb0bd1d5:4",
+      "status": "معلّق • تقسيم المجالس",
+      "decision": "ثبتت خمسة مجالس في درس واحد: الأحقاف، محمد، الفتح، الحجرات، ق. توزيع البطاقات والمقتطفات يحتاج قرار فصل المجالس أولًا؛ لا تصحيح نصي.",
+      "evidence": [
+        {
+          "lesson": "L2019",
+          "public_page": "https://drmohamedhamed.com/lesson/L2019/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2019.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2019.json",
+          "sha256_html": "f542635097ed370bc9d63298c8c3399b9f524fcfe1a434e73804fd05c7ada469",
+          "sha256_data": "beb0b6910497f429d08754a61ba75474d28e078f7690d61247fafd3df1d898c2",
+          "sha256_excerpts": "a33b72933495d114a75098f0d407536e1bd83ed98a53a5b927503aed89ad0306"
+        }
+      ],
+      "reference": null,
+      "corrections": []
+    },
+    {
+      "row": 4,
+      "row_id": "batch-001.md:5ddbbb0bd1d5:5",
+      "status": "سماع",
+      "decision": "الآية سليمة؛ «نسب الإجرام إليهم» ما زالت في شرح sec[4][1] والسياق التالي يسأل عمّن نُسب إليه. إثبات كلمة الشرح من الصوت، لا تغيير اتجاه النسبة بالتخمين.",
+      "evidence": [
+        {
+          "lesson": "L2012",
+          "public_page": "https://drmohamedhamed.com/lesson/L2012/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2012.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2012.json",
+          "sha256_html": "e224efc8566ae60fccd3d938f67bcf49c4db688c322f3711f69e9686fd381eb6",
+          "sha256_data": "f14fe39dda51afbee2521bf8b65fa63f6d0afc83f012c1e96104621100b3ee15",
+          "sha256_excerpts": "a28ae7575325af9c70766af8b47e74c4c2417fdcfa629044c01d1f563edb19a8"
+        }
+      ],
+      "reference": "https://quran.com/34/25",
+      "corrections": []
+    },
+    {
+      "row": 5,
+      "row_id": "batch-001.md:5ddbbb0bd1d5:6",
+      "status": "سماع",
+      "decision": "بقيت «الإله الحق الذي لَّآ إِلَٰهَ -عَزَّ وَجَلَّ-» في sec[2][1]. لا تكميل من السياق دون سماع.",
+      "evidence": [
+        {
+          "lesson": "L2009",
+          "public_page": "https://drmohamedhamed.com/lesson/L2009/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2009.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2009.json",
+          "sha256_html": "c29738a41a19a445d1abd88ba3986c04e209fe2eae9fe7e82fa96b0f936e08d0",
+          "sha256_data": "60c6376831f0b10c2011474db3351866e6b74e6d8a6143f6708ea9d8cae10eb5",
+          "sha256_excerpts": "72fce094d37fa427300d11c49be00ab9d572e388378372abc93b8beffc56b084"
+        }
+      ],
+      "reference": null,
+      "corrections": []
+    },
+    {
+      "row": 6,
+      "row_id": "batch-001.md:5ddbbb0bd1d5:9",
+      "status": "اتحسم جزئيًا",
+      "decision": "لم يظهر الاقتباس المقصود من الطور 36 في متون الدروس الأربعة، بما فيها مجلس ق. بقيت عبارات التقرير الثلاث في الروم وسبأ والجاثية؛ تُسمع في سياقها قبل تغيير كلام الشيخ.",
+      "evidence": [
+        {
+          "lesson": "L2008",
+          "public_page": "https://drmohamedhamed.com/lesson/L2008/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2008.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2008.json",
+          "sha256_html": "57030e9bb79b9ac2ac69771e473fd80321cd4c8b21e35496b1f3564d1d854b52",
+          "sha256_data": "751c0d3ecf0d46ce311baa98de4e5d5d8ff3906b9e159402bd7f70a79777d532",
+          "sha256_excerpts": "33d7fa3c6f3f537c44d64cfa138c1b3b7d020b5d191a1e645432ae2baa5d2e14"
+        },
+        {
+          "lesson": "L2012",
+          "public_page": "https://drmohamedhamed.com/lesson/L2012/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2012.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2012.json",
+          "sha256_html": "e224efc8566ae60fccd3d938f67bcf49c4db688c322f3711f69e9686fd381eb6",
+          "sha256_data": "f14fe39dda51afbee2521bf8b65fa63f6d0afc83f012c1e96104621100b3ee15",
+          "sha256_excerpts": "a28ae7575325af9c70766af8b47e74c4c2417fdcfa629044c01d1f563edb19a8"
+        },
+        {
+          "lesson": "L2018",
+          "public_page": "https://drmohamedhamed.com/lesson/L2018/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2018.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2018.json",
+          "sha256_html": "899d8f4dc4b38ff01996d3e1932166893e26b27a836e3a00ef5205ccbecedb47",
+          "sha256_data": "e4a969161de15aca22866b9b0453de1ff826a058f5bff87aa55b77869906f741",
+          "sha256_excerpts": "2eef42ffb378007f828cb0f003b02527e3ca656ea9330bebcb06f2456eb2b6e8"
+        },
+        {
+          "lesson": "L2019",
+          "public_page": "https://drmohamedhamed.com/lesson/L2019/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2019.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2019.json",
+          "sha256_html": "f542635097ed370bc9d63298c8c3399b9f524fcfe1a434e73804fd05c7ada469",
+          "sha256_data": "beb0b6910497f429d08754a61ba75474d28e078f7690d61247fafd3df1d898c2",
+          "sha256_excerpts": "a33b72933495d114a75098f0d407536e1bd83ed98a53a5b927503aed89ad0306"
+        }
+      ],
+      "reference": "https://quran.com/52/36",
+      "corrections": []
+    },
+    {
+      "row": 7,
+      "row_id": "batch-001.md:5ddbbb0bd1d5:10",
+      "status": "اتحسم • لا تعديل",
+      "decision": "قيد الأثر الذي كان يسقط مثبت الآن في المقتطف lamha_L2017_s0_t8_wujuh_nazair وفي المتن: مقطوع على أبي صالح ولا يثبت مرفوعًا.",
+      "evidence": [
+        {
+          "lesson": "L2017",
+          "public_page": "https://drmohamedhamed.com/lesson/L2017/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2017.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2017.json",
+          "sha256_html": "15a1123a0d7f932cc090903a3ad304ced5aaf944cb74ff5937ac2be25207efef",
+          "sha256_data": "0ef35c10267a14e213f38b75c31e674e7bd9b82299d8b1cdea62a7215518aca2",
+          "sha256_excerpts": "74546684371188c76fd0741d3cc162351bd3d361eb03c545c6462c4eefce70c2"
+        }
+      ],
+      "reference": "https://drmohamedhamed.com/data/ls/L2017.json",
+      "corrections": []
+    },
+    {
+      "row": 10,
+      "row_id": "2-hint.md:cf90ed03a1e5:4",
+      "status": "سماع",
+      "decision": "«وتقدم مرارًا أن أقسم» باقية في sec[2][1] والمقتطف mf[12] وصفحة الدرس. لا نص بديل قبل السماع.",
+      "evidence": [
+        {
+          "lesson": "L2014",
+          "public_page": "https://drmohamedhamed.com/lesson/L2014/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2014.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2014.json",
+          "sha256_html": "a5924b30d8cb21e708a72108bcb0acdea93033a62b99461f30db7aab49f447ae",
+          "sha256_data": "66eb97de21a6c20b7f0996ab06eddd85d0714cca34529d5f2aa4e8ead4b6e2fe",
+          "sha256_excerpts": "ada915c24d0915a17db9e8510c7f2ac6e50829d3e4eab2f5856941a8b856bd0c"
+        }
+      ],
+      "reference": null,
+      "corrections": []
+    },
+    {
+      "row": 11,
+      "row_id": "2-hint.md:cf90ed03a1e5:5",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "الفاصلة تفصل مجيء حامل الهدية عن غضب سليمان، دون زيادة لفظ على كلام الشيخ. شاهد النمل 36 نفسه لا يُمس.",
+      "evidence": [
+        {
+          "lesson": "L2005",
+          "public_page": "https://drmohamedhamed.com/lesson/L2005/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2005.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2005.json",
+          "sha256_html": "8b44cef76c50eee45b1ea156231b2883af7f21228c9a6761314e24d3b8fc63d5",
+          "sha256_data": "f0d53089d9e5ae2201db70fa152700581629f6288d2829118ed14f72f9ec97a7",
+          "sha256_excerpts": "8a9da24e690a095cf8bc95a627aebecef9d10a65e2bc6923b8f7f0fdd547bfed"
+        }
+      ],
+      "reference": "https://quran.ksu.edu.sa/tafseer/katheer/sura27-aya36.html",
+      "corrections": [
+        {
+          "scope": "L2005 sec[5][1] • التعليق قبل شاهد النمل 36",
+          "before": "فلما جاء سليمان سيدنا سليمان غضب، ما هذا؟",
+          "after": "فلما جاء سليمان، سيدنا سليمان غضب، ما هذا؟",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 14,
+      "row_id": "batch-003.md:9465d676496a:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة «آية إياك نعبد دواء» مخفية وفي بياناتها «لا نعبد إلا أنت» دون شاهد يس الدخيل. عبارة الجلد وزوال الفسق لا تزال في المتن؛ للسماع قبل التحرير.",
+      "evidence": [
+        {
+          "lesson": "L2002",
+          "public_page": "https://drmohamedhamed.com/lesson/L2002/",
+          "public_data": "https://drmohamedhamed.com/data/l/L2002.json",
+          "public_excerpts": "https://drmohamedhamed.com/data/ls/L2002.json",
+          "sha256_html": "bd2ba942b0e41cc803b083b568183f08257eee0f0657f746514288e4732fe0d1",
+          "sha256_data": "2b7539a391e57c2e7604afcf3853f3ce1b4f389bf8067d3efbfbf9648363d90b",
+          "sha256_excerpts": "01012ec97fa4a97120bcdb791fbb4601cf2469dd52f856daacc00b4bc6424813"
+        }
+      ],
+      "reference": "https://quran.com/24/4-5",
+      "corrections": []
+    }
+  ],
+  "reviewed": 8,
+  "closed": 2,
+  "new_occurrences": 1,
+  "next_pending_row_in_order": 17,
+  "site_modified": false
+}
