@@ -1,0 +1,335 @@
+{
+  "round": "pending-review",
+  "batch": 39,
+  "base_review_head": "cac7910dbac4f25ae931867c6b6ec048f159804a",
+  "observed_utc": "2026-12-15T22:41:42.385749+00:00",
+  "first_original_row": 1586,
+  "last_original_row": 1602,
+  "reviewed": 16,
+  "closed": 10,
+  "partial": 4,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1603,
+  "evidence_by_lesson": {
+    "L126": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L126/",
+        "sha256": "b9d303419a5899556c50adf21aaec0b6818d4baf66fc7001c15b22c10a833b42"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L126.json",
+        "sha256": "869371a354f957aac6ddd06d5044248c281ba820e9f260c20c0112cae65debc8"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L126.json",
+        "sha256": "bb97b2e2165f6fc2e5eb9a5622fc619a9f3fbf5a928d6de7e4c9b4f561091ae9"
+      }
+    },
+    "L127": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L127/",
+        "sha256": "6b257c06ab08d0eef0d28c755f22aefa686c90ff23b4a0cbb6521d9a66e6a090"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L127.json",
+        "sha256": "28df0eec835cafe0ffed4ddc7aae806751d41274e13e516c8a0ca96df46af407"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L127.json",
+        "sha256": "f1c8b57c2607f0a10876b24466412692bd8a631bce0908929798f36f88bb7be2"
+      }
+    },
+    "L128": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L128/",
+        "sha256": "e4ba2ed7b0b9dbb295dbe1ed0e20794372f8411cbe6492f3d823737aa2190799"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L128.json",
+        "sha256": "69e3481f2519ecb8a5f523d31c76cbc14a5144e051f8e25933d3cb63f69b6873"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L128.json",
+        "sha256": "48c0a9cbecfbf47a0239491fe652c9897d63200d364ae0857a205caf297ae01d"
+      }
+    },
+    "L129": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L129/",
+        "sha256": "4e07dc8cd70ca3a4715844bd6aab43914d81ca29702bfbbe950aee67f9613ac5"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L129.json",
+        "sha256": "9b9f6d7226593419f13123ea6b7a3c38645aa68e483feed15b7547e7eee04f1e"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L129.json",
+        "sha256": "6f88f0e9d6919471a791dffb279fd5bf7a872f1575bcaba9a95141f2ac0f620f"
+      }
+    },
+    "L130": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L130/",
+        "sha256": "104509805ba0263908baee09e0f980066bbb77c4cbfe4b8dfa84c444f10c50cd"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L130.json",
+        "sha256": "74f1a0ebe84898634236097d1ad49f396b3573b04bd649f033a4d61bede11f22"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L130.json",
+        "sha256": "71ea605b2f2616e647b268a31298e9c28da5ee05cbb44c1afc09f5c0d670af26"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1586,
+      "row_id": "batch-107.md:cf51b41ce354:12",
+      "lesson": "L126",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **التخريج اتجمع في آخر الصفحة** مقارنةً بالنسخة السابقة، لكن [الهامش الجديد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L126/index.html#L82) يسرد أرقام الأحاديث متتابعة من غير تسمية كل حديث بجوار رقمه. مثال: الترمذي ٢٤٠٦ يخص سؤال عقبة في [«ما النجاة؟»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L126/index.html#L74)؛ ربطهما مباشرةً يخلي العزو قابلًا للاستخدام.",
+      "status": "closed_no_new_edit",
+      "decision": "الهامش 14 المنشور يعرّف الترمذي 2406 بحديث عقبة «أمسك عليك لسانك»، ويعرّف الترمذي 2616 بحديث الحصائد. الاعتراض على الأرقام المجرّدة لم يعد قائمًا في المثال المذكور.",
+      "evidence_lessons": [
+        "L126"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1588,
+      "row_id": "batch-107.md:cf51b41ce354:14",
+      "lesson": "L126",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث حصائد الألسنة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L126/index.html#L75) مطبوع مرتين، وفي المرة الأولى يُعكس ترتيب «وجوههم» و«مناخرهم». رواية الترمذي تسوقهما على الشك: **«على وجوههم أو قال على مناخرهم»**؛ لا داعي لطباعة الصيغتين متتاليتين كأنهما حديثان. [الترمذي ٢٦١٦](https://sunnah.com/tirmidhi:2616)",
+      "status": "partial",
+      "decision": "المتن يعرض صيغتين متتاليتين، الأولى معكوسة والثانية تحافظ على الشك كما في الترمذي 2616. يثبت التخريج النص المرجعي، ولا يثبت هل التكرار من الشيخ أو التحرير؛ لا حذف من التفريغ قبل السماع. يمكن تمييز النص المرجعي في هامش دون حذف.",
+      "evidence_lessons": [
+        "L126"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2616"
+      ]
+    },
+    {
+      "original_row": 1589,
+      "row_id": "batch-107.md:cf51b41ce354:15",
+      "lesson": "L126",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. نوافذ الحواشي [٤] و[٥] و[٨] و[١٠] و[١٣] تعرض «18)» فقط، بينما [قائمة الشواهد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L126/index.html#L82) والمتن يحددان **ق: ١٨**. دي مشكلة واحدة في عرض خمس إحالات، لا خمس آيات غلط.",
+      "status": "closed_no_new_edit",
+      "decision": "الإحالات 4 و5 و8 و10 و13 تحتوي «(ق: 18)» في قائمة الحواشي وفي بيانات النوافذ المضمّنة المنشورة؛ ليست خمسة مواضع تحريرية مستقلة. لم يُختبر فتح النوافذ تفاعليًا.",
+      "evidence_lessons": [
+        "L126"
+      ],
+      "comparison_refs": [
+        "https://quran.com/50/18"
+      ]
+    },
+    {
+      "original_row": 1590,
+      "row_id": "batch-107.md:cf51b41ce354:18",
+      "lesson": "L127",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [حديث عبادة بن الصامت](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L70): بعد «وكلمته ألقاها» تُقحم النساء: ١٧١ كاملة، ويُغلق الاقتباس بعد الآية، ثم تأتي «وروح منه» خارجه. لفظ البخاري متصل: **«وكلمته ألقاها إلى مريم وروح منه»**. الإقحام موجود في [نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L127/index.html#L78). [البخاري ٣٤٣٥](https://sunnah.com/bukhari:3435) · [النساء: ١٧١](https://quran.com/4/171)",
+      "status": "partial",
+      "decision": "الإقحام داخل حديث عبادة ثابت في المتن وفي sec[1]. notes[4] يحفظ الوصل «وكلمته ألقاها إلى مريم وروح منه». افصل الآية عن الاقتباس الحديثي مع ضبط الحاشية عند تمامه؛ لا تُعِد تركيب التفريغ من غير تحقق لفظ الوصل المحيط وموضعه.",
+      "evidence_lessons": [
+        "L127"
+      ],
+      "comparison_refs": [
+        "https://tuhur.org/ar/hadith/bukhari/3435",
+        "https://quran.com/4/171"
+      ]
+    },
+    {
+      "original_row": 1591,
+      "row_id": "batch-107.md:cf51b41ce354:19",
+      "lesson": "L127",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث استهلال المولود](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L76): القوس يُغلق قبل **«غير مريم وابنها»**، فيظهر الاستثناء كأنه من الشرح. هو من كلام النبي ﷺ في رواية البخاري؛ وبعده تأتي تلاوة أبي هريرة، وهي موضع الفصل. [البخاري ٤٥٤٨](https://sunnah.com/bukhari:4548)",
+      "status": "structural",
+      "decision": "الاستثناء «غير مريم وابنها» باقٍ بين علامتي اقتباس منفصلتين بعد إعادة شرح. أبقِ الإعادة، وبيّن أن الاستثناء من الحديث نفسه، وأن تلاوة أبي هريرة تبدأ بعده؛ لا تُسقط كلمات الشيخ أو تدمج شرحه في الحديث.",
+      "evidence_lessons": [
+        "L127"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4548"
+      ]
+    },
+    {
+      "original_row": 1592,
+      "row_id": "batch-107.md:cf51b41ce354:20",
+      "lesson": "L127",
+      "original_location": "المقتطف 452",
+      "report": "3. [حديث «لا تطروني»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L82) يقف بعد «ابن مريم»، وعلامة الحاشية تقطع «النصارى ابن مريم»، ثم [السطر التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L83) يضع جزءًا من التتمة خارج الاقتباس. [المقتطف ٤٥٢](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L127.json) يقف قبل التتمة أصلًا، مع أنها تبيّن حدّ المدح المشروع في الحديث. [البخاري ٣٤٤٥](https://sunnah.com/bukhari:3445)",
+      "status": "structural",
+      "decision": "المقتطف 452 مكتمل حتى «عبد الله ورسوله»؛ لا يمدَّد. في المتن قدِّم الحديث التام على أنه رواية واحدة في العرض، وانقل علامة الحاشية 27 خارج الجملة القصيرة وأخرج عزو 3445 من تنسيق متن الحديث، دون حذف الإعادة أو تغيير التفريغ.",
+      "evidence_lessons": [
+        "L127"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3445"
+      ]
+    },
+    {
+      "original_row": 1593,
+      "row_id": "batch-107.md:cf51b41ce354:21",
+      "lesson": "L127",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [معاينة دلالة أكل الطعام](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L58) تقول «ربنا هو الصمد» ثم تعرض «قل هو الله أحد» وحدها بعزو **الإخلاص: ١–٢**. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L127/index.html#L80) يحفظ الآيتين؛ المعاينة حذفت تحديدًا «الله الصمد»، وهو الشاهد الذي قدّمت له. [الإخلاص: ١–٢](https://quran.com/112/1-2)",
+      "status": "closed_new_confirmed",
+      "decision": "معاينة «دلالة أكل الطعام» تسقط آية الإخلاص الثانية مع بقاء عزو 1–2. أعدها من المتن والمصحف في وصف المعاينة فقط، مع حفظ نظام العزو الحالي.",
+      "evidence_lessons": [
+        "L127"
+      ],
+      "comparison_refs": [
+        "https://quran.com/112/1-2"
+      ],
+      "proposals": [
+        {
+          "scope": "L127/data/l/L127.json:reels[2][1] («دلالة أكل الطعام») فقط؛ تُحدّث المعاينة منه",
+          "before": "ولذلك ربنا هو الصمد ﴿قُلْ هُوَ ٱللَّهُ أَحَدٌ﴾ (الإخلاص: 1-2)",
+          "after": "ولذلك ربنا هو الصمد ﴿قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ﴾ (الإخلاص: 1-2)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1594,
+      "row_id": "batch-107.md:cf51b41ce354:24",
+      "lesson": "L128",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح شاهد البكائين في المتن:** [«ألّا يجدوا ما ينفقون»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L85) رجعت كلها داخل الاقتباس، بعدما كان ما بعد «ألّا» خارجه في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L128/index.html#L92). لكن [المعاينة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L59) ما زالت تُخرج التتمة من القوس وتطبع «إلا يجد». [التوبة: ٩٢](https://quran.com/9/92)",
+      "status": "structural",
+      "decision": "المتن المنشور وreels[3][1] يحفظان «أَلَّا يَجِدُوا۟ مَا يُنفِقُونَ» داخل الاقتباس. المعاينة في HTML وحدها تعرض «إِلَّا يجد ما ينفقون» خارجه. أصلح طبقة إخراج المعاينة أو أعد توليدها من الوصف الصحيح؛ لا تستبدل في المتن أو الوصف المخزّن.",
+      "evidence_lessons": [
+        "L128"
+      ],
+      "comparison_refs": [
+        "https://quran.com/9/92"
+      ]
+    },
+    {
+      "original_row": 1595,
+      "row_id": "batch-107.md:cf51b41ce354:25",
+      "lesson": "L128",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح ختام آية الأعذار** في [الخلاصة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L86): «والله غفور رحيم» من **التوبة: ٩١** بدل «إن الله غفور رحيم» المعزوّة للتوبة: ٥ في [السطر القديم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L128/index.html#L93). [التوبة: ٩١](https://quran.com/9/91)",
+      "status": "closed_no_new_edit",
+      "decision": "في متن الخلاصة «وَٱللَّهُ غَفُورٌۭ رَّحِيمٌۭ» بالتوبة 91. يبقى شرح الشيخ «لأن الله غفور رحيم» خارج الاقتباس كما هو.",
+      "evidence_lessons": [
+        "L128"
+      ],
+      "comparison_refs": [
+        "https://quran.com/9/91"
+      ]
+    },
+    {
+      "original_row": 1596,
+      "row_id": "batch-107.md:cf51b41ce354:26",
+      "lesson": "L128",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث المعذورين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L86) و[الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L87): يُفصل **«حبسهم المرض»** في رواية جابر عند مسلم عن **«حبسهم العذر»** في رواية أنس عند البخاري. اللفظان ثابتان، لكن الصفحة لا تعزو الثاني بجوار نقله. [مسلم ١٩١١](https://sunnah.com/muslim:1911) · [البخاري ٤٤٢٣](https://sunnah.com/bukhari:4423)",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية 17 مربوطة مباشرة بعبارة «حبسهم العذر»، وتفرق بين رواية أنس عند البخاري ورواية جابر عند مسلم. لا تُستبدل إحدى الروايتين بالأخرى.",
+      "evidence_lessons": [
+        "L128"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4423",
+        "https://sunnah.com/muslim:1911"
+      ]
+    },
+    {
+      "original_row": 1597,
+      "row_id": "batch-107.md:cf51b41ce354:27",
+      "lesson": "L128",
+      "original_location": "المقتطف 456",
+      "report": "4. [المقتطف ٤٥٦](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L128.json) يقف عند «النذر ابتداء… هو في بداية»، ويحذف الجملة التي تشرح الفرق بين الحال **قبل النذر وبعده**. تتمتها أول [الفقرة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L128/index.html#L82). لو المقصود عرض الفائدة مستقلة، يلزم تضمين طرفَي المقابلة.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 456 يتضمن بالفعل طرفَي المقابلة قبل النذر وبعده إلى «وصار متعينًا عليه». صيغة مبتدأ المثال ليست محل هذا الاعتراض، فلا تغيير في ألفاظ الشيخ.",
+      "evidence_lessons": [
+        "L128"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1598,
+      "row_id": "batch-108.md:3cbb589f04b5:1/P3-3",
+      "lesson": "L76 / L130",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر:** في L130 آية المنافقون: 8 مقحمة قبل شاهد خفض الجناح. وفي حديث أويس، «فليستغفر له» توهم عكس المقصود، مع إن النص الصحيح موجود في الملاحظة نفسها. الاتنين موجودين في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L130/index.html#L76)، فمش أخطاء ثبت إن التصحيح الأخير هو اللي أدخلها.",
+      "status": "non_executable_context",
+      "decision": "مقدمة تقرير تجمع ملاحظتي L130؛ لا تُحسب تصحيحًا مستقلًا. راجعت الملف المنشور للتعيين، وتُتخذ قرارات كل موضع في صفه المستقل.",
+      "evidence_lessons": [
+        "L130"
+      ],
+      "comparison_refs": [
+        "https://quran.com/63/8",
+        "https://quran.com/15/88"
+      ]
+    },
+    {
+      "original_row": 1599,
+      "row_id": "batch-108.md:3cbb589f04b5:6",
+      "lesson": "L129",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س71](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L71) «لو فُتح له المجال لتكبّر… فهو لا يريد تكبّرًا» تجمع بين حالين متضادين. أول الجملة عن شخص يريد الكبر ولم يقدر عليه، والتالية عن نفي الإرادة أصلًا. الموضع محتاج سماع لتحديد الانتقال، مش حذف «لا» بالتخمين.",
+      "status": "listening",
+      "decision": "التقابل بين إرادة التكبر و«فهو لا يريد تكبّرًا» ما زال ظاهرًا في المتن وsec[2]. يُراجع الانتقال في التسجيل؛ لا تُحذف «لا» بناء على السياق وحده.",
+      "evidence_lessons": [
+        "L129"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1600,
+      "row_id": "batch-108.md:3cbb589f04b5:7",
+      "lesson": "L129",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س76](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L76) «وفرض» دخلت بين الأموال والأجسام داخل حديث منسوب للنبي ﷺ. [س81](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L81) يحفظ لفظ [مسلم 2564c](https://sunnah.com/muslim:2564c)، لكن المتن لسه يعرض العبارة المشوَّشة كاقتباس.",
+      "status": "partial",
+      "decision": "تثبت «وفرض» داخل الاقتباس المنسوب لمسلم في المتن وفي المقارنة الملحقة. المرجع يخلو منها ومن «ولا إلى أجسامكم» في هذا الطريق، ولفظ «أجسامكم» في طريق مسلم مستقل. فرّق الطريقين في الحاشية؛ لا تركّب اقتباسًا ولا تحذف من التفريغ قبل تعيين حدود الكلام المسموع.",
+      "evidence_lessons": [
+        "L129"
+      ],
+      "comparison_refs": [
+        "https://tuhur.org/ar/hadith/muslim/2564c",
+        "https://sunnah.com/muslim:2564b"
+      ]
+    },
+    {
+      "original_row": 1601,
+      "row_id": "batch-108.md:3cbb589f04b5:8",
+      "lesson": "L129",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س79](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L79)–[س80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L80) حديث الغمسة يعرض «لا وعزتك» على أنها جواب الرواية المعزوة لمسلم؛ لفظ [مسلم 2807](https://sunnah.com/muslim:2807) «لا والله يا رب». ترتيب القصتين ممكن يتغير في الشرح، لكن صيغة الجواب المنقولة حرفيًا تحتاج فصلًا عن الشرح.",
+      "status": "partial",
+      "decision": "«لا وعزتك» ما زالت تحت تنسيق الحديث في القصة الأولى، والثانية تنتهي بعبارة مشابهة متبوعة بعزو مسلم. لفظ مسلم 2807 «لا والله يا رب». بيّن اللفظ المرجعي في هامش وافصل العرض عن النقل الحرفي، دون افتراض أن الشيخ قصد اقتباس كل الجواب أو استبدال عبارته المتفَرّغة.",
+      "evidence_lessons": [
+        "L129"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2807"
+      ]
+    },
+    {
+      "original_row": 1602,
+      "row_id": "batch-108.md:3cbb589f04b5:9",
+      "lesson": "L129",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L129/index.html#L80) «اللهم بلغنا» يتبعها اقتباس القدر 2–3 ثم «وأعنا على حسن قيامها». الدعاء مقطوع في المنتصف. ثبت الخلل في ترتيب النص؛ تحديد ما قيل بعد «بلغنا» يحتاج سماعًا.",
+      "status": "closed_no_new_edit",
+      "decision": "الدعاء متصل في الصفحة والبيانات: «اللهم بلغنا ليلة القدر وأعنا على حسن قيامها وتقبل منا صالح الأعمال»، بعد إغلاق اقتباس السورة وعزوه؛ لا مانع سماع قائم لهذا البند.",
+      "evidence_lessons": [
+        "L129"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}
