@@ -1,0 +1,391 @@
+{
+  "round": "pending-review",
+  "batch": 55,
+  "base_review_head": "6c91c159fbbfdbd4c5c3f6446e57c4a7639e20c9",
+  "observed_utc": "2026-12-16T06:40:57.231973+00:00",
+  "first_original_row": 1920,
+  "last_original_row": 1940,
+  "reviewed": 19,
+  "closed": 16,
+  "partial": 1,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 4,
+  "site_applied": 0,
+  "next_original_row": 1941,
+  "evidence_by_lesson": {
+    "L205": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L205/",
+        "sha256": "a7ff10018dfd4244fb036fdb117ea44e92a15cc554b5d9ed6a71e44215c68f16"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L205.json",
+        "sha256": "2ebf94bc71272c43056c72085dd5fba31e6379bbd8d7b2a4cec24de7ea4fc4ef"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L205.json",
+        "sha256": "e08b3ee2074e4f6ade5d838db6e48f74319d3b3ec249ceb24075be786e86e690"
+      }
+    },
+    "L206": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L206/",
+        "sha256": "4bd352c4731178189cf27abe7c62c692bbf3cca53135347ac7475f246ec4dd19"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L206.json",
+        "sha256": "c254f5bcfb1b4f9f179eed560dbcdf769e5690ca3835645a2c3c5aa0423e5a1a"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L206.json",
+        "sha256": "6cb16fa26e3e0871d93668abef51f2a4206a045976ff2db55f0cc183e2ff33c8"
+      }
+    },
+    "L207": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L207/",
+        "sha256": "70a772286ff96e1e82ea777c171ac43557be7249eb8993a5476c4674d892ef58"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L207.json",
+        "sha256": "2199934440ab05b9d4ac96629a4b8c2e829157055fc0519fa472fa1352aa12c2"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L207.json",
+        "sha256": "e7604882215760214ff60482669ebd1dcac4dcd5a8093c76e542ea4f474293d7"
+      }
+    },
+    "L208": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L208/",
+        "sha256": "96d1d0be18cad9c5ac231087dc97cfffe4eba439665e9dfc512e098e1183cdfd"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L208.json",
+        "sha256": "5cf8316f6409738e5d56db0471cbce650bf1ebf4f9607bf99b6a24e8a30b6927"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L208.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L209": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L209/",
+        "sha256": "1ed45a1f522d98ef61a331a51c231921ca68fad2d7e7fa5126a312f3b1cc5398"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L209.json",
+        "sha256": "3b521660ea02e1137b21b36fd749e6df2ea21ebb0ee378cedee77692eea07e84"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L209.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1920,
+      "row_id": "batch-126.md:4eca8c973fb0:25",
+      "lesson": "L205",
+      "original_location": "المقتطف 693",
+      "report": "1. [أول بطاقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L205/index.html#L53) و[المقتطف 693](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L205.json) ينقلان «يقر لربه … بأنه مالك الملك» من غير بيان مرجع الضمير. [حاشية المتن [8]](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L205/index.html#L69) توضح أن المقصود **أن الله مالك الملك**. ده التباس في النص المستقل، مش خطأ عقدي في شرح الدرس.",
+      "status": "closed_new_confirmed",
+      "decision": "ضمير البطاقة والمقتطف المستقل 693 ملتبس، والحاشية [8] تعيّن أن المقصود أن الله مالك الملك. تصرَّح الإحالة في المقتطفين فقط.",
+      "evidence_lessons": [
+        "L205"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "cards[0].q",
+          "before": "فعيسى عليه السلام يقر لربه سبحانه وتعالى، بأنه مالك الملك وأنه الإله الواحد الفرد الصمد.",
+          "after": "فعيسى عليه السلام يقر لربه سبحانه وتعالى، بأنَّ الله مالك الملك وأنه الإله الواحد الفرد الصمد.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "excerpts.fw[id=693].t",
+          "before": "فعيسى عليه السلام يقر لربه سبحانه وتعالى، بأنه مالك الملك وأنه الإله الواحد الفرد الصمد.",
+          "after": "فعيسى عليه السلام يقر لربه سبحانه وتعالى، بأنَّ الله مالك الملك وأنه الإله الواحد الفرد الصمد.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1921,
+      "row_id": "batch-126.md:4eca8c973fb0:26",
+      "lesson": "L205",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بطاقة «فضل الصلاة والزكاة»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L205/index.html#L54) تبدأ «بل إن عيسى … نطق بذلك» من غير السابق الذي تعود إليه «بذلك». الشاهد [مريم: 30–31](https://quran.com/19/30-31) سليم؛ الخلل في بداية القطع. في المتن السابق واضح: إقراره بأنه عبد الله ورسوله.",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة المعتمدة تبدأ بعبودية عيسى ورسالته قبل «نطق بذلك»؛ مرجع الإشارة موجود.",
+      "evidence_lessons": [
+        "L205"
+      ],
+      "comparison_refs": [
+        "https://quran.com/19/30-31"
+      ]
+    },
+    {
+      "original_row": 1922,
+      "row_id": "batch-126.md:4eca8c973fb0:27",
+      "lesson": "L205",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [اقتباس النساء: 171](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L205/index.html#L67) صحيح في حدود ما نُقل، لكنه يتوقف قبل «سبحانه أن يكون له ولد». الحاشية تورد التتمة، وهي تدعم مباشرة ردّ دعوى البنوة في خاتمة الدرس. ده اقتطاعٌ يضعف الاستدلال، مش تحريفًا للآية. [النساء: 171](https://quran.com/4/171).",
+      "status": "closed_no_new_edit",
+      "decision": "الاقتباس الجزئي صحيح، والحاشية تضم تنزيه الله عن الولد، وخاتمة المتن ترد دعوى البنوة صراحة. لا داعي لإقحام زيادة في التفريغ.",
+      "evidence_lessons": [
+        "L205"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/171"
+      ]
+    },
+    {
+      "original_row": 1923,
+      "row_id": "batch-126.md:4eca8c973fb0:28",
+      "lesson": "L205",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح العرض:** [قائمة الفوائد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L205/index.html#L52) أصبحت أربع بطاقات محلية بدل ست. البطاقتان المخفيتان ما زالتا محفوظتين في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L205.json)، وموضوعهما يطابق [درس الصدقة والربا](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L65)؛ إخفاؤهما لا يعني إن نسبتهما اتصححت في البيانات.\n\n**التالي L206–L209.** العدد ثابت عند 291 صفحة مختلفة؛ دي إعادة مقابلة. راجعت ملفات GitHub فقط، من غير تعديل أو اختبار أو دمج، وما نسبتّش مواضع التفريغ للشيخ من غير سماع.",
+      "status": "disposition",
+      "decision": "أربع بطاقات محلية معتمدة، وبطاقتا الصدقة والربا مخفيتان. لا تُعادان للعرض ولا تُنقلان بلا فحص المصدر.",
+      "evidence_lessons": [
+        "L205"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1924,
+      "row_id": "batch-127.md:fd9d1d22a889:1/P3-3",
+      "lesson": "L207 / L208",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولويتان قبل النشر:** في L207 آية من آل عمران تفصل بين جزأي شاهد المزمل. وفي L208 المتن ينسب للنبي ﷺ لفظًا بعزوٍ يحيل إلى قول ابن عباس، مع إن الحاشية تفرّق بين الروايتين. **الموضعان موجودان في نسخة 7 ديسمبر، مش نتيجة التصحيح الأخير.**",
+      "status": "non_executable_context",
+      "decision": "ملخص أولويات التقرير؛ القراران في الصفين 1929 و1933.",
+      "evidence_lessons": [
+        "L207",
+        "L208"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1925,
+      "row_id": "batch-127.md:fd9d1d22a889:6",
+      "lesson": "L206",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [المتن عند حديثَي الصدقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L61) يعزو «ما نقصت صدقة من مال» و«يا ابن آدم، أنفق أُنفق عليك» عزوًا صحيحًا إلى [مسلم 2588](https://sunnah.com/muslim:2588) و[مسلم 993](https://sunnah.com/muslim:993). لكن [قائمة الشواهد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L63) لا تعرض أيًّا منهما؛ أثر النقص في التوثيق، مش في لفظ الحديثين.",
+      "status": "structural",
+      "decision": "تخريج الحديثين صحيح ظاهر في المتن، وغير موجود في قائمة الشواهد. تُضاف إحالتان مستقلتان، بلا تعديل الألفاظ.",
+      "evidence_lessons": [
+        "L206"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2588",
+        "https://sunnah.com/muslim:993"
+      ]
+    },
+    {
+      "original_row": 1926,
+      "row_id": "batch-127.md:fd9d1d22a889:7",
+      "lesson": "L206",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في [الفقرة نفسها](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L61) عبارة «الله لا يقبل إلا طيبًا» واقعة وسط الشرح بلا فصل أو عزو. هي جزء من [حديث مسلم 1015](https://sunnah.com/muslim:1015)، مش تتمة حديث «ما نقصت صدقة». لو هتُقدَّم كنقل حرفي، يُفصل شاهدها ويُعزى.",
+      "status": "closed_no_new_edit",
+      "decision": "«الله لا يقبل إلا طيبًا» خارج اقتباس الحديث السابق وفي كلام الشرح. يمكن الإحالة لمسلم دون تحويلها إلى اقتباس نبوي حرفي.",
+      "evidence_lessons": [
+        "L206"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1015"
+      ]
+    },
+    {
+      "original_row": 1927,
+      "row_id": "batch-127.md:fd9d1d22a889:8",
+      "lesson": "L206",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف «حقيقة الزيادة والنقصان»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L51) يطبع «إذا تصدق. فإن ماله سيذهب»، فيفصل الشرط عن جوابه. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L206/index.html#L60) يوصلهما صح؛ الأفضل اعتماد ضبط المتن في الوصف أيضًا.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف في البيانات وHTML يصل الشرط بالجواب، ولا نقطة بعد «تصدق».",
+      "evidence_lessons": [
+        "L206"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1928,
+      "row_id": "batch-127.md:fd9d1d22a889:9",
+      "lesson": "L206",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح العرض جزئيًا:** بطاقة «الاستعانة بالله في الطاعات» اختفت من الصفحة، لكنها لا تزال البطاقة الوحيدة في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L206.json)، ومعناها يقابل [فقرة العبادة والاستعانة في L207](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L207/index.html#L67). لا توجد بطاقة محلية معتمدة، مع وجود مقتطف محلي مناسب في [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L206.json). والبطاقتان المخفيتان تحت L205 عن الصدقة والربا تصلحان للمقابلة مع هذا الدرس، لا للنقل الحرفي بلا تحقق.",
+      "status": "disposition",
+      "decision": "بطاقة الاستعانة مخفية وتتصل بمادة L207، ومقتطف 694 محلي. لا استعادة ولا نقل دون مقابلة مستقلة.",
+      "evidence_lessons": [
+        "L206"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1929,
+      "row_id": "batch-127.md:fd9d1d22a889:12",
+      "lesson": "L207",
+      "original_location": "الحاشية [10]",
+      "report": "1. [شاهد المزمل في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L207/index.html#L69) ينتهي أولًا عند «لا إله إلا هو»، ثم يأتي «هذا هو التوحيد هذه العبادة لا إله»، وبعده تُعرض [آل عمران: 18](https://quran.com/3/18) كاملة قبل العودة إلى «فاتخذه وكيلًا». الحاشية [10] تؤكد أن الخاتمة من [المزمل: 9](https://quran.com/73/9). **الواضح تحريريًا:** يُعرض شاهد المزمل متصلًا، ويُفصل أي شاهد آخر عنه. أما هل قُرئت آل عمران هنا أصلًا، فيحتاج سماعًا.",
+      "status": "partial",
+      "decision": "شاهد المزمل مقطوع في العرض بين [8] و[10] بآل عمران 18. يُعرض شاهد المزمل متصلًا في الحاشية، ويظل إثبات ترتيب المنطوق وحكم عرض آل عمران للسماع.",
+      "evidence_lessons": [
+        "L207"
+      ],
+      "comparison_refs": [
+        "https://quran.com/73/9",
+        "https://quran.com/3/18"
+      ]
+    },
+    {
+      "original_row": 1930,
+      "row_id": "batch-127.md:fd9d1d22a889:13",
+      "lesson": "L207",
+      "original_location": "المقتطف 697",
+      "report": "2. [المقتطف 697](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L207.json) ينتهي داخل كلمة: «العبد حقًا هو الذي يعبد ال.» التتمة ثابتة في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L207/index.html#L67): «يعبد الله ويستعين بالله». السقط هنا يحذف نصف خلاصة الدرس.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 697 في ملف المقتطفات يُتم الفائدة إلى «يعبد الله ويستعين بالله»، ولا نقص في النص المخزن.",
+      "evidence_lessons": [
+        "L207"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1931,
+      "row_id": "batch-127.md:fd9d1d22a889:14",
+      "lesson": "L207",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف المقطع المرتبط](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L207/index.html#L56) يتوقف في العرض بعد «الأمر كله»، قبل «فاعبده وتوكل عليه». [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L207.json) يحفظ الآية كاملة، وفيها العبارة التي تفي بعنوان المقطع؛ دي مشكلة حدّ العرض، مش نقص في ملف الوصف. [هود: 123](https://quran.com/11/123).",
+      "status": "structural",
+      "decision": "HTML يقطع ملخص المقطع بعلامة اختصار عند «الأمر كله»، وذيل الآية مخزن وفي المتن. اعرض حتى «فاعبده وتوكل عليه» في ملخص هذا المقطع؛ لا رقعة نصية.",
+      "evidence_lessons": [
+        "L207"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/123"
+      ]
+    },
+    {
+      "original_row": 1932,
+      "row_id": "batch-127.md:fd9d1d22a889:15",
+      "lesson": "L207",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [دعاء معاذ](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L207/index.html#L68) مطابق للفظ [أبي داود 1522](https://sunnah.com/abudawud:1522) في الجزء المنقول. الحاشية تذكر اختلاف النسائي، لكن عزو المتن يجمع المراجع بعد اقتباس واحد؛ الأدق إسناد اللفظ الظاهر لأبي داود، وذكر صيغة النسائي منفصلة كما في الحاشية.",
+      "status": "structural",
+      "decision": "اللفظ الظاهر يوافق أبا داود، ولفظ النسائي 1303 محفوظ مستقلًا في الحاشية. تُفصل عناوين طرق التخريج عند العرض دون تغيير الدعاء.",
+      "evidence_lessons": [
+        "L207"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1522",
+        "https://sunnah.com/nasai/13/125"
+      ]
+    },
+    {
+      "original_row": 1933,
+      "row_id": "batch-127.md:fd9d1d22a889:18",
+      "lesson": "L208",
+      "original_location": "الحاشية [8]",
+      "report": "1. [«الإسلام يعلو ولا يُعلى عليه»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L208/index.html#L68) معزوّ إلى [الطحاوي 5267](<https://dorar.net/h/L4UxXzrh/osoul?utm_source=chatgpt.com>) على أنه قول النبي ﷺ. هذا الموضع عند الطحاوي **قول لابن عباس**. أما نص رواية عائذ عند [الدارقطني والبيهقي](<https://dorar.net/h/bREkCqHr/osoul?utm_source=chatgpt.com>) ففيه «الإسلام يعلو ولا يُعلى». الحاشية [8] تفرّق بالفعل؛ المطلوب أن يتبعها المتن في الموضعين.",
+      "status": "structural",
+      "decision": "الطحاوي 5267 أثر ابن عباس، وليس مرجعًا للفظ معزو للنبي في جملتي المتن. يُفصل العزو التحريري ويُعرّف اللفظ المرفوع في حاشية مستقلة كما في [8]، مع إبقاء المنطوق.",
+      "evidence_lessons": [
+        "L208"
+      ],
+      "comparison_refs": [
+        "https://dorar.net/h/DrY5QgBS/osoul"
+      ]
+    },
+    {
+      "original_row": 1934,
+      "row_id": "batch-127.md:fd9d1d22a889:19",
+      "lesson": "L208",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [قصة عائذ وأبي سفيان](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L208/index.html#L68) تجزم بـ«فغضب النبي». رواية البيهقي تذكر تقديم اسم عائذ وقوله «الإسلام أعز من ذلك»، ولا تذكر الغضب، كما تنبّه [9]. دي زيادة غير مسندة في العزو المعروض، وليست حكمًا على ما قاله الشيخ.",
+      "status": "listening",
+      "decision": "الحاشية [9] تفصل لفظ الرواية المعروضة عن «فغضب النبي». لا حذف من المتن؛ يلزم سماع أو دليل تحرير يحدد أصل الجملة.",
+      "evidence_lessons": [
+        "L208"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1935,
+      "row_id": "batch-127.md:fd9d1d22a889:20",
+      "lesson": "L208",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف «الإيمان معيار التقديم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L208/index.html#L57) ينتهي «قالوا: يا ر» في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L208.json) نفسه. الوصف لا يوصل القصة أو دلالتها؛ يستكمل من روايتها بعد حسم العزو، أو يقف قبل بدء الحكاية.",
+      "status": "structural",
+      "decision": "وصف المقطع ينقطع عند «يا ر» في البيانات والعرض. يُعاد اختيار حدّ المقتطف قبل الحكاية المختلف في عزوها، من غير استكمالها تخمينًا.",
+      "evidence_lessons": [
+        "L208"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1936,
+      "row_id": "batch-127.md:fd9d1d22a889:21",
+      "lesson": "L208",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «لا يستوي المؤمن والفاسق»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L208/index.html#L56) ينتهي بحرف «م» بعد علامة الآية في الملف. [القلم: 35–36](https://quran.com/68/35-36) والمتن يثبتان أن البداية المبتورة هي «ما لكم كيف تحكمون». إمّا إكمالها أو الوقوف عند نهاية الآية 35 دون الحرف اليتيم.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن والمنشور يضم القلم 35–36 كاملتين، ولا حرف يتيم.",
+      "evidence_lessons": [
+        "L208"
+      ],
+      "comparison_refs": [
+        "https://quran.com/68/35-36"
+      ]
+    },
+    {
+      "original_row": 1939,
+      "row_id": "batch-127.md:fd9d1d22a889:26",
+      "lesson": "L209",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [فقرة العلم والثبات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L209/index.html#L71) تقول «ما نعلَّمه قد نعلم شيئًا مجملًا عنه»؛ السياق وقبلها «ثم إن ما نعلمه» يقتضيان **نعلَمُه** بلا تشديد. نفس الضبط انتقل إلى [وصف المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L209/index.html#L57)، فالموضعان محتاجان نفس التصحيح.",
+      "status": "closed_new_confirmed",
+      "decision": "يصحح ضبط «نعلمه» في المتن والوصف؛ يتحدث الشيخ عما نعلمه إجمالًا، لا عما نُعلِّمه. النص والقيد محفوظان.",
+      "evidence_lessons": [
+        "L209"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "sec[1][1]",
+          "before": "ما نعلَّمه قد نعلم شيئًا مجملًا عنه",
+          "after": "ما نعلَمُه قد نعلم شيئًا مجملًا عنه",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "reels[1][1]",
+          "before": "ما نعلَّمه قد نعلم شيئًا مجملًا عنه",
+          "after": "ما نعلَمُه قد نعلم شيئًا مجملًا عنه",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1940,
+      "row_id": "batch-127.md:fd9d1d22a889:27",
+      "lesson": "L209",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «لماذا نسأل الهداية دائمًا»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L209/index.html#L56) يورد السؤال ويقف قبل الجواب، في الصفحة وفي [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L209.json). [أول الفقرة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L209/index.html#L68) يحمل الجواب المباشر: الهداية لا يستغني عنها أحد. دي ملاحظة على الوصف المكتوب، مش حكمًا على الفيديو.\n\n**التالي L210–L213.** الحصيلة ثابتة عند 291 صفحة مختلفة؛ دي إعادة مقابلة. راجعت ملفات GitHub فقط، من غير تعديل أو اختبار أو دمج.",
+      "status": "closed_no_new_edit",
+      "decision": "الجواب ظاهر في الوصف المخزن وHTML: لا أحد يستغني عن الهداية.",
+      "evidence_lessons": [
+        "L209"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}
