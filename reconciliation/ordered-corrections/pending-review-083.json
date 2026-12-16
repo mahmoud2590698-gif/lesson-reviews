@@ -1,0 +1,486 @@
+{
+  "round": "pending-review",
+  "batch": 83,
+  "base_review_head": "179950b5a8058ff092bab47256f466db371972da",
+  "observed_utc": "2026-12-16T20:41:06.627074+00:00",
+  "first_original_row": 2643,
+  "last_original_row": 2667,
+  "reviewed": 25,
+  "closed": 13,
+  "partial": 5,
+  "listening": 3,
+  "non_executable_context": 4,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 2668,
+  "evidence_by_lesson": {
+    "L376": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L376/",
+        "sha256": "01cb58b019a86db06e442a0dafb9736beb37cd3bba2d4a240de7d25fcd5a600e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L376.json",
+        "sha256": "cf2c1a764ea713db6fe210af63516600921e92088ebcb1d7527ee856e4ac95e0"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L376.json",
+        "sha256": "6587d00aa2f22cd550ab005b43a9491d94120d50ccb072521d655191fe7a0610"
+      }
+    },
+    "L377": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L377/",
+        "sha256": "869ee7a82b7a53035e3a5af7dcc1e7e60fbe3ac3e7c50fd6bdc22fea6bebf085"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L377.json",
+        "sha256": "810dc4079fdc8a42f58fec8ff620cb250cff0668f9e9c19319cbca47e3a56d59"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L377.json",
+        "sha256": "e876296ddc101f357789d435dc6a6779f5c33a0e2f2a65d4ce88b88839f4aa04"
+      }
+    },
+    "L378": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L378/",
+        "sha256": "eb8494cb915118c743841fe28bfabb14c685e4594e99b8b2ced79c79ad88bbee"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L378.json",
+        "sha256": "26eab7433cca432d3aabf9a10f15cf73af0c72f819890ff3fd7228291cab331f"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L378.json",
+        "sha256": "701eec8c572cd7f22ddeaaf13f5adb15c6cf2ee589f04adaec03be4fb536f2c7"
+      }
+    },
+    "L379": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L379/",
+        "sha256": "2497589140982f7918eca819a1fae048d6668386d355a561751849e197b5f126"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L379.json",
+        "sha256": "220e7dffb7ad2e2645c638ff7c4f12af4568679b8378b845b75f8d3ade97764b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L379.json",
+        "sha256": "d2d5f842ad624485eed5942c649acded34716202e843067433cfb00a8466ce11"
+      }
+    },
+    "L380": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L380/",
+        "sha256": "57ef8e115fe7ecebc188bdb03e4f83ed9a85e80c94a2df19d6289b630c0623c5"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L380.json",
+        "sha256": "99975396ec987430bf1fccaac8151c766400a9f8615c91105b0bbc159dffecf2"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L380.json",
+        "sha256": "293ff7ae54c292ddb578edd83ee756a71d4da74c7c92ee6be714b2b1dc9d610c"
+      }
+    },
+    "L381": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L381/",
+        "sha256": "84440dc216fe65660e13fa3293dfd2fa54049d6b1c2d78594fc5646706b1cc17"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L381.json",
+        "sha256": "a628ea953473cddaeb7f9bb0468d21ecc02926c35f8c2b03064b9dfdab20261c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L381.json",
+        "sha256": "2ffdce2f27b4a2323bb96bfbeddcfc0e255e5ee98ffe3a1555e840418fa523bb"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2643,
+      "row_id": "batch-168.md:b9474f5b2ba1:29",
+      "lesson": "L376",
+      "original_location": "https://drmohamedhamed.com/lesson/L376/#sec-4",
+      "report": "4. **«الكوثر في مقابلة الماعون» يعرض طرفًا واحدًا فقط.** الوصف ينتهي عند «فلذ…» بعد ذكر العطاء، قبل وصل الإحسان لليتيم والمسكين بمنع الماعون، وقبل مقابلة إخلاص الصلاة بالرياء. المقابلة موجودة في متن القسم الأخير. [الوصف](https://drmohamedhamed.com/data/l/L376.json) · [المتن](https://drmohamedhamed.com/lesson/L376/#sec-4)\n\n**مراجعة للنص والبيانات المنشورة فقط، بلا تعديل أو اختبار أو دمج. التالي L377–L380.**",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الحالي يعرض مقابلة الإحسان لليتيم والمسكين، والإخلاص بالرياء، والنحر بمنع الماعون؛ ليس مقتصرًا على العطاء.",
+      "evidence_lessons": [
+        "L376"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2644,
+      "row_id": "batch-169.md:d55d248541d6:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف مراجعة 9 ديسمبر 2026. الحصر أدناه تاريخي لهذه الدفعة، ولا يغيّر الحصر الجاري.",
+      "status": "non_executable_context",
+      "decision": "تذييل تاريخي للحصر، لا موضع تعديل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2645,
+      "row_id": "batch-169.md:d55d248541d6:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أولوية التصحيح: **افتتاح شرح كفارة الظهار يوهم إن الصيام أول مرتبة، وعنوان المطففين يطبع «إلّا يظنون» بدل «ألا يظنُّ».** الشواهد الصحيحة موجودة في الصفحتين؛ الخلل في طريقة إعادة عرضها.",
+      "status": "non_executable_context",
+      "decision": "ملخص لأولوية الصفين 2646 و2658، لا قرار إضافي.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2646,
+      "row_id": "batch-169.md:d55d248541d6:8",
+      "lesson": "L377",
+      "original_location": "https://drmohamedhamed.com/lesson/L377/#sec-2",
+      "report": "1. **ترتيب كفارة الظهار اتشوّش في القسم المخصص لها.** يفتتح بـ«ما كفارته صيام شهرين»، ثم تأتي جملة مكسورة: «هذه كفارة الظهار عتق رقبة يتماسى». الآيتان والقسم السابق يبيّنان الترتيب: **عتق رقبة، فإن لم يجد فصيام شهرين متتابعين، فإن لم يستطع فإطعام ستين مسكينًا**. الأفضل افتتاح القسم بالترتيب كاملًا بدل ترك القارئ يستخرجه من فقرتين. [المتن](https://drmohamedhamed.com/lesson/L377/#sec-2) · [المجادلة: ٣–٤](https://quran.com/58/3-4)",
+      "status": "listening",
+      "decision": "المقدمة لا تزال تقفز للصيام، ثم جملة العتق مشوهة. ترتيب الآيتين ثابت وبيان العتق في القسم السابق؛ يُوضح الترتيب بحاشية إن لزم، أما إعادة بناء كلام الشيخ فتحتاج السماع.",
+      "evidence_lessons": [
+        "L377"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/3-4"
+      ]
+    },
+    {
+      "original_row": 2647,
+      "row_id": "batch-169.md:d55d248541d6:9",
+      "lesson": "L377",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **«صدقات» خرجت من الاقتباس واتغيّرت.** عند «أأشفقتم أن تقدموا بين يدي نجواكم» يُغلق القوس، ثم تُطبع «الصدقات». لفظ الآية **«صدقاتٍ»** بلا «أل». [المجادلة: ١٣](https://quran.com/58/13)",
+      "status": "closed_new_confirmed",
+      "decision": "«صدقات» صارت داخل الاقتباس بلا أل؛ بقي سكون مكرر على الذال في «فَإِذْْ» في الاستشهاد الأول فقط، يُرفع أحد الرمزين.",
+      "evidence_lessons": [
+        "L377"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/13"
+      ],
+      "proposals": [
+        {
+          "scope": "L377 sec[4][1], Q58:13, remove duplicate sukun",
+          "before": "﴿فَإِذْْ لَمْ تَفْعَلُوا۟ وَتَابَ ٱللَّهُ عَلَيْكُمْ",
+          "after": "﴿فَإِذْ لَمْ تَفْعَلُوا۟ وَتَابَ ٱللَّهُ عَلَيْكُمْ",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2648,
+      "row_id": "batch-169.md:d55d248541d6:10",
+      "lesson": "L377",
+      "original_location": "https://drmohamedhamed.com/lesson/L377/#sec-5",
+      "report": "3. **آخر حديث في الدرس يلتصق بآية أخرى.** النص يطبع «أوثق عر الإيمان… والبغض في» ثم يدخل في ﴿أولئك حزب الله﴾ من غير إكمال الجملة. يلزم فصل الرواية عن الشاهد القرآني وإثبات لفظها ومصدرها، لا تخمين بقية التفريغ. [الموضع](https://drmohamedhamed.com/lesson/L377/#sec-5)",
+      "status": "partial",
+      "decision": "الحديث الآن تام بين علامتي اقتباس والآية مستقلة، لكن عزو «الترمذي عن البراء وحسنه» لم يثبت بالمقابلة. رواية أحمد 18524 عن البراء تختلف في السياق واللفظ؛ لا يُبدل العزو أو المنقول دون ضبط المصدر واللفظ.",
+      "evidence_lessons": [
+        "L377"
+      ],
+      "comparison_refs": [
+        "https://dorar.net/h/xAQbU590"
+      ]
+    },
+    {
+      "original_row": 2649,
+      "row_id": "batch-169.md:d55d248541d6:11",
+      "lesson": "L377",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «شكوى خولة وسعة سمع الله» ينتهي عند تصوّر خولة أن الظهار طلاق.** لا يصل إلى نزول الحكم الذي يميّز الظهار عن الطلاق، فتظل عبارة «صارت مطلق…» آخر ما يراه من يقرأ الوصف وحده. [الوصف](https://drmohamedhamed.com/data/l/L377.json) · [المجادلة: ١–٤](https://quran.com/58/1-4)",
+      "status": "partial",
+      "decision": "الوصف لم يعد يقطع «مطلقة» ويختم بصدر الآية الأولى؛ لكنه لا يصل إلى الحكم، فيُستكمل من المتن أو يقتصر عنوانه ونصه على الشكوى، دون تغيير التفريغ.",
+      "evidence_lessons": [
+        "L377"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/1-4"
+      ]
+    },
+    {
+      "original_row": 2650,
+      "row_id": "batch-169.md:d55d248541d6:14",
+      "lesson": "L378",
+      "original_location": "https://drmohamedhamed.com/lesson/L378/#sec-1",
+      "report": "1. **«الأنصار شعاري والناس دثاري» لا تُغلق في موضعها.** علامتا الاقتباس تشملان العزو والشرح، وتمتدان إلى قصة التغطّي عند خديجة. يُقفل الحديث بعد «دثاري»، ويُفصل عنه تفسير الشعار والدثار وقصة بدء الوحي. [المتن](https://drmohamedhamed.com/lesson/L378/#sec-1) · [البخاري 4330](https://sunnah.com/bukhari:4330)",
+      "status": "closed_new_confirmed",
+      "decision": "القوس يُغلق بعد «دثاري» بالفعل. عبارة الشيخ «في حق الأنصار» ما زالت داخل القوس؛ تُقدَّم حدود القوس إلى أول لفظ الحديث مع إبقاء الكلمات وترتيبها.",
+      "evidence_lessons": [
+        "L378"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L378 sec[1][1], move quotation boundary only",
+          "before": "قال النبي ﷺ: «في حق الأنصار الأنصار شعاري والناس دثاري»",
+          "after": "قال النبي ﷺ في حق الأنصار: «الأنصار شعاري والناس دثاري»",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2651,
+      "row_id": "batch-169.md:d55d248541d6:15",
+      "lesson": "L378",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اقتباس بدء الوحي يتوقف عند «صوتًا من السماء».** ما بعده يبدأ بـ«فرفعت بصري» على لسان النبي ﷺ لكن خارج علامات النقل، ثم يدخل لفظ الماء البارد بلا عزو مستقل. وصف المصدر والحدود بوضوح يفرّق بين تمام رواية البخاري والطريق الآخر. [البخاري 4](https://sunnah.com/bukhari:4)",
+      "status": "partial",
+      "decision": "القوس الأول يصل إلى «الأرض»، لكن القوس الثاني المعزو لمسلم 161 يجمع كلام الشرح وعبارة الماء البارد غير الموجودة في 161a. يفصل التخريج والشرح دون تبديل لفظ الشيخ.",
+      "evidence_lessons": [
+        "L378"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4",
+        "https://sunnah.com/muslim:161a"
+      ]
+    },
+    {
+      "original_row": 2652,
+      "row_id": "batch-169.md:d55d248541d6:16",
+      "lesson": "L378",
+      "original_location": "https://drmohamedhamed.com/lesson/L378/#sec-1",
+      "report": "3. **علامتا الحاشيتين [٧] و[٨] تظهران كأنهما «78».** ده عند نهاية اقتباس أوامر المدثر: ٢–٧. فصل الرقمين يمنع التباس مرجعين بحاشية واحدة. [موضع العلامتين](https://drmohamedhamed.com/lesson/L378/#sec-1) · [المدثر: ٢–٧](https://quran.com/74/2-7)",
+      "status": "structural",
+      "decision": "العلامتان في HTML رابطان منفصلان متجاوران بلا فاصل ظاهر؛ 7 للمدثر 2–5 و8 للمدثر 6–7، فيكفي التفريق البصري لا حذف رقم من التفريغ.",
+      "evidence_lessons": [
+        "L378"
+      ],
+      "comparison_refs": [
+        "https://quran.com/74/2-7"
+      ]
+    },
+    {
+      "original_row": 2653,
+      "row_id": "batch-169.md:d55d248541d6:17",
+      "lesson": "L378",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«مهام الداعية» يعدّدها المتن لا الوصف.** النص المحفوظ يذكر الإنذار والتبليغ إجمالًا ويقف قبل الآيات التي تبيّن الصفات المطلوبة. الأفضل أن يضم من الشاهد ما يفي بعنوانه بدل الوقوف عند «لذلك ق…». [الوصف](https://drmohamedhamed.com/data/l/L378.json)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف «مهام الداعية» يحوي سرد أوامر 2–7 كاملًا في البيانات المنشورة.",
+      "evidence_lessons": [
+        "L378"
+      ],
+      "comparison_refs": [
+        "https://quran.com/74/2-7"
+      ]
+    },
+    {
+      "original_row": 2654,
+      "row_id": "batch-169.md:d55d248541d6:20",
+      "lesson": "L379",
+      "original_location": "https://drmohamedhamed.com/lesson/L379/#sec-5",
+      "report": "1. **الضبط المميّز للقراءتين وقع خارج القوس.** الشاهد المسمّى «القراءة الأخرى» يُغلق عند «ثلثي»، ثم تأتي «الليل ونصفِهِ وثلثِهِ» خارجه، مع أنها موضع الفرق عن «ونصفَه وثلثَه». القراءتان حاضرتان في الشرح؛ المطلوب إظهارهما مضبوطتين وكاملتين إلى موضع المقارنة. [المتن](https://drmohamedhamed.com/lesson/L379/#sec-5) · [الطبري، المزمل: ٢٠](<https://quran.ksu.edu.sa/tafseer/tabary/sura73-aya20.html?utm_source=chatgpt.com>)",
+      "status": "partial",
+      "decision": "نصفِه وثلثِه داخل قوس القراءة الأخرى وضبط الخفض قائم، ووجه النصب كامل بعده. بقي قصّ شاهد تمهيدي آخر قبل «الليل»؛ تُفصل مواضع الشرح عن الشاهد من غير تسوية القراءتين.",
+      "evidence_lessons": [
+        "L379"
+      ],
+      "comparison_refs": [
+        "https://quran.com/73/20",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura73-aya20.html"
+      ]
+    },
+    {
+      "original_row": 2655,
+      "row_id": "batch-169.md:d55d248541d6:21",
+      "lesson": "L379",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **أمر الاستغفار تحوّل في الإعادة إلى كلام المتكلم.** بعد «ثم قال» تظهر «وأستغفر الله»، والصيغة في الآية **«واستغفروا الله»**. الشاهد الكامل أعلى الفقرة سليم؛ المطلوب تصحيح الإعادة فقط. [المزمل: ٢٠](https://quran.com/73/20)",
+      "status": "closed_no_new_edit",
+      "decision": "الإعادة عقب «ثم قال» صارت «وَٱسْتَغْفِرُوا۟ ٱللَّهَ»؛ لفظ «ويستغفر الله» بعد القوس شرح صحيح لا يدخل في التصحيح.",
+      "evidence_lessons": [
+        "L379"
+      ],
+      "comparison_refs": [
+        "https://quran.com/73/20"
+      ]
+    },
+    {
+      "original_row": 2656,
+      "row_id": "batch-169.md:d55d248541d6:22",
+      "lesson": "L379",
+      "original_location": "https://drmohamedhamed.com/lesson/L379/#sec-5",
+      "report": "3. **«كان يُقوِّم» بدل «كان يقوم».** الكلمة المشددة تظهر في موضعين من الكلام على مقدار قيام الليل. المراد قيام المصلي، مش تقويم الشيء؛ يتأكد الضبط من السياق والآية نفسها. [موضع الشرح](https://drmohamedhamed.com/lesson/L379/#sec-5)",
+      "status": "closed_no_new_edit",
+      "decision": "في فقرة شرح قيام الليل المواضع المرصودة مطبوعة «يقوم»، ولا يُستبدل الفعل في الدروس الأخرى.",
+      "evidence_lessons": [
+        "L379"
+      ],
+      "comparison_refs": [
+        "https://quran.com/73/20"
+      ]
+    },
+    {
+      "original_row": 2657,
+      "row_id": "batch-169.md:d55d248541d6:23",
+      "lesson": "L379",
+      "original_location": "https://drmohamedhamed.com/lesson/L379/#sec-1",
+      "report": "4. **وصف «قيام الليل وتربية الرجال» ينقطع قبل بيان أثر التربية.** يبدأ بالفكرة ثم ينصرف إلى زمن نزول السورة، ولا يكمل العلاقة بين قيام الليل والقدرة على تحمّل أعباء الدعوة التي يشرحها المتن. [الوصف](https://drmohamedhamed.com/data/l/L379.json) · [شرح العلاقة](https://drmohamedhamed.com/lesson/L379/#sec-1)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الموسع يصل إلى المقارنة بين قيام الليل والتضحية بالنفس، لا يقتصر على زمن النزول.",
+      "evidence_lessons": [
+        "L379"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2658,
+      "row_id": "batch-169.md:d55d248541d6:26",
+      "lesson": "L380",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **«إلّا يظنون» في عنوان القسم تحوّل الاستفهام إلى أداة استثناء.** المتن يستشهد صحيحًا بـ«أَلَا يَظُنُّ أُولَئِكَ أَنَّهُم مَبْعُوثُونَ». يتصحح العنوان، لا الشاهد السليم. [المطففين: ٤](https://quran.com/83/4)",
+      "status": "closed_no_new_edit",
+      "decision": "عنوان القسم ينص الآن «ألا يظنون أنهم مبعوثون»، دون «إلّا». والشاهد في المتن «ألا يظنُّ».",
+      "evidence_lessons": [
+        "L380"
+      ],
+      "comparison_refs": [
+        "https://quran.com/83/4"
+      ]
+    },
+    {
+      "original_row": 2659,
+      "row_id": "batch-169.md:d55d248541d6:27",
+      "lesson": "L380",
+      "original_location": "https://drmohamedhamed.com/lesson/L380/#sec-0",
+      "report": "2. **شرح مادة «التطفيف» مشوّه.** الافتتاح يطبع «أصل مادة طفل التخفيف»، مع أن بقية الجملة تشرح إنقاص الكيل والوزن. التصحيح التحريري الواضح: **«التطفيف هنا إنقاص شيء من الكيل أو الوزن»**، من غير إعادة بناء ألفاظ التفريغ بالتخمين. [الموضع](https://drmohamedhamed.com/lesson/L380/#sec-0)",
+      "status": "listening",
+      "decision": "الجملة المختلة باقية. المعنى (النقص اليسير) ظاهر، لكن صياغة تعريف جديد بدل جملة الشيخ ليست تصحيح تفريغ؛ يلزم السماع.",
+      "evidence_lessons": [
+        "L380"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2660,
+      "row_id": "batch-169.md:d55d248541d6:28",
+      "lesson": "L380",
+      "original_location": "https://drmohamedhamed.com/lesson/L380/#sec-1",
+      "report": "3. **«لا يأمن بآيات الله» بدل «لا يؤمن بآيات الله».** تتكرر «لا يأمن» مع القرآن في سياق من يقول «أساطير الأولين». ده يبدّل المعنى من التكذيب إلى الأمن، ويحتاج تصحيح الموضعين. [المتن](https://drmohamedhamed.com/lesson/L380/#sec-1) · [المطففين: ١٣–١٤](https://quran.com/83/13-14)",
+      "status": "closed_no_new_edit",
+      "decision": "«لا يؤمن بآيات الله لا يؤمن بالقرآن» مثبتة بالفعل في المتن المنشور.",
+      "evidence_lessons": [
+        "L380"
+      ],
+      "comparison_refs": [
+        "https://quran.com/83/13-14"
+      ]
+    },
+    {
+      "original_row": 2661,
+      "row_id": "batch-169.md:d55d248541d6:29",
+      "lesson": "L380",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «تراكم الذنوب على القلب» يقطع الحديث عند التوبة.** ينتهي بـ«فإن هو تاب وثق…»؛ فتغيب نتيجة التوبة مقابل صورة تراكم الذنب. الرواية تذكر أن القلب يُصقل إذا نزع العبد واستغفر وتاب. [الوصف](https://drmohamedhamed.com/data/l/L380.json) · [الترمذي 3334](https://sunnah.com/tirmidhi:3334)\n\nدي أخطاء وملاحظات في النسخة المنشورة، مش حكم على كلام الشيخ في التسجيل ولا على سبب ظهورها. **مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L381–L384.**",
+      "status": "closed_no_new_edit",
+      "decision": "وصف التوبة يصل الآن إلى «سُقل قلبه». لا يُسوَّى نثر الشرح باللفظ الحرفي للرواية.",
+      "evidence_lessons": [
+        "L380"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3334"
+      ]
+    },
+    {
+      "original_row": 2662,
+      "row_id": "batch-170.md:a60919738c25:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف مراجعة 9 ديسمبر 2026. الحصر أدناه تاريخي لهذه الدفعة، ولا يغيّر الحصر الجاري.",
+      "status": "non_executable_context",
+      "decision": "حصر أرشيفي لا يحمل قرارًا جديدًا.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2663,
+      "row_id": "batch-170.md:a60919738c25:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أولوية التصحيح: **الممتحنة تعكس أحد شروط صلح الحديبية في السرد، والمنافقون تفصل «لا» عن الاقتباس في إعادة قول المنافقين.** الاتنين يؤثران في المعنى، مش مجرد تنسيق.",
+      "status": "non_executable_context",
+      "decision": "ملخص للدفعة المقبلة لا يثبت حكم بند منفرد؛ يظل مربوطًا ببنوده الأصلية.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2664,
+      "row_id": "batch-170.md:a60919738c25:8",
+      "lesson": "L381",
+      "original_location": "https://drmohamedhamed.com/lesson/L381/#sec-3",
+      "report": "1. **«النوم أقرب إلى النفس» في مقارنة الفرار والفداء.** الجملة تأتي بعد «ختم بالبنين» وقبل بيان تقديمهم في الفداء، فـ«النوم» لا يستقيم هنا. المقصود السياقي قرب البنين، لكن اللفظ المنطوق يُحسم بالسماع. [المتن](https://drmohamedhamed.com/lesson/L381/#sec-3) · [عبس: ٣٤–٣٦](https://quran.com/80/34-36)",
+      "status": "listening",
+      "decision": "النوم باقية في الجملة. قرب البنين تفسير قوي للسياق لا إثبات للكلمة التي نطقها الشيخ؛ لا تُعدل قبل السماع.",
+      "evidence_lessons": [
+        "L381"
+      ],
+      "comparison_refs": [
+        "https://quran.com/80/34-36"
+      ]
+    },
+    {
+      "original_row": 2665,
+      "row_id": "batch-170.md:a60919738c25:9",
+      "lesson": "L381",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **شاهد الزخرف صار «بعضهم لبعض [١٣] لبعض عدو».** تكررت «لبعض» حول الحاشية. الصواب إبقاء الشاهد متصلًا: «الأخلاء يومئذ بعضهم لبعض عدو إلا المتقين»، ثم وضع الحاشية بعده. [الزخرف: ٦٧](https://quran.com/43/67)",
+      "status": "partial",
+      "decision": "لبعض غير مكررة الآن. يُصحح رسم «الاخلاء» في شاهد الزخرف 67 فقط، وتبقى إحالة 13 التي تقطع الآية قرار عرض مستقلًّا.",
+      "evidence_lessons": [
+        "L381"
+      ],
+      "comparison_refs": [
+        "https://quran.com/43/67"
+      ],
+      "proposals": [
+        {
+          "scope": "L381 sec[2][1], correct hamza without touching footnote marker",
+          "before": "أين الصداقات الاخلاء يومئذ بعضهم لبعض",
+          "after": "أين الصداقات الأخلاء يومئذ بعضهم لبعض",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2666,
+      "row_id": "batch-170.md:a60919738c25:10",
+      "lesson": "L381",
+      "original_location": "https://drmohamedhamed.com/lesson/L381/#sec-2",
+      "report": "3. **ثلاث علامات تظهر متلاصقة «141516»** بعد «ثم ينجيه». هي ثلاث إحالات وليست حاشية واحدة؛ فصلها بصريًا يخلّي القارئ يقدر يميزها. [موضع الشاهد](https://drmohamedhamed.com/lesson/L381/#sec-2) · [المعارج: ١١–١٤](https://quran.com/70/11-14)",
+      "status": "structural",
+      "decision": "14 و15 و16 ثلاث علامات مستقلة متلاصقة في HTML. 14 تخدم الشاهد السابق، و15 للمعارج 11 و16 لعبس 34–36؛ تُربط الأخريان بموضعيهما اللاحقين بدل تكديسها بعد «ينجيه».",
+      "evidence_lessons": [
+        "L381"
+      ],
+      "comparison_refs": [
+        "https://quran.com/70/11-14",
+        "https://quran.com/80/34-36"
+      ]
+    },
+    {
+      "original_row": 2667,
+      "row_id": "batch-170.md:a60919738c25:11",
+      "lesson": "L381",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «معنى مهطعين وعزين» يشرح الأولى بس.** يقف قبل «عزين» التي يشرحها المتن بمعنى الجماعات المتفرقة. إما تكملة الوصف بالمعنيين أو قصر العنوان على «مهطعين». [الوصف](https://drmohamedhamed.com/data/l/L381.json) · [المعارج: ٣٦–٣٧](https://quran.com/70/36-37)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الحالي يصل إلى «عزين» ويفسرها بالجماعات المتفرقة.",
+      "evidence_lessons": [
+        "L381"
+      ],
+      "comparison_refs": [
+        "https://quran.com/70/36-37"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}
