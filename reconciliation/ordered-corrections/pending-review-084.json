@@ -1,0 +1,506 @@
+{
+  "round": "pending-review",
+  "batch": 84,
+  "base_review_head": "2851b10caa0ff6dcfbf6a716694354e89c248530",
+  "observed_utc": "2026-12-16T21:12:26.110423+00:00",
+  "first_original_row": 2668,
+  "last_original_row": 2695,
+  "reviewed": 25,
+  "closed": 15,
+  "partial": 4,
+  "listening": 4,
+  "non_executable_context": 2,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 2696,
+  "evidence_by_lesson": {
+    "L382": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L382/",
+        "sha256": "67a69d6be36c0a935ceb5f5fb123673f2cfb0ffbc761bddd3f748e51354f32c5"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L382.json",
+        "sha256": "af954274d1c70fa72123a3a71b047f2a598314665f27793f44d8a3afe5058703"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L382.json",
+        "sha256": "2ee8b76fbc4a86dcc4670d2678d69b2acb081687f8b9edf8d0a4172e2a05331d"
+      }
+    },
+    "L383": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L383/",
+        "sha256": "7ea0134a7df2ab05eecb17e889517fb3b0742962def1b2399e2ed4c0a8a65130"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L383.json",
+        "sha256": "4ed94fb72044e8ad9b96f4d5917cc6f789ad1ba453dc781903e56b65615c3743"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L383.json",
+        "sha256": "8fb20a43702dd3dfdc24dac47593776976a3ce5ca38cc40f63c6ab872bc22825"
+      }
+    },
+    "L384": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L384/",
+        "sha256": "6bdeef90bdcf6eeca2d9a109caea46976826a439448366fa0f5eebdcca8d94d9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L384.json",
+        "sha256": "3f0067a6109a45d590dd2246a0314262a1442032e0eadda2a80792f28d2a9630"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L384.json",
+        "sha256": "0756bf50ffb7dc7cd9d363384d8e497a303210c87bcf6672409c1c074f9b9b79"
+      }
+    },
+    "L385": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L385/",
+        "sha256": "44107f9679e7672f8105ed95b81c74e67638b1d0587181aecb3fa094f74da226"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L385.json",
+        "sha256": "5e600f91169782ed9f77b0b4c095ffc3ef026e763693781ceaa384e81c1dd033"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L385.json",
+        "sha256": "33c352d10a551ab67582c3c7deb3278b6e38bed3160a77521dd36cd8797c7525"
+      }
+    },
+    "L386": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L386/",
+        "sha256": "b984c69fc7dbd2b1699f5f8e036405ff51190275f2e55d1b0e98110ff22088f9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L386.json",
+        "sha256": "b0faacffbf8e3d45df552b34036c342bbfdff5c46d29f356273f103313869e6b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L386.json",
+        "sha256": "2859e4b27b68fc8dc637ef500112e26eff81bb91290ee1933a88c37ace99a4b9"
+      }
+    },
+    "L387": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L387/",
+        "sha256": "6d488bf8651cc56e4909960df85a7805680fa54b74f164239be0c8a5acf4ef0c"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L387.json",
+        "sha256": "bf5043b952e88229763154def1f88af2d7ff566d319244401edecd5e21a1ec07"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L387.json",
+        "sha256": "53b1e5887ea4fe6da18a96235cc91e1e88f4fe09a0ab469854ec702f99fe65f8"
+      }
+    },
+    "L388": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L388/",
+        "sha256": "c1651a0fd625ccb50a26f1f9e4b9f15d79877a750b1400abc8f23c8ffd32f33e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L388.json",
+        "sha256": "fe8ef4c1f128c9b158bdb859f3ea218fc7b21cca26cc1cd5c06f0e51e68d6372"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L388.json",
+        "sha256": "f124580932445c3bf0c3aed91e39011bb261049290205ed1643c1e9a92d43147"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2668,
+      "row_id": "batch-170.md:a60919738c25:14",
+      "lesson": "L382",
+      "original_location": "https://drmohamedhamed.com/lesson/L382/#sec-0",
+      "report": "1. **فضل السورة يجمع خبرين تحت «وفي بعض الروايات».** حديث الثلاثين آية عند أبي داود يذكر الشفاعة حتى يُغفر لصاحبها؛ أما عبارة النجاة من عذاب القبر فتحتاج عزوًا مستقلًا، مش ترك القارئ يفهم أنها تتمة لنفس اللفظ. [افتتاح الدرس](https://drmohamedhamed.com/lesson/L382/#sec-0) · [أبو داود 1400](https://sunnah.com/abudawud:1400)",
+      "status": "partial",
+      "decision": "خبر ابن مسعود عن المنع من عذاب القبر فُصل وعُزي، ولم يعد تتمة لفظ حديث الثلاثين. الشفاعة ما زالت تُنقل مختصرة بلا مرجع مباشر؛ يضاف عزو أبي داود 1400 توثيقًا لا زيادة في كلام الشيخ.",
+      "evidence_lessons": [
+        "L382"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1400"
+      ]
+    },
+    {
+      "original_row": 2669,
+      "row_id": "batch-170.md:a60919738c25:15",
+      "lesson": "L382",
+      "original_location": "https://drmohamedhamed.com/lesson/L382/#sec-4",
+      "report": "2. **في شرح «صافّات ويقبضن» النص يقول «يصف قدميه ويطير».** المقابلة هنا بين بسط الطير أجنحته وقبضها، لا بين حركتي القدمين. يُراجع التفريغ في «قدميه» قبل اعتماد لفظ الشيخ. [المتن](https://drmohamedhamed.com/lesson/L382/#sec-4) · [الملك: ١٩](https://quran.com/67/19)",
+      "status": "listening",
+      "decision": "قدميه باقية. سياق صف الأجنحة وقبضها يحدد المعنى ولا يثبت لفظًا بديلًا للشيخ، فلا استبدال.",
+      "evidence_lessons": [
+        "L382"
+      ],
+      "comparison_refs": [
+        "https://quran.com/67/19"
+      ]
+    },
+    {
+      "original_row": 2670,
+      "row_id": "batch-170.md:a60919738c25:16",
+      "lesson": "L382",
+      "original_location": "https://drmohamedhamed.com/lesson/L382/#sec-1",
+      "report": "3. **اقتباس «ينقلب إليك البصر» يقطع جملة الشرح.** العبارة «كرة بعد أخرى مرة بعد» تدخل بعدها الآية قبل اكتمال «مرة بعد مرة»، ثم يُعاد الشاهد. يُفصل الشرح المكتمل عن الاستشهاد بدل وصل بداية أحدهما بنهاية التاني. [المتن](https://drmohamedhamed.com/lesson/L382/#sec-1) · [الملك: ٤](https://quran.com/67/4)",
+      "status": "closed_new_confirmed",
+      "decision": "عبارة «مرة بعد مرة» كاملة قبل الآية. في الاقتباس الأول سكون مكرر على الباء؛ يصحح وحده وتبقى إعادة الشاهد.",
+      "evidence_lessons": [
+        "L382"
+      ],
+      "comparison_refs": [
+        "https://quran.com/67/4"
+      ],
+      "proposals": [
+        {
+          "scope": "L382 sec[1][1], Q67:4, first occurrence only",
+          "before": "﴿يَنقَلِبْْ إِلَيْكَ ٱلْبَصَرُ",
+          "after": "﴿يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2671,
+      "row_id": "batch-170.md:a60919738c25:17",
+      "lesson": "L382",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **مقتطف المراقبة 1175 ينتهي وسط «الصد…».** ويتكرر فيه «يعلّمه الله» في سياق إحاطة الله بالسر. المتن فيه شاهد واضح يكمل المعنى: «إنه عليم بذات الصدور». [المقتطف](https://drmohamedhamed.com/data/ls/L382.json) · [الملك: ١٣](https://quran.com/67/13)",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 1175 يصل إلى «بذات الصدور»؛ لا يُحذف تكرار «يعلِّمه الله» المشترك مع المتن بغير سماع.",
+      "evidence_lessons": [
+        "L382"
+      ],
+      "comparison_refs": [
+        "https://quran.com/67/13"
+      ]
+    },
+    {
+      "original_row": 2672,
+      "row_id": "batch-170.md:a60919738c25:20",
+      "lesson": "L383",
+      "original_location": "https://drmohamedhamed.com/lesson/L383/#sec-5",
+      "report": "1. **شرط الحديبية اتقلب.** المتن يقول إن من ذهب من المسلمين إلى المشركين «يردّه المشركون». رواية الحديبية تُثبت التزام المسلمين بردّ من أتاهم من الطرف الآخر، ولا تثبت التزامًا مماثلًا على قريش. فلا يتعرض الشرط كأنه ردّ متبادل. [المتن](https://drmohamedhamed.com/lesson/L383/#sec-5) · [البخاري 2731–2732](https://sunnah.com/bukhari:2731)",
+      "status": "listening",
+      "decision": "جملة «يرده المشركون» في المتن. خبر الحديبية لا يجعل الرد متبادلًا؛ هذا يكفي لتوثيق الشرط في حاشية، لا لإدخال النفي في كلام الشيخ دون سماع.",
+      "evidence_lessons": [
+        "L383"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2731"
+      ]
+    },
+    {
+      "original_row": 2673,
+      "row_id": "batch-170.md:a60919738c25:21",
+      "lesson": "L383",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **«المرأة ما أسلمت» توهم نفي إسلامها في موضع إثباته.** الكلام قبلها عن امرأة عُلم إيمانها، والآية تقول ﴿فإن علمتموهن مؤمنات فلا ترجعوهن إلى الكفار﴾. الأفضل إيراد الحكم بالآية متصلًا، ومراجعة الجملة المكسورة على التسجيل. [الممتحنة: ١٠](https://quran.com/60/10)",
+      "status": "listening",
+      "decision": "«المرأة ما أسلمت» باقية عند الأمر بعدم الرد، والآية تثبت الحكم بعد التحقق من الإيمان. صياغة الشيخ لا تستعاد من الآية وحدها.",
+      "evidence_lessons": [
+        "L383"
+      ],
+      "comparison_refs": [
+        "https://quran.com/60/10"
+      ]
+    },
+    {
+      "original_row": 2674,
+      "row_id": "batch-170.md:a60919738c25:22",
+      "lesson": "L383",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **في بطاقة «الولاء والبراء» عبارة «تلقون إليهم بالمودة» خارج القوس.** هي تتمة الآية الأولى، لا تعليق من الشيخ. المتن يوردها داخل الشاهد، فالتصحيح في البطاقة. [البطاقة](https://drmohamedhamed.com/data/l/L383.json) · [الممتحنة: ١](https://quran.com/60/1)",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة الولاء والبراء تضع «تلقون إليهم بالمودة» داخل القوس المعزو للممتحنة 1.",
+      "evidence_lessons": [
+        "L383"
+      ],
+      "comparison_refs": [
+        "https://quran.com/60/1"
+      ]
+    },
+    {
+      "original_row": 2675,
+      "row_id": "batch-170.md:a60919738c25:23",
+      "lesson": "L383",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «تعويض المهر» ينقطع قبل بيان مين يدفع وإيه المقدار.** المتن يشرح التعويض، والآية تنص على **«مثل ما أنفقوا»**. الوصف الحالي ينتهي عند «غنمتم أو كان» قبل وصول القارئ للحكم. [الوصف](https://drmohamedhamed.com/data/l/L383.json) · [الممتحنة: ١١](https://quran.com/60/11)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الحالي يصل إلى «مثلما أنفقوا» ويشرح أن المسلمين يعوضون المؤمن بالمهر.",
+      "evidence_lessons": [
+        "L383"
+      ],
+      "comparison_refs": [
+        "https://quran.com/60/11"
+      ]
+    },
+    {
+      "original_row": 2676,
+      "row_id": "batch-170.md:a60919738c25:26",
+      "lesson": "L384",
+      "original_location": "https://drmohamedhamed.com/lesson/L384/#sec-5",
+      "report": "1. **النهي انقسم بين الشرح والآية.** الإعادة تطبع «إياكم أن» ثم تفتح الاقتباس عند «تنفقوا». عند قراءة الشاهد وحده تسقط **«لا»** من قول المنافقين. الإعادة السابقة سليمة وفيها «لا تنفقوا»؛ تُستخدم هي أو يُفصل الشرح عن الشاهد. [الموضع](https://drmohamedhamed.com/lesson/L384/#sec-5) · [المنافقون: ٧](https://quran.com/63/7)",
+      "status": "partial",
+      "decision": "النهي داخل القوس الآن. يبقى وصل «إياكم أن» بالاقتباس الكامل متعارضًا عند القراءة المتصلة؛ لا تُحذف العبارة من التفريغ حتى يُعرف لفظها وحدّها. أزيل في الاقتراح فقط رمز ألف خنجرية مكرر في «عَلَىٰٰ».",
+      "evidence_lessons": [
+        "L384"
+      ],
+      "comparison_refs": [
+        "https://quran.com/63/7"
+      ],
+      "proposals": [
+        {
+          "scope": "L384 sec[5][1], Q63:7, remove duplicate dagger alif only",
+          "before": "﴿لَا تُنفِقُوا۟ عَلَىٰٰ مَنْ عِندَ رَسُولِ ٱللَّهِ",
+          "after": "﴿لَا تُنفِقُوا۟ عَلَىٰ مَنْ عِندَ رَسُولِ ٱللَّهِ",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2677,
+      "row_id": "batch-170.md:a60919738c25:27",
+      "lesson": "L384",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **شرح «حتى ينفضوا» ينتهي بكلمة محرّفة مرتين.** المطبوع «ينفضلًا» ثم «ينفضلًا عن الرسول». الآية سليمة؛ في الشرح المقصود أن **يتفرقوا عن الرسول**. [المنافقون: ٧](https://quran.com/63/7)",
+      "status": "closed_no_new_edit",
+      "decision": "الموضعان في الشرح مطبوعان «ينفضّوا»، والآية سليمة؛ لا تبديل بمرادف.",
+      "evidence_lessons": [
+        "L384"
+      ],
+      "comparison_refs": [
+        "https://quran.com/63/7"
+      ]
+    },
+    {
+      "original_row": 2679,
+      "row_id": "batch-170.md:a60919738c25:29",
+      "lesson": "L384",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «الصدقة قبل فوات الأوان» يدخل في شاهد آخر ويقطعه.** ينتهي عند «وآتوهم من مال» من سورة النور، من غير أن يصل إلى موضع الأجل في آية المنافقون. الآية الأصلية تكفي لعنوان المقطع لو عُرضت متصلة. [الوصف](https://drmohamedhamed.com/data/l/L384.json) · [المنافقون: ١٠](https://quran.com/63/10)\n\n**دي مراجعة للنسخة المنشورة فقط، بلا تعديل أو اختبار أو دمج. التالي L385–L388.**",
+      "status": "closed_no_new_edit",
+      "decision": "وصف الصدقة يختم بآية المنافقون 10 كاملة بما فيها الأجل، ولا يقطع شاهد النور في آخره.",
+      "evidence_lessons": [
+        "L384"
+      ],
+      "comparison_refs": [
+        "https://quran.com/63/10"
+      ]
+    },
+    {
+      "original_row": 2680,
+      "row_id": "batch-171.md:b2bf04270373:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف مراجعة 9 ديسمبر 2026. الحصر المُثبت أدناه تاريخي، لا يغير الحصر الجاري.",
+      "status": "non_executable_context",
+      "decision": "تاريخ وحصر للأرشيف دون موضع تعديل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2681,
+      "row_id": "batch-171.md:b2bf04270373:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أولوية التصحيح: **النبأ تحط آية وعيد الكافرين داخل بطاقة عن نجاة عصاة الموحدين من غير إعادة القيد اللي يفرّق بينهم.** وفي النازعات اتصلح عزو «زجرة واحدة»، لكن بقي خطأ يغيّر معنى الجملة في الخاتمة.",
+      "status": "non_executable_context",
+      "decision": "ملخص للنبأ والنازعات؛ ليس بند تصحيح مستقل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2682,
+      "row_id": "batch-171.md:b2bf04270373:8",
+      "lesson": "L385",
+      "original_location": "https://drmohamedhamed.com/lesson/L385/#sec-2",
+      "report": "1. **اتصلح العزو القديم:** «فإنما هي زجرة واحدة» و«فإذا هم بالساهرة» معزوتان الآن إلى **النازعات: ١٣ و١٤**، لا الصافات. [الشاهد الحي](https://drmohamedhamed.com/lesson/L385/#sec-2) · [النازعات: ١٣–١٤](https://quran.com/79/13-14)",
+      "status": "closed_no_new_edit",
+      "decision": "اللفظان متصلان بعزو النازعات 13 و14 لا الصافات.",
+      "evidence_lessons": [
+        "L385"
+      ],
+      "comparison_refs": [
+        "https://quran.com/79/13-14"
+      ]
+    },
+    {
+      "original_row": 2683,
+      "row_id": "batch-171.md:b2bf04270373:9",
+      "lesson": "L385",
+      "original_location": "https://drmohamedhamed.com/lesson/L385/#sec-6",
+      "report": "2. **«لا يأمنون بها» في المتن، و«لا يؤمنون بها» في الوصف.** السياق عن منكري الساعة، فوصف المقطع هنا أوضح من المتن؛ المطلوب تصحيح المتن، مش تغيير الوصف السليم في الكلمة دي. [المتن](https://drmohamedhamed.com/lesson/L385/#sec-6) · [الوصف](https://drmohamedhamed.com/data/l/L385.json)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن الآن يطبع «الذين لا يؤمنون بها»، فلا يُعاد التصحيح Pare.",
+      "evidence_lessons": [
+        "L385"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2684,
+      "row_id": "batch-171.md:b2bf04270373:10",
+      "lesson": "L385",
+      "original_location": "https://drmohamedhamed.com/lesson/L385/#sec-2",
+      "report": "3. **«المرادودين» في عنوان القسم لا تطابق الشاهد.** العنوان يقصد قولهم ﴿أئنا لمردودون في الحافرة﴾. صياغة «إنكار البعث والردّ إلى الحياة» أدق من اللفظ المكسور، وآية المتن لا تحتاج تعديلًا. [موضع العنوان](https://drmohamedhamed.com/lesson/L385/#sec-2)",
+      "status": "structural",
+      "decision": "المتن الآن يطبع «الذين لا يؤمنون بها»، فلا يُعاد التصحيح.",
+      "evidence_lessons": [
+        "L385"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2685,
+      "row_id": "batch-171.md:b2bf04270373:11",
+      "lesson": "L385",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «مهمة الرسول والساعة» يقف عند الاستعجال.** يذكر سؤالهم ويقطع قبل جواب المتن عن مهمة الرسول: الإنذار، لا تحديد وقت الساعة. دي خلاصة المقطع اللي العنوان بيعد بيها. [الوصف](https://drmohamedhamed.com/data/l/L385.json) · [النازعات: ٤٢–٤٥](https://quran.com/al-naziat/42-45)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يظهر أن المهمة إنذار من يخشى الساعة لا تعيين وقتها.",
+      "evidence_lessons": [
+        "L385"
+      ],
+      "comparison_refs": [
+        "https://quran.com/79/42-45"
+      ]
+    },
+    {
+      "original_row": 2686,
+      "row_id": "batch-171.md:b2bf04270373:14",
+      "lesson": "L386",
+      "original_location": "https://drmohamedhamed.com/lesson/L386/#sec-1",
+      "report": "1. **اتصلح موضعان قديمان:** شرح الفلق يطبع «الشر» مش «الشرع»، وحديث عقبة دلوقتي معزو مباشرةً لمسلم **814**. [شرح الشر](https://drmohamedhamed.com/lesson/L386/#sec-1) · [مسلم 814](https://sunnah.com/muslim:814)",
+      "status": "closed_no_new_edit",
+      "decision": "«الشر» في شرح الفلق، وعزو حديث عقبة لمسلم 814 ظاهر في الرقية.",
+      "evidence_lessons": [
+        "L386"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:814"
+      ]
+    },
+    {
+      "original_row": 2687,
+      "row_id": "batch-171.md:b2bf04270373:15",
+      "lesson": "L386",
+      "original_location": "https://drmohamedhamed.com/lesson/L386/#sec-3",
+      "report": "2. **شرح الخنوس ينكسر بعد الجملة الصحيحة.** المتن يوضح أولًا أنه عند الذكر والالتجاء بالله، ثم يأتي «يخنس الشيطان منكم معكم عصامي بالله من شاس الخناس…». يُحفظ الشرح السليم، ويُراجع السطر التالي على التسجيل بدل تخمينه. [موضع التفريغ](https://drmohamedhamed.com/lesson/L386/#sec-3)",
+      "status": "listening",
+      "decision": "الشرح الأول مفهوم، وما بعده «منكم معكم عصامي» باقٍ مشوّهًا. لا يُستبدل بإعادة صياغة من خارج التسجيل.",
+      "evidence_lessons": [
+        "L386"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2688,
+      "row_id": "batch-171.md:b2bf04270373:16",
+      "lesson": "L386",
+      "original_location": "https://drmohamedhamed.com/lesson/L386/#sec-5",
+      "report": "3. **«قل أعوذ بالله» ملتصقة بافتتاح سورة الناس.** قد تكون تمهيدًا أو ترددًا في التفريغ، لكن لا تُعرض كجزء من التلاوة. افتتاح السورة الموثق ظاهر بعدها: ﴿قل أعوذ برب الناس﴾. [موضع الرقية](https://drmohamedhamed.com/lesson/L386/#sec-5) · [الناس: ١](https://quran.com/114/1)",
+      "status": "closed_new_confirmed",
+      "decision": "فُصل تمهيد «قل أعوذ بالله» وعولج بعلامات الترقيم دون حذف أو إضافة كلام. يبقى أول نص داخل القوس هو آية الناس 1.",
+      "evidence_lessons": [
+        "L386"
+      ],
+      "comparison_refs": [
+        "https://quran.com/114/1"
+      ],
+      "proposals": [
+        {
+          "scope": "L386 sec[5][1], punctuation separates prose and Q114:1",
+          "before": "يقرأ قل أعوذ بالله ﴿قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ﴾",
+          "after": "يقرأ: قل أعوذ بالله. ﴿قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ﴾",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2689,
+      "row_id": "batch-171.md:b2bf04270373:17",
+      "lesson": "L386",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **بطاقة «الفرق بين النفس والشيطان» تحمل تفريغًا مكسورًا رغم ورود خلاصة أوضح.** فيها «القصة ما عنش واقفه… حولك من ظهر ده». المقتطف **1190** يحفظ الفرق في جملة مفهومة، ويحافظ على قيد «غالبًا»؛ وده أنسب للبطاقة المستقلة. [البطاقة](https://drmohamedhamed.com/data/l/L386.json) · [المقتطف](https://drmohamedhamed.com/data/ls/L386.json)",
+      "status": "structural",
+      "decision": "البطاقة تعرض النص المشوه، بينما 1190 يثبت المقابلة الواضحة وقيد غالبًا. يمكن اختيار هذا المقتطف للبطاقة فقط؛ الكلام المحيط في التفريغ يحتاج سماعًا.",
+      "evidence_lessons": [
+        "L386"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2690,
+      "row_id": "batch-171.md:b2bf04270373:20",
+      "lesson": "L387",
+      "original_location": "https://drmohamedhamed.com/lesson/L387/#sec-3",
+      "report": "1. **بطاقة «نجاة عصاة الموحدين» تحتاج إرجاع القيد.** المتن يقول أولًا «وهذا في شأن الكافرين»، ثم يفرّق عن عصاة الموحدين. البطاقة والمقتطف **1193** يحذفان الجملة الأولى، ويضعان ﴿فلن نزيدكم إلا عذابًا﴾ بعد الكلام على العصاة. الفصل لازم حتى لا يتوهم القارئ أن الوعيد المقصود في هذا الموضع منصب عليهم. [المتن](https://drmohamedhamed.com/lesson/L387/#sec-3) · [المقتطف](https://drmohamedhamed.com/data/ls/L387.json)",
+      "status": "partial",
+      "decision": "أُعيد قيد «وهذا في شأن الكافرين» إلى البطاقة والمقتطف 1193. بقي تكرار الآية مباشرة بعد شرح العصاة؛ الأفضل أن يقف المقتطف قبل التكرار أو يُفصل العرض مع إبقاء التفريغ.",
+      "evidence_lessons": [
+        "L387"
+      ],
+      "comparison_refs": [
+        "https://quran.com/78/30"
+      ]
+    },
+    {
+      "original_row": 2693,
+      "row_id": "batch-171.md:b2bf04270373:23",
+      "lesson": "L387",
+      "original_location": "https://drmohamedhamed.com/lesson/L387/#sec-5",
+      "report": "4. **آخر آية تتشظّى في الإعادة.** الشاهد الأول يقف عند «ما قدمت»، ثم تُطبع «يدا» وتدخل جملة الشرح، مع أن اللفظ «ما قدمت يداه». الإعادة التالية في الصفحة فيها «يداه» صحيحة؛ يُكتفى بشاهد كامل متصل قبل الشرح. [المتن](https://drmohamedhamed.com/lesson/L387/#sec-5) · [النبأ: ٤٠](https://quran.com/78/40)",
+      "status": "partial",
+      "decision": "«يداه» داخل الاقتباس الأول والثاني والخاتمة. «يدا اللي أنت قدمت» باقية خارج القوس وتحتاج سماعًا للتمييز بين إعادة الشاهد وبداية الشرح، ولا تُحذف تخمينًا.",
+      "evidence_lessons": [
+        "L387"
+      ],
+      "comparison_refs": [
+        "https://quran.com/78/40"
+      ]
+    },
+    {
+      "original_row": 2694,
+      "row_id": "batch-171.md:b2bf04270373:26",
+      "lesson": "L388",
+      "original_location": "https://drmohamedhamed.com/lesson/L388/#sec-6",
+      "report": "1. **ثلاث قراءات تظهر كأنها كلمة واحدة في الخلاصة.** المتن يضبط وجهَي أبي جعفر ونافع في أثناء الشرح، ثم يطبع «مفرطون مفرطون مفرطون» بلا ضبط عند جمعها. تُضبط في موضع المقارنة: **مُفْرَطون**، **مُفْرِطون**، **مُفَرِّطون**، وتُلحق كل واحدة بمعناها. [المتن](https://drmohamedhamed.com/lesson/L388/#sec-6) · [الطبري، النحل: ٦٢](<https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya62.html?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "الثلاثة مضبوطة ومتميزة في الخلاصة، ومعانيها موضحة في شرح القراءات؛ لا توحيد بينها.",
+      "evidence_lessons": [
+        "L388"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/62",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya62.html"
+      ]
+    },
+    {
+      "original_row": 2695,
+      "row_id": "batch-171.md:b2bf04270373:27",
+      "lesson": "L388",
+      "original_location": "المقتطف 10088",
+      "report": "2. **«بالبينات والزبر» ملتصقة بـ«لا تعلمون» في المتن والبطاقة والمقتطف 10088.** اللفظ من أول الآية **٤٤**، و«إن كنتم لا تعلمون» ختام **٤٣**. إظهار الحد بين الآيتين يمنع فهمها وكأنها قيد على «تعلمون». [النحل: ٤٣–٤٤](https://quran.com/16/43-44) · [المقتطف](https://drmohamedhamed.com/data/ls/L388.json)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يفصل القوسين ويعزو 43 و44 منفصلتين. البطاقة و10088 يفصلان الشاهدين بالقوس وإن لم يذكرا رقمي الآيتين؛ لا يُقرآن كشاهد واحد.",
+      "evidence_lessons": [
+        "L388"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/43-44"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}
