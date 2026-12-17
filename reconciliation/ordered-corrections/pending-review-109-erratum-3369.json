@@ -1,0 +1,28 @@
+{
+  "round": "pending_review_erratum",
+  "supersedes": {
+    "path": "pending-review-109.json",
+    "original_row": 3369,
+    "row_id": "batch-211.md:a2ef32fee3e8:67",
+    "previous_status": "closed_new_confirmed"
+  },
+  "lesson": "L555",
+  "status": "listening",
+  "decision": "تصحيح: يُسحب مقترح الاستبدال من قوائم تطبيق التفريغ ويُعاد هذا الصف إلى المعلقات. رواية أبي داود 4990 تقدّم «فيكذب» ولا تذكر «بالحديث»، ورواية الترمذي 2315 تذكر «بالحديث» وتؤخّر «فيكذب» بعد «القوم». لا يُركّب لفظ من الروايتين ولا يُبدّل التفريغ قبل سماع لفظ الشيخ.",
+  "comparison_refs": [
+    "https://sunnah.com/abudawud:4990",
+    "https://sunnah.com/tirmidhi:2315"
+  ],
+  "withdrawn_proposals": [
+    {
+      "scope": "L555 sec[3][1], direct hadith on lying in jest",
+      "before": "ويل للذي يحدث بالحديث ليضحك به القوم، ويل له، ويل له",
+      "after": "ويل للذي يحدث بالحديث فيكذب ليضحك به القوم، ويل له، ويل له",
+      "occurrences": 1,
+      "classification": "NEW_TRANSCRIPT_ONLY"
+    }
+  ],
+  "proposals": [],
+  "terminal_delta": -1,
+  "site_applied": false
+}
