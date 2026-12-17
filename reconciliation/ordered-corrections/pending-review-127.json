@@ -10,7 +10,7 @@
   "partial": 8,
   "listening": 3,
   "non_executable_context": 1,
-  "new_occurrences": 7,
+  "new_occurrences": 5,
   "site_applied": 0,
   "next_original_row": 4029,
   "evidence_by_lesson": {
@@ -427,13 +427,13 @@
         "https://sunnah.com/muslim:2674",
         "https://sunnah.com/abudawud:4609"
       ],
-      "proposals": [
+      "editorial_only_proposals": [
         {
           "scope": "L717 sec[4][1], remove duplicate editorial attribution only",
           "before": "أما تريد (رواه مسلم 4899) أن تدل غيرك على الخير فيكون لك مثل أجره.",
           "after": "أما تريد أن تدل غيرك على الخير فيكون لك مثل أجره؟",
           "occurrences": 1,
-          "classification": "NEW_TRANSCRIPT_ONLY"
+          "classification": "EDITORIAL_ATTRIBUTION_ONLY_NOT_FOR_TRANSCRIPT_DELIVERY"
         }
       ]
     },
@@ -451,13 +451,13 @@
       "comparison_refs": [
         "https://sunnah.com/bukhari:1356"
       ],
-      "proposals": [
+      "editorial_only_proposals": [
         {
           "scope": "L717 sec[3][1], move parenthesized reference outside quotation",
           "before": "«الحمد لله الذي أنقذه من النار (رواه البخاري 1356 وابن حبان 4884 والأدب المفرد 524)»",
           "after": "«الحمد لله الذي أنقذه من النار» (رواه البخاري 1356 وابن حبان 4884 والأدب المفرد 524).",
           "occurrences": 1,
-          "classification": "NEW_TRANSCRIPT_ONLY"
+          "classification": "EDITORIAL_ATTRIBUTION_ONLY_NOT_FOR_TRANSCRIPT_DELIVERY"
         }
       ]
     },
@@ -643,5 +643,6 @@
       ]
     }
   ],
-  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript.",
+  "editorial_only_occurrences": 2
 }
