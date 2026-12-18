@@ -1,0 +1,130 @@
+--- a/publish/assets/js/app-main.js
++++ b/publish/assets/js/app-main.js
+@@ -510,10 +510,32 @@
++  // Resolve against actual transcript paragraphs only; no sidebar, headings, cards or footnote snippets.
++  function resolveHqParagraph(sections, q, alt, sec, para, N) {
++    const targets = [q, alt].filter(Boolean).map(N).filter(Boolean);
++    for (const t of targets) {
++      const needle = " " + t + " ";
++      const matches = [];
++      sections.forEach((ps, si) => ps.forEach((p, pi) => {
++        if ((" " + N(p.textContent) + " ").includes(needle)) matches.push({p,si,pi});
++      }));
++      if (Number.isInteger(sec) && Number.isInteger(para)) {
++        const exact = matches.find(x => x.si === sec && x.pi === para);
++        if (exact) return exact;
++      }
++      if (Number.isInteger(sec)) {
++        const inSection = matches.filter(x => x.si === sec);
++        if (inSection.length === 1) return inSection[0];
++      }
++      if (matches.length === 1) return matches[0];
++    }
++    return null;
++  }
++
+   window.hqJumpTo = function (k, force) {
+     if (force) window.__hqJumping = null;
+     let j = null; try { j = JSON.parse(sessionStorage.getItem("hqJump") || "null"); } catch (e) {}
+     if (!j || j.l !== k || (!force && window.__hqJumping === k)) return;
+     window.__hqJumping = k;
+     const N = (s) => String(s || "")
+-      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
++      .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u0640\u06D6-\u06ED]/g, "")
+       .replace(/[إأآٱ]/g, "ا")
+       .replace(/ؤ/g, "و")
+       .replace(/ئ/g, "ي")
+@@ -528,59 +550,27 @@
+     let tries = 0;
+     const done = () => { window.__hqJumping = null; try { sessionStorage.removeItem("hqJump"); } catch (e) {} };
+     (function look() {
+-      const ps = [...document.querySelectorAll("#app p, #app li, #app blockquote")].filter((p) => !p.closest(".lx-cards,.lx-reels")).sort((a, b) => (b.offsetParent ? 1 : 0) - (a.offsetParent ? 1 : 0));
+-      if (ps.length) {
+-        let matchEl = null;
+-        if (j.sec !== undefined && j.sec !== "") {
+-          const secHead = document.getElementById("sec-" + j.sec);
+-          if (secHead) {
+-            matchEl = secHead;
+-          }
+-        }
+-        // 1. Exact normalized substring match
+-        for (const t of targets) {
+-          if (!t) continue;
+-          for (const p of ps) {
+-            if (N(p.textContent).includes(t)) { matchEl = p; break; }
+-          }
+-          if (matchEl) break;
+-        }
+-        // 2. Sub-phrase match (sliding window of 4-5 words) — resilient to single word/spelling edits
+-        if (!matchEl) {
+-          for (const t of targets) {
+-            const words = t.split(" ").filter((w) => w.length > 2);
+-            if (words.length >= 4) {
+-              for (let w = 0; w <= words.length - 4; w++) {
+-                const phrase = words.slice(w, w + 4).join(" ");
+-                for (const p of ps) {
+-                  if (N(p.textContent).includes(phrase)) { matchEl = p; break; }
+-                }
+-                if (matchEl) break;
+-              }
+-            }
+-            if (matchEl) break;
+-          }
+-        }
+-        // 3. Word-overlap scoring match — handles multiple spelling corrections & minor changes
+-        if (!matchEl) {
+-          for (const t of targets) {
+-            const words = t.split(" ").filter((w) => w.length > 2);
+-            if (words.length >= 3) {
+-              let bestP = null, maxCount = 0;
+-              for (const p of ps) {
+-                const normP = " " + N(p.textContent) + " ";
+-                let count = 0;
+-                for (const w of words) {
+-                  if (normP.includes(" " + w + " ")) count++;
+-                }
+-                if (count > maxCount) { maxCount = count; bestP = p; }
+-              }
+-              if (maxCount >= Math.max(3, Math.ceil(words.length * 0.55))) {
+-                matchEl = bestP;
+-                break;
+-              }
+-            }
+-          }
++      const roots = [
++        document.querySelector("#rd-transcript"),
++        document.querySelector("#lv-preview"),
++        document.querySelector("#app .lx-body")
++      ].filter(Boolean);
++      if (roots.length) {
++        const rdTab = document.querySelector('[data-rdtab="t"]');
++        if (rdTab && roots[0].id === "rd-transcript" && !roots[0].offsetParent) rdTab.click();
++        const root = roots.find(r => r.offsetParent && r.querySelector("section.lv-sec, details.lx-sec")) || roots.find(r => r.querySelector("section.lv-sec, details.lx-sec"));
++        const containers = root ? [...root.querySelectorAll(":scope > section.lv-sec, :scope > details.lx-sec")] : [];
++        const sections = containers.map(c => [...c.querySelectorAll(":scope > p, :scope > .lx-text > p")]);
++        const match = resolveHqParagraph(sections, j.q, j.alt, j.sec, j.p, N);
++        let matchEl = match && match.p;
++        // Never highlight an unrelated auxiliary excerpt or a guessed four-word phrase.
++        // If no exact match exists, allow navigation to the known section, not a purported quote.
++        if (!matchEl && Number.isInteger(j.sec) && containers[j.sec]) {
++          const section = containers[j.sec];
++          if (section.tagName === "DETAILS") section.open = true;
++          section.scrollIntoView({block:"start",behavior:"smooth"});
++          done();
++          return;
+         }
+         if (matchEl) {
+           let d = matchEl.closest("details");
+--- a/publish/assets/js/app-extra.js
++++ b/publish/assets/js/app-extra.js
+@@ -45,8 +45,8 @@
+     var cds = (d.cards || []).filter(function (c) { return c && (Array.isArray(c) ? !c[5] : c.status !== "hidden"); });
+     if (cds.length) {
+       bits.push('<details class="lv-rail-sec"><summary>بطاقات للمشاركة <i>' + N(cds.length) + '</i></summary><p class="lv-rail-hint">اقتباسات جاهزة للنسخ والمشاركة — ليست فهرست الفوائد.</p><div class="lv-rail-cards">' + cds.map(function (c) {
+-        var ch = Array.isArray(c) ? c[0] : (c.h || c.t || ""), cq = Array.isArray(c) ? c[1] : (c.q || ""), ca = Array.isArray(c) ? c[2] : (c.a || ""), cs = Array.isArray(c) ? "" : (c.sec ?? "");
++        var ch = Array.isArray(c) ? c[0] : (c.h || c.t || ""), cq = Array.isArray(c) ? c[1] : (c.q || ""), ca = Array.isArray(c) ? c[2] : (c.a || ""), cs = Array.isArray(c) ? "" : (c.sec ?? ""), cp = Array.isArray(c) ? "" : (c.p ?? "");
+         var copyText = ch + " — «" + cq + "»";
+-        return '<article class="lx-card-box"><div class="lx-card-head"><span class="lx-card-tag">للمشاركة</span><h5 class="lx-card-h">' + E(ch) + '</h5></div><blockquote class="lx-card-q">«' + E(cq) + '»</blockquote><div class="lx-card-ft">' + ((ca || cq) ? '<a class="lx-card-src" href="/lesson/' + E(k) + '" data-hq-l="' + E(k) + '" data-hq-t="' + E(ca || cq) + '" data-hq-q="' + E(cq) + '" data-hq-sec="' + E(cs) + '">↩ موضعها</a>' : '') + '<button type="button" class="lx-card-copy" data-copy-cite="' + E(copyText) + '" title="نسخ">نسخ</button></div></article>';
++        return '<article class="lx-card-box"><div class="lx-card-head"><span class="lx-card-tag">للمشاركة</span><h5 class="lx-card-h">' + E(ch) + '</h5></div><blockquote class="lx-card-q">«' + E(cq) + '»</blockquote><div class="lx-card-ft">' + ((ca || cq) ? '<a class="lx-card-src" href="/lesson/' + E(k) + '" data-hq-l="' + E(k) + '" data-hq-t="' + E(ca || cq) + '" data-hq-q="' + E(cq) + '" data-hq-sec="' + E(cs) + '" data-hq-p="' + E(cp) + '">↩ موضعها</a>' : '') + '<button type="button" class="lx-card-copy" data-copy-cite="' + E(copyText) + '" title="نسخ">نسخ</button></div></article>';
+       }).join("") + "</div></details>");
+     }
