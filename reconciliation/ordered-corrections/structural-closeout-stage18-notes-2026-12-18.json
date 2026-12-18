@@ -1,0 +1,837 @@
+{
+ "rows": [
+  {
+   "original_row": 4394,
+   "row_id": "batch-272.md:c4d9fb10a161:122",
+   "lesson_ids": [
+    "L809"
+   ],
+   "source_report": "batch-272.md",
+   "source_lines": [
+    122,
+    130
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L809",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        16,
+        1
+       ],
+       "old": "﴿وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌ يَسْعَىٰ قَالَ يَـٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ",
+       "new": "﴿وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ ٱتَّبِعُوا۟ مَن لَّا يَسْـَٔلُكُمْ أَجْرًۭا وَهُم مُّهْتَدُونَ﴾"
+      }
+     ],
+     "base_sha256": "8965b6d0411f8964dccd8f41c7acb212f17ad1e2089750888827341413ef62a1",
+     "evidence": {
+      "note_index": 16,
+      "literal_anchor": "﴿وَجَآءَ مِنْ أَقْصَا ٱلْمَدِينَةِ رَجُلٌۭ يَسْعَىٰ قَالَ يَٰقَوْمِ ٱتَّبِعُوا۟ ٱلْمُرْسَلِينَ ٱتَّبِعُوا۟ مَن لَّا يَسْـَٔلُكُمْ أَجْرًۭا وَهُم مُّهْتَدُونَ﴾",
+      "section": 4,
+      "paragraph": 0
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8683,
+   "row_id": "batch-340.md:0f4fc81097ee:304",
+   "lesson_ids": [
+    "L1083"
+   ],
+   "source_report": "batch-340.md",
+   "source_lines": [
+    304,
+    311
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1083",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        1,
+        1
+       ],
+       "old": "وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَ",
+       "new": "﴿وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ﴾"
+      }
+     ],
+     "base_sha256": "d203a3addb56af57b9c7c7b10b590a0e8dd87acb82a8e084c916c47951ec354e",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿وَٱلَّذِينَ ٱتَّخَذُوا۟ مِن دُونِهِۦٓ أَوْلِيَآءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَآ إِلَى ٱللَّهِ زُلْفَىٰٓ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 11131,
+   "row_id": "batch-374.md:ed3112bd6c84:83",
+   "lesson_ids": [
+    "L1223"
+   ],
+   "source_report": "batch-374.md",
+   "source_lines": [
+    83,
+    88
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1223",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        6,
+        1
+       ],
+       "old": "جَنَّةٍ عَرْضُهَا ٱلسَّمَـٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ﴾",
+       "new": "﴿وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ﴾"
+      }
+     ],
+     "base_sha256": "bdec714a950afe6309c0b44656788e8291142f407f4eab2ea32ddaec713db1e2",
+     "evidence": {
+      "note_index": 6,
+      "literal_anchor": "﴿وَجَنَّةٍ عَرْضُهَا ٱلسَّمَٰوَٰتُ وَٱلْأَرْضُ أُعِدَّتْ لِلْمُتَّقِينَ﴾",
+      "section": 0,
+      "paragraph": 2
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 11377,
+   "row_id": "batch-383.md:be45ec11c13e:165",
+   "lesson_ids": [
+    "L1260"
+   ],
+   "source_report": "batch-383.md",
+   "source_lines": [
+    165,
+    174
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1260",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        2,
+        1
+       ],
+       "old": "﴿وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًا لَّمًّا",
+       "new": "﴿وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًۭا لَّمًّۭا وَتُحِبُّونَ ٱلْمَالَ حُبًّۭا جَمًّۭا﴾"
+      }
+     ],
+     "base_sha256": "813602fb477a1ba041432b3b216a28ece7db9fd3535944123a89952e8442cf8e",
+     "evidence": {
+      "note_index": 2,
+      "literal_anchor": "﴿وَتَأْكُلُونَ ٱلتُّرَاثَ أَكْلًۭا لَّمًّۭا وَتُحِبُّونَ ٱلْمَالَ حُبًّۭا جَمًّۭا﴾",
+      "section": 0,
+      "paragraph": 2
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 12756,
+   "row_id": "batch-422.md:fa1bc4e33071:83",
+   "lesson_ids": [
+    "L1413"
+   ],
+   "source_report": "batch-422.md",
+   "source_lines": [
+    83,
+    88
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1413",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        2,
+        1
+       ],
+       "old": "قال النبي ﷺ: «كُلُّ النَّاسِ يَغْدُو، فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا» (رواه مسلم",
+       "new": "«كُلُّ النَّاسِ يَغْدُو، فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا»"
+      }
+     ],
+     "base_sha256": "dededfdfb7a5de9ae161eb3caf425e33698711f5cd1f280c7aa58a4f718112fe",
+     "evidence": {
+      "note_index": 2,
+      "literal_anchor": "«كُلُّ النَّاسِ يَغْدُو، فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا»",
+      "section": 1,
+      "paragraph": 2
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 12892,
+   "row_id": "batch-425.md:185a1b288bed:111",
+   "lesson_ids": [
+    "L1425"
+   ],
+   "source_report": "batch-425.md",
+   "source_lines": [
+    111,
+    118
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1425",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "9d7c4b203f251127ffa6016ccc1136acdd3c220d20128df124204aca6deee50d",
+     "evidence": {
+      "note_index": 30,
+      "literal_anchor": "﴿وَٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ كُنتُمْ أَعْدَآءًۭ فَأَلَّفَ بَيْنَ قُلُوبِكُمْ﴾",
+      "section": 3,
+      "paragraph": 8
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 13107,
+   "row_id": "batch-428-live.md:1e1272718e80:180",
+   "lesson_ids": [
+    "L1440"
+   ],
+   "source_report": "batch-428-live.md",
+   "source_lines": [
+    180,
+    185
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1440",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        5,
+        1
+       ],
+       "old": "﴿وَقِيلِهِۦ يَـٰرَبِّ إِنَّ هَـٰٓؤُلَآءِ قَوْمٌ لَّا يُؤْمِنُونَ",
+       "new": "﴿وَقِيلِهِۦ يَٰرَبِّ إِنَّ هَٰٓؤُلَآءِ قَوْمٌۭ لَّا يُؤْمِنُونَ فَٱصْفَحْ عَنْهُمْ وَقُلْ سَلَٰمٌۭ ۚ فَسَوْفَ يَعْلَمُونَ﴾"
+      }
+     ],
+     "base_sha256": "a25f51d4f88523c0646366c1b86f5f410bf5354d71ffd4423e0b49b69bb06661",
+     "evidence": {
+      "note_index": 5,
+      "literal_anchor": "﴿وَقِيلِهِۦ يَٰرَبِّ إِنَّ هَٰٓؤُلَآءِ قَوْمٌۭ لَّا يُؤْمِنُونَ فَٱصْفَحْ عَنْهُمْ وَقُلْ سَلَٰمٌۭ ۚ فَسَوْفَ يَعْلَمُونَ﴾",
+      "section": 1,
+      "paragraph": 3
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 13190,
+   "row_id": "batch-428.md:f2e746677b72:123",
+   "lesson_ids": [
+    "L1437"
+   ],
+   "source_report": "batch-428.md",
+   "source_lines": [
+    123,
+    129
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1437",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        2,
+        1
+       ],
+       "old": "﴿وَمَآ أَعْجَلَكَ عَن قَوْمِكَ يَـٰمُوسَىٰ",
+       "new": "﴿وَمَآ أَعْجَلَكَ عَن قَوْمِكَ يَٰمُوسَىٰ قَالَ هُمْ أُو۟لَآءِ عَلَىٰٓ أَثَرِى وَعَجِلْتُ إِلَيْكَ رَبِّ لِتَرْضَىٰ﴾"
+      }
+     ],
+     "base_sha256": "9d2301aec499d286f9951cb28313b1e0d6e0d0f4f03bda0db9407216a64f6fb5",
+     "evidence": {
+      "note_index": 2,
+      "literal_anchor": "﴿وَمَآ أَعْجَلَكَ عَن قَوْمِكَ يَٰمُوسَىٰ قَالَ هُمْ أُو۟لَآءِ عَلَىٰٓ أَثَرِى وَعَجِلْتُ إِلَيْكَ رَبِّ لِتَرْضَىٰ﴾",
+      "section": 0,
+      "paragraph": 2
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 13232,
+   "row_id": "batch-428.md:f2e746677b72:420",
+   "lesson_ids": [
+    "L1440"
+   ],
+   "source_report": "batch-428.md",
+   "source_lines": [
+    420,
+    425
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1440",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        5,
+        1
+       ],
+       "old": "﴿وَقِيلِهِۦ يَـٰرَبِّ إِنَّ هَـٰٓؤُلَآءِ قَوْمٌ لَّا يُؤْمِنُونَ",
+       "new": "﴿وَقِيلِهِۦ يَٰرَبِّ إِنَّ هَٰٓؤُلَآءِ قَوْمٌۭ لَّا يُؤْمِنُونَ فَٱصْفَحْ عَنْهُمْ وَقُلْ سَلَٰمٌۭ ۚ فَسَوْفَ يَعْلَمُونَ﴾"
+      }
+     ],
+     "base_sha256": "a25f51d4f88523c0646366c1b86f5f410bf5354d71ffd4423e0b49b69bb06661",
+     "evidence": {
+      "note_index": 5,
+      "literal_anchor": "﴿وَقِيلِهِۦ يَٰرَبِّ إِنَّ هَٰٓؤُلَآءِ قَوْمٌۭ لَّا يُؤْمِنُونَ فَٱصْفَحْ عَنْهُمْ وَقُلْ سَلَٰمٌۭ ۚ فَسَوْفَ يَعْلَمُونَ﴾",
+      "section": 1,
+      "paragraph": 3
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 13982,
+   "row_id": "batch-433.md:311928445edb:389",
+   "lesson_ids": [
+    "L1458"
+   ],
+   "source_report": "batch-433.md",
+   "source_lines": [
+    389,
+    395
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1458",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        1,
+        1
+       ],
+       "old": "﴿يَـٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ﴾",
+       "new": "﴿يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ﴾"
+      }
+     ],
+     "base_sha256": "382a7393d8f5f9c0b94a50eda5c72c0f552f17e0b6d8f0d5e37b58e42f298a9b",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰبَنِىٓ ءَادَمَ خُذُوا۟ زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍۢ وَكُلُوا۟ وَٱشْرَبُوا۟ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 22714,
+   "row_id": "batch-535.md:f8f6b75ad1d6:489",
+   "lesson_ids": [
+    "L1878"
+   ],
+   "source_report": "batch-535.md",
+   "source_lines": [
+    489,
+    504
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1878",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        0,
+        1
+       ],
+       "old": "رين رطلا فقالوا لها إنها لم ترد إلا شيئًا يسيرا. فقال: أَنَّمَا نعطيها على قدر ما وسع الله علينا. وهذا فقه جليل بعض الناس يعطيه الله مالا كثيرًا فيأتي",
+       "new": "إِنَّمَا نعطيها على قدر ما وسع الله علينا"
+      },
+      {
+       "path": [
+        "notes",
+        0,
+        0
+       ],
+       "old": "قول: «أَنَّمَا نعطيها على قدر ما وسع الله علينا». الذكر في الدرس: الليث بن سعد.",
+       "new": "قول: «إِنَّمَا نعطيها على قدر ما وسع الله علينا». الذكر في الدرس: الليث بن سعد."
+      }
+     ],
+     "base_sha256": "8c632216aee7d14bfad9ab901d7ad4d60d3182d5251a05ac4de32112117e777a",
+     "evidence": {
+      "note_index": 0,
+      "literal_anchor": "إِنَّمَا نعطيها على قدر ما وسع الله علينا",
+      "section": 1,
+      "paragraph": 0
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 22747,
+   "row_id": "batch-536.md:f637d6d51f24:75",
+   "lesson_ids": [
+    "L1880"
+   ],
+   "source_report": "batch-536.md",
+   "source_lines": [
+    75,
+    92
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1880",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        1,
+        1
+       ],
+       "old": "عادته وفرحته في الدنيا أَنَّمَا تتحقق في الصلاة. وكان يقول ألذ شيء عندي في الدنيا قيام الليل. ما أعظم الصلاة وما أجلها\n\nوالله قال في حق الصلاة وَإِ",
+       "new": "ألذُّ شيءٍ عندي في الدنيا قيام الليل"
+      },
+      {
+       "path": [
+        "notes",
+        1,
+        0
+       ],
+       "old": "قول: «ألذ شيء عندي في الدنيا قيام الليل». الذكر في الدرس: ثابت بن أسلم البناني.",
+       "new": "قول: «ألذُّ شيءٍ عندي في الدنيا قيام الليل». الذكر في الدرس: ثابت بن أسلم البناني."
+      }
+     ],
+     "base_sha256": "5c75e87aac1fda4bb2b7c415ca4621ae0b5e0c05d042968d208cd0ea67671407",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "ألذُّ شيءٍ عندي في الدنيا قيام الليل",
+      "section": 1,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 6852,
+   "row_id": "batch-321.md:e618b71c2079:11",
+   "lesson_ids": [
+    "L1004"
+   ],
+   "source_report": "batch-321.md",
+   "source_lines": [
+    11,
+    17
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1004",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        1,
+        1
+       ],
+       "old": "﴿يَـٰٓأَيُّهَا﴾ الذين آمنوا ﴿ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+       "new": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾"
+      }
+     ],
+     "base_sha256": "a9e853770858be52a5c514acf7194afc9b3fe81ace8d05a3ffcf43f6e161b478",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8030,
+   "row_id": "batch-332.md:f86b0d277f0e:594",
+   "lesson_ids": [
+    "L1050"
+   ],
+   "source_report": "batch-332.md",
+   "source_lines": [
+    594,
+    600
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1050",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "b80043386b1f93da84d44c172bdd11ca97db636f6cf07f588332c60d7577edc0",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8163,
+   "row_id": "batch-334.md:f5e570e86dc6:180",
+   "lesson_ids": [
+    "L1057"
+   ],
+   "source_report": "batch-334.md",
+   "source_lines": [
+    180,
+    186
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1057",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "8727a6c91ec285fda424e9cab621b06c70df95d0e05304dec8b7fc43e1ed4a2a",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8197,
+   "row_id": "batch-334.md:f5e570e86dc6:426",
+   "lesson_ids": [
+    "L1059"
+   ],
+   "source_report": "batch-334.md",
+   "source_lines": [
+    426,
+    432
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1059",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "b21aadffd61856e4b89c575a0f851552075168431d6790e7a7c30a7a1cc1ecc1",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8288,
+   "row_id": "batch-335.md:1e244a7aca33:208",
+   "lesson_ids": [
+    "L1062"
+   ],
+   "source_report": "batch-335.md",
+   "source_lines": [
+    208,
+    214
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1062",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "fffc3a6c463a1b225de4418e12694d418afee9b1c56a560509a009adf48e0598",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8348,
+   "row_id": "batch-335.md:1e244a7aca33:646",
+   "lesson_ids": [
+    "L1064"
+   ],
+   "source_report": "batch-335.md",
+   "source_lines": [
+    646,
+    652
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1064",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "473bbc3101db222b31d07bbc3bc33d0850bd9b5ec587e89a4282aced84e85f53",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8416,
+   "row_id": "batch-336.md:e741e298244e:247",
+   "lesson_ids": [
+    "L1065"
+   ],
+   "source_report": "batch-336.md",
+   "source_lines": [
+    247,
+    253
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1065",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "5c1d995390bbf6c8722e7e7b58434aeb81d565c9a70b3466199d5231ed97d1d3",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 8594,
+   "row_id": "batch-339.md:f0669af967c9:69",
+   "lesson_ids": [
+    "L1078"
+   ],
+   "source_report": "batch-339.md",
+   "source_lines": [
+    69,
+    75
+   ],
+   "status": "closed_no_new_edit",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1078",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [],
+     "base_sha256": "42e569359c1e97135c73311a3fe0150d0db63b86c9278718b234432d4e278704",
+     "evidence": {
+      "note_index": 1,
+      "literal_anchor": "﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ وَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ﴾",
+      "section": 0,
+      "paragraph": 1
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 6689,
+   "row_id": "batch-319.md:388e222bdd3e:396",
+   "lesson_ids": [
+    "L998"
+   ],
+   "source_report": "batch-319.md",
+   "source_lines": [
+    396,
+    405
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L998",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        2,
+        1
+       ],
+       "old": "حين من حديث حكيم بن حزام البيعان بالخيار مَا لَمْ يَتَفَرَّقَا.\n\nفإنَّ صدقا وبيَّنا بورك له",
+       "new": "«البيِّعان بالخيار ما لم يتفرَّقا، فإنْ صدقا وبيَّنا بورك لهما في بيعهما، وإن كذبا وكتما مُحقت بركة بيعهما»"
+      }
+     ],
+     "base_sha256": "420d5b9dd0c71ddbcffa749fb74d3e720cdeb408e3c0d8281eee2fa7aaa74c7c",
+     "evidence": {
+      "note_index": 2,
+      "literal_anchor": "«البيِّعان بالخيار ما لم يتفرَّقا، فإنْ صدقا وبيَّنا بورك لهما في بيعهما، وإن كذبا وكتما مُحقت بركة بيعهما»",
+      "section": 0,
+      "paragraph": 2
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  },
+  {
+   "original_row": 13981,
+   "row_id": "batch-433.md:311928445edb:382",
+   "lesson_ids": [
+    "L1458"
+   ],
+   "source_report": "batch-433.md",
+   "source_lines": [
+    382,
+    388
+   ],
+   "status": "resolved_ready_structural_note_anchor",
+   "site_applied": false,
+   "operations": [
+    {
+     "lesson": "L1458",
+     "data_layer": "l",
+     "kind": "note_anchor",
+     "operations": [
+      {
+       "path": [
+        "notes",
+        2,
+        1
+       ],
+       "old": "﴿قُلْ مَنْ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِىٓ أَخْرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَـٰتِ مِنَ ٱلرِّزْقِ ۚ قُلْ هِىَ لِلَّذِينَ ءَامَنُوا۟ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا خَالِصَةًۭ يَوْمَ ٱلْقِيَـٰمَةِ ۗ كَذَٰلِكَ نُفَصِّلُ ٱلْـَٔايَـٰتِ لِقَوْمٍۢ يَعْلَمُونَ﴾",
+       "new": "﴿قُلْ مَنْ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِىٓ أَخْرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزْقِ﴾"
+      }
+     ],
+     "base_sha256": "382a7393d8f5f9c0b94a50eda5c72c0f552f17e0b6d8f0d5e37b58e42f298a9b",
+     "evidence": {
+      "note_index": 2,
+      "literal_anchor": "﴿قُلْ مَنْ حَرَّمَ زِينَةَ ٱللَّهِ ٱلَّتِىٓ أَخْرَجَ لِعِبَادِهِۦ وَٱلطَّيِّبَٰتِ مِنَ ٱلرِّزْقِ﴾",
+      "section": 2,
+      "paragraph": 6
+     }
+    }
+   ],
+   "validation": "Explicit note identity, exact literal anchor uniquely in current body. Existing reference text preserved unless specific report requests the exact textual correction; no lecture text altered."
+  }
+ ],
+ "held": [
+  [
+   4954,
+   ""
+  ],
+  [
+   8068,
+   ""
+  ],
+  [
+   14217,
+   "list index out of range"
+  ]
+ ],
+ "site_applied": false
+}
