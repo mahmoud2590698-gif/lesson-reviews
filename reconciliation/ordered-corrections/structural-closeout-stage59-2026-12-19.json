@@ -1,0 +1,151 @@
+{
+  "stage": 59,
+  "baseline": "e4ff8d35ef8fec1186b63be65b631f555d09f45a",
+  "rows": [
+    {
+      "original_row": 2222,
+      "row_id": "batch-144.md:f9d7dcc7e738:21",
+      "lesson": "L277",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Section 0 ends with answer and transition; section 1 already starts exactly at وذلك في صدرها; no coordinate change.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2227,
+      "row_id": "batch-144.md:f9d7dcc7e738:28",
+      "lesson": "L278",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L278",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "656f513fedd5aff3c4499494b7f062fce445806d",
+          "old": "عبر الله عن ألف سنة بقوله ﴿فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ﴾",
+          "new": "﴿فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًۭا﴾ [العنكبوت: 14]\nعبر الله عن ألف سنة بقوله ﴿فَلَبِثَ فِيهِمْ أَلْفَ سَنَةٍ﴾",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Body already quotes complete duration; card now starts with full quotation from same lesson before original explanation. Speaker's interpretation retained; no extra claim of independent fifty years.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2236,
+      "row_id": "batch-145.md:032eebd43b3a:16",
+      "lesson": "L280",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L280",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "q"
+          ],
+          "base_blob_sha": "10d9a702625ce3c3d3ddd1bbafc53a1c1fbf9204",
+          "old": "فليس هناك رجل يرضع كما لا يخفى.",
+          "new": "فليس هناك رجل يرضع كما لا يخفى.\nلكن الله سبحانه قال هنا ﴿يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَةٍ﴾ [الحج: 2] فأثبت فيها التاء والجواب عن ذلك وبيانه، أن يقال هناك فرق بين إرادة النسبة نسبة هذا الوصف للمرأة وبين، أن يراد بذلك مباشرةً هذا الفعل فإذا أريد الفعل ذكرت التاء وإذا أريد مجرد النسبة لم تذكر التاء.",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Reel already ends with the conceptual distinction and example; card extended with verbatim answer from same paragraph, without changing audio or section.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2242,
+      "row_id": "batch-145.md:032eebd43b3a:26",
+      "lesson": "L282",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L282",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "8086f62fa8c7fd478b09176c78d27c0f5fe31e65",
+          "old": "فقال بعضهم: بالتناوب بين الحروف قالوا: إن الباء بمعنى من.",
+          "new": "فقال بعضهم: بالتناوب بين الحروف قالوا: إن الباء بمعنى من.\nلكن أولى من ذلك، أن يقال بأسلوب التضمين فيكون معنى يشرب قد تضمن معنى فعل آخر وهو يرتوي ويتلذذ أو يلتذ فيكون المعنى عينًا يلتذ بها عباد الله لا يشربون فحسب لأنك قد تشرب، ولا تتلذذ بالشرب. وقد تشرب، ولا ترتوي من الشرب فحينما قال الله جل ذكره ﴿عَيْنًۭا يَشْرَبُ بِهَا عِبَادُ ٱللَّهِ﴾ [الإنسان: 6] عرفنا أنهم يشربون وأنهم يتلذذون وأنهم يرتوون فاستفدنا المعنيين استفدنا الشرب من قوله يشرب واستفدنا الري والتلذذ من الباء في قوله عينًا يشرب بها.",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L282",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "t"
+          ],
+          "base_blob_sha": "ed7cb6353eedc4d093b9c21ef5f9557fbb802bb5",
+          "old": "فقال بعضهم: بالتناوب بين الحروف قالوا: إن الباء بمعنى من.",
+          "new": "فقال بعضهم: بالتناوب بين الحروف قالوا: إن الباء بمعنى من.\nلكن أولى من ذلك، أن يقال بأسلوب التضمين فيكون معنى يشرب قد تضمن معنى فعل آخر وهو يرتوي ويتلذذ أو يلتذ فيكون المعنى عينًا يلتذ بها عباد الله لا يشربون فحسب لأنك قد تشرب، ولا تتلذذ بالشرب. وقد تشرب، ولا ترتوي من الشرب فحينما قال الله جل ذكره ﴿عَيْنًۭا يَشْرَبُ بِهَا عِبَادُ ٱللَّهِ﴾ [الإنسان: 6] عرفنا أنهم يشربون وأنهم يتلذذون وأنهم يرتوون فاستفدنا المعنيين استفدنا الشرب من قوله يشرب واستفدنا الري والتلذذ من الباء في قوله عينًا يشرب بها.",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Verbatim preferred explanation appended to card and matching fw 10383; removes misleading truncation, no body change.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2248,
+      "row_id": "batch-146.md:e12b15261f2e:9",
+      "lesson": "L283",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L283",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            0
+          ],
+          "base_blob_sha": "7c837cd3c42511bf3fe0cede70ac7bea40c27747",
+          "old": "قيما يقوم بإصلاح البشرية",
+          "new": "وجه القول بأن «قيّمًا» تأكيد لنفي العوج",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L283",
+          "layer": "l",
+          "path": [
+            "sec",
+            2,
+            0
+          ],
+          "base_blob_sha": "7c837cd3c42511bf3fe0cede70ac7bea40c27747",
+          "old": "قيما بمعنى مهيمنا",
+          "new": "«قيّمًا»: إصلاح البشرية والهيمنة على الكتب",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Section 1 presents first interpretation; section 2 contains both reform and hegemony, headings corrected without moving text or anchors.",
+      "site_applied": false
+    }
+  ],
+  "independent_text_repair": [
+    {
+      "lesson": "L280",
+      "layer": "l",
+      "path": [
+        "sec",
+        1,
+        1
+      ],
+      "base_blob_sha": "10d9a702625ce3c3d3ddd1bbafc53a1c1fbf9204",
+      "old": "ولم يقل الله سبحانه ﴿يَوْمَ تَرَوْنَهَا تَذْهَلُ كُلُّ مُرْضِعَ﴾ [الحج: 2] عما أرضعت",
+      "new": "ولم يقل الله سبحانه: يوم ترونها تذهل كلُّ مُرضعٍ عما أرضعت",
+      "precondition": "current_or_rebased_exact_substring",
+      "reason": "Explicit counterfactual, not Quran; true full quotation immediately precedes it, retained unchanged."
+    }
+  ],
+  "site_applied": false,
+  "release_gate": "integrated rebase and public preview before publication"
+}
