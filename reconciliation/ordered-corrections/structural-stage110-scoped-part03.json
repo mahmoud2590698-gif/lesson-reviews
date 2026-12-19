@@ -1,0 +1,72 @@
+{
+  "stage": 110,
+  "rows": [
+    {
+      "original_row": 25707,
+      "row_id": "batch-571.md:1eeee17156b9:960",
+      "lesson": "L2031",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": "وأيضًا كلمة المعارج تشير إلى أن النفس",
+          "new": "بدلًا من أن تسأل عن وقت الساعة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": 0,
+          "new": 8,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": "بدلًا من أن تسأل عن وقت الساعة اعمل للساعة لذلك لما سأل الرجل الرسول ﷺ عن الساعة متى الساعة قال له الرسول «وماذا أعددت لها»",
+          "new": "بدلًا من أن تسأل عن وقت الساعة اعمل للساعة؛ لذلك لما سأل الرجل الرسول صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عن الساعة: «متى الساعة؟» قال له الرسول: «وَمَاذَا أَعْدَدْتَ لَهَا؟»",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-571.md",
+      "source_lines": [
+        960,
+        983
+      ],
+      "evidence": "Exact question paragraph; question and prophetic reply visually separated per report. No matching derivative identified.",
+      "site_applied": false
+    }
+  ]
+}
