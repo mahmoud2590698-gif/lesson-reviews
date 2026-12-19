@@ -1,0 +1,97 @@
+{
+  "stage": 108,
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part1.json",
+      "commit": "17f4ba4e6c3a8b7f9dfa50e894928651b872cba2",
+      "sha": "486eda11d267ae40d427a22fdfe8947ef06dc7d5",
+      "rows": [
+        23301,
+        22825,
+        23393,
+        23408
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part2.json",
+      "commit": "11d8fda6040cbbec984fb83b2eec50215c17c532",
+      "sha": "2017bdf65d37abb5b998b409e6020444b48e26f6",
+      "rows": [
+        23715,
+        24554,
+        24611,
+        24613
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part3.json",
+      "commit": "02be121641242882b335d2ab1105fd5fa98c83f0",
+      "sha": "6af18bd458259ee3c4180c83a71a9de487d32462",
+      "rows": [
+        24679,
+        24776,
+        24818,
+        24897
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part4.json",
+      "commit": "d7950812eae6b589013d57c17555639644ba5d2c",
+      "sha": "57b6f1a30c3c126510e3ba3fcdd3befee8d2f747",
+      "rows": [
+        24946,
+        25013,
+        25063,
+        26999
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part5.json",
+      "commit": "cdb8ee7a257ba39f16b7c28ef3fd5b94a6e3675d",
+      "sha": "c510777a64d1eab33fbb62f8a395b51b9792c6ad",
+      "rows": [
+        21882,
+        21358,
+        19839,
+        6083
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part6.json",
+      "commit": "a647224e842150b3517c72d7e9baea3582b85e96",
+      "sha": "83a3c2c29c3528ba86c46550f349178542a5dbce",
+      "rows": [
+        11020,
+        7510,
+        26787,
+        26743
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part7.json",
+      "commit": "9144e5f096a46e7330e33521c80ed1adf0300315",
+      "sha": "7345952566566a4176cf0524f16325ea861ea711",
+      "rows": [
+        27698,
+        14694,
+        23327,
+        25011
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-rows-stage108-part8.json",
+      "commit": "794d082bfa7b5577036a62acaf36bf26544a78af",
+      "sha": "7cd5502eda1cc2aaeb09c2a72e16b28cab8d18a4",
+      "rows": [
+        28694
+      ]
+    }
+  ],
+  "validation": {
+    "rows": 29,
+    "operations": 120,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false
+  }
+}
