@@ -1,0 +1,100 @@
+{
+  "stage": 113,
+  "encoding": "gzip+base64",
+  "rows": [
+    {
+      "original_row": 25670,
+      "sha256": "21bb30ad507ade233df404c2671080257476822889d54473dc790c85ee91daf7",
+      "parts": [
+        "structural-stage113-row25670-1.b64"
+      ]
+    },
+    {
+      "original_row": 25690,
+      "sha256": "1599d27df5e2a74defe802753325bf6cd08918e78b43b507bce97da36553621b",
+      "parts": [
+        "structural-stage113-row25690-1.b64"
+      ]
+    },
+    {
+      "original_row": 24977,
+      "sha256": "e672cc3711d6750d2523131019674bafe016ef06446278b4189bd1720c93460a",
+      "parts": [
+        "structural-stage113-row24977-1.b64"
+      ]
+    },
+    {
+      "original_row": 24659,
+      "sha256": "1de7b11f4a8d2f107e26104974e2ecca4a99cffe955a0595d7733b10fefac1a5",
+      "parts": [
+        "structural-stage113-row24659-1.b64"
+      ]
+    },
+    {
+      "original_row": 25955,
+      "sha256": "5ac482d754de89ed436b67c78a9a01e4419d43d12a6fe3ec10dd3688bc3c542a",
+      "parts": [
+        "structural-stage113-row25955-1.b64"
+      ]
+    }
+  ],
+  "validation": {
+    "rows": 5,
+    "operations": 36,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "main_blobs": [
+    [
+      "L1987",
+      "l",
+      "ad98bbbbbe45914abf96ec4635d4045568c6493a"
+    ],
+    [
+      "L1987",
+      "ls",
+      "cee691df18f2b7bc3f5e8101cc83546c9b5db902"
+    ],
+    [
+      "L2000",
+      "l",
+      "2014e3ffa367bf9d0a2a7f77a8df0a8d00703912"
+    ],
+    [
+      "L2000",
+      "ls",
+      "bc486ad3a1f119434bc8a5332cbe398ec6f58bee"
+    ],
+    [
+      "L2029",
+      "l",
+      "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49"
+    ],
+    [
+      "L2029",
+      "ls",
+      "58fd8b08e033a7f17d811924d53a5575fa63d1ed"
+    ],
+    [
+      "L2030",
+      "l",
+      "f19684d6bf648751958f16017342bddf5ab8d8ed"
+    ],
+    [
+      "L2030",
+      "ls",
+      "c36cd8ba1cb7b71e7dc6ee27d105fc8da91da877"
+    ],
+    [
+      "L2047",
+      "l",
+      "f930cf788019623cccb74634e32604b45e21965b"
+    ],
+    [
+      "L2047",
+      "ls",
+      "415fe563363e288e59bf357d1a6a4373356a4985"
+    ]
+  ]
+}
