@@ -1,0 +1,36 @@
+{
+  "format": "scoped-row-edits-gzip-base64",
+  "stage": 123,
+  "parent": "a9bb0c23d29eb895e91e74580b00e4609b5c59fa",
+  "site_applied": false,
+  "validation": {
+    "rows": 8,
+    "operations": 37,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "prior_row_dependencies": {
+      "20141": [
+        20140
+      ],
+      "26353": [
+        26350
+      ]
+    },
+    "stage56_field_overlap_check": true
+  },
+  "part_files": [
+    "structural-stage123-scoped-part-1.json"
+  ],
+  "original_rows": [
+    24641,
+    17365,
+    20140,
+    25600,
+    26353,
+    22937,
+    17545,
+    20141
+  ],
+  "note": "L2070 after 26350; 20141 shares 20140 and is not applied twice. L1726 card1 stale stage56 field already restored upstream and not needed at current SHA."
+}
