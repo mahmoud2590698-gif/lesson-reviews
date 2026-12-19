@@ -1,0 +1,37 @@
+{
+  "stage": 137,
+  "format": "scoped-row-edits-gzip-base64",
+  "site_applied": false,
+  "part_files": [
+    "structural-stage137-scoped-part-01.json",
+    "structural-stage137-scoped-part-02.json"
+  ],
+  "shardRows": [],
+  "file_sha256": {
+    "structural-stage137-scoped-part-01.json": "3454d2cfd96dfe6be7cf26a8f020013a7d9e73f351e26b3b2b97f369e172726a",
+    "structural-stage137-scoped-part-02.json": "7598c55758bd466fef23f79528a2ef110699f95f5001a5e670277dc3f325ec38"
+  },
+  "original_rows": [
+    32675,
+    32679,
+    32690,
+    32692,
+    32680,
+    32693,
+    32694,
+    32696,
+    28422
+  ],
+  "validation": {
+    "rows": 9,
+    "operations": 43,
+    "full_forward_reverse_replay": true,
+    "exact_main_guards": true,
+    "site_applied": false,
+    "lesson_totals": {
+      "L2615": 8,
+      "L2439": 1
+    }
+  },
+  "scope": "Grouped repair and anchors by lesson. Exact guard requires absent leaf for action=add and post-stage56 values if dependency listed. Shared report rows do not repeat edits."
+}
