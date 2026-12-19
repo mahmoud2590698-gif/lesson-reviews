@@ -1,0 +1,314 @@
+{
+  "stage": 101,
+  "rows": [
+    {
+      "original_row": 25708,
+      "row_id": "batch-571.md:1eeee17156b9:984",
+      "lesson": "L2031",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": "﴿وَيَطُوفُ عَلَيْهِمْ غِلْمَانٌ لَّهُمْ كَأَنَّهُمْ لُؤْلُؤٌ مَّكْنُونٌ",
+          "new": "فبيّن الله أنه مالك كل شيء وأنه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2031",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-571.md",
+      "source_lines": [
+        984,
+        1007
+      ],
+      "evidence": "Report requires only restoring source paragraph of divine sovereignty; exact unique paragraph, body and both excerpt representations unmodified.",
+      "site_applied": false
+    },
+    {
+      "original_row": 26781,
+      "row_id": "batch-588.md:93c88b9f3ada:75",
+      "lesson": "L2337",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2337",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "4cc5b1504f56d01db4a4462e5ab21bc7bb920bc7",
+          "old": "وقد قال ربنا، ﴿وَمَن يُرِدِ ٱللَّهُ فِتْنَتَهُۥ",
+          "new": "وَلَقَدْ عَلِمُوا۟ لَمَنِ ٱشْتَرَىٰهُ﴾ [البقرة: 102]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2337",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "4cc5b1504f56d01db4a4462e5ab21bc7bb920bc7",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-588.md",
+      "source_lines": [
+        75,
+        88
+      ],
+      "evidence": "Exact first occurrence of verse 102 in section one; no rewriting Quran or derived data for navigation-only report.",
+      "site_applied": false
+    },
+    {
+      "original_row": 25574,
+      "row_id": "batch-570.md:0a7e67d2ce2e:277",
+      "lesson": "L2025",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2025",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "f571b7f5108f02d0e62c33c5102b152d62a20861",
+          "old": "فإن حسن الخلق مع الناس والإحسان إلى",
+          "new": "لكن العبرة أين هو من الحقيقة؟ هل هو متبع لله؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2025",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "f571b7f5108f02d0e62c33c5102b152d62a20861",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2025",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "f571b7f5108f02d0e62c33c5102b152d62a20861",
+          "old": 0,
+          "new": 8,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2025",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "f571b7f5108f02d0e62c33c5102b152d62a20861",
+          "old": "لكن العبرة أين هو من الحقيقة هل هو متبع لله هل هو متبع لرسول الله هل هو سائر على منهاج الله سبحانه وتعالى، هكذا، يا أيها الإخوة الكرام، نرى أن هذه السورة الكريمة قد حوت جملة كثيرة من الأحكام والحدود مع أنها ليست من السور الطويلة.",
+          "new": "لكن العبرة أين هو من الحقيقة؟ هل هو متبع لله؟ هل هو متبع لرسول الله؟ هل هو سائر على منهاج الله سبحانه وتعالى؟ هكذا، يا أيها الإخوة الكرام، نرى أن هذه السورة الكريمة قد حوت جملة كثيرة من الأحكام والحدود مع أنها ليست من السور الطويلة.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2025",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "b90280d9e7e28583423780727236bb62e7e9c141",
+          "old": "لكن العبرة أين هو من الحقيقة هل هو متبع لله هل هو متبع لرسول الله هل هو سائر على منهاج الله سبحانه وتعالى، هكذا، يا أيها الإخوة الكرام، نرى أن هذه السورة الكريمة قد حوت جملة كثيرة من الأحكام والحدود مع أنها ليست من السور الطويلة.",
+          "new": "لكن العبرة أين هو من الحقيقة؟ هل هو متبع لله؟ هل هو متبع لرسول الله؟ هل هو سائر على منهاج الله سبحانه وتعالى؟ هكذا، يا أيها الإخوة الكرام، نرى أن هذه السورة الكريمة قد حوت جملة كثيرة من الأحكام والحدود مع أنها ليست من السور الطويلة.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-570.md",
+      "source_lines": [
+        277,
+        304
+      ],
+      "evidence": "Report explicitly identifies section 6 paragraph 9, all three questions from actual source punctuated in card and exact matching fw; independent thematic excerpts untouched.",
+      "site_applied": false
+    },
+    {
+      "original_row": 28026,
+      "row_id": "batch-608.md:71b82ddc80b1:294",
+      "lesson": "L2417",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2417",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "a"
+          ],
+          "base_blob_sha": "82597289b59c869db7ad6efe32b3c30166f0e9a3",
+          "old": "ما اجمله القران الكريم. لكن ركن التوحيد الايمان بالله هذا واضح الشهادتين ﴿والهكم اله وحد ۖ لآ اله الا هو الرحمن الرحيم﴾ ، ﴿ان في خلق السموت والارض واختلف اليل والنهار والفلك التي تجري في البحر بما ينفع الناس﴾ الي اخر الايات الكريمه الصلاه ﴿الذين يؤمنون بالغيب ويقيمون الصلوه﴾ واقاموا الصلاه هذا تكرر في السوره المباركه ﴿حفظوا۟ علي الصلوت والصلوه الوسطي وقوموا۟ لله قنتين﴾.",
+          "new": "قالوا (ترتفع فيه الأبصار خوفا من هول ما تشاهده)",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2417",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "p"
+          ],
+          "base_blob_sha": "82597289b59c869db7ad6efe32b3c30166f0e9a3",
+          "old": 6,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2417",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "q"
+          ],
+          "base_blob_sha": "82597289b59c869db7ad6efe32b3c30166f0e9a3",
+          "old": "﴿إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍ تَشْخَصُ فِيهِ ٱلْأَبْصَـٰرُ﴾ قالوا (ترتفع فيه الأبصار خوفا من هول ما تشاهده)\nفمعنى ﴿تَشْخَصُ﴾ ترتفع، وبعضهم يقول: لا تطرَفُ مِنْ شدة الهول - لا تطرف لا هنا ولا هناك - نسأل الله السلامة.\nمن فوائد الآيات:\nبيان فضيلة مكة التي دعا لها نبي الله إبراهيم عليه الصلاة والسلام: لذلك قال ﴿رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ﴾ إلى آخر الآية الكريمة.",
+          "new": "﴿إِنَّمَا يُؤَخِّرُهُمْ لِيَوْمٍۢ تَشْخَصُ فِيهِ ٱلْأَبْصَٰرُ﴾ [إبراهيم: 42] قالوا (ترتفع فيه الأبصار خوفا من هول ما تشاهده)\nفمعنى ﴿تَشْخَصُ﴾ [إبراهيم: 42] ترتفع، وبعضهم يقول: لا تطرَفُ مِنْ شدة الهول - لا تطرف لا هنا ولا هناك - نسأل الله السلامة.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-608.md",
+      "source_lines": [
+        294,
+        310
+      ],
+      "evidence": "Exact two source paragraphs about fixed gaze; ends before unrelated transition to Ibrahim prayer, no change to lesson body.",
+      "site_applied": false
+    },
+    {
+      "original_row": 24881,
+      "row_id": "batch-562.md:56f7825a3bca:709",
+      "lesson": "L1995",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            9,
+            "a"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": "﴿ء ٱلحسنى ولا تجهر بصلاتك ولا تخافت بها",
+          "new": "﴿وَلَا تَجْهَرْ بِصَلَاتِكَ﴾ [الإسراء: 110]، بقراءتك؛ لأنه كان إذا جهر بقراءة القرآن سبه المشركون وسبوا القرآن.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            9,
+            "sec"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            9,
+            "p"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": 0,
+          "new": 37,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            9,
+            "q"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": "﴿ٓءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًا﴾ يعني قلت يا رب يا رحمن يا رحيم يا الله فأنت تدعو الله هي كلها أسماء لله جَلَّ وَعَلَا، ليس كما يزعم بعضهم إذا الله إله والرحمن إله لا، كل الله، الرحمن، الملك، القدوس، هي أسماء من أسماء الله الحسنى.\n﴿وَلَا تَجْهَرْ بِصَلَاتِكَ﴾ [الإسراء: 110]، بقراءتك؛ لأنه كان إذا جهر بقراءة القرآن سبه المشركون وسبوا القرآن.",
+          "new": "﴿وَلَا تَجْهَرْ بِصَلَاتِكَ﴾ [الإسراء: 110]، بقراءتك؛ لأنه كان إذا جهر بقراءة القرآن سبه المشركون وسبوا القرآن.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "ca862e70dd32813a483985ac2dba13571cf906c5",
+          "old": "﴿ٓءُ ٱلْحُسْنَىٰ ۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًا﴾ يعني قلت يا رب يا رحمن يا رحيم يا الله فأنت تدعو الله هي كلها أسماء لله جَلَّ وَعَلَا، ليس كما يزعم بعضهم إذا الله إله والرحمن إله لا، كل الله، الرحمن، الملك، القدوس، هي أسماء من أسماء الله الحسنى.\n﴿وَلَا تَجْهَرْ بِصَلَاتِكَ﴾ [الإسراء: 110]، بقراءتك؛ لأنه كان إذا جهر بقراءة القرآن سبه المشركون وسبوا القرآن.",
+          "new": "﴿وَلَا تَجْهَرْ بِصَلَاتِكَ﴾ [الإسراء: 110]، بقراءتك؛ لأنه كان إذا جهر بقراءة القرآن سبه المشركون وسبوا القرآن.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-562.md",
+      "source_lines": [
+        709,
+        726
+      ],
+      "evidence": "Report explicitly allows selecting independent specific prayer-recitation excerpt rather than broken previous clause. Exact paragraph and matching fw.",
+      "site_applied": false
+    }
+  ]
+}
