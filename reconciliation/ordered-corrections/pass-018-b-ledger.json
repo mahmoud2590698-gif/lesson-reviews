@@ -1,0 +1,1200 @@
+{
+  "pass_no": 18,
+  "status": "partial_not_delivered",
+  "first_row": 6740,
+  "last_screened_row": 6849,
+  "next_row": 6850,
+  "pair_count": 6,
+  "delivery_ready": false,
+  "applied": false,
+  "previous_ledger": "pass-018-a-ledger.json",
+  "previous_part_pair_count": 5,
+  "rows": [
+    {
+      "row": 6740,
+      "id": "pending-319.md:182f7c67da21:21",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L21-L23",
+      "lesson": "L996 / L997 / L999",
+      "topic": "sec[1] | sec[2] | sec[3] | sec[4]",
+      "state": "ملخص للمعلّقات السابقة؛ يُحفظ الإسناد للتقرير دون عدّه قاعدة جديدة",
+      "proposals": []
+    },
+    {
+      "row": 6741,
+      "id": "pending-319.md:182f7c67da21:24/P26-27",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L26-L27",
+      "lesson": "L996 / L997 / L998 / L999",
+      "topic": "",
+      "state": "ملخص للمعلّقات السابقة؛ يُحفظ الإسناد للتقرير دون عدّه قاعدة جديدة",
+      "proposals": []
+    },
+    {
+      "row": 6742,
+      "id": "batch-320.md:2d70ef88b271:1/P3-3",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6743,
+      "id": "batch-320.md:2d70ef88b271:1/P5-5",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6744,
+      "id": "batch-320.md:2d70ef88b271:11",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L11-L17",
+      "lesson": "L1000",
+      "topic": "الفقرة 2",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6745,
+      "id": "batch-320.md:2d70ef88b271:18",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L18-L24",
+      "lesson": "L1000",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6746,
+      "id": "batch-320.md:2d70ef88b271:25",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L25-L31",
+      "lesson": "L1000",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6747,
+      "id": "batch-320.md:2d70ef88b271:32",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L32-L38",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6747,
+          "lesson": "L1000",
+          "old": "﴿لَهُ ٱلْمُلْكُ وَلَهُ ٱلْحَمْدُ ۖ وَهُوَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌ﴾ [التغابن: 1]",
+          "new": "له الملك وله الحمد وهو على كل شيء قدير",
+          "layer": "متن",
+          "location": "فريضة الحج على المستطيع، الفقرة 4 (sec[1])",
+          "live": "https://drmohamedhamed.com/lesson/L1000/",
+          "data": "https://drmohamedhamed.com/data/l/L1000.json",
+          "refs": [
+            "https://sunnah.com/muslim:1218a"
+          ],
+          "why": "رفع وسم القرآن عن جزء من ذكر الصفا، بلا حذف ألفاظ الذكر"
+        }
+      ]
+    },
+    {
+      "row": 6748,
+      "id": "batch-320.md:2d70ef88b271:39",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L39-L45",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6749,
+      "id": "batch-320.md:2d70ef88b271:46",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L46-L52",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص القديم الكامل لم يطابق الموضع الحالي؛ يحتاج تعيينًا أو تحققًا إضافيًا",
+      "proposals": []
+    },
+    {
+      "row": 6750,
+      "id": "batch-320.md:2d70ef88b271:53",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L53-L59",
+      "lesson": "L1000",
+      "topic": "الفقرة 1",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6751,
+      "id": "batch-320.md:2d70ef88b271:60",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L60-L66",
+      "lesson": "L1000",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6752,
+      "id": "batch-320.md:2d70ef88b271:67",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L67-L73",
+      "lesson": "L1000",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6753,
+      "id": "batch-320.md:2d70ef88b271:74",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L74-L80",
+      "lesson": "L1000",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6754,
+      "id": "batch-320.md:2d70ef88b271:81",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L81-L87",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6755,
+      "id": "batch-320.md:2d70ef88b271:88",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L88-L94",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6756,
+      "id": "batch-320.md:2d70ef88b271:95",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L95-L101",
+      "lesson": "L1000",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6756,
+          "lesson": "L1000",
+          "old": "وقال إِلَّا كل شيء من أمر الجاهلية تحت قدميَّ موضوع.",
+          "new": "وقال: «ألا، كل شيء من أمر الجاهلية تحت قدميَّ موضوع».",
+          "layer": "متن",
+          "location": "حرمة الدماء والأموال والأعراض، الفقرة 1 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L1000/",
+          "data": "https://drmohamedhamed.com/data/l/L1000.json",
+          "refs": [
+            "https://sunnah.com/muslim:1218a"
+          ],
+          "why": "تصحيح أداة التنبيه في حدود الشاهد المطبوع"
+        }
+      ]
+    },
+    {
+      "row": 6757,
+      "id": "batch-320.md:2d70ef88b271:102",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L102-L108",
+      "lesson": "L1000",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6758,
+      "id": "batch-320.md:2d70ef88b271:109",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L109-L115",
+      "lesson": "L1000",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6759,
+      "id": "batch-320.md:2d70ef88b271:116",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L116-L122",
+      "lesson": "L1000",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6760,
+      "id": "batch-320.md:2d70ef88b271:123",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L123-L129",
+      "lesson": "L1000",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6761,
+      "id": "batch-320.md:2d70ef88b271:130",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L130-L136",
+      "lesson": "L1000",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6762,
+      "id": "batch-320.md:2d70ef88b271:137",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L137-L143",
+      "lesson": "L1000",
+      "topic": "الفقرة 5",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6763,
+      "id": "batch-320.md:2d70ef88b271:144",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L144-L152",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6764,
+      "id": "batch-320.md:2d70ef88b271:153",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L153-L161",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6765,
+      "id": "batch-320.md:2d70ef88b271:162",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L162-L170",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6766,
+      "id": "batch-320.md:2d70ef88b271:171",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L171-L181",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6767,
+      "id": "batch-320.md:2d70ef88b271:182",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L182-L190",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6768,
+      "id": "batch-320.md:2d70ef88b271:195",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L195-L201",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6769,
+      "id": "batch-320.md:2d70ef88b271:202",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L202-L208",
+      "lesson": "L1001",
+      "topic": "الفقرة 3",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6770,
+      "id": "batch-320.md:2d70ef88b271:209",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L209-L215",
+      "lesson": "L1001",
+      "topic": "الفقرة 3",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6771,
+      "id": "batch-320.md:2d70ef88b271:216",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L216-L222",
+      "lesson": "L1001",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6772,
+      "id": "batch-320.md:2d70ef88b271:223",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L223-L229",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6773,
+      "id": "batch-320.md:2d70ef88b271:230",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L230-L236",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6774,
+      "id": "batch-320.md:2d70ef88b271:237",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L237-L243",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6775,
+      "id": "batch-320.md:2d70ef88b271:244",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L244-L250",
+      "lesson": "L1001",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص القديم الكامل لم يطابق الموضع الحالي؛ يحتاج تعيينًا أو تحققًا إضافيًا",
+      "proposals": []
+    },
+    {
+      "row": 6776,
+      "id": "batch-320.md:2d70ef88b271:251",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L251-L257",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6777,
+      "id": "batch-320.md:2d70ef88b271:258",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L258-L264",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6778,
+      "id": "batch-320.md:2d70ef88b271:265",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L265-L271",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6779,
+      "id": "batch-320.md:2d70ef88b271:272",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L272-L278",
+      "lesson": "L1001",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6780,
+      "id": "batch-320.md:2d70ef88b271:279",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L279-L285",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6781,
+      "id": "batch-320.md:2d70ef88b271:286",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L286-L292",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6782,
+      "id": "batch-320.md:2d70ef88b271:293",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L293-L299",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6783,
+      "id": "batch-320.md:2d70ef88b271:300",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L300-L306",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6784,
+      "id": "batch-320.md:2d70ef88b271:307",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L307-L313",
+      "lesson": "L1001",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6785,
+      "id": "batch-320.md:2d70ef88b271:314",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L314-L320",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6786,
+      "id": "batch-320.md:2d70ef88b271:321",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L321-L327",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6787,
+      "id": "batch-320.md:2d70ef88b271:328",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L328-L334",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6788,
+      "id": "batch-320.md:2d70ef88b271:335",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L335-L341",
+      "lesson": "L1001",
+      "topic": "الفقرة 6",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6789,
+      "id": "batch-320.md:2d70ef88b271:342",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L342-L348",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6790,
+      "id": "batch-320.md:2d70ef88b271:349",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L349-L355",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6791,
+      "id": "batch-320.md:2d70ef88b271:356",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L356-L362",
+      "lesson": "L1001",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6791,
+          "lesson": "L1001",
+          "old": "نسأل الله السلامة أقول ما تسمعون وأستغفر الله لي ولكم الحمد لله رب العالمين،",
+          "new": "نسأل الله السلامة. أقول ما تسمعون وأستغفر الله لي ولكم.\nالحمد لله رب العالمين،",
+          "layer": "متن",
+          "location": "الغفلة عن ذكر الله، الفقرة 3 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L1001/",
+          "data": "https://drmohamedhamed.com/data/l/L1001.json",
+          "refs": [],
+          "why": "فصل نهاية الخطبة الأولى عن افتتاح الثانية دون تغيير لفظ"
+        }
+      ]
+    },
+    {
+      "row": 6792,
+      "id": "batch-320.md:2d70ef88b271:363",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L363-L369",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6793,
+      "id": "batch-320.md:2d70ef88b271:370",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L370-L376",
+      "lesson": "L1001",
+      "topic": "الفقرة 6",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6794,
+      "id": "batch-320.md:2d70ef88b271:377",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L377-L383",
+      "lesson": "L1001",
+      "topic": "الفقرة 6",
+      "state": "مقترح موثق للوسم فقط؛ لفظ السؤال يبقى سماع",
+      "proposals": [
+        {
+          "row": 6794,
+          "lesson": "L1001",
+          "old": "إِلَّا ﴿تُرِيدُ أَن تَكُونَ مِنَ﴾ [القصص: 19] الناجين. إِلَّا ﴿تُرِيدُ أَن تَكُونَ مِنَ﴾ [القصص: 19] الفائزين،",
+          "new": "إِلَّا تريد أن تكون من الناجين. إِلَّا تريد أن تكون من الفائزين،",
+          "layer": "متن",
+          "location": "الغفلة عن ذكر الله، الفقرة 6 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L1001/",
+          "data": "https://drmohamedhamed.com/data/l/L1001.json",
+          "refs": [
+            "https://quran.com/28/19"
+          ],
+          "why": "إزالة الوسم والعزو الدخيل فقط؛ قراءة أداة الاستفهام تبقى على السماع"
+        }
+      ]
+    },
+    {
+      "row": 6795,
+      "id": "batch-320.md:2d70ef88b271:384",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L384-L390",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6796,
+      "id": "batch-320.md:2d70ef88b271:391",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L391-L397",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6797,
+      "id": "batch-320.md:2d70ef88b271:398",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L398-L404",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6798,
+      "id": "batch-320.md:2d70ef88b271:405",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L405-L411",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6799,
+      "id": "batch-320.md:2d70ef88b271:412",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L412-L418",
+      "lesson": "L1001",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6800,
+      "id": "batch-320.md:2d70ef88b271:419",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L419-L425",
+      "lesson": "L1001",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6800,
+          "lesson": "L1001",
+          "old": "أجمل هذا اللقاء أن تلقى الله وهو راض عنك، أن تلقى الله.\nوقد غفر ذنبك، أن تلقى الله. وقد تقبل عملك",
+          "new": "أجمل هذا اللقاء أن تلقى الله وهو راضٍ عنك، أن تلقى الله وقد غفر ذنبك، أن تلقى الله وقد تقبل عملك",
+          "layer": "متن",
+          "location": "الأئمة يهدون بأمر الله، الفقرة 2 (sec[5])",
+          "live": "https://drmohamedhamed.com/lesson/L1001/",
+          "data": "https://drmohamedhamed.com/data/l/L1001.json",
+          "refs": [],
+          "why": "وصل الجمل كما وردت عبر نهاية الفقرة وبداية التي تليها، دون استدراك كلام"
+        }
+      ]
+    },
+    {
+      "row": 6801,
+      "id": "batch-320.md:2d70ef88b271:426",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L426-L432",
+      "lesson": "L1001",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6802,
+      "id": "batch-320.md:2d70ef88b271:433",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L433-L439",
+      "lesson": "L1001",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6803,
+      "id": "batch-320.md:2d70ef88b271:440",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L440-L446",
+      "lesson": "L1001",
+      "topic": "الفقرة 6",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6804,
+      "id": "batch-320.md:2d70ef88b271:447",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L447-L455",
+      "lesson": "L1001",
+      "topic": "",
+      "state": "معلّق: النص القديم الكامل لم يطابق الموضع الحالي؛ يحتاج تعيينًا أو تحققًا إضافيًا",
+      "proposals": []
+    },
+    {
+      "row": 6805,
+      "id": "batch-320.md:2d70ef88b271:456",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L456-L464",
+      "lesson": "L1001",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6806,
+      "id": "batch-320.md:2d70ef88b271:465",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L465-L476",
+      "lesson": "L1001",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6807,
+      "id": "batch-320.md:2d70ef88b271:481",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L481-L487",
+      "lesson": "L1002",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6808,
+      "id": "batch-320.md:2d70ef88b271:488",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L488-L494",
+      "lesson": "L1002",
+      "topic": "الفقرة 2",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6809,
+      "id": "batch-320.md:2d70ef88b271:495",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L495-L501",
+      "lesson": "L1002",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6810,
+      "id": "batch-320.md:2d70ef88b271:502",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L502-L510",
+      "lesson": "L1002",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6811,
+      "id": "batch-320.md:2d70ef88b271:511",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L511-L519",
+      "lesson": "L1002",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6812,
+      "id": "batch-320.md:2d70ef88b271:520",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L520-L528",
+      "lesson": "L1002",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6813,
+      "id": "batch-320.md:2d70ef88b271:533",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L533-L539",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6814,
+      "id": "batch-320.md:2d70ef88b271:540",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L540-L546",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6815,
+      "id": "batch-320.md:2d70ef88b271:547",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L547-L553",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6816,
+      "id": "batch-320.md:2d70ef88b271:554",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L554-L560",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6817,
+      "id": "batch-320.md:2d70ef88b271:561",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L561-L567",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6818,
+      "id": "batch-320.md:2d70ef88b271:568",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L568-L574",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6819,
+      "id": "batch-320.md:2d70ef88b271:575",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L575-L581",
+      "lesson": "L1003",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6820,
+      "id": "batch-320.md:2d70ef88b271:582",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L582-L588",
+      "lesson": "L1003",
+      "topic": "الفقرة 1",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6821,
+      "id": "batch-320.md:2d70ef88b271:589",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L589-L595",
+      "lesson": "L1003",
+      "topic": "الفقرة 1",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6822,
+      "id": "batch-320.md:2d70ef88b271:596",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L596-L602",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6823,
+      "id": "batch-320.md:2d70ef88b271:603",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L603-L609",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6824,
+      "id": "batch-320.md:2d70ef88b271:610",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L610-L616",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6824,
+          "lesson": "L1003",
+          "old": "«رُبَّ صائمٍ ليس له من صيامه إلا الجوع والعطش» (رواه ابن ماجه 1690)",
+          "new": "«رُبَّ صائمٍ ليس له من صيامه إلا الجوع» (رواه ابن ماجه 1690)",
+          "layer": "متن",
+          "location": "خلل الصوم وإعادته، الفقرة 3 (sec[2])",
+          "live": "https://drmohamedhamed.com/lesson/L1003/",
+          "data": "https://drmohamedhamed.com/data/l/L1003.json",
+          "refs": [
+            "https://sunnah.com/ibnmajah:1690"
+          ],
+          "why": "ضبط لفظ الاقتباس المطبوع وفق المرجع المعيّن وحده؛ لا تغيير للشرح اللاحق"
+        }
+      ]
+    },
+    {
+      "row": 6825,
+      "id": "batch-320.md:2d70ef88b271:617",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L617-L623",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6826,
+      "id": "batch-320.md:2d70ef88b271:624",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L624-L630",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6827,
+      "id": "batch-320.md:2d70ef88b271:631",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L631-L637",
+      "lesson": "L1003",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6828,
+      "id": "batch-320.md:2d70ef88b271:638",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L638-L644",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6829,
+      "id": "batch-320.md:2d70ef88b271:645",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L645-L651",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6830,
+      "id": "batch-320.md:2d70ef88b271:652",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L652-L658",
+      "lesson": "L1003",
+      "topic": "الفقرة 4",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6831,
+      "id": "batch-320.md:2d70ef88b271:659",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L659-L665",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6832,
+      "id": "batch-320.md:2d70ef88b271:666",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L666-L672",
+      "lesson": "L1003",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير موجود في البيانات الحية؛ يحتاج قرار حدود أو عزو أو تحرير لا يُفترض من التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6833,
+      "id": "batch-320.md:2d70ef88b271:673",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L673-L679",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6834,
+      "id": "batch-320.md:2d70ef88b271:680",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L680-L686",
+      "lesson": "L1003",
+      "topic": "الفقرة 1",
+      "state": "التصحيح المحدد موجود بالفعل في المتن الحي؛ القرار الآخر، إن وجد، لا يُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 6835,
+      "id": "batch-320.md:2d70ef88b271:687",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L687-L693",
+      "lesson": "L1003",
+      "topic": "الفقرة 3",
+      "state": "معلّق: التسجيل أو حدود الاقتباس لازمة للحسم",
+      "proposals": []
+    },
+    {
+      "row": 6836,
+      "id": "batch-320.md:2d70ef88b271:694",
+      "report": "batch-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-320.md#L694-L702",
+      "lesson": "L1003",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة وحدها ومطابقتها بالمتن، لا تعديل على نص مخمّن",
+      "proposals": []
+    },
+    {
+      "row": 6837,
+      "id": "pending-320.md:0a6ba88981a3:1/P3-3",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L3-L3",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6838,
+      "id": "pending-320.md:0a6ba88981a3:1/P5-5",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6839,
+      "id": "pending-320.md:0a6ba88981a3:7",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L7-L8",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6840,
+      "id": "pending-320.md:0a6ba88981a3:9",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L9-L9",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6841,
+      "id": "pending-320.md:0a6ba88981a3:10",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L10-L10",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6842,
+      "id": "pending-320.md:0a6ba88981a3:11",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L11-L11",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6843,
+      "id": "pending-320.md:0a6ba88981a3:12",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L12-L13",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6844,
+      "id": "pending-320.md:0a6ba88981a3:14",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L14-L15",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6845,
+      "id": "pending-320.md:0a6ba88981a3:16",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L16-L16",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6846,
+      "id": "pending-320.md:0a6ba88981a3:17",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L17-L17",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6847,
+      "id": "pending-320.md:0a6ba88981a3:18",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L18-L19",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6848,
+      "id": "pending-320.md:0a6ba88981a3:20/P22-23",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L22-L23",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "ملخص للمعلّقات السابقة؛ يُحفظ الإسناد للتقرير دون عدّه قاعدة جديدة",
+      "proposals": []
+    },
+    {
+      "row": 6849,
+      "id": "pending-320.md:0a6ba88981a3:24",
+      "report": "pending-320.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-320.md#L24-L24",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق توثيقي أو ملخص قرارات، لا قاعدة استبدال مستقلة",
+      "proposals": []
+    }
+  ]
+}

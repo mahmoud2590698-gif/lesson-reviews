@@ -1,0 +1,330 @@
+{
+  "round": "pending-review",
+  "batch": 30,
+  "base_review_head": "ad1c2ae0397244dff852732301e466b3f641832d",
+  "observed_utc": "2026-12-15T18:11:27.018711+00:00",
+  "first_original_row": 1391,
+  "last_original_row": 1414,
+  "reviewed": 16,
+  "closed": 10,
+  "partial": 3,
+  "listening": 3,
+  "non_executable_context": 0,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1418,
+  "evidence_by_lesson": {
+    "L79": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L79/",
+        "sha256": "4138a44ac1a39618ea127d197f7db1332772670ee1da9b50e221885a055d9a78"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L79.json",
+        "sha256": "6cf4b7f4e9b38ab22857583f630fa441903e6fe7e499d6cd507c14225c920c51"
+      }
+    },
+    "L80": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L80/",
+        "sha256": "56b713de121fb5547b9c376b68c6c1f062109f1b1c926ad329583b56435ff47a"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L80.json",
+        "sha256": "0135af11592b013d437bd71e1b990431fbf9b4b9ac6e3d41b40f2fb49169f2b4"
+      }
+    },
+    "L81": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L81/",
+        "sha256": "eb5250d1ac97ea26bfe80800767dfd87683a0bfa8843d7ec5f63b60327b3734b"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L81.json",
+        "sha256": "0330f9f8ee1494e3ce8b578b61637869f1c3e04969165dade15c2e74712b92b4"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L81.json",
+        "sha256": "ef4ffa8b9703133502c2c150e4fd0f3bbc56a93ac1ef1d877a3de71975e76f3a"
+      }
+    },
+    "L82": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L82/",
+        "sha256": "1c055045aa3c93dfd27a8524fdd7fce724d9353e27796f281a9732fdcb2770f3"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L82.json",
+        "sha256": "0f4d93b20639f1120b22096b38a465072cf44b440bd2c267f4a64383d81d2498"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L82.json",
+        "sha256": "fd1511d692f4ccdbb612b0d0e3cbb317db3352e66e32d12653f5ebf42f652cd6"
+      }
+    },
+    "L83": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L83/",
+        "sha256": "d335573196be86c3797d2a75940427f6c52a793203eae5c808df0f094601a5fe"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L83.json",
+        "sha256": "8ab942464d35d82b3928d40ab0997c8b9e74103903b2cfc67a7c6824c7ad6123"
+      }
+    },
+    "L84": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L84/",
+        "sha256": "6852c0dd4dae8484d84c21c058cb8cb37cdb68a5dea5d67c0881c7ab93a473d8"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L84.json",
+        "sha256": "1bc524fd3c26def046fd7e2ee83b00a5dba921e53e5fddbd221a9844379b4efc"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1391,
+      "row_id": "batch-095.md:f430dd9ad0e4:19",
+      "lesson": "L79",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 95](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L79/index.html#L95): سياق الثلاثة الذين أرادوا ترك الزواج ودوام الصوم والقيام له لفظه في البخاري: «لأخشاكم لله وأتقاكم له». الترتيب المعروض يوافق جملة وردت في سياق آخر، سؤال عمر بن أبي سلمة عن قبلة الصائم، الذي مرّ في L73. يُفصل لفظ كل واقعة عن الأخرى. [حديث الثلاثة](https://sunnah.com/bukhari:5063) · [حديث قبلة الصائم](https://sunnah.com/muslim:1108)",
+      "status": "closed_no_new_edit",
+      "decision": "السياق الحالي يعرض «أما والله إني لأخشاكم لله وأتقاكم له» بعزو البخاري 5063، فلا خلط بترتيب رواية قبلة الصائم في هذا الموضع.",
+      "evidence_lessons": [
+        "L79"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:5063",
+        "https://sunnah.com/muslim:1108"
+      ]
+    },
+    {
+      "original_row": 1392,
+      "row_id": "batch-095.md:f430dd9ad0e4:20",
+      "lesson": "L79",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 88](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L79/index.html#L88): التخريج يظهر وسط «فيما أخرجه الطبراني»، ثم تتكرر بداية مثل السراج، وتتكرر خاتمته في أول السطر التالي. المطلوب نقل العزو بعد تمام المثل، وفصل إعادة الشرح عن نص الحديث.",
+      "status": "structural",
+      "decision": "[11] ما زالت بعد «فيما» قبل «أخرجه الطبراني» وداخل جملة الشرح. تُربط بنهاية المثل المقتبس بعد «ويحرق نفسه»، ويُكتفى بالتخريج الخارجي هناك. لا تُحذف إعادة الشيخ من المتن.",
+      "evidence_lessons": [
+        "L79"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1396,
+      "row_id": "batch-095.md:f430dd9ad0e4:26",
+      "lesson": "L80",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 86](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L80/index.html#L86): «إن الأبرار لفي نعيم» موجودة فعلًا في [الانفطار: 13](https://quran.com/82/13) و[المطففين: 22](https://quran.com/83/22). المتن اختار الأولى والحاشية اختارت الثانية. ده تضارب إحالة، لا خطأ في ألفاظ الآية؛ يُوحّد العزو أو يُذكر الموضعان.",
+      "status": "closed_no_new_edit",
+      "decision": "حاشية [11] وخريطة العرض تحيلان إلى الانفطار 13، مثل المتن. ورود الجملة في المطففين 22 كذلك ليس خطأ لفظيًا.",
+      "evidence_lessons": [
+        "L80"
+      ],
+      "comparison_refs": [
+        "https://quran.com/82/13",
+        "https://quran.com/83/22"
+      ]
+    },
+    {
+      "original_row": 1397,
+      "row_id": "batch-095.md:f430dd9ad0e4:27",
+      "lesson": "L80",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L80/index.html#L102): بعد «اللهم» في الدعاء الختامي تُطبع البقرة 200–202 كاملة، من الأمر بعد قضاء المناسك إلى «سريع الحساب»، بدل فصل صيغة الدعاء داخل 201. نفس التوسع اللي ظهر في L78، لكن هنا أوضح لأنه داخل الدعاء نفسه. [البقرة: 201](<https://quran.com/ar/al-baqarah/201?utm_source=chatgpt.com>)\n\n**٢٩١ صفحة مختلفة**، والعداد ثابت لأن دي إعادة مراجعة. التالي **L81–L84**. من غير تعديل أو اختبار أو دمج.",
+      "status": "closed_no_new_edit",
+      "decision": "الدعاء الحالي بعد «اللهم» متصل من «آتنا في الدنيا حسنة» إلى «وقنا عذاب النار»، بلا إدراج البقرة 200–202 كاملة. لا تعديل.",
+      "evidence_lessons": [
+        "L80"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/201"
+      ]
+    },
+    {
+      "original_row": 1401,
+      "row_id": "batch-096.md:7cc59e58ed43:8",
+      "lesson": "L81",
+      "original_location": "الحاشية [12]",
+      "report": "3. [الحاشية [١٢]](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L81/index.html#L76): أُخرج تنبيه التخريج من المتن، لكن ظل مربوطًا بعبارة «لم ينزل في التوراة… مثلها» مع أنه يحيل للبخاري في قصة أبي سعيد بن المعلّى. اللفظ المذكور موجود في قصة أُبيّ بن كعب عند الترمذي؛ يُفصل عزو الروايتين. [البخاري](https://sunnah.com/bukhari:4474) · [الترمذي](https://sunnah.com/tirmidhi:2875)",
+      "status": "structural",
+      "decision": "[12] ما زالت على جملة نفي نزول مثل الفاتحة في الكتب، لكنها تفتتح بتخريج البخاري لقصة أبي سعيد بن المعلّى. يخصَّص عزو هذا الشاهد لطريق أُبيّ عند الترمذي، ويبقى البخاري للشاهد السابق. لا يُسوّى اللفظ الشفهي آليًا.",
+      "evidence_lessons": [
+        "L81"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4474",
+        "https://sunnah.com/tirmidhi:2875"
+      ]
+    },
+    {
+      "original_row": 1402,
+      "row_id": "batch-096.md:7cc59e58ed43:9",
+      "lesson": "L81",
+      "original_location": "المقتطف 275",
+      "report": "4. [شرح «الإنسان لا محالة عابد»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L81/index.html#L88): المتن و[المقتطف ٢٧٥](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L81.json) يضعان «ومن الناس من يعبد» في قوس قرآني ثم يكملان بـ«غير الله». دي مقابلة من الشرح، مش تتمة الشاهد؛ الآية تقول «ومن الناس من يعبد الله على حرف». الخلل قديم ومتكرر في المقتطف. [الحج: ١١](https://quran.com/22/11)",
+      "status": "structural",
+      "decision": "في بيانات المقتطف الجملة الثانية «ومن الناس من يعبد غير الله» شرح غير موسوم، لكن المتن الحي يوسم صدرها وسم قرآن. يُرفع الوسم عن الصدر الثاني فقط، دون مسّ الشاهد الأول المشار إليه أو إعادة كتابة الشرح.",
+      "evidence_lessons": [
+        "L81"
+      ],
+      "comparison_refs": [
+        "https://quran.com/22/11"
+      ]
+    },
+    {
+      "original_row": 1404,
+      "row_id": "batch-096.md:7cc59e58ed43:13",
+      "lesson": "L82",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [جواب النبي عن ابن جدعان](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L82/index.html#L73): المتن ينقل التعليل ويسقط الجواب المباشر على سؤال عائشة: «لا ينفعه». كمان لازم يتفصل كلام الشرح «ما كان يؤمن بالله…» عن لفظ الرواية. السقط موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L82/index.html#L77). [صحيح مسلم](https://sunnah.com/muslim:214)",
+      "status": "partial",
+      "decision": "العرض لا يذكر الجواب الصريح «لا ينفعه» في موضعه. يُذكر الجواب في حاشية موثقة، ويُميَّز شرح «ما كان يؤمن بالله» عن الرواية؛ لا يُدرج الجواب في التفريغ بلا سماع.",
+      "evidence_lessons": [
+        "L82"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:214"
+      ]
+    },
+    {
+      "original_row": 1405,
+      "row_id": "batch-096.md:7cc59e58ed43:14",
+      "lesson": "L82",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديثا رد العمل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L82/index.html#L78): علامتا [١٧] و[١٦] بتفصلان ضبط «رَدٌّ» عن الحروف في الاقتباسين. ده عيب ظهر بعد نقل التخريج من موضعه؛ الكلمتان كانتا سليمتين في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L82/index.html#L82).",
+      "status": "structural",
+      "decision": "في العرض الحالي لا تفصل العلامتان بين حرفي «رد»، لكنهما داخل قوسي الروايتين مباشرة بعد الكلمة. تُوضع كل علامة خارج قوس روايتها؛ لا تغيير في لفظ الحديث.",
+      "evidence_lessons": [
+        "L82"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1406,
+      "row_id": "batch-096.md:7cc59e58ed43:15",
+      "lesson": "L82",
+      "original_location": "المقتطف 279 | المقتطف 278",
+      "report": "4. [شرح ترتيب العبادة والاستعانة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L82/index.html#L82): المتن و[المقتطف ٢٧٩](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L82.json) يعرضان الآية كاملة على جانبي «أتبع الله قوله… بقوله…». المقصود المقابلة بين شطريها. وفي [المقتطف ٢٧٨](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L82.json) توسّع الوسم لعبارة «أن يكون عبدًا لله» من كلام الشرح، مع أنها عادية في [المتن الحالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L82/index.html#L67).",
+      "status": "partial",
+      "decision": "العرض وبيانات المقتطف يفرقان الآن بين شطري الفاتحة، ووصف 278 لا يوسم «أن يكون عبدًا لله». بقي في المتن و279 تكرار «وإياك نستعين» عاديًا ثم موسومًا؛ يلزم تمييز التكرار المنطوق من تكرار العرض قبل الحذف.",
+      "evidence_lessons": [
+        "L82"
+      ],
+      "comparison_refs": [
+        "https://quran.com/1/5"
+      ]
+    },
+    {
+      "original_row": 1407,
+      "row_id": "batch-096.md:7cc59e58ed43:18",
+      "lesson": "L83",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الانقلاب عند الفتنة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L83/index.html#L94): «ترك عبادة ربه وانقلب على ما يرضي الله» توهم عكس المعنى المقصود. الآية التالية تقول «انقلب على وجهه». الخلل قديم؛ التسجيل هو اللي يحسم اللفظ الساقط أو المستبدل. [الحج: ١١](https://quran.com/22/11)",
+      "status": "listening",
+      "decision": "التركيب «وترك عبادة ربه وانقلب على ما يرضي الله» قائم في الموضع، والسياق يكشف اضطراب المعنى لكنه لا يثبت اللفظ المنطوق. لا رقعة.",
+      "evidence_lessons": [
+        "L83"
+      ],
+      "comparison_refs": [
+        "https://quran.com/22/11"
+      ]
+    },
+    {
+      "original_row": 1409,
+      "row_id": "batch-096.md:7cc59e58ed43:20",
+      "lesson": "L83",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث الصدقة عن كل سُلامى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L83/index.html#L99): الاقتباس يشمل كلام المحرر «كما في الصحيحين» وتكرار «كل سلام» وشرح الأمثلة. لازم يتفصل لفظ الحديث عن الشرح؛ «سُلامى» هي الكلمة في الرواية، مش «سلام». [البخاري ٢٩٨٩](https://sunnah.com/bukhari:2989)",
+      "status": "partial",
+      "decision": "الاقتباس الحي ما زال يضم العزو والشرح والتكرار، والمصدر يثبت «سُلامى». يصلح عرض الشاهد مستقلاً من المصدر؛ عبارات التفريغ المحيطة تحتاج سماعًا قبل تصحيحها أو القطع منها.",
+      "evidence_lessons": [
+        "L83"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2989"
+      ]
+    },
+    {
+      "original_row": 1410,
+      "row_id": "batch-096.md:7cc59e58ed43:21",
+      "lesson": "L83",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [العبادة في السر والعلن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L83/index.html#L100): ما زال صدر البقرة: ٢٣٥ ونهايته داخل جملة «بعض الناس يعبد الله في العلم… والله كما قال»، ويقطعان الانتقال لآية «يعلم السر وأخفى». الإقحام موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L83/index.html#L106)؛ ما ينفعش نخمن الجملة الأصلية من التشابه اللفظي. [البقرة: ٢٣٥](https://quran.com/2/235) · [طه: ٧](https://quran.com/20/7)",
+      "status": "listening",
+      "decision": "بقي اقتطاع من البقرة 235 بين عبارة «في العلم» والانتقال إلى «يعلم السر وأخفى». لا يُستعاد لفظ الشيخ ولا تُبدّل «العلم» من السياق وحده.",
+      "evidence_lessons": [
+        "L83"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/235",
+        "https://quran.com/20/7"
+      ]
+    },
+    {
+      "original_row": 1411,
+      "row_id": "batch-096.md:7cc59e58ed43:24",
+      "lesson": "L84",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الاحتجاج بالمشيئة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L84/index.html#L97): بعد «وقد قال أهل الشرك» تظهر النحل: ٣٦، وهي خبر من الله عن بعث الرسل، ثم «هذا كلام فاسد». الخطأ قديم. الحجة التي يرد عليها السياق موجودة في الأنعام: ١٤٨، لكن يلزم التسجيل لتحديد ما تلاه الشيخ بالضبط. [النحل: ٣٦](https://quran.com/16/36) · [الأنعام: ١٤٨](https://quran.com/6/148)",
+      "status": "closed_no_new_edit",
+      "decision": "العرض الحالي يورد احتجاج المشركين من النحل 35 مع عزوه، لا خبر بعث الرسل من 36. لا يُستبدل بالأنعام 148 لمجرد تشابه الحجة.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/35",
+        "https://quran.com/16/36"
+      ]
+    },
+    {
+      "original_row": 1412,
+      "row_id": "batch-096.md:7cc59e58ed43:25",
+      "lesson": "L84",
+      "original_location": "الحاشية [7]",
+      "report": "2. [حديث أموال الناس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L84/index.html#L75): اتشال التخريج المطوّل من المتن، لكن فضل جواه جزء من شرح «إنسان استدان…»، وبعده «الله» زائدة، ثم اتكرر الشرح. يُقفل الحديث عند «أتلفه الله» كما في الحاشية [٧] والبخاري. [البخاري ٢٣٨٧](https://sunnah.com/bukhari:2387)",
+      "status": "structural",
+      "decision": "قوس الحديث ينتهي بالفعل عند «أتلفه الله»، و«إنسان استدان» بعد التخريج. الباقي نقل [7] من بين «أتلفه» و«الله» إلى ما بعد القوس؛ لا إعادة صياغة للمتن.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2387"
+      ]
+    },
+    {
+      "original_row": 1413,
+      "row_id": "batch-096.md:7cc59e58ed43:26",
+      "lesson": "L84",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [دعاء «يا حي يا قيوم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L84/index.html#L90): نهاية القسم تعزو صدر الدعاء للترمذي ثم يبتدئ القسم التالي بـ«فأصلح لي شأني كله» خارج الاقتباس. الترمذي يروي الصدر؛ الدعاء بتمامه وارد في وصية فاطمة عند النسائي. [الترمذي ٣٥٢٤](https://sunnah.com/tirmidhi:3524) · [السنن الكبرى للنسائي](https://www.islamweb.net/ar/library/content/406/10629/)",
+      "status": "structural",
+      "decision": "التتمة في أول القسم التالي منفصلة عن الصدر المنسوب للترمذي. إذا عُرض الدعاء كاملًا في مقتطف، تُوصل التتمة بعزو مستقل للرواية المطوّلة، لا تُلحق بعزو الترمذي ولا يُعدّل التفريغ.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3524",
+        "https://www.islamweb.net/ar/library/content/406/10629/"
+      ]
+    },
+    {
+      "original_row": 1414,
+      "row_id": "batch-096.md:7cc59e58ed43:27",
+      "lesson": "L84",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [قصة حذيفة وأبيه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L84/index.html#L87): «لم يقل نريد من نريد محمدًا ﷺ النوم» فيها خلل تفريغ قديم. رواية مسلم تميز سؤال القوم «إنكم تريدون محمدًا؟» عن جواب حذيفة وأبيه «ما نريد إلا المدينة». يُفصل الحوار عن التعليق، وتُراجع «النوم» على التسجيل بدل تخمين بدلها. [مسلم ١٧٨٧](https://sunnah.com/muslim:1787)\n\nالإجمالي ثابت عند **٢٩١ صفحة مميزة**؛ الدفعة إعادة مراجعة. التالي **L85–L88**. لم أعدّل أو أختبر أو أدمج، ولم أفحص الموقع الحي.",
+      "status": "listening",
+      "decision": "رواية مسلم تفصل سؤال القوم عن جواب حذيفة وأبيه. عبارة التفريغ المضطربة وفيها «النوم» ما زالت قائمة؛ لا تُستبدل بلفظ مستنبط.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1787"
+      ]
+    }
+  ]
+}

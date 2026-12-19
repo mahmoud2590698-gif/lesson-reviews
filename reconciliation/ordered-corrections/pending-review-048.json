@@ -1,0 +1,427 @@
+{
+  "round": "pending-review",
+  "batch": 48,
+  "base_review_head": "a5642ecb103911b6244d3a39115bac7ee41e69c9",
+  "observed_utc": "2026-12-16T03:11:12.751026+00:00",
+  "first_original_row": 1768,
+  "last_original_row": 1790,
+  "reviewed": 20,
+  "closed": 15,
+  "partial": 2,
+  "listening": 1,
+  "non_executable_context": 2,
+  "new_occurrences": 4,
+  "site_applied": 0,
+  "next_original_row": 1791,
+  "evidence_by_lesson": {
+    "L169": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L169/",
+        "sha256": "b8424a3ac9f67f7fd6abed4a0f9c428edca15508bc6902c904352fe3cb56ea91"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L169.json",
+        "sha256": "f6e0a0cd604e8c5ab0589ad77941a0e67dfb5d9210a3d1f1ce73ca08900c2fe2"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L169.json",
+        "sha256": "4803210364814a46d9a7e7a84200e513875881c9c590d568ad25a59d39ff0143"
+      }
+    },
+    "L171": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L171/",
+        "sha256": "de97d290ec30f853811290ceb52e491edd074f104b3ec07599f51e04efa978f7"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L171.json",
+        "sha256": "5b1c51790908126d1bf37153409ac49657c7b542356ca4356589c1b9858ec722"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L171.json",
+        "sha256": "90c4ac95bdd7f489e843874c5d0f265df1c20851a29dea7ce9deb42f4de625dc"
+      }
+    },
+    "L170": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L170/",
+        "sha256": "f64f276196a92265c77207b27162428d0414daac42876de110864fa3aa9df775"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L170.json",
+        "sha256": "7c9d459cad55733c4c88a7205a6e5b12c26a59a4fb01967f3eaadc2654a3f6bd"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L170.json",
+        "sha256": "52e2723e9380dd1875fd49b16797a1c9d45657838f45656b15aa3c6207984d3b"
+      }
+    },
+    "L172": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L172/",
+        "sha256": "4754918a05f5cedc1ac7ced2f302e5b59d0c9309f38a5d7b6f21d8d898a4baef"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L172.json",
+        "sha256": "12a100f9df4909f4641fdd6767d1338bacf69b8959e0e74e1de0dec258e450e0"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L172.json",
+        "sha256": "4ba09f7fcaed3cf42a2ab0da35b59359a404223adca329a006544725b0d61f64"
+      }
+    },
+    "L173": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L173/",
+        "sha256": "615361d5de9056c7a0a00c9c75c21d08233c8572efff0e582f693e08f3d13f52"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L173.json",
+        "sha256": "28019b208a4ac0bb022b6934517ca1adc8990156d407813b455675af59034356"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L173.json",
+        "sha256": "d8e1e98d57a643bf957b02d0664faf47fa6e7c6d0079683af08d7a18ba2a49f1"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1768,
+      "row_id": "batch-118.md:9a5326f59277:1/P3-3",
+      "lesson": "L169",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر: L169 يقتبس جواب جبريل دون ركن القدر ويعزوه إلى الصحيحين بصيغة لا تطابقهما، وL171 يعرض عبارة محرّفة بين أقواس القرآن في فائدة عن الإيمان.** الاتنين عيوب في النص المكتوب، ولا يثبتان خطأً في كلام الشيخ من غير سماع.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص لا قرار تنفيذي مستقل. فُحص طرفاه: حديث جبريل في L169 sec[0][1] صار يتضمن القدر ويعزو اللفظ لمسلم 8، وفي L171 زال الدخيل من الفائدة 617 (الصف 1777).",
+      "evidence_lessons": [
+        "L169",
+        "L171"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://quran.com/37/109"
+      ]
+    },
+    {
+      "original_row": 1770,
+      "row_id": "batch-118.md:9a5326f59277:7",
+      "lesson": "L169",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [آخر الفقرة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L169/index.html#L80) يقول «لا شك أن القول بأن الإقرار باللسان وحده كافٍ…»، ولا يظهر الرد إلا في [الفقرة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L169/index.html#L81): «لا شك أن دعوى ذلك غير صحيحة». فَصلُ النفي عن الدعوى ممكن يقلب المعنى لو اتاخدت الفقرة وحدها. يُميَّز القول المردود ويُوصل بردّه.\n",
+      "status": "partial",
+      "decision": "صار الرد ظاهرًا في الفقرة نفسها، لكن الوصل بعد «محققًا للإيمان» وتكرار «لا شك» مع «بل إيمان» ما زال يوهم بإقرار الدعوى. تُحفظ الفقرة والرد كوحدة عند الاقتطاع ويُميَّز القول المردود، ولفظ الانتقال الدقيق للسماع.",
+      "evidence_lessons": [
+        "L169"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1771,
+      "row_id": "batch-118.md:9a5326f59277:8",
+      "lesson": "L169",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [قراءة ابن كثير](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L169/index.html#L98): الشرح يقول «بدون ألف» لكن المثال «أسن» بلا ضبط. الصيغتان المقصودتان **آسِنٍ** و**أَسِنٍ**؛ إظهار الكسرة والمد يخلّي المثال صالحًا للقراءة، بدل الاعتماد على الشرح وحده. [التحرير والتنوير، محمد: 15](<https://quran.com/ar/muhammad/15/tafsirs/arabic-tanweer-tafseer?utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "يعرض المتن والبيانات «ءَاسِنٍۢ» بالمد ثم «أَسِنٍ» لابن كثير في المثال وعبارة ابن عاشور. لا خطأ باقٍ في موضع البلاغ.",
+      "evidence_lessons": [
+        "L169"
+      ],
+      "comparison_refs": [
+        "https://quran-tafsir.net/ashour/sura47-aya15.html"
+      ]
+    },
+    {
+      "original_row": 1773,
+      "row_id": "batch-118.md:9a5326f59277:12",
+      "lesson": "L170",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [قصة السامري](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L170/index.html#L76): «في قول موسى» تعقبه الآيتان من غير فاصل يبيّن المتكلم. موسى قال **«فما خطبك يا سامري»**، و**«بصرت بما لم يبصروا به»** جواب السامري. التفريق هنا مهم لأن التفسير بعده يناقش مَن المقصود بلفظ «الرسول» في جوابه. [الطبري، طه: 95–96](<https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya95.html?utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "يُميّز المتن والبيانات صراحة قول موسى وجواب السامري، مع عزو مستقل للآيتين.",
+      "evidence_lessons": [
+        "L170"
+      ],
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya95.html",
+        "https://quran.com/20/96"
+      ]
+    },
+    {
+      "original_row": 1775,
+      "row_id": "batch-118.md:9a5326f59277:14",
+      "lesson": "L170",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [نقل «تحفة الأريب»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L170/index.html#L89): بقيت «أمرنا كثرنا، وكذلك أمرنا» بصيغة واحدة، وإن اتصلح عرض قراءة يعقوب في [الشاهد المتأخر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L170/index.html#L114). نص أبي حيان يميّز **«أَمَرْنا»** و**«آمَرْنا»**؛ لازم يرجع الفرق إلى موضع النقل نفسه. [تحفة الأريب](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "نقل تحفة الأريب الأول سوّى اللفظين؛ في النقل الثاني فرّق بينهما. يرد فرق التخفيف والمد في الأول دون تغيير مراتب القراءات أو تفسير الشيخ.",
+      "evidence_lessons": [
+        "L170"
+      ],
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "proposals": [
+        {
+          "scope": "L170 sec[5][1]",
+          "before": "أمرنا كثرنا، وكذلك أمرنا وائتمروا",
+          "after": "أَمَرْنا: كثّرنا، وكذلك آمَرْنا، وائتمروا",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1776,
+      "row_id": "batch-118.md:9a5326f59277:15",
+      "lesson": "L170",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [هامش الحديث](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L170/index.html#L118): التخريج يخص [حديث «من أحدث في أمرنا»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L170/index.html#L97)، لكنه ظاهر بعد ختام الدرس بـ21 سطرًا من غير علامة تربطه بالاقتباس. المشكلة مكان الحاشية، لا مجرد اختلاف ترقيم مسلم. [أصل الحديث في الصحيحين](<https://dorar.net/h/xwT1NgWD/osoul?utm_source=chatgpt.com>)\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "للحديث علامة 38 عقب تمامه، والتخريج موجود في جدول الحواشي وفي بيانات النافذة لرقم 38. علة انفصال المرجع زالت في HTML، ولم يُختبر التفاعل، ولا يُحكم على اختلاف الترقيم بهذه المراجعة.",
+      "evidence_lessons": [
+        "L170"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2697",
+        "https://sunnah.com/muslim:1718a"
+      ]
+    },
+    {
+      "original_row": 1777,
+      "row_id": "batch-118.md:9a5326f59277:18",
+      "lesson": "L171",
+      "original_location": "المقتطف 617",
+      "report": "1. [الفائدة المنشورة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L59) و[المقتطف 617](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L171.json) يبدأان بعبارة **«وسلامًا على إبراهيم﴾»** قبل شرح التصديق. العبارة لا تقابل [بداية الكلام في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L118)، ولفظ الآية هو **﴿سَلَامٌ عَلَىٰ إِبْرَاهِيمَ﴾**. المطلوب إزالة الدخيل من الفائدة ومصدرها، مش تصحيح تشكيله والإبقاء عليه. [الصافات: 109](https://quran.com/37/109)\n",
+      "status": "closed_no_new_edit",
+      "decision": "الفائدة الظاهرة والمقتطف 617 يبدآن بالإيمان والتصديق دون دخيل «وسلامًا على إبراهيم». لا يضاف نص الصافات إلى شرح التصديق.",
+      "evidence_lessons": [
+        "L171"
+      ],
+      "comparison_refs": [
+        "https://quran.com/37/109"
+      ]
+    },
+    {
+      "original_row": 1778,
+      "row_id": "batch-118.md:9a5326f59277:19",
+      "lesson": "L171",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [شاهد الانشقاق](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L78): اتصلح اسم السورة من «المطففين» إلى «الانشقاق»، لكن المرجع يذكر الآية **2** وحدها مع أن النص يقول «في الموضعين». العبارة في **2** عن السماء، وتتكرر في **5** بعد ذكر الأرض. [الانشقاق: 2](https://quran.com/84/2) · [الانشقاق: 5](https://quran.com/84/5)\n",
+      "status": "closed_new_confirmed",
+      "decision": "العزو في المتن صار 2 و5، لكن الحاشية 4 في صفحة الدرس وفي بياناتها ما زالت تحيل إلى 2 وحدها. تُطابق بالعزو المزدوج دون تعديل الآية.",
+      "evidence_lessons": [
+        "L171"
+      ],
+      "comparison_refs": [
+        "https://quran.com/84/2",
+        "https://quran.com/84/5"
+      ],
+      "proposals": [
+        {
+          "scope": "L171 notes[3][0]",
+          "before": "آية: «وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ». الانشقاق 2.",
+          "after": "آية: «وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ». الانشقاق 2 و5.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1779,
+      "row_id": "batch-118.md:9a5326f59277:20",
+      "lesson": "L171",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [نقل الفيومي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L82): اتصلح الوزن الأول إلى **فَعَال**، لكن الشرح التالي ما زال يكرر **«الأفعال بالفتح»** بدل **«فَعَال بالفتح»**. المقصود وزن «أذان»، لا جمع «فعل». [المصباح المنير، مادة أذن](<https://www.islamweb.net/ar/library/content/45/52/%D8%A7%D9%84%D8%A3%D9%84%D9%81-%D9%85%D8%B9-%D8%A7%D9%84%D8%B0%D8%A7%D9%84-%D9%88%D9%85%D8%A7-%D9%8A%D8%AB%D9%84%D8%AB%D9%87%D9%85%D8%A7?utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "النقل والشرح بعده يعرضان فَعَال بالفتح؛ «الأفعال» غير موجودة في هذا الموضع.",
+      "evidence_lessons": [
+        "L171"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/4694/14?lang=ar"
+      ]
+    },
+    {
+      "original_row": 1780,
+      "row_id": "batch-118.md:9a5326f59277:21",
+      "lesson": "L171",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [فقرة الشفاعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L92): «ثم استثنى… **في هذه الآية**» تأتي مباشرة بعد البقرة: 254. الاستثناء **«إلا بإذنه»** في الآية **255**، والحاشيتان في الصفحة تميزانهما بالفعل. الأفضل التصريح «ثم جاء الاستثناء في الآية التالية» لتطابق الإحالةُ الحاشيةَ.\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "استُبدلت الإحالة الملتبسة فعلاً بـ«في الآية التالية» بعد البقرة 254 في المتن والبيانات.",
+      "evidence_lessons": [
+        "L171"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/254",
+        "https://quran.com/2/255"
+      ]
+    },
+    {
+      "original_row": 1781,
+      "row_id": "batch-118.md:9a5326f59277:24",
+      "lesson": "L172",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [نقل الطبري](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L172/index.html#L106): «كما قالوا **ماه** فأبدلوا الهاء همزة، فإذا صغروه قالوا **مويل**». نص الطبري يبدأ بالمثال **«ماء»** ويصغّره **«مُوَيْه»**. الهاء المستردّة في التصغير هي دليل القول؛ «مويل» تمحو الدليل. [الطبري، البقرة: 49](<https://www.islamweb.net/ar/library/content/50/169/?idfrom=&amp;idto=&amp;start=&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "أثبتت نسخة الطبري المحققة «أهل، أبدلت»، و«ماء»، و«مويه»، و«في التصغير». يقتصر التصويب على العبارة المنقولة؛ لا تغيير لأمثلة الاشتقاق في كلام الشيخ بعد النقل.",
+      "evidence_lessons": [
+        "L172"
+      ],
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya49.html"
+      ],
+      "proposals": [
+        {
+          "scope": "L172 sec[5][1]",
+          "before": "وأصل آل أهلو أبدلت الهاء همزة كما قالوا ماه فأبدلوا الهاء همزة فإذا صغروه قالوا مويل فردوا الهاء إلى التصغير في التصغير وأخرجوه على أصله",
+          "after": "وأصل آل أهل، أبدلت الهاء همزة، كما قالوا ماء، فأبدلوا الهاء همزة، فإذا صغّروه قالوا مُوَيْه، فردّوا الهاء في التصغير وأخرجوه على أصله",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1782,
+      "row_id": "batch-118.md:9a5326f59277:25",
+      "lesson": "L172",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بيت الشاطبي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L172/index.html#L105): آخره «من **وأو من أبدلة**»، والصواب **«من واوٍ أُبدِلا»**. هنا البيت شاهد على القول الثاني في أصل «آل»، وطباعته الحالية تعوق الاستشهاد به. [حرز الأماني](<https://www.islambook.com/en/library/heritage-0590ibnfirruhshatibi-hirzamani?section=5&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "الشطر في HTML والبيانات «وقد قال بعض الناس من واوٍ أُبدِلا» مطابق للشاطبية؛ لا تكرار للرقعة.",
+      "evidence_lessons": [
+        "L172"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/8363/25?lang=ar"
+      ]
+    },
+    {
+      "original_row": 1783,
+      "row_id": "batch-118.md:9a5326f59277:26",
+      "lesson": "L172",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [تعريف الأصيل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L172/index.html#L82): «ما كان من النهار **بعد العشي**» تكررت مرتين، بينما [آخر شرح المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L172/index.html#L88) يطابق تعريفه بأنه ما بين العصر والمغرب، ويذكر أنه **العشي**. التعارض ثابت في التفريغ، لكن صيغة الاستبدال تُراجع بالسماع. [تفسير السمعاني، الأحزاب: 42](<https://quranpedia.net/tafsir/al-ahzab/42/al-samani?utm_source=chatgpt.com>)\n",
+      "status": "listening",
+      "decision": "«بعد العشي» تظهر ثلاث مرات في قطعة واحدة، ويذكر لاحقًا تعريف السمعاني الموافق لما بين العصر والمغرب. التعارض يمنع اعتماد المقتطف لكن لا يعيّن لفظ الشيخ. لا استبدال قبل السماع.",
+      "evidence_lessons": [
+        "L172"
+      ],
+      "comparison_refs": [
+        "https://quranpedia.net/tafsir/al-ahzab/42/al-samani"
+      ]
+    },
+    {
+      "original_row": 1784,
+      "row_id": "batch-118.md:9a5326f59277:27",
+      "lesson": "L172",
+      "original_location": "الحاشية [5]",
+      "report": "4. [الأفيل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L172/index.html#L73): المتن يكتب «ابن المخاض» صحيحًا، لكن الحاشية [5] تكتب «ابن **المخاضي**». ورقمها يفصل «ابن» عن «المخاض» بدل ما يأتي بعد تمام النقل. التصحيح هنا للحاشية وموضع علامتها، لا للمتن.\n\n**قديم ولا من التصحيح؟** فائدة L171 المشوّهة ونقل «مويل» في L172 موجودان في نسخة 7 ديسمبر. أما إقحام البقرة: 269 في مناظرة L171 فكان موجودًا في [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L171/index.html#L97) واتشال من [المتن الحالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L171/index.html#L95).\n\nمراجعة GitHub فقط؛ لا تعديل ولا اختبار ولا دمج. التالي **L173–L176**.",
+      "status": "closed_no_new_edit",
+      "decision": "«ابن المخاض» صحيح في المتن والحاشية 5؛ في HTML تأتي علامة الإحالة بعد انتهاء النقل لا بين الكلمتين.",
+      "evidence_lessons": [
+        "L172"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1785,
+      "row_id": "batch-119.md:787b2cc8b27f:1/P3-3",
+      "lesson": "L173 / L176",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر: L173 يعرض آية الأحزاب كأنها حديث متفق عليه، ويكتب «أُسوة» بالضم في المواضع اللي بيشرح فيها قراءة الكسر.** وفي L176 مقتطف صلاة الخوف يفقد القيد اللي يبيّن متى تُصلّى على تلك الهيئة.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص بدون رقعة مستقلة. صفوف L173 الآتية تحمل قراراته، ويؤجل فرع L176 إلى صفه المفصل دون احتساب أو إسقاط.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1786,
+      "row_id": "batch-119.md:787b2cc8b27f:6",
+      "lesson": "L173",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [شاهد الأحزاب: 21](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L97) يتبعه «متفق عليه: البخاري 774، مسلم 1579». الشاهد **آية**، والرقمان لا يوثّقانها ولا يوثّقان كلام ابن كثير الملاصق لها. يُفصل عزو الآية عن الإحالة إلى التفسير. [البخاري 774](https://sunnah.com/bukhari:774) · [مسلم 1579](https://sunnah.com/muslim:1579)\n",
+      "status": "closed_no_new_edit",
+      "decision": "اختفى العزو الحديثي من موضع الأحزاب 21، ولا يظهر الرقمان في بيانات حواشي الدرس. لا تُنسب الآية إلى الحديث.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": [
+        "https://quran.com/33/21"
+      ]
+    },
+    {
+      "original_row": 1787,
+      "row_id": "batch-119.md:787b2cc8b27f:7",
+      "lesson": "L173",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [الأحزاب: 21](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L90) و[الممتحنة: 4 و6](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L91): الضم **أُسوة** صحيح لعاصم، لكن الصفحة تطبعه أيضًا عند عرض قراءة الجمهور **إِسوة**. التصحيح أعاد كلمة «الآخر» إلى الشاهد الأول، لكن فرق القراءتين لسه غايب من عرض الأمثلة. [الدر المصون](<https://beta.tafsir.app/aldur-almasoon/33/21?utm_source=chatgpt.com>)\n",
+      "status": "structural",
+      "decision": "صيغة الضم معروضة حتى داخل أمثلة الجمهور. يُميَّز الكسر في الشواهد المسمّاة للجمهور فقط (الأحزاب 21 والممتحنة 4 و6)، مع بقاء الضم في أمثلة عاصم، ويُحفظ النص القانوني لحفص في طبقة الشواهد. إن كان العرض يقنّن الرسم على حفص يُجعل حرف الخلاف في تعليق مستقل موسوم بالقارئ بدلاً من استبدال آلي عام.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": [
+        "https://tafsir.app/aldur-almasoon/33/21",
+        "https://quran.com/60/4",
+        "https://quran.com/60/6"
+      ]
+    },
+    {
+      "original_row": 1788,
+      "row_id": "batch-119.md:787b2cc8b27f:8",
+      "lesson": "L173",
+      "original_location": "المقتطف 622",
+      "report": "3. [بطاقة «الأوّاه»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L53) تكتب وزنها **«إفعال»**، بينما [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L84) يذكر «فعال». الصواب مضبوطًا **فَعَّال**؛ ده خطأ في البطاقة المعتمدة، وموجود كمان في [المقتطف 622](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L173.json).\n",
+      "status": "partial",
+      "decision": "المقتطف 622 مضبوط فَعَّال، لكن معاينة الموارد في HTML لا تزال «إفعال». القرار هو تحديث طبقة العرض من النص السليم، لا إنشاء قاعدة جديدة؛ الزوج نفسه سبق تسليمه في قائمة المحسوم.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1789,
+      "row_id": "batch-119.md:787b2cc8b27f:9",
+      "lesson": "L173",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [شاهد التجريد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L96) يقفل الآية عند «لهم فيها»، ثم يترك **«دار الخلد»** خارج الأقواس كأنها من الشرح. وهي نفس العبارة اللي قائم عليها المثال البلاغي، فلابد تظهر ضمن الاقتباس. [فصلت: 28](https://quran.com/41/28)\n",
+      "status": "closed_new_confirmed",
+      "decision": "الشاهد المكرر في sec[2][1] يقف عند «لهم فيها» بينما النص البلاغي يقوم على «دار الخلد» والشاهد الكامل السابق يثبتها. إتمام الشاهد الثاني لا يغيّر جملة شرح الشيخ بعده.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": [
+        "https://quran.com/41/28"
+      ],
+      "proposals": [
+        {
+          "scope": "L173 sec[2][1]",
+          "before": "﴿ذَٰلِكَ جَزَآءُ أَعْدَآءِ ٱللَّهِ ٱلنَّارُ ۖ لَهُمْ فِيهَا﴾ [فصلت: 28]",
+          "after": "﴿ذَٰلِكَ جَزَآءُ أَعْدَآءِ ٱللَّهِ ٱلنَّارُ ۖ لَهُمْ فِيهَا دَارُ ٱلْخُلْدِ﴾ [فصلت: 28]",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1790,
+      "row_id": "batch-119.md:787b2cc8b27f:10",
+      "lesson": "L173",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "5. [شاهدا الأوّاه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L173/index.html#L82): النص يذكر أن الوصف ورد مرتين، لكن يعزو موضع هود وحده. الأول «إن إبراهيم لأوّاه حليم» من **التوبة: 114**، مش جزءًا من شاهد هود. [التوبة: 114](https://quran.com/9/114) · [هود: 75](https://quran.com/11/75)\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد التوبة 114 معزوّ استقلالًا قبل هود 75، ويظهر كل منهما في بيانات حاشيته.",
+      "evidence_lessons": [
+        "L173"
+      ],
+      "comparison_refs": [
+        "https://quran.com/9/114",
+        "https://quran.com/11/75"
+      ]
+    }
+  ]
+}

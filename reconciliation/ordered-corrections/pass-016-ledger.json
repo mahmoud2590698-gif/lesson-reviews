@@ -1,0 +1,3887 @@
+{
+  "pass_no": 16,
+  "status": "ready_for_manual_review",
+  "first_row": 5726,
+  "last_screened_row": 6047,
+  "next_row": 6048,
+  "pair_count": 50,
+  "delivery_ready": true,
+  "applied": false,
+  "previous_ledger": "pass-015-b-ledger.json",
+  "rows": [
+    {
+      "row": 5726,
+      "id": "batch-309.md:1f06363b8695:487",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L487-L493",
+      "lesson": "L959",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5727,
+      "id": "batch-309.md:1f06363b8695:494",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L494-L500",
+      "lesson": "L959",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5728,
+      "id": "batch-309.md:1f06363b8695:501",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L501-L507",
+      "lesson": "L959",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5728,
+          "lesson": "L959",
+          "old": "إني أبيت ﴿قَالَ عِلْمُهَا عِندَ رَبِّى فِى كِتَٰبٍۢ ۖ لَّا يَضِلُّ رَبِّى وَلَا يَنسَى﴾ [طه: 52] يطعمني ويسقيني، إني أبيت ﴿قَالَ عِلْمُهَا عِندَ رَبِّى فِى كِتَٰبٍۢ ۖ لَّا يَضِلُّ رَبِّى وَلَا يَنسَى﴾ [طه: 52] يطعمني ويسقيني",
+          "new": "إني أبيت يطعمني ربي ويسقين، إني أبيت يطعمني ربي ويسقين",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L959/",
+          "data": "https://drmohamedhamed.com/data/l/L959.json",
+          "refs": [
+            "https://sunnah.com/bukhari:1965"
+          ],
+          "why": "إخراج طه 52 المكررة من داخل الحديث المقتبس وإعادة لفظ الطريق؛ تُترك إعادة الحديث نفسها ولا يُؤخذ القرار على أنه تفريغ للتسجيل."
+        }
+      ]
+    },
+    {
+      "row": 5729,
+      "id": "batch-309.md:1f06363b8695:508",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L508-L514",
+      "lesson": "L959",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5729,
+          "lesson": "L959",
+          "old": "أن يواصليريدون أن يتشبهوا بالرسول",
+          "new": "أن يواصلوا، يريدون أن يتشبهوا بالرسول",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L959/",
+          "data": "https://drmohamedhamed.com/data/l/L959.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5730,
+      "id": "batch-309.md:1f06363b8695:515",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L515-L521",
+      "lesson": "L959",
+      "topic": "الفقرة 5",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5731,
+      "id": "batch-309.md:1f06363b8695:522",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L522-L528",
+      "lesson": "L959",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5732,
+      "id": "batch-309.md:1f06363b8695:529",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L529-L535",
+      "lesson": "L959",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5733,
+      "id": "batch-309.md:1f06363b8695:536",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L536-L543",
+      "lesson": "L959",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5734,
+      "id": "batch-309.md:1f06363b8695:544",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L544-L550",
+      "lesson": "L959",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5735,
+      "id": "batch-309.md:1f06363b8695:551",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L551-L557",
+      "lesson": "L959",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5735,
+          "lesson": "L959",
+          "old": "فليس مني أقول ما تسمعون وأستغفر الله لي ولكم الحمد لله رب العالمين",
+          "new": "فليس مني. أقول ما تسمعون، وأستغفر الله لي ولكم. الحمد لله رب العالمين",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "live": "https://drmohamedhamed.com/lesson/L959/",
+          "data": "https://drmohamedhamed.com/data/l/L959.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5736,
+      "id": "batch-309.md:1f06363b8695:558",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L558-L564",
+      "lesson": "L959",
+      "topic": "الفقرة 1",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5737,
+      "id": "batch-309.md:1f06363b8695:565",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L565-L571",
+      "lesson": "L959",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5738,
+      "id": "batch-309.md:1f06363b8695:572",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L572-L578",
+      "lesson": "L959",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5739,
+      "id": "batch-309.md:1f06363b8695:579",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L579-L585",
+      "lesson": "L959",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5739,
+          "lesson": "L959",
+          "old": "بل أن الرسول ﷺ كان إذا رأى غيمًا أو ريحًا",
+          "new": "بل إنَّ الرسول ﷺ كان إذا رأى غيمًا أو ريحًا",
+          "layer": "المتن",
+          "location": "sec[5][1]",
+          "live": "https://drmohamedhamed.com/lesson/L959/",
+          "data": "https://drmohamedhamed.com/data/l/L959.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5740,
+      "id": "batch-309.md:1f06363b8695:586",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L586-L592",
+      "lesson": "L959",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5741,
+      "id": "batch-309.md:1f06363b8695:593",
+      "report": "batch-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-309.md#L593-L600",
+      "lesson": "L959",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5742,
+      "id": "pending-309.md:754faf9383a3:2/P2-3",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L2-L3",
+      "lesson": "L956",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5743,
+      "id": "pending-309.md:754faf9383a3:4",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L4-L4",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5744,
+      "id": "pending-309.md:754faf9383a3:5/P5-6",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L5-L6",
+      "lesson": "L956 / L957 / L958 / L959",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5745,
+      "id": "pending-309.md:754faf9383a3:7/P7-9",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L7-L9",
+      "lesson": "L956 / L957 / L958 / L959",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5746,
+      "id": "pending-309.md:754faf9383a3:10/P10-11",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L10-L11",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5747,
+      "id": "pending-309.md:754faf9383a3:14",
+      "report": "pending-309.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-309.md#L14-L14",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5748,
+      "id": "batch-310.md:859f3a1da4e7:1/P3-3",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5749,
+      "id": "batch-310.md:859f3a1da4e7:1/P5-5",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L5-L5",
+      "lesson": "L961 / L962 / L963",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5750,
+      "id": "batch-310.md:859f3a1da4e7:11",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L11-L17",
+      "lesson": "L960",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5751,
+      "id": "batch-310.md:859f3a1da4e7:18",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L18-L24",
+      "lesson": "L960",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5751,
+          "lesson": "L960",
+          "old": "ماذا نصنع في ختام الشهر ما الذي نفعله.",
+          "new": "ماذا نصنع في ختام الشهر؟ ما الذي نفعله؟",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L960/",
+          "data": "https://drmohamedhamed.com/data/l/L960.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5752,
+      "id": "batch-310.md:859f3a1da4e7:25",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L25-L31",
+      "lesson": "L960",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5752,
+          "lesson": "L960",
+          "old": "فشرعت أيضًا من أجل مغفره الذنوب",
+          "new": "فشرعت أيضًا من أجل مغفرة الذنوب",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L960/",
+          "data": "https://drmohamedhamed.com/data/l/L960.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5753,
+      "id": "batch-310.md:859f3a1da4e7:32",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L32-L38",
+      "lesson": "L960",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5754,
+      "id": "batch-310.md:859f3a1da4e7:39",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L39-L45",
+      "lesson": "L960",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5754,
+          "lesson": "L960",
+          "old": "السؤال الذي ينبغي أن نسأل أنفسنا ما الذي حصل لنا في آخر هذا الشهر ما الذي وقع لنا في صحائف أعمالنا",
+          "new": "السؤال الذي ينبغي أن نسأله لأنفسنا: ما الذي حصل لنا في آخر هذا الشهر؟ ما الذي وقع لنا في صحائف أعمالنا؟",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L960/",
+          "data": "https://drmohamedhamed.com/data/l/L960.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5755,
+      "id": "batch-310.md:859f3a1da4e7:46",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L46-L53",
+      "lesson": "L960",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5755,
+          "lesson": "L960",
+          "old": "طهره للصائم من اللغو والرفث",
+          "new": "طهرةً للصائم من اللغو والرفث",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L960/",
+          "data": "https://drmohamedhamed.com/data/l/L960.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5756,
+      "id": "batch-310.md:859f3a1da4e7:54",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L54-L60",
+      "lesson": "L960",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5757,
+      "id": "batch-310.md:859f3a1da4e7:61",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L61-L67",
+      "lesson": "L960",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5758,
+      "id": "batch-310.md:859f3a1da4e7:68",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L68-L74",
+      "lesson": "L960",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5759,
+      "id": "batch-310.md:859f3a1da4e7:75",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L75-L81",
+      "lesson": "L960",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5760,
+      "id": "batch-310.md:859f3a1da4e7:82",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L82-L88",
+      "lesson": "L960",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5761,
+      "id": "batch-310.md:859f3a1da4e7:89",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L89-L95",
+      "lesson": "L960",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5761,
+          "lesson": "L960",
+          "old": "سل ربك التوفيق\nوالسداد",
+          "new": "سل ربك التوفيق والسداد",
+          "layer": "المتن",
+          "location": "sec[5][1]",
+          "live": "https://drmohamedhamed.com/lesson/L960/",
+          "data": "https://drmohamedhamed.com/data/l/L960.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5762,
+      "id": "batch-310.md:859f3a1da4e7:96",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L96-L102",
+      "lesson": "L960",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5763,
+      "id": "batch-310.md:859f3a1da4e7:103",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L103-L110",
+      "lesson": "L960",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5764,
+      "id": "batch-310.md:859f3a1da4e7:111",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L111-L118",
+      "lesson": "L960",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5765,
+      "id": "batch-310.md:859f3a1da4e7:123",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L123-L129",
+      "lesson": "L961",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5766,
+      "id": "batch-310.md:859f3a1da4e7:130",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L130-L136",
+      "lesson": "L961",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5767,
+      "id": "batch-310.md:859f3a1da4e7:137",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L137-L143",
+      "lesson": "L961",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5768,
+      "id": "batch-310.md:859f3a1da4e7:144",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L144-L150",
+      "lesson": "L961",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5768,
+          "lesson": "L961",
+          "old": "فنسأل الله، أن يجعلنا من اهل الجنة",
+          "new": "فنسأل الله أن يجعلنا من أهل الجنة",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L961/",
+          "data": "https://drmohamedhamed.com/data/l/L961.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5769,
+      "id": "batch-310.md:859f3a1da4e7:151",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L151-L157",
+      "lesson": "L961",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5770,
+      "id": "batch-310.md:859f3a1da4e7:158",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L158-L164",
+      "lesson": "L961",
+      "topic": "الفقرة 6",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5771,
+      "id": "batch-310.md:859f3a1da4e7:165",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L165-L171",
+      "lesson": "L961",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5772,
+      "id": "batch-310.md:859f3a1da4e7:172",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L172-L178",
+      "lesson": "L961",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5773,
+      "id": "batch-310.md:859f3a1da4e7:179",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L179-L185",
+      "lesson": "L961",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5773,
+          "lesson": "L961",
+          "old": "وأما. الأمر الثاني:. فإنَّ الله يسددك",
+          "new": "وأما الأمر الثاني، فإنَّ الله يسددك",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L961/",
+          "data": "https://drmohamedhamed.com/data/l/L961.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        },
+        {
+          "row": 5773,
+          "lesson": "L961",
+          "old": "عزيمة قوية ثم.\nالأمر الثالث لزوم الطاعات",
+          "new": "عزيمة قوية. ثم الأمر الثالث: لزوم الطاعات",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L961/",
+          "data": "https://drmohamedhamed.com/data/l/L961.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5774,
+      "id": "batch-310.md:859f3a1da4e7:186",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L186-L193",
+      "lesson": "L961",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5775,
+      "id": "batch-310.md:859f3a1da4e7:194",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L194-L202",
+      "lesson": "L961",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5775,
+          "lesson": "L961",
+          "old": "ثم أنها المراقبة لله الذي يراك ثم أنها المحبة لله الذي تحبه",
+          "new": "ثم إنها المراقبة لله الذي يراك، ثم إنها المحبة لله الذي تحبه",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "live": "https://drmohamedhamed.com/lesson/L961/",
+          "data": "https://drmohamedhamed.com/data/l/L961.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5776,
+      "id": "batch-310.md:859f3a1da4e7:203",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L203-L209",
+      "lesson": "L961",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5777,
+      "id": "batch-310.md:859f3a1da4e7:210",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L210-L216",
+      "lesson": "L961",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5778,
+      "id": "batch-310.md:859f3a1da4e7:217",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L217-L223",
+      "lesson": "L961",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5778,
+          "lesson": "L961",
+          "old": "يزداد. الأمر في رمضان بالحرص على صلاة القيام",
+          "new": "يزداد الأمر في رمضان بالحرص على صلاة القيام",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L961/",
+          "data": "https://drmohamedhamed.com/data/l/L961.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5779,
+      "id": "batch-310.md:859f3a1da4e7:224",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L224-L231",
+      "lesson": "L961",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5780,
+      "id": "batch-310.md:859f3a1da4e7:232",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L232-L238",
+      "lesson": "L961",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5781,
+      "id": "batch-310.md:859f3a1da4e7:239",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L239-L246",
+      "lesson": "L961",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5782,
+      "id": "batch-310.md:859f3a1da4e7:247",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L247-L254",
+      "lesson": "L961",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5783,
+      "id": "batch-310.md:859f3a1da4e7:259",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L259-L265",
+      "lesson": "L962",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5784,
+      "id": "batch-310.md:859f3a1da4e7:266",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L266-L273",
+      "lesson": "L962",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5784,
+          "lesson": "L962",
+          "old": "فإذا منَّ الله عز وجل عليه فحبب إليك الإيمان",
+          "new": "فإذا منَّ الله عز وجل عليك فحبّب إليك الإيمان",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5785,
+      "id": "batch-310.md:859f3a1da4e7:274",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L274-L280",
+      "lesson": "L962",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5786,
+      "id": "batch-310.md:859f3a1da4e7:281",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L281-L287",
+      "lesson": "L962",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5787,
+      "id": "batch-310.md:859f3a1da4e7:288",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L288-L295",
+      "lesson": "L962",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5787,
+          "lesson": "L962",
+          "old": "سواد في.\nالوجه وظلمة في القلب",
+          "new": "سواد في الوجه، وظلمة في القلب",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        },
+        {
+          "row": 5787,
+          "lesson": "L962",
+          "old": "ما أحب الله احببته وما ابغض الله عز وجل",
+          "new": "ما أحبَّ الله أحببتُه، وما أبغض الله عز وجل",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        },
+        {
+          "row": 5787,
+          "lesson": "L962",
+          "old": "وأما. الأمر الثاني: إذا أردت أن تكره المعصية",
+          "new": "وأما الأمر الثاني: إذا أردت أن تكره المعصية",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5788,
+      "id": "batch-310.md:859f3a1da4e7:296",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L296-L302",
+      "lesson": "L962",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5789,
+      "id": "batch-310.md:859f3a1da4e7:303",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L303-L309",
+      "lesson": "L962",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5790,
+      "id": "batch-310.md:859f3a1da4e7:310",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L310-L317",
+      "lesson": "L962",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5790,
+          "lesson": "L962",
+          "old": "وأن.\nالأمر هين راجع نفسك",
+          "new": "وأن الأمر هيّن، راجع نفسك",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5791,
+      "id": "batch-310.md:859f3a1da4e7:318",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L318-L324",
+      "lesson": "L962",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5791,
+          "lesson": "L962",
+          "old": "فإنَّ الذنوب» نار النعم تأمل، إن الذنوب نار النعم،",
+          "new": "فإنَّ الذنوب نار النعم». تأمل، إن الذنوب نار النعم،",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L962/",
+          "data": "https://drmohamedhamed.com/data/l/L962.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5792,
+      "id": "batch-310.md:859f3a1da4e7:325",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L325-L331",
+      "lesson": "L962",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5793,
+      "id": "batch-310.md:859f3a1da4e7:332",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L332-L338",
+      "lesson": "L962",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5794,
+      "id": "batch-310.md:859f3a1da4e7:339",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L339-L345",
+      "lesson": "L962",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5795,
+      "id": "batch-310.md:859f3a1da4e7:346",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L346-L352",
+      "lesson": "L962",
+      "topic": "الفقرة 5",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5796,
+      "id": "batch-310.md:859f3a1da4e7:353",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L353-L359",
+      "lesson": "L962",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5797,
+      "id": "batch-310.md:859f3a1da4e7:360",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L360-L366",
+      "lesson": "L962",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5798,
+      "id": "batch-310.md:859f3a1da4e7:367",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L367-L374",
+      "lesson": "L962",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5799,
+      "id": "batch-310.md:859f3a1da4e7:375",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L375-L382",
+      "lesson": "L962",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5800,
+      "id": "batch-310.md:859f3a1da4e7:383",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L383-L391",
+      "lesson": "L962",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5801,
+      "id": "batch-310.md:859f3a1da4e7:396",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L396-L402",
+      "lesson": "L963",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5802,
+      "id": "batch-310.md:859f3a1da4e7:403",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L403-L409",
+      "lesson": "L963",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5803,
+      "id": "batch-310.md:859f3a1da4e7:410",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L410-L416",
+      "lesson": "L963",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5804,
+      "id": "batch-310.md:859f3a1da4e7:417",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L417-L423",
+      "lesson": "L963",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5805,
+      "id": "batch-310.md:859f3a1da4e7:424",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L424-L430",
+      "lesson": "L963",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5805,
+          "lesson": "L963",
+          "old": "بل إن كلما ينتفع به الإنسان",
+          "new": "بل إن كلَّ ما ينتفع به الإنسان",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L963/",
+          "data": "https://drmohamedhamed.com/data/l/L963.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5806,
+      "id": "batch-310.md:859f3a1da4e7:431",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L431-L438",
+      "lesson": "L963",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5807,
+      "id": "batch-310.md:859f3a1da4e7:439",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L439-L445",
+      "lesson": "L963",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5808,
+      "id": "batch-310.md:859f3a1da4e7:446",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L446-L452",
+      "lesson": "L963",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5809,
+      "id": "batch-310.md:859f3a1da4e7:453",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L453-L459",
+      "lesson": "L963",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5810,
+      "id": "batch-310.md:859f3a1da4e7:460",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L460-L467",
+      "lesson": "L963",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5811,
+      "id": "batch-310.md:859f3a1da4e7:468",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L468-L474",
+      "lesson": "L963",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5811,
+          "lesson": "L963",
+          "old": "أباح لنا كلما نحتاج إليه من معاملات.",
+          "new": "أباح لنا كلَّ ما نحتاج إليه من معاملات.",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "live": "https://drmohamedhamed.com/lesson/L963/",
+          "data": "https://drmohamedhamed.com/data/l/L963.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5812,
+      "id": "batch-310.md:859f3a1da4e7:475",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L475-L481",
+      "lesson": "L963",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5813,
+      "id": "batch-310.md:859f3a1da4e7:482",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L482-L488",
+      "lesson": "L963",
+      "topic": "الفقرة 5",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5814,
+      "id": "batch-310.md:859f3a1da4e7:489",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L489-L495",
+      "lesson": "L963",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5815,
+      "id": "batch-310.md:859f3a1da4e7:496",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L496-L502",
+      "lesson": "L963",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5816,
+      "id": "batch-310.md:859f3a1da4e7:503",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L503-L509",
+      "lesson": "L963",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5817,
+      "id": "batch-310.md:859f3a1da4e7:510",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L510-L516",
+      "lesson": "L963",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5818,
+      "id": "batch-310.md:859f3a1da4e7:517",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L517-L523",
+      "lesson": "L963",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5819,
+      "id": "batch-310.md:859f3a1da4e7:524",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L524-L530",
+      "lesson": "L963",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5820,
+      "id": "batch-310.md:859f3a1da4e7:531",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L531-L537",
+      "lesson": "L963",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5821,
+      "id": "batch-310.md:859f3a1da4e7:538",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L538-L544",
+      "lesson": "L963",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5822,
+      "id": "batch-310.md:859f3a1da4e7:545",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L545-L552",
+      "lesson": "L963",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5823,
+      "id": "batch-310.md:859f3a1da4e7:553",
+      "report": "batch-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-310.md#L553-L560",
+      "lesson": "L963",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5824,
+      "id": "pending-310.md:2dc0d7b96855:2/P2-3",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L2-L3",
+      "lesson": "L962",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5825,
+      "id": "pending-310.md:2dc0d7b96855:4",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L4-L4",
+      "lesson": "L960",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5826,
+      "id": "pending-310.md:2dc0d7b96855:5",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5827,
+      "id": "pending-310.md:2dc0d7b96855:6/P6-7",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L6-L7",
+      "lesson": "L960 / L961 / L962 / L963",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5828,
+      "id": "pending-310.md:2dc0d7b96855:8/P8-9",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L8-L9",
+      "lesson": "L960 / L961 / L962",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5829,
+      "id": "pending-310.md:2dc0d7b96855:10",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L10-L10",
+      "lesson": "L963",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5830,
+      "id": "pending-310.md:2dc0d7b96855:11/P11-12",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L11-L12",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5831,
+      "id": "pending-310.md:2dc0d7b96855:15",
+      "report": "pending-310.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-310.md#L15-L15",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5832,
+      "id": "batch-311.md:233a34a21f34:1/P3-3",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5833,
+      "id": "batch-311.md:233a34a21f34:1/P5-5",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5834,
+      "id": "batch-311.md:233a34a21f34:11",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L11-L17",
+      "lesson": "L964",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5834,
+          "lesson": "L964",
+          "old": "ما يُقال لأحدكم: أنفق كل المال وسيأتيك المال لا نقول هذا؛ هذا ليس حكمًا عامًّا",
+          "new": "ما يُقال لأحدكم: «أنفق كل المال وسيأتيك المال». لا نقول هذا؛ هذا ليس حكمًا عامًّا",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L964/",
+          "data": "https://drmohamedhamed.com/data/l/L964.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5835,
+      "id": "batch-311.md:233a34a21f34:18",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L18-L24",
+      "lesson": "L964",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5836,
+      "id": "batch-311.md:233a34a21f34:25",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L25-L31",
+      "lesson": "L964",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5837,
+      "id": "batch-311.md:233a34a21f34:32",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L32-L38",
+      "lesson": "L964",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5838,
+      "id": "batch-311.md:233a34a21f34:39",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L39-L46",
+      "lesson": "L964",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5839,
+      "id": "batch-311.md:233a34a21f34:51",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L51-L57",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5840,
+      "id": "batch-311.md:233a34a21f34:58",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L58-L64",
+      "lesson": "L965",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5841,
+      "id": "batch-311.md:233a34a21f34:65",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L65-L71",
+      "lesson": "L965",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5841,
+          "lesson": "L965",
+          "old": "لذلك يقدم كل ما عنده وينتظر الأجر والثواب من الله",
+          "new": "لذلك يقدّم كلَّ ما عنده، وينتظر الأجر والثواب من الله",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L965/",
+          "data": "https://drmohamedhamed.com/data/l/L965.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5842,
+      "id": "batch-311.md:233a34a21f34:72",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L72-L78",
+      "lesson": "L965",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5842,
+          "lesson": "L965",
+          "old": "والأمر كذلك يعم كل ما يستطيعه الإنسان فالرسول ﷺ قال:",
+          "new": "والأمر كذلك يعم كلَّ ما يستطيعه الإنسان. فالرسول ﷺ قال:",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L965/",
+          "data": "https://drmohamedhamed.com/data/l/L965.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5843,
+      "id": "batch-311.md:233a34a21f34:79",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L79-L85",
+      "lesson": "L965",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5844,
+      "id": "batch-311.md:233a34a21f34:86",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L86-L93",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5845,
+      "id": "batch-311.md:233a34a21f34:94",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L94-L101",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5846,
+      "id": "batch-311.md:233a34a21f34:102",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L102-L109",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5847,
+      "id": "batch-311.md:233a34a21f34:110",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L110-L116",
+      "lesson": "L965",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5848,
+      "id": "batch-311.md:233a34a21f34:117",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L117-L124",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5849,
+      "id": "batch-311.md:233a34a21f34:125",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L125-L132",
+      "lesson": "L965",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5850,
+      "id": "batch-311.md:233a34a21f34:137",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L137-L143",
+      "lesson": "L966",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5851,
+      "id": "batch-311.md:233a34a21f34:144",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L144-L150",
+      "lesson": "L966",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5852,
+      "id": "batch-311.md:233a34a21f34:151",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L151-L158",
+      "lesson": "L966",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5853,
+      "id": "batch-311.md:233a34a21f34:159",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L159-L165",
+      "lesson": "L966",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5854,
+      "id": "batch-311.md:233a34a21f34:166",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L166-L172",
+      "lesson": "L966",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5855,
+      "id": "batch-311.md:233a34a21f34:173",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L173-L180",
+      "lesson": "L966",
+      "topic": "الحاشية 69",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5856,
+      "id": "batch-311.md:233a34a21f34:181",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L181-L188",
+      "lesson": "L966",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5857,
+      "id": "batch-311.md:233a34a21f34:189",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L189-L196",
+      "lesson": "L966",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5858,
+      "id": "batch-311.md:233a34a21f34:197",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L197-L204",
+      "lesson": "L966",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5858,
+          "lesson": "L966",
+          "old": "هو الذي عرف هدفه وحدد مقصوده عاش حياته لله فقدم أحسن ما عنده واستغفر الله عز وجل",
+          "new": "هو الذي عرف هدفه وحدد مقصوده، وعاش حياته لله، فقدم أحسن ما عنده واستغفر الله عز وجل",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L966/",
+          "data": "https://drmohamedhamed.com/data/l/L966.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5859,
+      "id": "batch-311.md:233a34a21f34:209",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L209-L215",
+      "lesson": "L967",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5860,
+      "id": "batch-311.md:233a34a21f34:216",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L216-L222",
+      "lesson": "L967",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5861,
+      "id": "batch-311.md:233a34a21f34:223",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L223-L229",
+      "lesson": "L967",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5861,
+          "lesson": "L967",
+          "old": "لا تظن أنه غير عاقل وأنه غير نبيه كلا والله.",
+          "new": "لا تظن أنه غير عاقل وأنه غير نبيه. كلا والله.",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L967/",
+          "data": "https://drmohamedhamed.com/data/l/L967.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5862,
+      "id": "batch-311.md:233a34a21f34:230",
+      "report": "batch-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-311.md#L230-L236",
+      "lesson": "L967",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5863,
+      "id": "pending-311.md:6d28ebe57ca3:2/P2-3",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L2-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5864,
+      "id": "pending-311.md:6d28ebe57ca3:4",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L4-L4",
+      "lesson": "L965",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5865,
+      "id": "pending-311.md:6d28ebe57ca3:5",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L5-L5",
+      "lesson": "L965 / L966",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5866,
+      "id": "pending-311.md:6d28ebe57ca3:6",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L6-L6",
+      "lesson": "L965 / L966",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5867,
+      "id": "pending-311.md:6d28ebe57ca3:7",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L7-L7",
+      "lesson": "L965",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5868,
+      "id": "pending-311.md:6d28ebe57ca3:8",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L8-L8",
+      "lesson": "L965 / L966",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5869,
+      "id": "pending-311.md:6d28ebe57ca3:9",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L9-L10",
+      "lesson": "L965",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5870,
+      "id": "pending-311.md:6d28ebe57ca3:11",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L11-L11",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5871,
+      "id": "pending-311.md:6d28ebe57ca3:12",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L12-L15",
+      "lesson": "L955 / L965 / L966 / L967",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5872,
+      "id": "pending-311.md:6d28ebe57ca3:16/P16-18",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L16-L18",
+      "lesson": "L964 / L965 / L966",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5873,
+      "id": "pending-311.md:6d28ebe57ca3:19/P19-20",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L19-L20",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5874,
+      "id": "pending-311.md:6d28ebe57ca3:23",
+      "report": "pending-311.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-311.md#L23-L23",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5875,
+      "id": "batch-312.md:8564a57cec0f:1/P3-3",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5876,
+      "id": "batch-312.md:8564a57cec0f:1/P5-5",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L5-L5",
+      "lesson": "L968 / L969 / L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5877,
+      "id": "batch-312.md:8564a57cec0f:11",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L11-L18",
+      "lesson": "L968",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5878,
+      "id": "batch-312.md:8564a57cec0f:19",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L19-L26",
+      "lesson": "L968",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5879,
+      "id": "batch-312.md:8564a57cec0f:27",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L27-L33",
+      "lesson": "L968",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5880,
+      "id": "batch-312.md:8564a57cec0f:34",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L34-L40",
+      "lesson": "L968",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5881,
+      "id": "batch-312.md:8564a57cec0f:41",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L41-L47",
+      "lesson": "L968",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5881,
+          "lesson": "L968",
+          "old": "رجل تتصدق بصدقة أخفاها",
+          "new": "رجل تصدَّق بصدقة فأخفاها",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L968/",
+          "data": "https://drmohamedhamed.com/data/l/L968.json",
+          "refs": [
+            "https://sunnah.com/bukhari:660"
+          ],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5882,
+      "id": "batch-312.md:8564a57cec0f:48",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L48-L54",
+      "lesson": "L968",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5883,
+      "id": "batch-312.md:8564a57cec0f:55",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L55-L61",
+      "lesson": "L968",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5884,
+      "id": "batch-312.md:8564a57cec0f:62",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L62-L68",
+      "lesson": "L968",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5885,
+      "id": "batch-312.md:8564a57cec0f:69",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L69-L76",
+      "lesson": "L968",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5885,
+          "lesson": "L968",
+          "old": "يحبس الأصل ويسبل المنفعة فمثلًا",
+          "new": "يحبس الأصل ويسبل المنفعة. فمثلًا",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L968/",
+          "data": "https://drmohamedhamed.com/data/l/L968.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5886,
+      "id": "batch-312.md:8564a57cec0f:77",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L77-L83",
+      "lesson": "L968",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5887,
+      "id": "batch-312.md:8564a57cec0f:84",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L84-L91",
+      "lesson": "L968",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5888,
+      "id": "batch-312.md:8564a57cec0f:92",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L92-L99",
+      "lesson": "L968",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5889,
+      "id": "batch-312.md:8564a57cec0f:100",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L100-L107",
+      "lesson": "L968",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5890,
+      "id": "batch-312.md:8564a57cec0f:112",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L112-L118",
+      "lesson": "L969",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5891,
+      "id": "batch-312.md:8564a57cec0f:119",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L119-L126",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5892,
+      "id": "batch-312.md:8564a57cec0f:127",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L127-L135",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5893,
+      "id": "batch-312.md:8564a57cec0f:136",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L136-L142",
+      "lesson": "L969",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5894,
+      "id": "batch-312.md:8564a57cec0f:143",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L143-L150",
+      "lesson": "L969",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5894,
+          "lesson": "L969",
+          "old": "وكذلك. الأمر في كل باب من الأبواب لا إفراط، ولا تفريط",
+          "new": "وكذلك الأمر في كل باب من الأبواب: لا إفراط، ولا تفريط",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L969/",
+          "data": "https://drmohamedhamed.com/data/l/L969.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5895,
+      "id": "batch-312.md:8564a57cec0f:151",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L151-L157",
+      "lesson": "L969",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5895,
+          "lesson": "L969",
+          "old": "وقال القصد القصد تبلغوا. وقال",
+          "new": "وقال: «القصد القصد تبلغوا» (رواه البخاري 6463). وقال",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L969/",
+          "data": "https://drmohamedhamed.com/data/l/L969.json",
+          "refs": [
+            "https://sunnah.com/bukhari:6463"
+          ],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5896,
+      "id": "batch-312.md:8564a57cec0f:158",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L158-L164",
+      "lesson": "L969",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5897,
+      "id": "batch-312.md:8564a57cec0f:165",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L165-L171",
+      "lesson": "L969",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5898,
+      "id": "batch-312.md:8564a57cec0f:172",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L172-L179",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5899,
+      "id": "batch-312.md:8564a57cec0f:180",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L180-L186",
+      "lesson": "L969",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5900,
+      "id": "batch-312.md:8564a57cec0f:187",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L187-L193",
+      "lesson": "L969",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5901,
+      "id": "batch-312.md:8564a57cec0f:194",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L194-L201",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5902,
+      "id": "batch-312.md:8564a57cec0f:202",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L202-L208",
+      "lesson": "L969",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5903,
+      "id": "batch-312.md:8564a57cec0f:209",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L209-L215",
+      "lesson": "L969",
+      "topic": "الفقرة 5",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5904,
+      "id": "batch-312.md:8564a57cec0f:216",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L216-L222",
+      "lesson": "L969",
+      "topic": "الفقرة 6",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5905,
+      "id": "batch-312.md:8564a57cec0f:223",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L223-L229",
+      "lesson": "L969",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5906,
+      "id": "batch-312.md:8564a57cec0f:230",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L230-L237",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5907,
+      "id": "batch-312.md:8564a57cec0f:238",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L238-L245",
+      "lesson": "L969",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5908,
+      "id": "batch-312.md:8564a57cec0f:250",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L250-L256",
+      "lesson": "L970",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5909,
+      "id": "batch-312.md:8564a57cec0f:257",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L257-L264",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5910,
+      "id": "batch-312.md:8564a57cec0f:265",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L265-L272",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5911,
+      "id": "batch-312.md:8564a57cec0f:273",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L273-L280",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5912,
+      "id": "batch-312.md:8564a57cec0f:281",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L281-L287",
+      "lesson": "L970",
+      "topic": "الفقرة 6",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5913,
+      "id": "batch-312.md:8564a57cec0f:288",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L288-L294",
+      "lesson": "L970",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5914,
+      "id": "batch-312.md:8564a57cec0f:295",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L295-L301",
+      "lesson": "L970",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5915,
+      "id": "batch-312.md:8564a57cec0f:302",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L302-L308",
+      "lesson": "L970",
+      "topic": "الفقرة 5",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5916,
+      "id": "batch-312.md:8564a57cec0f:309",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L309-L315",
+      "lesson": "L970",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5917,
+      "id": "batch-312.md:8564a57cec0f:316",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L316-L323",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5918,
+      "id": "batch-312.md:8564a57cec0f:324",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L324-L330",
+      "lesson": "L970",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5918,
+          "lesson": "L970",
+          "old": "فليتقي الله عز وجل فيها أقول ما تسمعون",
+          "new": "فليتقِ الله عز وجل فيها. أقول ما تسمعون",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "live": "https://drmohamedhamed.com/lesson/L970/",
+          "data": "https://drmohamedhamed.com/data/l/L970.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5919,
+      "id": "batch-312.md:8564a57cec0f:331",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L331-L337",
+      "lesson": "L970",
+      "topic": "الفقرة 5",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5920,
+      "id": "batch-312.md:8564a57cec0f:338",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L338-L345",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5921,
+      "id": "batch-312.md:8564a57cec0f:346",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L346-L352",
+      "lesson": "L970",
+      "topic": "الفقرة 1",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5922,
+      "id": "batch-312.md:8564a57cec0f:353",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L353-L360",
+      "lesson": "L970",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5922,
+          "lesson": "L970",
+          "old": "سأبذل كلما في وسعي حتى أقضي الدين",
+          "new": "سأبذل كلَّ ما في وسعي حتى أقضي الدين",
+          "layer": "المتن",
+          "location": "sec[5][1]",
+          "live": "https://drmohamedhamed.com/lesson/L970/",
+          "data": "https://drmohamedhamed.com/data/l/L970.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5923,
+      "id": "batch-312.md:8564a57cec0f:361",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L361-L368",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5924,
+      "id": "batch-312.md:8564a57cec0f:369",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L369-L376",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5925,
+      "id": "batch-312.md:8564a57cec0f:377",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L377-L384",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5926,
+      "id": "batch-312.md:8564a57cec0f:385",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L385-L392",
+      "lesson": "L970",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5927,
+      "id": "batch-312.md:8564a57cec0f:397",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L397-L403",
+      "lesson": "L971",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5928,
+      "id": "batch-312.md:8564a57cec0f:404",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L404-L410",
+      "lesson": "L971",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5929,
+      "id": "batch-312.md:8564a57cec0f:411",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L411-L417",
+      "lesson": "L971",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5930,
+      "id": "batch-312.md:8564a57cec0f:418",
+      "report": "batch-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-312.md#L418-L425",
+      "lesson": "L971",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5931,
+      "id": "pending-312.md:ad4decd8a038:3/P3-4",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L3-L4",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5932,
+      "id": "pending-312.md:ad4decd8a038:5",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L5-L8",
+      "lesson": "L968 / L969 / L970 / L1999",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5933,
+      "id": "pending-312.md:ad4decd8a038:10",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L10-L10",
+      "lesson": "L968",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5934,
+      "id": "pending-312.md:ad4decd8a038:11",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L11-L11",
+      "lesson": "L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5935,
+      "id": "pending-312.md:ad4decd8a038:12",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L12-L12",
+      "lesson": "L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5936,
+      "id": "pending-312.md:ad4decd8a038:13",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L13-L13",
+      "lesson": "L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5937,
+      "id": "pending-312.md:ad4decd8a038:14",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L14-L14",
+      "lesson": "L969",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5938,
+      "id": "pending-312.md:ad4decd8a038:15",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L15-L15",
+      "lesson": "L969",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5939,
+      "id": "pending-312.md:ad4decd8a038:16",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L16-L17",
+      "lesson": "L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5940,
+      "id": "pending-312.md:ad4decd8a038:18/P18-19",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L18-L19",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5941,
+      "id": "pending-312.md:ad4decd8a038:21",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L21-L23",
+      "lesson": "L968 / L969 / L971",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5942,
+      "id": "pending-312.md:ad4decd8a038:24/P24-26",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L24-L26",
+      "lesson": "L970",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5943,
+      "id": "pending-312.md:ad4decd8a038:27",
+      "report": "pending-312.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-312.md#L27-L29",
+      "lesson": "L968 / L969",
+      "topic": "القسم 4",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5944,
+      "id": "batch-313.md:98537d1c9b1d:1/P3-3",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5945,
+      "id": "batch-313.md:98537d1c9b1d:1/P5-5",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L5-L5",
+      "lesson": "L972 / L973 / L974 / L975",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 5946,
+      "id": "batch-313.md:98537d1c9b1d:11",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L11-L17",
+      "lesson": "L972",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5947,
+      "id": "batch-313.md:98537d1c9b1d:18",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L18-L25",
+      "lesson": "L972",
+      "topic": "الحاشية [3]",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5948,
+      "id": "batch-313.md:98537d1c9b1d:26",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L26-L33",
+      "lesson": "L972",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5948,
+          "lesson": "L972",
+          "old": "لا يحسن بنا.\nيا أيها الإخوة الكرام، في موسم الحج العظيم، أن نغفل",
+          "new": "لا يحسن بنا، يا أيها الإخوة الكرام، في موسم الحج العظيم، أن نغفل",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L972/",
+          "data": "https://drmohamedhamed.com/data/l/L972.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5949,
+      "id": "batch-313.md:98537d1c9b1d:34",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L34-L41",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5950,
+      "id": "batch-313.md:98537d1c9b1d:42",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L42-L48",
+      "lesson": "L972",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5950,
+          "lesson": "L972",
+          "old": "الحكمة من وراء أفعاله التلبية هذه التلبية في معناها السامي كم يحتاج المسلمون إليها",
+          "new": "الحكمة من وراء أفعاله. التلبية، هذه التلبية في معناها السامي، كم يحتاج المسلمون إليها!",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L972/",
+          "data": "https://drmohamedhamed.com/data/l/L972.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5951,
+      "id": "batch-313.md:98537d1c9b1d:49",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L49-L56",
+      "lesson": "L972",
+      "topic": "",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5951,
+          "lesson": "L972",
+          "old": "وسمعا لك وطاعة هذا معنى وأما.\nالمعنى الثاني فمعنى قولك لبيك اللهم لبيك.",
+          "new": "وسمعًا لك وطاعة. هذا معنى، وأما المعنى الثاني فمعنى قولك: «لبيك اللهم لبيك»:",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L972/",
+          "data": "https://drmohamedhamed.com/data/l/L972.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5952,
+      "id": "batch-313.md:98537d1c9b1d:57",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L57-L63",
+      "lesson": "L972",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5952,
+          "lesson": "L972",
+          "old": "إلبابا لك بعد الباب أي: اقترابًا لك بعد اقتراب",
+          "new": "إلبابًا لك بعد إلباب، أي: اقترابًا لك بعد اقتراب",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L972/",
+          "data": "https://drmohamedhamed.com/data/l/L972.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        },
+        {
+          "row": 5952,
+          "lesson": "L972",
+          "old": "إلبابًا بعد الباب اقترابًا بعد اقتراب",
+          "new": "إلبابًا بعد إلباب، اقترابًا بعد اقتراب",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L972/",
+          "data": "https://drmohamedhamed.com/data/l/L972.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5953,
+      "id": "batch-313.md:98537d1c9b1d:64",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L64-L71",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5954,
+      "id": "batch-313.md:98537d1c9b1d:72",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L72-L79",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5955,
+      "id": "batch-313.md:98537d1c9b1d:80",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L80-L86",
+      "lesson": "L972",
+      "topic": "الفقرة 4",
+      "state": "سماع: صحيح مسلم 2090 فيه «فيجعلها» لا «فيضعها»؛ لم أحوّل النقل إلى لفظ حرفي دون فصل الرواية عن التفريغ.",
+      "proposals": []
+    },
+    {
+      "row": 5956,
+      "id": "batch-313.md:98537d1c9b1d:87",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L87-L93",
+      "lesson": "L972",
+      "topic": "الفقرة 6",
+      "state": "معلّق: أبو داود 650 لا يتضمن لفظ «نسمع ونطيع»؛ يحتاج مقابلة الطريق الآخر، ولا يُنقل العزو إلى ما لا يدل عليه.",
+      "proposals": []
+    },
+    {
+      "row": 5957,
+      "id": "batch-313.md:98537d1c9b1d:94",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L94-L100",
+      "lesson": "L972",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5958,
+      "id": "batch-313.md:98537d1c9b1d:101",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L101-L108",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5959,
+      "id": "batch-313.md:98537d1c9b1d:109",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L109-L115",
+      "lesson": "L972",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5960,
+      "id": "batch-313.md:98537d1c9b1d:116",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L116-L122",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5961,
+      "id": "batch-313.md:98537d1c9b1d:123",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L123-L130",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5962,
+      "id": "batch-313.md:98537d1c9b1d:131",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L131-L137",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5963,
+      "id": "batch-313.md:98537d1c9b1d:138",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L138-L144",
+      "lesson": "L972",
+      "topic": "الفقرة 6",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5964,
+      "id": "batch-313.md:98537d1c9b1d:145",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L145-L151",
+      "lesson": "L972",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5965,
+      "id": "batch-313.md:98537d1c9b1d:152",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L152-L158",
+      "lesson": "L972",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5966,
+      "id": "batch-313.md:98537d1c9b1d:159",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L159-L165",
+      "lesson": "L972",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5967,
+      "id": "batch-313.md:98537d1c9b1d:166",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L166-L174",
+      "lesson": "L972",
+      "topic": "الحاشية [4]",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5968,
+      "id": "batch-313.md:98537d1c9b1d:175",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L175-L181",
+      "lesson": "L972",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5969,
+      "id": "batch-313.md:98537d1c9b1d:182",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L182-L188",
+      "lesson": "L972",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5970,
+      "id": "batch-313.md:98537d1c9b1d:189",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L189-L197",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5971,
+      "id": "batch-313.md:98537d1c9b1d:198",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L198-L210",
+      "lesson": "L972",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5972,
+      "id": "batch-313.md:98537d1c9b1d:215",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L215-L221",
+      "lesson": "L973",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5973,
+      "id": "batch-313.md:98537d1c9b1d:222",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L222-L228",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5974,
+      "id": "batch-313.md:98537d1c9b1d:229",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L229-L236",
+      "lesson": "L973",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5975,
+      "id": "batch-313.md:98537d1c9b1d:237",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L237-L243",
+      "lesson": "L973",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5976,
+      "id": "batch-313.md:98537d1c9b1d:244",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L244-L250",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5977,
+      "id": "batch-313.md:98537d1c9b1d:251",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L251-L257",
+      "lesson": "L973",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5978,
+      "id": "batch-313.md:98537d1c9b1d:258",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L258-L264",
+      "lesson": "L973",
+      "topic": "الفقرة 1",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5979,
+      "id": "batch-313.md:98537d1c9b1d:265",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L265-L271",
+      "lesson": "L973",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5980,
+      "id": "batch-313.md:98537d1c9b1d:272",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L272-L278",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5980,
+          "lesson": "L973",
+          "old": "وأن تتعلَّمه جنودنا نعم نحن إذ نتكلم على فضل الشهادة.",
+          "new": "وأن تتعلَّمه جنودنا. نعم، نحن إذ نتكلم على فضل الشهادة.",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L973/",
+          "data": "https://drmohamedhamed.com/data/l/L973.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5981,
+      "id": "batch-313.md:98537d1c9b1d:279",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L279-L285",
+      "lesson": "L973",
+      "topic": "الفقرة 1",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5982,
+      "id": "batch-313.md:98537d1c9b1d:286",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L286-L292",
+      "lesson": "L973",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5983,
+      "id": "batch-313.md:98537d1c9b1d:293",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L293-L299",
+      "lesson": "L973",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5983,
+          "lesson": "L973",
+          "old": "لأنَّها لغةُ القرآن يعلِّمهم علومهم حتى يكونوا راسخين حتى يستغنوا",
+          "new": "لأنَّها لغةُ القرآن. يعلِّمهم علومهم حتى يكونوا راسخين، حتى يستغنوا",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "live": "https://drmohamedhamed.com/lesson/L973/",
+          "data": "https://drmohamedhamed.com/data/l/L973.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5984,
+      "id": "batch-313.md:98537d1c9b1d:300",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L300-L307",
+      "lesson": "L973",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5985,
+      "id": "batch-313.md:98537d1c9b1d:308",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L308-L314",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5986,
+      "id": "batch-313.md:98537d1c9b1d:315",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L315-L321",
+      "lesson": "L973",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5987,
+      "id": "batch-313.md:98537d1c9b1d:322",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L322-L329",
+      "lesson": "L973",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5988,
+      "id": "batch-313.md:98537d1c9b1d:330",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L330-L336",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5989,
+      "id": "batch-313.md:98537d1c9b1d:337",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L337-L343",
+      "lesson": "L973",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5989,
+          "lesson": "L973",
+          "old": "فهو تابع وليس أصلًا وإذا أثنى الناس على الرجل",
+          "new": "فهو تابع وليس أصلًا. وإذا أثنى الناس على الرجل",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L973/",
+          "data": "https://drmohamedhamed.com/data/l/L973.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5990,
+      "id": "batch-313.md:98537d1c9b1d:344",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L344-L350",
+      "lesson": "L973",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5990,
+          "lesson": "L973",
+          "old": "فقال تلك عاجل بشر المؤمن لكنه",
+          "new": "فقال: «تلك عاجل بشرى المؤمن» (رواه مسلم 2642). لكنه",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L973/",
+          "data": "https://drmohamedhamed.com/data/l/L973.json",
+          "refs": [
+            "https://sunnah.com/muslim:2642a"
+          ],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5991,
+      "id": "batch-313.md:98537d1c9b1d:351",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L351-L357",
+      "lesson": "L973",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5992,
+      "id": "batch-313.md:98537d1c9b1d:358",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L358-L364",
+      "lesson": "L973",
+      "topic": "الفقرة 4",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5993,
+      "id": "batch-313.md:98537d1c9b1d:365",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L365-L371",
+      "lesson": "L973",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5993,
+          "lesson": "L973",
+          "old": "فكل بلاد ترفع فيها راية التوحيد لها في قلوبنا نصيب",
+          "new": "فكل بلاد تُرفع فيها راية التوحيد لها في قلوبنا نصيب",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L973/",
+          "data": "https://drmohamedhamed.com/data/l/L973.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5994,
+      "id": "batch-313.md:98537d1c9b1d:372",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L372-L378",
+      "lesson": "L973",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5995,
+      "id": "batch-313.md:98537d1c9b1d:383",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L383-L389",
+      "lesson": "L974",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5996,
+      "id": "batch-313.md:98537d1c9b1d:390",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L390-L396",
+      "lesson": "L974",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 5997,
+      "id": "batch-313.md:98537d1c9b1d:397",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L397-L404",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 5998,
+      "id": "batch-313.md:98537d1c9b1d:405",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L405-L411",
+      "lesson": "L974",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5998,
+          "lesson": "L974",
+          "old": "ونحن نرى حتف كثير منا أمراض تداهم القريبين",
+          "new": "ونحن نرى حتفَ كثيرٍ منا؛ أمراضٌ تداهم القريبين",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L974/",
+          "data": "https://drmohamedhamed.com/data/l/L974.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 5999,
+      "id": "batch-313.md:98537d1c9b1d:412",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L412-L418",
+      "lesson": "L974",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 5999,
+          "lesson": "L974",
+          "old": "ما استطعنا إلى ذلك سبيلًا بالوقاية والعلاج والوقاية خير من العلاج",
+          "new": "ما استطعنا إلى ذلك سبيلًا، بالوقاية والعلاج. والوقاية خير من العلاج",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L974/",
+          "data": "https://drmohamedhamed.com/data/l/L974.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 6000,
+      "id": "batch-313.md:98537d1c9b1d:419",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L419-L425",
+      "lesson": "L974",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6001,
+      "id": "batch-313.md:98537d1c9b1d:426",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L426-L432",
+      "lesson": "L974",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6002,
+      "id": "batch-313.md:98537d1c9b1d:433",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L433-L439",
+      "lesson": "L974",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 6002,
+          "lesson": "L974",
+          "old": "هل من معتبر ماذا ننتظر ننتظر المرض يداهمنا",
+          "new": "هل من معتبر؟ ماذا ننتظر؟ ننتظر المرض يداهمنا",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L974/",
+          "data": "https://drmohamedhamed.com/data/l/L974.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 6003,
+      "id": "batch-313.md:98537d1c9b1d:440",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L440-L446",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6004,
+      "id": "batch-313.md:98537d1c9b1d:447",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L447-L453",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6005,
+      "id": "batch-313.md:98537d1c9b1d:454",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L454-L460",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6006,
+      "id": "batch-313.md:98537d1c9b1d:461",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L461-L467",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6007,
+      "id": "batch-313.md:98537d1c9b1d:468",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L468-L474",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6008,
+      "id": "batch-313.md:98537d1c9b1d:475",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L475-L481",
+      "lesson": "L974",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6009,
+      "id": "batch-313.md:98537d1c9b1d:482",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L482-L490",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6010,
+      "id": "batch-313.md:98537d1c9b1d:491",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L491-L497",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6011,
+      "id": "batch-313.md:98537d1c9b1d:498",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L498-L504",
+      "lesson": "L974",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6012,
+      "id": "batch-313.md:98537d1c9b1d:509",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L509-L515",
+      "lesson": "L975",
+      "topic": "الفقرة 1",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6013,
+      "id": "batch-313.md:98537d1c9b1d:516",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L516-L522",
+      "lesson": "L975",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6014,
+      "id": "batch-313.md:98537d1c9b1d:523",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L523-L530",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6015,
+      "id": "batch-313.md:98537d1c9b1d:531",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L531-L537",
+      "lesson": "L975",
+      "topic": "الفقرة 2",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6016,
+      "id": "batch-313.md:98537d1c9b1d:538",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L538-L544",
+      "lesson": "L975",
+      "topic": "الفقرة 2",
+      "state": "مقترح تكرّر حرفيًا في L974؛ لا يُحتسب مرتين في قائمة النسخ، والتحقق من هذا الدرس مستقل.",
+      "proposals": []
+    },
+    {
+      "row": 6017,
+      "id": "batch-313.md:98537d1c9b1d:545",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L545-L551",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6018,
+      "id": "batch-313.md:98537d1c9b1d:552",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L552-L558",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6019,
+      "id": "batch-313.md:98537d1c9b1d:559",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L559-L565",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6020,
+      "id": "batch-313.md:98537d1c9b1d:566",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L566-L572",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6021,
+      "id": "batch-313.md:98537d1c9b1d:573",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L573-L579",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6022,
+      "id": "batch-313.md:98537d1c9b1d:580",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L580-L586",
+      "lesson": "L975",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6023,
+      "id": "batch-313.md:98537d1c9b1d:587",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L587-L595",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6024,
+      "id": "batch-313.md:98537d1c9b1d:596",
+      "report": "batch-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-313.md#L596-L605",
+      "lesson": "L975",
+      "topic": "",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6025,
+      "id": "pending-313.md:0e8d5e2d3391:3/P3-5",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L3-L5",
+      "lesson": "L972 / L973 / L974 / L975",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6026,
+      "id": "pending-313.md:0e8d5e2d3391:6",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L6-L7",
+      "lesson": "L972 / L975",
+      "topic": "notes[3]",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6027,
+      "id": "pending-313.md:0e8d5e2d3391:8/P10-10",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L10-L10",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6028,
+      "id": "pending-313.md:0e8d5e2d3391:8/P12-37",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L12-L37",
+      "lesson": "L972 / L973 / L974 / L975",
+      "topic": "sec[1] | sec[2] | sec[0] | sec[3] | sec[4]",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6029,
+      "id": "pending-313.md:0e8d5e2d3391:39/P41-41",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L41-L41",
+      "lesson": "L972",
+      "topic": "sec[3]",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6030,
+      "id": "pending-313.md:0e8d5e2d3391:42",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L42-L44",
+      "lesson": "L972",
+      "topic": "notes[3]",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6031,
+      "id": "pending-313.md:0e8d5e2d3391:45",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L45-L46",
+      "lesson": "",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6032,
+      "id": "pending-313.md:0e8d5e2d3391:47",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L47-L47",
+      "lesson": "L972 / L975",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6033,
+      "id": "pending-313.md:0e8d5e2d3391:48",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L48-L49",
+      "lesson": "L972 / L974 / L975",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6034,
+      "id": "pending-313.md:0e8d5e2d3391:50",
+      "report": "pending-313.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-313.md#L50-L51",
+      "lesson": "L974 / L975",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6035,
+      "id": "batch-314.md:51c79a3c6a71:1/P3-3",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L3-L3",
+      "lesson": "L976 / L977 / L978 / L979",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6036,
+      "id": "batch-314.md:51c79a3c6a71:1/P5-5",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L5-L5",
+      "lesson": "L976 / L978 / L979",
+      "topic": "",
+      "state": "صف فهرسة بلا نص مرشح مثبت",
+      "proposals": []
+    },
+    {
+      "row": 6037,
+      "id": "batch-314.md:51c79a3c6a71:11",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L11-L17",
+      "lesson": "L976",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6038,
+      "id": "batch-314.md:51c79a3c6a71:18",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L18-L24",
+      "lesson": "L976",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 6038,
+          "lesson": "L976",
+          "old": "ما أحوجنا إلى أن نتأمَّل! تلكم الآية الكريمة",
+          "new": "ما أحوجنا إلى أن نتأمَّل تلكم الآية الكريمة",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L976/",
+          "data": "https://drmohamedhamed.com/data/l/L976.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 6039,
+      "id": "batch-314.md:51c79a3c6a71:25",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L25-L31",
+      "lesson": "L976",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 6039,
+          "lesson": "L976",
+          "old": "فهل حصَّلنا الرشد؟.",
+          "new": "فهل حصَّلنا الرشد؟",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L976/",
+          "data": "https://drmohamedhamed.com/data/l/L976.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 6040,
+      "id": "batch-314.md:51c79a3c6a71:32",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L32-L38",
+      "lesson": "L976",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6041,
+      "id": "batch-314.md:51c79a3c6a71:39",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L39-L45",
+      "lesson": "L976",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6042,
+      "id": "batch-314.md:51c79a3c6a71:46",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L46-L52",
+      "lesson": "L976",
+      "topic": "الفقرة 1",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6043,
+      "id": "batch-314.md:51c79a3c6a71:53",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L53-L59",
+      "lesson": "L976",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 6043,
+          "lesson": "L976",
+          "old": "ويعرفون ما يجب عليهم تجاه ربهم ﴿وَمَا يَنۢبَغِى﴾ [مريم: 92] لهم من طاعة الله ورسوله ﷺ",
+          "new": "ويعرفون ما يجب عليهم تجاه ربهم وما ينبغي لهم من طاعة الله ورسوله ﷺ",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L976/",
+          "data": "https://drmohamedhamed.com/data/l/L976.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    },
+    {
+      "row": 6044,
+      "id": "batch-314.md:51c79a3c6a71:60",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L60-L66",
+      "lesson": "L976",
+      "topic": "",
+      "state": "معلّق: لم يثبت زوج صالح للتسليم",
+      "proposals": []
+    },
+    {
+      "row": 6045,
+      "id": "batch-314.md:51c79a3c6a71:67",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L67-L73",
+      "lesson": "L976",
+      "topic": "الفقرة 3",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6046,
+      "id": "batch-314.md:51c79a3c6a71:74",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L74-L80",
+      "lesson": "L976",
+      "topic": "الفقرة 4",
+      "state": "معلّق بحسب التقرير: سماع أو تحقق",
+      "proposals": []
+    },
+    {
+      "row": 6047,
+      "id": "batch-314.md:51c79a3c6a71:81",
+      "report": "batch-314.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-314.md#L81-L88",
+      "lesson": "L976",
+      "topic": "القسم الرابع",
+      "state": "مقترح موثق للجزء المحسوم؛ بقية البند لا تُعد محسومة",
+      "proposals": [
+        {
+          "row": 6047,
+          "lesson": "L976",
+          "old": "حديث أبي هريرة في الرشد",
+          "new": "حديث أبي برزة في شهوات الغي ومضلات الهوى",
+          "layer": "عنوان القسم",
+          "location": "sec[3][0]",
+          "live": "https://drmohamedhamed.com/lesson/L976/",
+          "data": "https://drmohamedhamed.com/data/l/L976.json",
+          "refs": [],
+          "why": "تصحيح تحريري في الموضع المحدد."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "round": "pending_review_erratum",
+  "supersedes": {
+    "path": "pending-review-285.json",
+    "commit": "567faa79feadb6741c7b99b91b14fe5bd6b233a6"
+  },
+  "source_report": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-357.md",
+  "decision": "عند استكمال الدفعة 286 ظهر تأكيد تقرير المصدر السابق على تعليق ألفاظ التكرار والشرح للسماع. تغلّب أمانة المنطوق على تطابق لفظ المصدر. يُطبّق هذا الاستدراك قبل استخراج المقترحات ولا يعد مراجعة صفوف جديدة.",
+  "rows": [
+    {
+      "original_row": 10069,
+      "row_id": "batch-357.md:a52c20e22d99:154",
+      "lesson": "L1155",
+      "previous_status": "closed_new_confirmed",
+      "status": "partial",
+      "decision": "فصل فإن عن الاقتباس ثابت؛ رواية أبي داود لا تثبت ما نطقه الشيخ في التكرار. يُسحب الاستبدال لحين السماع.",
+      "withdrawn_proposals": [
+        {
+          "scope": "L1155 sec[0][1] transcript",
+          "before": "ببيت في ربض الجنة في متوسط الجنة لمن ترك الكذب",
+          "after": "ببيت في وسط الجنة لمن ترك الكذب",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "proposals": []
+    },
+    {
+      "original_row": 10070,
+      "row_id": "batch-357.md:a52c20e22d99:161",
+      "lesson": "L1155",
+      "previous_status": "closed_new_confirmed",
+      "status": "listening",
+      "decision": "اختلاف المرتبة عن المصدر لا يثبت خطأ التفريغ دون السماع.",
+      "withdrawn_proposals": [
+        {
+          "scope": "L1155 sec[1][1] transcript",
+          "before": "لا يكذب وأنا زعيم ببيت في ربض الجنة لمن ترك الكذب وإن كان مازحا",
+          "after": "لا يكذب وأنا زعيم ببيت في وسط الجنة لمن ترك الكذب وإن كان مازحا",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "proposals": []
+    },
+    {
+      "original_row": 10071,
+      "row_id": "batch-357.md:a52c20e22d99:168",
+      "lesson": "L1155",
+      "previous_status": "partial",
+      "status": "partial",
+      "decision": "مرجع الحديث معلوم، لكن ألفاظ الإعادة وجواب الأم لا تستدرك من المصدر قبل السماع.",
+      "withdrawn_proposals": [
+        {
+          "scope": "L1155 sec[1][1] transcript",
+          "before": "صادقة في قولها وأنا زعيم ببيت في ربض الجنة لمن ترك الكذب",
+          "after": "صادقة في قولها وأنا زعيم ببيت في وسط الجنة لمن ترك الكذب",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "proposals": []
+    },
+    {
+      "original_row": 10083,
+      "row_id": "batch-357.md:a52c20e22d99:261",
+      "lesson": "L1156",
+      "previous_status": "partial",
+      "status": "partial",
+      "decision": "يبقى «ملء الأمر» للسماع كما يقرّر سجل pending-357. يُرفع فقط الرسم القرآني المتبقي في كلام الشرح دون تغيير الكلمات.",
+      "withdrawn_proposals": [
+        {
+          "scope": "L1156 sec[0][1] transcript",
+          "before": "هذا الفقير عِندَ ٱللَّهِ خَيْرٌۭ مِّنَ ملء الأمر",
+          "after": "هذا الفقير عند الله خير من ملء الأرض",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "proposals": [
+        {
+          "scope": "L1156 sec[0][1] transcript",
+          "before": "هذا الفقير عِندَ ٱللَّهِ خَيْرٌۭ مِّنَ ملء الأمر",
+          "after": "هذا الفقير عند الله خير من ملء الأمر",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 10098,
+      "row_id": "batch-357.md:a52c20e22d99:379",
+      "lesson": "L1157",
+      "previous_status": "partial",
+      "status": "listening",
+      "decision": "المعنى المقصود واضح، لكن سجل المقابلة الأصلية يوقف تعيين الشر/الشرع وما حوله على السماع؛ يُسحب المقترح حتى يثبت المنطوق.",
+      "withdrawn_proposals": [
+        {
+          "scope": "L1157 sec[1][1] transcript",
+          "before": "يكفه عن الشرع كفا",
+          "after": "يكفه عن الشر كفا",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "proposals": []
+    }
+  ],
+  "effective_batch_285_counts": {
+    "closed": 13,
+    "partial": 12,
+    "listening": 5,
+    "new_occurrences": 4
+  },
+  "terminal_delta": {
+    "closed": -2,
+    "partial": 0,
+    "listening": 2,
+    "new_occurrences": -4
+  },
+  "site_applied": false
+}

@@ -1,0 +1,392 @@
+{
+  "pass_no": 14,
+  "part": "c",
+  "status": "partial",
+  "first_row": 4930,
+  "last_screened_row": 4960,
+  "next_row": 4961,
+  "pair_count": 5,
+  "cumulative_pair_count": 16,
+  "applied": false,
+  "rows": [
+    {
+      "row": 4930,
+      "id": "pending-296.md:bde15fc6eecb:3/P3-8",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L3-L8",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "إقرار فحص تاريخي لا يولّد تصحيحًا."
+    },
+    {
+      "row": 4931,
+      "id": "pending-296.md:bde15fc6eecb:10/P10-18",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L10-L18",
+      "lesson": "L904 / L905 / L906 / L907",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "عمليات منشورة تاريخيًا، لا تُعاد من الملخص. تُراجع المواضع بحسب الصف الأصلي."
+    },
+    {
+      "row": 4932,
+      "id": "pending-296.md:bde15fc6eecb:20/P20-23",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L20-L23",
+      "lesson": "L906",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "حاشية المقداد إضافة مسجلة تاريخيًا؛ لا تُكرر من الملخص."
+    },
+    {
+      "row": 4933,
+      "id": "pending-296.md:bde15fc6eecb:25",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L25-L32",
+      "lesson": "L904 / L905 / L906",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "سجل السماع L904–L906 يبقى دون استبدال."
+    },
+    {
+      "row": 4934,
+      "id": "pending-296.md:bde15fc6eecb:33/P33-38",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L33-L38",
+      "lesson": "L904 / L907",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "جدول المقابلات التحريرية؛ الحسم المسند في 4915 و4926 و4928، ولا يُعاد من الملخص."
+    },
+    {
+      "row": 4935,
+      "id": "pending-296.md:bde15fc6eecb:40/P40-48",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L40-L48",
+      "lesson": "L904 / L905 / L906 / L907",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "جرد بطاقات مخفية؛ تحديد مصادرها ما زال معلقًا."
+    },
+    {
+      "row": 4936,
+      "id": "pending-296.md:bde15fc6eecb:50/P50-55",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L50-L55",
+      "lesson": "L906 / L907",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "جرد ربط داخلي غير قابل للاستبدال."
+    },
+    {
+      "row": 4937,
+      "id": "pending-296.md:bde15fc6eecb:57/P57-58",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L57-L58",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "فهرس مراجع تاريخي، لا استبدال."
+    },
+    {
+      "row": 4938,
+      "id": "pending-296.md:bde15fc6eecb:59/P59-62",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L59-L62",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "إحالات تاريخية؛ لا إعادة لخطوة التصحيح."
+    },
+    {
+      "row": 4939,
+      "id": "pending-296.md:bde15fc6eecb:64/P64-65",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L64-L65",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "سجل خلافات عد، لا استبدال."
+    },
+    {
+      "row": 4940,
+      "id": "pending-296.md:bde15fc6eecb:67/P67-68",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L67-L68",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "اختلاف رسم محفوظ تاريخيًا؛ لا استبدال."
+    },
+    {
+      "row": 4941,
+      "id": "pending-296.md:bde15fc6eecb:69",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L69-L71",
+      "lesson": "L906 / L907",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "تكرار لبطاقة L907 المخفية (4929)؛ أصلها معلق ولا تطبق عليها قاعدة نصية."
+    },
+    {
+      "row": 4942,
+      "id": "pending-296.md:bde15fc6eecb:72/P72-74",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L72-L74",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "إجماليات تاريخية، لا استبدال."
+    },
+    {
+      "row": 4943,
+      "id": "pending-296.md:bde15fc6eecb:77",
+      "report": "pending-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-296.md#L77-L77",
+      "lesson": "",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "وصفة مطابقة تاريخية، لا استبدال."
+    },
+    {
+      "row": 4944,
+      "id": "batch-297.md:2304147a323c:1/P3-3",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L3-L3",
+      "lesson": "L909",
+      "proposals": [],
+      "state": "سجل تاريخي / معلق بحسب البيان",
+      "evidence": "وصف نطاق التقرير. تطابق المتون لا يبرر نقل أو حذف أي درس."
+    },
+    {
+      "row": 4945,
+      "id": "batch-297.md:2304147a323c:9",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L9-L16",
+      "lesson": "L908",
+      "proposals": [],
+      "state": "التصحيح المحدد موجود أو الخلل لم يعد قائمًا",
+      "evidence": "المقابلة الدخيلة لم تعد في المتن؛ المقدمة والوصية ظاهرتان بقرب بعضهما. لا يُعاد لفظ الشيخ على لفظ الترمذي."
+    },
+    {
+      "row": 4946,
+      "id": "batch-297.md:2304147a323c:17",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L17-L23",
+      "lesson": "L908",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "سماع لعبارتي التشبيه؛ لا بديل تخميني."
+    },
+    {
+      "row": 4947,
+      "id": "batch-297.md:2304147a323c:24",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L24-L31",
+      "lesson": "L908",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "صدر الحديث وذيله مفصولان فعلًا بين القسمين. يظل الحسم بنيويًا وبالسماع عند اختلاف اللفظ، ولا يُنقل نص مقطوع تلقائيًا."
+    },
+    {
+      "row": 4948,
+      "id": "batch-297.md:2304147a323c:32",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L32-L39",
+      "lesson": "L908",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "مرساة البطاقة المنشورة ما زالت خاطئة؛ النص المرشح «فقال لي يا محمد أقرئ أمتك مني السلام» ظاهر. ربطها يتطلب مطابقة رقم الفقرة مع آلية العرض، وليس تغيير المرساة وحدها."
+    },
+    {
+      "row": 4949,
+      "id": "batch-297.md:2304147a323c:44",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L44-L51",
+      "lesson": "L909",
+      "proposals": [
+        {
+          "lesson": "L909",
+          "layer": "عنوان الصفحة",
+          "location": "عنوان الصفحة الرسمي",
+          "old": "فإن لله خمسة وللرسول ولذي القربى واليتامى والمساكين وابن السبيل (جزء 2 من 2)",
+          "new": "فإن لله خُمُسَه وللرسول ولذي القربى واليتامى والمساكين وابن السبيل (جزء 2 من 2)",
+          "live": "https://drmohamedhamed.com/lesson/L909/",
+          "data": "https://drmohamedhamed.com/data/l/L909.json",
+          "refs": [
+            "https://quran.com/8/41"
+          ],
+          "why": "عنوان محرر من لفظ الآية؛ يحفظ رقم الجزء، ولا يغير المتن المنطوق. ملف بيانات الدرس يثبت رسم الشاهد لا عنوان الصفحة."
+        },
+        {
+          "lesson": "L910",
+          "layer": "عنوان الصفحة",
+          "location": "عنوان الصفحة الرسمي",
+          "old": "فإن لله خمسة وللرسول ولذي القربى واليتامى والمساكين وابن السبيل (جزء 1 من 2)",
+          "new": "فإن لله خُمُسَه وللرسول ولذي القربى واليتامى والمساكين وابن السبيل (جزء 1 من 2)",
+          "live": "https://drmohamedhamed.com/lesson/L910/",
+          "data": "https://drmohamedhamed.com/data/l/L910.json",
+          "refs": [
+            "https://quran.com/8/41"
+          ],
+          "why": "عنوان محرر من لفظ الآية؛ يحفظ رقم الجزء، ولا يغير المتن المنطوق. ملف بيانات الدرس يثبت رسم الشاهد لا عنوان الصفحة."
+        }
+      ],
+      "state": "اقتراح موثق",
+      "evidence": "عنوان محرر من لفظ الآية؛ يحفظ رقم الجزء، ولا يغير المتن المنطوق. ملف بيانات الدرس يثبت رسم الشاهد لا عنوان الصفحة. عنوان محرر من لفظ الآية؛ يحفظ رقم الجزء، ولا يغير المتن المنطوق. ملف بيانات الدرس يثبت رسم الشاهد لا عنوان الصفحة."
+    },
+    {
+      "row": 4950,
+      "id": "batch-297.md:2304147a323c:52",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L52-L60",
+      "lesson": "L909",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "الصفحتان موجودتان والفيديوان منفصلان والمتن متطابق؛ تعيين الجزء الموافق لكل فيديو سماع."
+    },
+    {
+      "row": 4951,
+      "id": "batch-297.md:2304147a323c:61",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L61-L68",
+      "lesson": "L909",
+      "proposals": [
+        {
+          "lesson": "L909",
+          "layer": "عنوان بطاقة معتمدة",
+          "location": "cards[1].h",
+          "old": "صبر نوح في الدعوة",
+          "new": "مصارف الخُمس في آية الأنفال",
+          "live": "https://drmohamedhamed.com/lesson/L909/",
+          "data": "https://drmohamedhamed.com/data/l/L909.json",
+          "refs": [
+            "https://quran.com/8/41"
+          ],
+          "why": "عنوان البطاقة فقط، مثبت في البيانات المنشورة؛ لا تغيير للمقتطف أو مرساته أو ظهور البطاقة."
+        }
+      ],
+      "state": "اقتراح موثق",
+      "evidence": "عنوان البطاقة فقط، مثبت في البيانات المنشورة؛ لا تغيير للمقتطف أو مرساته أو ظهور البطاقة."
+    },
+    {
+      "row": 4952,
+      "id": "batch-297.md:2304147a323c:69",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L69-L76",
+      "lesson": "L909",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "بطاقة الإكثار من الدعاء مخفية؛ المصدر الحقيقي لم يُثبت من الافتتاحية."
+    },
+    {
+      "row": 4953,
+      "id": "batch-297.md:2304147a323c:81",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L81-L88",
+      "lesson": "L910",
+      "proposals": [
+        {
+          "lesson": "L910",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "old": "ويبقى خمس إذًا.\nفإنَّ لله خمسة وللرسول هذا كله في ماذا في الخمس",
+          "new": "ويبقى خمس. إذًا، فإنَّ لله خمسة وللرسول هذا كله في ماذا؟ في الخمس",
+          "live": "https://drmohamedhamed.com/lesson/L910/",
+          "data": "https://drmohamedhamed.com/data/l/L910.json",
+          "refs": [
+            "https://quran.com/8/41"
+          ],
+          "why": "ترقيم فقط؛ اللفظ «خمسة/خُمُسَه» في تفريغ الشرح غير داخل في هذا التصحيح."
+        }
+      ],
+      "state": "اقتراح موثق",
+      "evidence": "ترقيم فقط؛ اللفظ «خمسة/خُمُسَه» في تفريغ الشرح غير داخل في هذا التصحيح."
+    },
+    {
+      "row": 4954,
+      "id": "batch-297.md:2304147a323c:89",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L89-L96",
+      "lesson": "L910",
+      "proposals": [],
+      "state": "التصحيح المحدد موجود أو الخلل لم يعد قائمًا",
+      "evidence": "الحاشية موسومة «الآية كاملة» ومرساتها تنتهي عند «ابن السبيل» في البيانات. لا تغيير نصي."
+    },
+    {
+      "row": 4955,
+      "id": "batch-297.md:2304147a323c:97",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L97-L106",
+      "lesson": "L910",
+      "proposals": [
+        {
+          "lesson": "L910",
+          "layer": "عنوان بطاقة معتمدة",
+          "location": "cards[1].h",
+          "old": "مصارف سهم ذوي القربى",
+          "new": "ذوو القربى ضمن مصارف الخُمس",
+          "live": "https://drmohamedhamed.com/lesson/L910/",
+          "data": "https://drmohamedhamed.com/data/l/L910.json",
+          "refs": [
+            "https://quran.com/8/41"
+          ],
+          "why": "عنوان البطاقة فقط، مثبت في البيانات المنشورة؛ لا تغيير للمقتطف أو مرساته أو ظهور البطاقة."
+        }
+      ],
+      "state": "اقتراح موثق",
+      "evidence": "عنوان البطاقة فقط، مثبت في البيانات المنشورة؛ لا تغيير للمقتطف أو مرساته أو ظهور البطاقة."
+    },
+    {
+      "row": 4956,
+      "id": "batch-297.md:2304147a323c:107",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L107-L114",
+      "lesson": "L910",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "البطاقة مخفية، ولا يعاد إسنادها قبل تعيين مصدرها."
+    },
+    {
+      "row": 4957,
+      "id": "batch-297.md:2304147a323c:119",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L119-L125",
+      "lesson": "L911",
+      "proposals": [],
+      "state": "التصحيح المحدد موجود أو الخلل لم يعد قائمًا",
+      "evidence": "فصل السؤال والجواب وتمييز «إن» ثابتان بالفعل في العرض والبيانات."
+    },
+    {
+      "row": 4958,
+      "id": "batch-297.md:2304147a323c:126",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L126-L133",
+      "lesson": "L911",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "الشاهد المعاد صار موسومًا بعزو 94. عبارة «أن المراد النوم» ما زالت معلقة للسماع."
+    },
+    {
+      "row": 4959,
+      "id": "batch-297.md:2304147a323c:134",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L134-L141",
+      "lesson": "L911",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "المقتطف المعتمد لا يضم شرط الزمر الذي يسبق سؤال الشرك. إعادة القص وربطها بالمرساة معلّقة؛ لا استبدال مضلل."
+    },
+    {
+      "row": 4960,
+      "id": "batch-297.md:2304147a323c:142",
+      "report": "batch-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-297.md#L142-L151",
+      "lesson": "L911",
+      "proposals": [],
+      "state": "معلق أو ليس استبدالًا بحسب البيان",
+      "evidence": "البطاقتان مخفيتان، لا يكفي تطابق المرساة لإسنادهما."
+    }
+  ]
+}

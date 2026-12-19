@@ -1,0 +1,185 @@
+{
+  "stage": 98,
+  "rows": [
+    {
+      "original_row": 24743,
+      "row_id": "batch-561.md:b345688bacae:400",
+      "lesson": "L1990",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1990",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "h"
+          ],
+          "base_blob_sha": "e5a1d647992881a202678f3f83a2f9b169dcd4c4",
+          "old": "فضل قيام الليل والاستغفار",
+          "new": "الإيجاز بالحذف في قصة يوسف",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-561.md",
+      "source_lines": [
+        400,
+        411
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 25966,
+      "row_id": "batch-575.md:f4b8c5a58d43:1058",
+      "lesson": "L2047",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2047",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "h"
+          ],
+          "base_blob_sha": "f930cf788019623cccb74634e32604b45e21965b",
+          "old": "الاستعداد للقاء الله",
+          "new": "دلالة سورة النصر على قرب أجل النبي ﷺ",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-575.md",
+      "source_lines": [
+        1058,
+        1077
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 26204,
+      "row_id": "batch-578.md:b3925e845dde:370",
+      "lesson": "L2059",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2059",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "1386a92ce2aff7463f853282373787823a01b9d7",
+          "old": "﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًا",
+          "new": "قالوا: لأن الناقل للقراءات الشاذة وهو الصحابي",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2059",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "1386a92ce2aff7463f853282373787823a01b9d7",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2059",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "1386a92ce2aff7463f853282373787823a01b9d7",
+          "old": 0,
+          "new": 24,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2059",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "1386a92ce2aff7463f853282373787823a01b9d7",
+          "old": "حجية القراءة الشاذة",
+          "new": "دليل القائلين بحجية القراءة الشاذة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-578.md",
+      "source_lines": [
+        370,
+        380
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 28191,
+      "row_id": "batch-610.md:e0f1d77102dd:594",
+      "lesson": "L2426",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2426",
+          "layer": "l",
+          "path": [
+            "cards",
+            10,
+            "h"
+          ],
+          "base_blob_sha": "93db3dd1a36c421a5fb1ce02b17f9f1c50de61b7",
+          "old": "العذر بالجهل",
+          "new": "سؤال عن العذر بالجهل وقيام الحجة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-610.md",
+      "source_lines": [
+        594,
+        607
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 8841,
+      "row_id": "batch-342.md:1d4e7f021112:544",
+      "lesson": "L1092",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1092",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "h"
+          ],
+          "base_blob_sha": "c6eb675acfad805e829c4c3e4f60a7412cc19dd5",
+          "old": "سؤال الهداية للصراط",
+          "new": "الصراط المستقيم: عبادة الله",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-342.md",
+      "source_lines": [
+        544,
+        552
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

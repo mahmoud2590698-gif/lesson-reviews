@@ -1,0 +1,475 @@
+{
+  "round": "pending-review",
+  "batch": 61,
+  "base_review_head": "d7024b3e01c5aa06becea73d978b8ed8defb9f25",
+  "observed_utc": "2026-12-16T09:40:56.176596+00:00",
+  "first_original_row": 2066,
+  "last_original_row": 2092,
+  "reviewed": 23,
+  "closed": 17,
+  "partial": 1,
+  "listening": 5,
+  "non_executable_context": 0,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 2093,
+  "evidence_by_lesson": {
+    "L240": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L240/",
+        "sha256": "471ad3bb7bc365ac22f974ce4f0fc852202a6eec366af064b20e591fb0da304e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L240.json",
+        "sha256": "49524cecdbf2efb7453b65009fa4a854b1322e2e84d017ecf32cbc8c3ac63662"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L240.json",
+        "sha256": "567b66d656726b711ae5cbfb519719f21173a91e3cdcb5d29ff0ca5403e54800"
+      }
+    },
+    "L241": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L241/",
+        "sha256": "3a6b2cacfb9c0b4650f46ceebc65cb15438deeda3b9025f309316f86e23bb191"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L241.json",
+        "sha256": "fc8af647ef78fd61c6cb5fb7a691e2862ddfe93ac949a0dfc8d40cb55740ec87"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L241.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L242": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L242/",
+        "sha256": "1aebad8359252124fc37feff291055097872fcb21ed384eb87e075ef91e32653"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L242.json",
+        "sha256": "ed46a4565193817d2830415e72e789026a6739d5781e6979c0a1948a29026d3d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L242.json",
+        "sha256": "3c1dd0e80323b8b643366516423df4b3e912a8ed092638bc2eda49845ab8f1b5"
+      }
+    },
+    "L243": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L243/",
+        "sha256": "42c4a0265b3eecc146a2e8537d325bcdea4eda728dfb2f1d707f1d9abf9148eb"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L243.json",
+        "sha256": "898a3e1f9bd649cbb4797520570dd6dea79c723c786fb91eeb8c1b144c62caba"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L243.json",
+        "sha256": "c46ca5184ff4d68c64fdd67a3749c6b4f19b6d100425b0a797aa7ae00404d408"
+      }
+    },
+    "L244": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L244/",
+        "sha256": "e810e0ff376071492c6e90306e0f1b5f7fedb632d6b0a2f36bd70625d3c9d1e9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L244.json",
+        "sha256": "a9a0240bad170713edd4e1c66bf7f34def93dba4d63e7c01563780af3f30c727"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L244.json",
+        "sha256": "c7dac7c8c865a32e94aca2037466db4f05b032517e22579b625c72f01d6ae996"
+      }
+    },
+    "L245": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L245/",
+        "sha256": "e5a29f1c8972e6ebd62c2f073c401da1c4b7c79eb037a69ba1d8a60d3f029713"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L245.json",
+        "sha256": "7ff5a20a0476a10f441e89b5a27cbf30c40b7dee6555171b05244e44f5b9a9db"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L245.json",
+        "sha256": "b5ad8657e04c8160f4a3a137d2c5f72423006d554f3c9576d020be3e1361a5ed"
+      }
+    },
+    "L246": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L246/",
+        "sha256": "9a6f4e0946dab5176d5d8c2046ce0eb4d46078a2562e30402a0c133424d0a58e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L246.json",
+        "sha256": "fbced72ddb1e3d88b098d4984d6877aa9fe7233b0a6b578aa49305cc7abd1999"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L246.json",
+        "sha256": "3d26306e0acd593ab0e75c5339637fc623bf34c7cf0b9b8ad161a8dbe3b3f179"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2066,
+      "row_id": "batch-135.md:354e000e3130:11",
+      "lesson": "L240",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. علامتا الحاشيتين [4] و[7] داخل الكلمتين القرآنيتين «يَرَهُ» و«بِيَمِينِهِ». نص الشاهدين بالأسفل سليم؛ تُنقل العلامتان لخارج الاقتباس.",
+      "status": "closed_no_new_edit",
+      "decision": "العلامتان [4] و[7] خارج القوسين وبعد الشاهدين في HTML الحالي.",
+      "evidence_lessons": [
+        "L240"
+      ],
+      "comparison_refs": [
+        "https://quran.com/99/7-8",
+        "https://quran.com/84/7-8"
+      ]
+    },
+    {
+      "original_row": 2068,
+      "row_id": "batch-135.md:354e000e3130:13",
+      "lesson": "L240",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. الحديث ظاهر تحت «أخرى» في قائمة الشواهد، بينما المرجع في المتن واضح. وشاهد النساء: 123 يظهر برقم الآية فقط مع وجود نصه في المتن.",
+      "status": "structural",
+      "decision": "نص شاهد النساء 123 حاضر الآن في القائمة؛ بقي حديث الحساب تحت «أخرى» رغم تخريجه، فيُصنف حديثًا دون مساس باللفظ.",
+      "evidence_lessons": [
+        "L240"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/123",
+        "https://sunnah.com/bukhari:6536"
+      ]
+    },
+    {
+      "original_row": 2069,
+      "row_id": "batch-135.md:354e000e3130:16",
+      "lesson": "L241",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. آخر «إليَّ» في شاهد الأنعام: 50 فيه انزياح: علامة [6] تفصل الشدّة عن الحرف. الحاشية تعرض الكلمة سليمة. [الأنعام: 50](https://quran.com/6/50)",
+      "status": "structural",
+      "decision": "علامة [6] في HTML بين الألف المقصورة والشدة في «إِلَىَّ». توضع بعد قوس الشاهد، دون تغيير الرسم.",
+      "evidence_lessons": [
+        "L241"
+      ],
+      "comparison_refs": [
+        "https://quran.com/6/50"
+      ]
+    },
+    {
+      "original_row": 2070,
+      "row_id": "batch-135.md:354e000e3130:17",
+      "lesson": "L241",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. المتن ينتهي بـ«والله تعالى أعلم. و»؛ الواو معلّقة. لا أستكمل عبارة غير ثابتة من التسجيل.",
+      "status": "listening",
+      "decision": "الواو معلقة بعد «والله تعالى أعلم»؛ يُراجع التسجيل، ولا يُخترع ختام.",
+      "evidence_lessons": [
+        "L241"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2071,
+      "row_id": "batch-135.md:354e000e3130:18",
+      "lesson": "L241",
+      "original_location": "البطاقة الأول",
+      "report": "3. البطاقة الأولى تقف عند العبارة المشتركة من غير عزو الموضعين. المتن يفرّق بين الحاقة في الكلام عن النبي ﷺ والتكوير في الكلام عن جبريل عليه السلام؛ ده لبّ الفائدة اللي غاب عن البطاقة.",
+      "status": "structural",
+      "decision": "البطاقة تذكر العبارة المشتركة بلا عزو. تُضاف إحالتا الحاقة والتكوير مع تمييز المبلّغ في السياقين من المتن، لا بتوحيد المرجعين.",
+      "evidence_lessons": [
+        "L241"
+      ],
+      "comparison_refs": [
+        "https://quran.com/69/40-41",
+        "https://quran.com/81/19-21"
+      ]
+    },
+    {
+      "original_row": 2072,
+      "row_id": "batch-135.md:354e000e3130:19",
+      "lesson": "L241",
+      "original_location": "البطاقة الثاني",
+      "report": "4. البطاقة الثانية تبدأ «هو قول هذا الرسول» بضمير بلا مرجع ظاهر. باقي البطاقة يوضح أن الكلام لله وأن الرسولين يبلّغانه، فلا أنسب للنص عكس معناه؛ المطلوب افتتاح مستقل يحفظ هذا الفرق.",
+      "status": "closed_new_confirmed",
+      "decision": "يفك الضمير في افتتاح البطاقة المستقلة باسم القرآن، مع بقاء التصريح بأن الكلام للمرسِل وأن الرسول مبلّغ.",
+      "evidence_lessons": [
+        "L241"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "cards[1].q",
+          "before": "هو قول هذا الرسول فالأصل أنه كلام المرسل",
+          "after": "نسبةُ قول القرآن إلى الرسول من جهة التبليغ، فالأصل أنه كلام المرسل",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 2073,
+      "row_id": "batch-135.md:354e000e3130:22",
+      "lesson": "L242",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **المعاينة** بعنوان «الفرق بين نوعي العدل» تقف عند عدم الاستطاعة قبل التفريق بين الميل القلبي والعدل الواجب. المتن يجيب، لكن المعاينة وحدها توحي بغير المقصود.",
+      "status": "structural",
+      "decision": "معاينة المقطع تقف عند نفي الاستطاعة. تُفتتح بالخلاصة التي تحفظ نوعي العدل كما في المتن والبطاقة المحلية، ولا تترك الشاهد الجزئي وحده.",
+      "evidence_lessons": [
+        "L242"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/129"
+      ]
+    },
+    {
+      "original_row": 2074,
+      "row_id": "batch-135.md:354e000e3130:23",
+      "lesson": "L242",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. عبارة «إذا وجد ميل فليكن قليلًا» تحتمل أن القليل من بخس الحقوق مقبول. المتن نفسه يقرر وجوب العدل في الحقوق؛ والأدق ربط النهي بأثر الميل: «فتذروها كالمعلقة»، كما في الشاهد [10]. [الطبري، النساء: 129](<https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya129.html?utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "تُصحب العبارة بقيد أن المعفو هو ما لا يملكه الإنسان من الميل القلبي، لا بخس الحقوق الواجبة. لا تُعاد صياغة التفريغ من دون سماع؛ يُبرز قيد عدم تركها معلقة في الحاشية.",
+      "evidence_lessons": [
+        "L242"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/129",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya129.html"
+      ]
+    },
+    {
+      "original_row": 2077,
+      "row_id": "batch-136.md:34fd58665b1c:4",
+      "lesson": "L243",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. «تدرج تحريم الخمر» هو المقطع الوحيد المرتبط بالصفحة، لكن المتن كله في دفع إشكال الريب. المقطع ليس من موضوع الدرس؛ لم أحدد صفحته الأصلية.",
+      "status": "closed_no_new_edit",
+      "decision": "لا يوجد مقطع متناظر أو مقطع بعنوان تدرج تحريم الخمر في صفحة L243 أو بياناتها.",
+      "evidence_lessons": [
+        "L243"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2078,
+      "row_id": "batch-136.md:34fd58665b1c:5",
+      "lesson": "L243",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. بطاقة مثال الشمس تقف عند أن الأعمى لم يبصرها. وجه الشبه الذي يجيب عن الإشكال موجود في أول المبحث التالي؛ لو البطاقة تُنشر مستقلة، تُضم إليه جملة تربط المثال بالجواب.",
+      "status": "structural",
+      "decision": "البطاقة المعتمدة تتضمن وجه الشبه بالفعل، لكن المقتطف 9947 يقف قبله. عند استقلاله يُضم إليه الجواب الموجود بأول المبحث التالي أو يُستخدم نص البطاقة المكتمل.",
+      "evidence_lessons": [
+        "L243"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2079,
+      "row_id": "batch-136.md:34fd58665b1c:6",
+      "lesson": "L243",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. عنوان «أوجه الجواب عن الريب» فوق المبحث الثاني، بينما الوجهان الثاني والثالث في المبحث الثالث، الذي يبدأ بتتمة مثال الوجه الأول. ده يخلي الفهرس غير مطابق لتوزيع الجواب.",
+      "status": "closed_new_confirmed",
+      "decision": "المبحث الثاني يبدأ الوجه الأول ومثال الشمس فقط؛ يُسمى بهذا الوجه، وتبقى بقية الأوجه تحت عنوانها في المبحث التالي.",
+      "evidence_lessons": [
+        "L243"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "sec[1][0]",
+          "before": "أوجه الجواب عن الريب",
+          "after": "الوجه الأول: الريب لا يعود إلى القرآن",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 2080,
+      "row_id": "batch-136.md:34fd58665b1c:7",
+      "lesson": "L243",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «لا ريب فيه أو. إن شئت فقل» و«ينهى عن، أن نرتاب» فيهما ترقيم يفصل الكلام المتصل. الثانية مكررة بالخطأ نفسه في البطاقة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوقف الدخيل بعد «أو» والفاصلة بين «عن» و«أن» أزيلا في المتن، والبطاقة المحلية تقرأ «ينهى عن أن نرتاب».",
+      "evidence_lessons": [
+        "L243"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2081,
+      "row_id": "batch-136.md:34fd58665b1c:10",
+      "lesson": "L244",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. عند طرح الإشكال، «وأن الكافرين» تظهر خارج الاقتباس ثم تتكرر داخله مباشرة. ده تكرار في عرض الشاهد، لا اختلاف في لفظ الآية.",
+      "status": "listening",
+      "decision": "تكرار الشطر قبل القوس موجود في المتن. يُميّز الاستئناف البصري؛ لا يحذف النص قبل التحقق هل التكرار منطوق.",
+      "evidence_lessons": [
+        "L244"
+      ],
+      "comparison_refs": [
+        "https://quran.com/47/11"
+      ]
+    },
+    {
+      "original_row": 2082,
+      "row_id": "batch-136.md:34fd58665b1c:11",
+      "lesson": "L244",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «هذا يعود على الملائكة» لا يحدد مرجع «هذا». المقصود في القول المذكور هو **واو الجماعة في «رُدّوا»**. والمعاينة تعرض القول ثم «الأول أشهر وأظهر» من غير أن تذكر القول الأول. [البغوي، الأنعام: 62](<https://quran.ksu.edu.sa/tafseer/baghawy/sura6-aya62.html?utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "يُبيّن أن محل القول هو واو «رُدّوا» في الحاشية، ويُذكر القول الأول قبل عرض ترجيحه في المعاينة. يُحفظ ترتيب العرض ولا يُنسب تفسير إضافي للشيخ.",
+      "evidence_lessons": [
+        "L244"
+      ],
+      "comparison_refs": [
+        "https://quran.com/6/61-62",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura6-aya62.html"
+      ]
+    },
+    {
+      "original_row": 2083,
+      "row_id": "batch-136.md:34fd58665b1c:12",
+      "lesson": "L244",
+      "original_location": "البطاقة الثاني",
+      "report": "3. معاينة «حل إشكال إثبات الولاية» تعرض مقدمة الشواهد فقط. الجواب المختصر متاح بالفعل في البطاقة الثانية: ولاية التصرف العامة غير ولاية النصرة الخاصة.",
+      "status": "structural",
+      "decision": "معاينة الحل تعرض مقدمة الشواهد. تُفتتح بخلاصة ولاية التصرف العامة وولاية النصرة الخاصة الثابتة في البطاقة الثانية.",
+      "evidence_lessons": [
+        "L244"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2084,
+      "row_id": "batch-136.md:34fd58665b1c:13",
+      "lesson": "L244",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. خاتمة المتن «هذا والله أعلم و» فيها واو معلّقة. لا أستكمل ما بعدها من غير سماع التسجيل.",
+      "status": "listening",
+      "decision": "بقيت واو معلقة في خاتمة المتن؛ لا تتمة قبل السماع.",
+      "evidence_lessons": [
+        "L244"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2086,
+      "row_id": "batch-136.md:34fd58665b1c:17",
+      "lesson": "L245",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. المتن يقول «كما يدل على ذلك الخبر عنه» بلا مرجع. في البخاري 3448 الحديث المرفوع عن نزول عيسى، ثم الاستشهاد بآية «قبل موته» من كلام **أبي هريرة**؛ يُحفظ الفرق عند إضافة التخريج. [البخاري 3448](<https://sunnah.com/bukhari%3A3448?utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "المرجع غير مضاف بجوار «الخبر عنه» ولا في الحواشي المحتوية على 3448. يوثَّق خبر نزول عيسى ويُفصل المرفوع عن استشهاد أبي هريرة بالنساء 159.",
+      "evidence_lessons": [
+        "L245"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3448",
+        "https://quran.com/4/159"
+      ]
+    },
+    {
+      "original_row": 2087,
+      "row_id": "batch-136.md:34fd58665b1c:18",
+      "lesson": "L245",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. معاينة «وجوه فهم التوفي والرفع» تعرض آية النساء: 159 فقط؛ لا يظهر فيها أي وجه. أما المتن فيعرض عدم دلالة الواو على الترتيب، ثم قولَي النوم والقبض.",
+      "status": "closed_no_new_edit",
+      "decision": "معاينة الموقع تبدأ بأول وجه: الواو لا تدل على الترتيب، لا بآية النساء وحدها. يظل بقية التفصيل في الوصف والمتن.",
+      "evidence_lessons": [
+        "L245"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2088,
+      "row_id": "batch-136.md:34fd58665b1c:19",
+      "lesson": "L245",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «ونقله بعضهم اتفاقًا وقول الأكثرين» جملة غير مستقيمة، وامتدت كما هي إلى البطاقة. يُراجع التسجيل قبل حسم عبارة الاتفاق؛ المقصود الواضح من المثال هو أن الواو لا تستلزم ترتيبًا.",
+      "status": "listening",
+      "decision": "تركيب «اتفاقًا وقول الأكثرين» في المتن مضطرب ولم يثبت أي المقولتين أراد. البطاقة المعتمدة الحالية لا تضم العبارة؛ المتن للسماع.",
+      "evidence_lessons": [
+        "L245"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2089,
+      "row_id": "batch-136.md:34fd58665b1c:22",
+      "lesson": "L246",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. الخاتمة تقفز من «إنهم ينزعون الروح» إلى ﴿ذلك الكتاب لا ريب فيه﴾ بلا فصل. يلزم تمييز لازمة السلسلة عن كلام التفسير، ومراجعة التسجيل لمعرفة هل نُشر القول كاملًا.",
+      "status": "listening",
+      "decision": "الخاتمة تصل القول في نزع الروح بلازمة السلسلة. تُفصل اللازمة في العرض دون حذف؛ اكتمال قول العلماء يُراجع سماعًا.",
+      "evidence_lessons": [
+        "L246"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2090,
+      "row_id": "batch-136.md:34fd58665b1c:23",
+      "lesson": "L246",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «فيقول:» في آخر المبحث الأول، ومقول القول في أول المبحث الثاني تحت عنوان الجواب. الفصل يخلي كلام السائل يبان كأنه افتتاح الجواب؛ يُحفظ السؤال كاملًا ثم يبدأ الرد.",
+      "status": "structural",
+      "decision": "آخر المبحث الأول «فيقول»؛ وأول الثاني يتم السؤال ثم يبدأ «فيقال لا إشكال». يُنقل حد التقسيم إلى ما قبل «فيقال»، دون نقل كلام داخل الجملة أو حذفه.",
+      "evidence_lessons": [
+        "L246"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2091,
+      "row_id": "batch-136.md:34fd58665b1c:24",
+      "lesson": "L246",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. «لم يصح أنه باسم عزرائيل» تركيب مضطرب، ومكرر في بطاقة الفائدة. المقترح: «لم يثبت أن اسم ملك الموت عزرائيل».",
+      "status": "partial",
+      "decision": "البطاقة المستقلة فيها تركيب «أنه باسم». يُصلح اتصال الاسم بملَك الموت دون تغيير الحكم؛ يبقى لفظ المتن كما نُشر إلى مراجعة التسجيل.",
+      "evidence_lessons": [
+        "L246"
+      ],
+      "comparison_refs": [
+        "https://quran.com/32/11"
+      ],
+      "proposals": [
+        {
+          "scope": "cards[0].q",
+          "before": "ولم يصح أنَّه باسم عزرائيل",
+          "after": "ولم يصح أنَّ اسمَه عزرائيل",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 2092,
+      "row_id": "batch-136.md:34fd58665b1c:25",
+      "lesson": "L246",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. شاهد السجدة: 11 مدرج مرتين بالنص نفسه من غير رابط رجوع في المرتين، وشاهد النساء: 97 كذلك بلا رجوع. المتن يعزو الآيتين؛ النقص في ربط الشواهد بمواضعها.\n\nالملاحظات على **النسخة المنشورة**، ولا تثبت خطأً عقديًا في كلام الشيخ. ما عدّلتش حاجة. التالي: **L247–L250**.",
+      "status": "structural",
+      "decision": "الحاشيتان المخزنتان للسجدة 11 والنساء 97 غير مربوطتين بموضعهما. علامات HTML [3] و[4] عند الأنعام 61 والأنفال 50، وقائمة أسفل الصفحة تطابق الموضعين لا نص الحاشيتين المخزنتين. تُنشأ روابط مستقلة للسجدة والنساء دون إعادة توجيه [3] و[4] بعيدًا عن شهودهما الحالية.",
+      "evidence_lessons": [
+        "L246"
+      ],
+      "comparison_refs": [
+        "https://quran.com/32/11",
+        "https://quran.com/4/97",
+        "https://quran.com/6/61",
+        "https://quran.com/8/50"
+      ]
+    }
+  ]
+}

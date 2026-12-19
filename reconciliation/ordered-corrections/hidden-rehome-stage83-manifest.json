@@ -1,0 +1,4068 @@
+{
+  "stage": 83,
+  "parts": [
+    {
+      "file": "hidden-rehome-stage83-part01.json",
+      "cards": 20,
+      "commit": "064f67aedc3086f15dc6fab27d209d67f7d91420",
+      "blob_sha": "613c227795f0a426b6b7b1d8ca23b41377c54bd8"
+    },
+    {
+      "file": "hidden-rehome-stage83-part02.json",
+      "cards": 20,
+      "commit": "7ab36ea763f093f64ed51d12f6c1788874153d9a",
+      "blob_sha": "624e24b68d3a22dc29e3dc62bee15e178dac0fed"
+    },
+    {
+      "file": "hidden-rehome-stage83-part03.json",
+      "cards": 20,
+      "commit": "898f6965a0e3ace927a7159a47fbb4a19f441291",
+      "blob_sha": "78d0500d38869099334f9cccf443d5f868bf23e8"
+    },
+    {
+      "file": "hidden-rehome-stage83-part04.json",
+      "cards": 20,
+      "commit": "8e26c1bf39f25dfb14782ad04685cfa752cbe931",
+      "blob_sha": "ad6fa6da5ba2d5e36c47b7434d9c4a1f07482c60"
+    },
+    {
+      "file": "hidden-rehome-stage83-part05.json",
+      "cards": 20,
+      "commit": "1b90fe649d884eb552d9dd97d140d64316e047fa",
+      "blob_sha": "ee7cab96cef18f8bc9cd98dadbe4d94cbf530301"
+    },
+    {
+      "file": "hidden-rehome-stage83-part06.json",
+      "cards": 20,
+      "commit": "3988cf2809b2e0b562ff08925c5f157eb4e2a703",
+      "blob_sha": "777a6bc07a4555e2a70a386b7ded0fdba84e7542"
+    },
+    {
+      "file": "hidden-rehome-stage83-part07.json",
+      "cards": 20,
+      "commit": "c506cc5bac0c51921e1c265e0bd3e23d4b6c97a2",
+      "blob_sha": "05e559f9041c58ad625e2c948bee38d236b96108"
+    },
+    {
+      "file": "hidden-rehome-stage83-part08.json",
+      "cards": 20,
+      "commit": "e54b684d369ec953a73aa40426894988cb2f9d99",
+      "blob_sha": "f8aaa4557cc0e6c61ec7e88747bbd2a417c4bda7"
+    },
+    {
+      "file": "hidden-rehome-stage83-part09.json",
+      "cards": 20,
+      "commit": "3eb8847cd9d0091ae52df8a5ffb4d8b890eb48dc",
+      "blob_sha": "b7e3b1b1ced7a51512649e4808114144eca6cc9d"
+    },
+    {
+      "file": "hidden-rehome-stage83-part10.json",
+      "cards": 20,
+      "commit": "bf24d65f58d3c5970a81d457fea23664d2479e31",
+      "blob_sha": "6d59b872213521baccb67103b7fdf227ca89ff26"
+    },
+    {
+      "file": "hidden-rehome-stage83-part11.json",
+      "cards": 20,
+      "commit": "7e9c1b925e52025f0e579233bc26ed429f8de72e",
+      "blob_sha": "b0e503cf8f2927fa7bc659cad0c505c1dee6dc69"
+    },
+    {
+      "file": "hidden-rehome-stage83-part12.json",
+      "cards": 10,
+      "commit": "5faa30781580078c427c080b32006ad2d3e93f21",
+      "blob_sha": "edb277a6523229cf20b41d90cd569811408d7462"
+    }
+  ],
+  "validation": {
+    "cards": 230,
+    "rows": 220,
+    "corpus_lessons_scanned": 2407,
+    "main_data_and_title_verified": true,
+    "strict_and_distinctive_long_excerpt_source_matching": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "combined_stage82_83_unique_origins": 444,
+    "identical_target_deduplications": 1,
+    "site_applied": false
+  },
+  "rows": [
+    {
+      "original_row": 6483,
+      "row_id": "batch-317.md:59c34a285b20:442",
+      "lesson": "L990",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L990:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-317.md",
+      "source_lines": [
+        442,
+        450
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "3901cd5f1cc27daac3153ebb9ee64ec479d03687"
+    },
+    {
+      "original_row": 12043,
+      "row_id": "batch-407.md:58d7177a5d51:500",
+      "lesson": "L1357",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1357:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-407.md",
+      "source_lines": [
+        500,
+        507
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f06552ac4c8a762244f90969f36cee9e78c22c57"
+    },
+    {
+      "original_row": 12164,
+      "row_id": "batch-409.md:97559b6833f9:474",
+      "lesson": "L1365",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1365:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-409.md",
+      "source_lines": [
+        474,
+        481
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a74ee5c1eb23109e0b11d8b24f75dd328f2445c1"
+    },
+    {
+      "original_row": 13454,
+      "row_id": "batch-430-live.md:2b2169fded69:85",
+      "lesson": "L1447",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1447:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-430-live.md",
+      "source_lines": [
+        85,
+        91
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "87b90298f2a5d01754ce50bb5740fd06d2448246"
+    },
+    {
+      "original_row": 13715,
+      "row_id": "batch-432-live.md:812c341c0e19:101",
+      "lesson": "L1455",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1455:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432-live.md",
+      "source_lines": [
+        101,
+        107
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97108dab69e42701581108fbe5e38c319d97046"
+    },
+    {
+      "original_row": 13881,
+      "row_id": "batch-433-live.md:09782fdbfbb2:119",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433-live.md",
+      "source_lines": [
+        119,
+        124
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97e3d15378d864a0854fddd40d476cc582b5660"
+    },
+    {
+      "original_row": 13882,
+      "row_id": "batch-433-live.md:09782fdbfbb2:125",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433-live.md",
+      "source_lines": [
+        125,
+        130
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97e3d15378d864a0854fddd40d476cc582b5660"
+    },
+    {
+      "original_row": 15581,
+      "row_id": "batch-447-live.md:0bc7b3d5fbd2:411",
+      "lesson": "L1516",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1516:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-447-live.md",
+      "source_lines": [
+        411,
+        419
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "0c024c65650a6920b5c7ed716e8bee891abc19d0"
+    },
+    {
+      "original_row": 24134,
+      "row_id": "batch-555.md:eb4c4bc0c011:435",
+      "lesson": "L1962",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1962:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-555.md",
+      "source_lines": [
+        435,
+        448
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "ef5437cda92989c9cf5007daabd45ede718e9a8f"
+    },
+    {
+      "original_row": 24747,
+      "row_id": "batch-561.md:b345688bacae:444",
+      "lesson": "L1990",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1990:9"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-561.md",
+      "source_lines": [
+        444,
+        453
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "48db952f31dd78dd59b63f3e40814ddaf2484010"
+    },
+    {
+      "original_row": 25160,
+      "row_id": "batch-565.md:98afe013fc34:942",
+      "lesson": "L2007",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2007:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-565.md",
+      "source_lines": [
+        942,
+        956
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "8c9950a7402f037b667d14db2597c05ea898af50"
+    },
+    {
+      "original_row": 25212,
+      "row_id": "batch-566.md:bfe3c7862a2b:334",
+      "lesson": "L2009",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2009:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-566.md",
+      "source_lines": [
+        334,
+        353
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "3cf91d2eb535c2163df11abc86aaf6e948253281"
+    },
+    {
+      "original_row": 25407,
+      "row_id": "batch-568.md:33f9e12ae946:305",
+      "lesson": "L2017",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2017:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-568.md",
+      "source_lines": [
+        305,
+        324
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928"
+    },
+    {
+      "original_row": 25474,
+      "row_id": "batch-568.md:33f9e12ae946:1477",
+      "lesson": "L2020",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2020:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-568.md",
+      "source_lines": [
+        1477,
+        1496
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928"
+    },
+    {
+      "original_row": 25512,
+      "row_id": "batch-569.md:de094663e1a9:635",
+      "lesson": "L2022",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2022:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-569.md",
+      "source_lines": [
+        635,
+        654
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6"
+    },
+    {
+      "original_row": 25726,
+      "row_id": "batch-571.md:1eeee17156b9:1302",
+      "lesson": "L2032",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2032:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        1302,
+        1321
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a"
+    },
+    {
+      "original_row": 25780,
+      "row_id": "batch-572.md:867dbea0b0a6:841",
+      "lesson": "L2035",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2035:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-572.md",
+      "source_lines": [
+        841,
+        860
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "beb724b42b24fa51bea89fd06b49b9ced8e1f241"
+    },
+    {
+      "original_row": 25811,
+      "row_id": "batch-573.md:ad95d005250d:273",
+      "lesson": "L2037",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2037:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-573.md",
+      "source_lines": [
+        273,
+        292
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "be7c227439823608dfd079c01b0e4121fb7917d8"
+    },
+    {
+      "original_row": 28670,
+      "row_id": "batch-616.md:2397c4036de9:1007",
+      "lesson": "L2451",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2451:2",
+        "L2451:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-616.md",
+      "source_lines": [
+        1007,
+        1039
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c"
+    },
+    {
+      "original_row": 28744,
+      "row_id": "batch-617.md:7e57e846c09d:879",
+      "lesson": "L2454",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2454:0",
+        "L2454:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-617.md",
+      "source_lines": [
+        879,
+        912
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "292f07e9c8cf1d9bfb91a9c059cc903befb99fda"
+    },
+    {
+      "original_row": 29315,
+      "row_id": "batch-624.md:f8bd02056fea:169",
+      "lesson": "L2482",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2482:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-624.md",
+      "source_lines": [
+        169,
+        183
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "563c668dd7d65d7dc8fca7112448ce38150bf2e9"
+    },
+    {
+      "original_row": 29598,
+      "row_id": "batch-628.md:3c8ee3126afc:711",
+      "lesson": "L2501",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2501:0",
+        "L2501:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-628.md",
+      "source_lines": [
+        711,
+        732
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "825c4a79db28fd8c81b3aa6d73c1c1b926da6597"
+    },
+    {
+      "original_row": 13612,
+      "row_id": "batch-431-live.md:e606d475630c:303",
+      "lesson": "L1453",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1453:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431-live.md",
+      "source_lines": [
+        303,
+        308
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "985942705335389243cd68b90e84ebfc3a039853"
+    },
+    {
+      "original_row": 15529,
+      "row_id": "batch-446-live.md:fc4ffa237506:923",
+      "lesson": "L1514",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1514:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-446-live.md",
+      "source_lines": [
+        923,
+        931
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "3cf3f7e02aabfb173ca090d605801203afaf117e"
+    },
+    {
+      "original_row": 24705,
+      "row_id": "batch-560.md:bf4f5e57c6fc:1588",
+      "lesson": "L1988",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1988:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-560.md",
+      "source_lines": [
+        1588,
+        1600
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "5d3511f08e0c1e2aaee27cd1090f93d69c2a53f6"
+    },
+    {
+      "original_row": 21434,
+      "row_id": "batch-516.md:d00af2d95c59:293",
+      "lesson": "L1796",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1796:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-516.md",
+      "source_lines": [
+        293,
+        299
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "8a4fe98ae7181950198d3d871ed5413506631f0d"
+    },
+    {
+      "original_row": 11196,
+      "row_id": "batch-376.md:fd08d064ac50:137",
+      "lesson": "L1232",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1232:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-376.md",
+      "source_lines": [
+        137,
+        143
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "c8a5a91dfe2166987b87b9f98b76fb3b3b2e69aa"
+    },
+    {
+      "original_row": 18214,
+      "row_id": "batch-477-live.md:5d73932421b9:113",
+      "lesson": "L1635",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1635:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-477-live.md",
+      "source_lines": [
+        113,
+        118
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "33ae12013008a7cd7ca5f2a01e660b18da026a5c"
+    },
+    {
+      "original_row": 6332,
+      "row_id": "batch-316.md:f1b036dac4ad:363",
+      "lesson": "L985",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L985:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-316.md",
+      "source_lines": [
+        363,
+        371
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681"
+    },
+    {
+      "original_row": 15237,
+      "row_id": "batch-444-live.md:99fe6cff378a:443",
+      "lesson": "L1504",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1504:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        443,
+        451
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "72df77114bcd3bb0798fd698560a533ef8480b9b"
+    },
+    {
+      "original_row": 7089,
+      "row_id": "batch-323.md:a8eacdef8721:165",
+      "lesson": "L1012",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1012:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        165,
+        173
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 9575,
+      "row_id": "batch-351.md:2a4309b116e4:242",
+      "lesson": "L1131",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1131:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-351.md",
+      "source_lines": [
+        242,
+        250
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "1934302caf897ff1a4c2d677ea86766806be69e4"
+    },
+    {
+      "original_row": 17832,
+      "row_id": "batch-472-live.md:6cf9ce8dbe1e:695",
+      "lesson": "L1617",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1617:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-472-live.md",
+      "source_lines": [
+        695,
+        705
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "ae0bf9af26f92a5fc8ed918fafead1e04901182c"
+    },
+    {
+      "original_row": 11428,
+      "row_id": "batch-385.md:17261b4ba2e8:122",
+      "lesson": "L1267",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1267:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-385.md",
+      "source_lines": [
+        122,
+        132
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "d450977d0ea10368467335b8da5464050247c5ca"
+    },
+    {
+      "original_row": 25908,
+      "row_id": "batch-574.md:89d20f094aa6:880",
+      "lesson": "L2043",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2043:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-574.md",
+      "source_lines": [
+        880,
+        899
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f5099fc5f12dd9cd9c40186b8283b625f1ec9daa"
+    },
+    {
+      "original_row": 9085,
+      "row_id": "batch-345.md:6eaee58c4ceb:524",
+      "lesson": "L1104",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1104:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-345.md",
+      "source_lines": [
+        524,
+        534
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "0940976ddc1a957c5111582ade65e0409f2e602b"
+    },
+    {
+      "original_row": 26141,
+      "row_id": "batch-577.md:3f7daf0a18ff:657",
+      "lesson": "L2055",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2055:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-577.md",
+      "source_lines": [
+        657,
+        666
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "7aaa5284dddc9bea17411bc8cab1efde2c2e8c0d"
+    },
+    {
+      "original_row": 14683,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:867",
+      "lesson": "L1482",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1482:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        867,
+        874
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 24472,
+      "row_id": "batch-558.md:a17d04fbd582:1105",
+      "lesson": "L1980",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1980:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-558.md",
+      "source_lines": [
+        1105,
+        1116
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a077be8d3d3844eabe188c0df8878f3d6b9c6651"
+    },
+    {
+      "original_row": 8949,
+      "row_id": "batch-344.md:5887a3b156ec:103",
+      "lesson": "L1097",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1097:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-344.md",
+      "source_lines": [
+        103,
+        111
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "cff8fad915d9322b7c3d2cacca91d19188d49806"
+    },
+    {
+      "original_row": 21709,
+      "row_id": "batch-521.md:21c87e56b4ad:48",
+      "lesson": "L1814",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1814:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-521.md",
+      "source_lines": [
+        48,
+        54
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "143eb3524b3548299930f7d21df9a6fed8c5d4a1"
+    },
+    {
+      "original_row": 26968,
+      "row_id": "batch-591.md:fdf67cf0394a:387",
+      "lesson": "L2350",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2350:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-591.md",
+      "source_lines": [
+        387,
+        400
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "59fcd4870d87e241db9b01fde563b7d602ceb643"
+    },
+    {
+      "original_row": 25760,
+      "row_id": "batch-572.md:867dbea0b0a6:457",
+      "lesson": "L2034",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2034:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-572.md",
+      "source_lines": [
+        457,
+        476
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "beb724b42b24fa51bea89fd06b49b9ced8e1f241"
+    },
+    {
+      "original_row": 26644,
+      "row_id": "batch-585.md:3c2483f6ddfd:1316",
+      "lesson": "L2088",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2088:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-585.md",
+      "source_lines": [
+        1316,
+        1329
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "87857c5097a8aab61c21fe079c7cd7fbdc75f92b"
+    },
+    {
+      "original_row": 25921,
+      "row_id": "batch-574.md:89d20f094aa6:1138",
+      "lesson": "L2044",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2044:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-574.md",
+      "source_lines": [
+        1138,
+        1157
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f5099fc5f12dd9cd9c40186b8283b625f1ec9daa"
+    },
+    {
+      "original_row": 16468,
+      "row_id": "batch-455-live.md:e80b32e9a295:473",
+      "lesson": "L1549",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1549:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-455-live.md",
+      "source_lines": [
+        473,
+        483
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "9f7672242dbfd3905c738232dd3de4ba6a1c98e6"
+    },
+    {
+      "original_row": 5684,
+      "row_id": "batch-309.md:1f06363b8695:165",
+      "lesson": "L956",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L956:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        165,
+        172
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 25211,
+      "row_id": "batch-566.md:bfe3c7862a2b:313",
+      "lesson": "L2009",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2009:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-566.md",
+      "source_lines": [
+        313,
+        333
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "3cf91d2eb535c2163df11abc86aaf6e948253281"
+    },
+    {
+      "original_row": 13756,
+      "row_id": "batch-432-live.md:812c341c0e19:357",
+      "lesson": "L1457",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1457:6"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432-live.md",
+      "source_lines": [
+        357,
+        362
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97108dab69e42701581108fbe5e38c319d97046"
+    },
+    {
+      "original_row": 8285,
+      "row_id": "batch-335.md:1e244a7aca33:177",
+      "lesson": "L1061",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1061:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-335.md",
+      "source_lines": [
+        177,
+        185
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b"
+    },
+    {
+      "original_row": 13773,
+      "row_id": "batch-432-live.md:812c341c0e19:464",
+      "lesson": "L1458",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1458:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432-live.md",
+      "source_lines": [
+        464,
+        469
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97108dab69e42701581108fbe5e38c319d97046"
+    },
+    {
+      "original_row": 11614,
+      "row_id": "batch-393.md:ae5d813263d1:83",
+      "lesson": "L1299",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1299:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-393.md",
+      "source_lines": [
+        83,
+        90
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "5016980b580cd7a097597effdb0c71766dcf11f6"
+    },
+    {
+      "original_row": 13927,
+      "row_id": "batch-433-live.md:09782fdbfbb2:410",
+      "lesson": "L1462",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1462:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433-live.md",
+      "source_lines": [
+        410,
+        415
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a97e3d15378d864a0854fddd40d476cc582b5660"
+    },
+    {
+      "original_row": 9595,
+      "row_id": "batch-351.md:2a4309b116e4:396",
+      "lesson": "L1132",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1132:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-351.md",
+      "source_lines": [
+        396,
+        404
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "1934302caf897ff1a4c2d677ea86766806be69e4"
+    },
+    {
+      "original_row": 26566,
+      "row_id": "batch-584.md:01be5f775bec:987",
+      "lesson": "L2084",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2084:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-584.md",
+      "source_lines": [
+        987,
+        1002
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "8cd05c2dea1179dc0bd6d5efad2c544b779549a2"
+    },
+    {
+      "original_row": 13076,
+      "row_id": "batch-427.md:882a61f520ad:446",
+      "lesson": "L1436",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1436:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-427.md",
+      "source_lines": [
+        446,
+        452
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "6359bb15322925c2dc96e85346309fc4d269935e"
+    },
+    {
+      "original_row": 6805,
+      "row_id": "batch-320.md:2d70ef88b271:456",
+      "lesson": "L1001",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1001:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-320.md",
+      "source_lines": [
+        456,
+        464
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f281c2fd0012ff73b006b384bc21289705791301"
+    },
+    {
+      "original_row": 15220,
+      "row_id": "batch-444-live.md:99fe6cff378a:276",
+      "lesson": "L1503",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1503:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        276,
+        284
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "72df77114bcd3bb0798fd698560a533ef8480b9b"
+    },
+    {
+      "original_row": 35045,
+      "row_id": "batch-676.md:d1e8c2335670:473",
+      "lesson": "L2697",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2697:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-676.md",
+      "source_lines": [
+        473,
+        484
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "feb14ffec9d605ecbe3f3e4720403b1a6a15d58b"
+    },
+    {
+      "original_row": 26255,
+      "row_id": "batch-579.md:c9792b4885ac:425",
+      "lesson": "L2063",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2063:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-579.md",
+      "source_lines": [
+        425,
+        434
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "51aba6fd180d7a9b9c4bee780a21fc767f2f9376"
+    },
+    {
+      "original_row": 7698,
+      "row_id": "batch-329.md:a7cc912c30f3:407",
+      "lesson": "L1038",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1038:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-329.md",
+      "source_lines": [
+        407,
+        415
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "b52b681795fff26accfe0842fc2832b1f33d4970"
+    },
+    {
+      "original_row": 11480,
+      "row_id": "batch-387.md:665825f75549:120",
+      "lesson": "L1275",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1275:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-387.md",
+      "source_lines": [
+        120,
+        130
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f15ee40961520c01f4992ffee70d0017a7dd8f16"
+    },
+    {
+      "original_row": 11904,
+      "row_id": "batch-405.md:db4d53d8569f:89",
+      "lesson": "L1346",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1346:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-405.md",
+      "source_lines": [
+        89,
+        97
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a679ccf413a679bb63014636c7dde9822af4b2bd"
+    },
+    {
+      "original_row": 5122,
+      "row_id": "batch-301.md:53c3a1598fcf:222",
+      "lesson": "L925",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L925:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-301.md",
+      "source_lines": [
+        222,
+        229
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "693aa6e9c3990ef22753377b00c5140aa314209d"
+    },
+    {
+      "original_row": 25265,
+      "row_id": "batch-566.md:bfe3c7862a2b:1151",
+      "lesson": "L2011",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2011:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-566.md",
+      "source_lines": [
+        1151,
+        1170
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "3cf91d2eb535c2163df11abc86aaf6e948253281"
+    },
+    {
+      "original_row": 9927,
+      "row_id": "batch-355.md:49782f317dc3:212",
+      "lesson": "L1147",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1147:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-355.md",
+      "source_lines": [
+        212,
+        222
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "81acda2216642f980a918d6f69511edd968dbd80"
+    },
+    {
+      "original_row": 12552,
+      "row_id": "batch-417.md:c059666fe68b:315",
+      "lesson": "L1396",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1396:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-417.md",
+      "source_lines": [
+        315,
+        323
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "a894c5f1b6b10fd0cb2632e1de8d82207dacc0ba"
+    },
+    {
+      "original_row": 5533,
+      "row_id": "batch-306.md:c3a168ec3d54:499",
+      "lesson": "L947",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L947:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-306.md",
+      "source_lines": [
+        499,
+        506
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "4b1fd6efabd737be881192d7f4f0ea1f3c735e90"
+    },
+    {
+      "original_row": 26845,
+      "row_id": "batch-589.md:48f8b7d67daa:117",
+      "lesson": "L2341",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2341:0",
+        "L2341:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-589.md",
+      "source_lines": [
+        117,
+        136
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "ec4b023e93c3d1d5e49e38e727560a313dff8716"
+    },
+    {
+      "original_row": 12997,
+      "row_id": "batch-426.md:506ad64daa89:354",
+      "lesson": "L1431",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1431:5"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-426.md",
+      "source_lines": [
+        354,
+        360
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "6823b9793f7839db28ba5a1179a8149e869c4519"
+    },
+    {
+      "original_row": 14900,
+      "row_id": "batch-441-live.md:448ded8f1c66:203",
+      "lesson": "L1491",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1491:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-441-live.md",
+      "source_lines": [
+        203,
+        209
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "fe97254e452a2cddf5cc16a1b1b17303a8a4d357"
+    },
+    {
+      "original_row": 27053,
+      "row_id": "batch-592.md:a8fdd5be038d:616",
+      "lesson": "L2355",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2355:0",
+        "L2355:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-592.md",
+      "source_lines": [
+        616,
+        635
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f66928d067544fbe34d61c9d2fd4600999df178c"
+    },
+    {
+      "original_row": 17893,
+      "row_id": "batch-473-live.md:916ca17c246b:241",
+      "lesson": "L1619",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1619:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-473-live.md",
+      "source_lines": [
+        241,
+        249
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "f8b91809c6a3b1fc3653b2c2ffcb7b381c111c32"
+    },
+    {
+      "original_row": 8031,
+      "row_id": "batch-332.md:f86b0d277f0e:601",
+      "lesson": "L1050",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1050:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-332.md",
+      "source_lines": [
+        601,
+        607
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "504b39c1710289fb10805008a5589fd2176ddef4"
+    },
+    {
+      "original_row": 22096,
+      "row_id": "batch-526.md:390f3371120d:1078",
+      "lesson": "L1841",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1841:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-526.md",
+      "source_lines": [
+        1078,
+        1095
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "77eda48a1909b5ca75b89575c03619b231c40d27"
+    },
+    {
+      "original_row": 5534,
+      "row_id": "batch-306.md:c3a168ec3d54:507",
+      "lesson": "L947",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L947:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-306.md",
+      "source_lines": [
+        507,
+        514
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "4b1fd6efabd737be881192d7f4f0ea1f3c735e90"
+    },
+    {
+      "original_row": 14595,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:197",
+      "lesson": "L1479",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1479:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        197,
+        205
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14533,
+      "row_id": "batch-437-live.md:80554704ba6a:680",
+      "lesson": "L1477",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1477:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        680,
+        686
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 12440,
+      "row_id": "batch-415.md:64c942fee9ee:195",
+      "lesson": "L1387",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1387:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-415.md",
+      "source_lines": [
+        195,
+        203
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "ddbed40c1ef906a15ddf08c9d696f74f9bb1b810"
+    },
+    {
+      "original_row": 24133,
+      "row_id": "batch-555.md:eb4c4bc0c011:419",
+      "lesson": "L1962",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1962:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-555.md",
+      "source_lines": [
+        419,
+        434
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "ef5437cda92989c9cf5007daabd45ede718e9a8f"
+    },
+    {
+      "original_row": 25362,
+      "row_id": "batch-567.md:d88370e70f25:1071",
+      "lesson": "L2015",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2015:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-567.md",
+      "source_lines": [
+        1071,
+        1090
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "d87c964c96983858d870f9f604dfcbf084f7a2a8"
+    },
+    {
+      "original_row": 14267,
+      "row_id": "batch-435-live.md:9da172fb3b4b:472",
+      "lesson": "L1469",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1469:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-435-live.md",
+      "source_lines": [
+        472,
+        477
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "8d7fb7db43dbb1e3f361e4cd748034c410389cb4"
+    },
+    {
+      "original_row": 9031,
+      "row_id": "batch-345.md:6eaee58c4ceb:102",
+      "lesson": "L1101",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1101:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-345.md",
+      "source_lines": [
+        102,
+        113
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "0940976ddc1a957c5111582ade65e0409f2e602b"
+    },
+    {
+      "original_row": 15969,
+      "row_id": "batch-450-live.md:e11b8f040006:430",
+      "lesson": "L1528",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1528:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-450-live.md",
+      "source_lines": [
+        430,
+        441
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "d9bbfea6082ccff663cc9a4e0de20b57eed55a8f"
+    },
+    {
+      "original_row": 29449,
+      "row_id": "batch-626.md:16423c662875:186",
+      "lesson": "L2491",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2491:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-626.md",
+      "source_lines": [
+        186,
+        200
+      ],
+      "site_applied": false,
+      "confidence_priority": 0,
+      "source_blob_sha": "e6f0a1cd8db1c3bcb67b8ea2507e4d0ccdcf464f"
+    },
+    {
+      "original_row": 6118,
+      "row_id": "batch-314.md:51c79a3c6a71:619",
+      "lesson": "L979",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L979:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-314.md",
+      "source_lines": [
+        619,
+        627
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "40acb344f6ff0be05651cd85209fbfea69fbbad2"
+    },
+    {
+      "original_row": 6160,
+      "row_id": "batch-315.md:ac5a55f157e4:166",
+      "lesson": "L980",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L980:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-315.md",
+      "source_lines": [
+        166,
+        174
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "5887be35ae28ea64a8eef98a047610714c40e1d7"
+    },
+    {
+      "original_row": 8821,
+      "row_id": "batch-342.md:1d4e7f021112:382",
+      "lesson": "L1091",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1091:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-342.md",
+      "source_lines": [
+        382,
+        394
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "127c698bcb462d955ce3d2f17a4e00978c8d9ac3"
+    },
+    {
+      "original_row": 8899,
+      "row_id": "batch-343.md:c530bd010ec7:344",
+      "lesson": "L1095",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1095:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        344,
+        352
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 11181,
+      "row_id": "batch-376.md:fd08d064ac50:38",
+      "lesson": "L1230",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1230:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-376.md",
+      "source_lines": [
+        38,
+        44
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "c8a5a91dfe2166987b87b9f98b76fb3b3b2e69aa"
+    },
+    {
+      "original_row": 11905,
+      "row_id": "batch-405.md:db4d53d8569f:98",
+      "lesson": "L1346",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1346:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-405.md",
+      "source_lines": [
+        98,
+        105
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "a679ccf413a679bb63014636c7dde9822af4b2bd"
+    },
+    {
+      "original_row": 12133,
+      "row_id": "batch-409.md:97559b6833f9:214",
+      "lesson": "L1363",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1363:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-409.md",
+      "source_lines": [
+        214,
+        221
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "a74ee5c1eb23109e0b11d8b24f75dd328f2445c1"
+    },
+    {
+      "original_row": 12192,
+      "row_id": "batch-410.md:579133fbe2ae:222",
+      "lesson": "L1367",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1367:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-410.md",
+      "source_lines": [
+        222,
+        229
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "dcaade9961ecb63821a645fbfd52653744651af1"
+    },
+    {
+      "original_row": 12359,
+      "row_id": "batch-413.md:e0633cf88def:345",
+      "lesson": "L1381",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1381:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-413.md",
+      "source_lines": [
+        345,
+        353
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "adf718fb98150c5cf8b706cc7781cdecc4187851"
+    },
+    {
+      "original_row": 12708,
+      "row_id": "batch-421.md:3203abac76cf:26",
+      "lesson": "L1408",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1408:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-421.md",
+      "source_lines": [
+        26,
+        31
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "0078a278c667f5264b3c5e2a041cfa8439265d42"
+    },
+    {
+      "original_row": 13035,
+      "row_id": "batch-427.md:882a61f520ad:112",
+      "lesson": "L1433",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1433:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-427.md",
+      "source_lines": [
+        112,
+        120
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6359bb15322925c2dc96e85346309fc4d269935e"
+    },
+    {
+      "original_row": 13645,
+      "row_id": "batch-431.md:fb969b8c2745:81",
+      "lesson": "L1449",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1449:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        81,
+        85
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13662,
+      "row_id": "batch-431.md:fb969b8c2745:174",
+      "lesson": "L1450",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1450:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        174,
+        178
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13695,
+      "row_id": "batch-431.md:fb969b8c2745:355",
+      "lesson": "L1452",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1452:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        355,
+        359
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13793,
+      "row_id": "batch-432.md:a7f599708fda:96",
+      "lesson": "L1453",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1453:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        96,
+        100
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 13883,
+      "row_id": "batch-433-live.md:09782fdbfbb2:131",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433-live.md",
+      "source_lines": [
+        131,
+        136
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "a97e3d15378d864a0854fddd40d476cc582b5660"
+    },
+    {
+      "original_row": 14009,
+      "row_id": "batch-433.md:311928445edb:600",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        600,
+        606
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 14010,
+      "row_id": "batch-433.md:311928445edb:607",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        607,
+        613
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 14188,
+      "row_id": "batch-434.md:15a290c83016:736",
+      "lesson": "L1464",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1464:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        736,
+        742
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 14266,
+      "row_id": "batch-435-live.md:9da172fb3b4b:466",
+      "lesson": "L1469",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1469:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-435-live.md",
+      "source_lines": [
+        466,
+        471
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "8d7fb7db43dbb1e3f361e4cd748034c410389cb4"
+    },
+    {
+      "original_row": 14473,
+      "row_id": "batch-437-live.md:80554704ba6a:232",
+      "lesson": "L1475",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1475:5"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        232,
+        238
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14594,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:190",
+      "lesson": "L1479",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1479:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        190,
+        196
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14684,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:875",
+      "lesson": "L1482",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1482:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        875,
+        882
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 15315,
+      "row_id": "batch-444-live.md:99fe6cff378a:1073",
+      "lesson": "L1506",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1506:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        1073,
+        1081
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "72df77114bcd3bb0798fd698560a533ef8480b9b"
+    },
+    {
+      "original_row": 16493,
+      "row_id": "batch-455-live.md:e80b32e9a295:700",
+      "lesson": "L1550",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1550:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-455-live.md",
+      "source_lines": [
+        700,
+        712
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "9f7672242dbfd3905c738232dd3de4ba6a1c98e6"
+    },
+    {
+      "original_row": 16838,
+      "row_id": "batch-459-live.md:0bf00640dadb:470",
+      "lesson": "L1564",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1564:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-459-live.md",
+      "source_lines": [
+        470,
+        478
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "5bfcdcabee601627b70ae39733d6df38dc41b0a2"
+    },
+    {
+      "original_row": 17237,
+      "row_id": "batch-463-live.md:681b6d269af0:772",
+      "lesson": "L1580",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1580:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-463-live.md",
+      "source_lines": [
+        772,
+        781
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "099827cde7997fcadd1239b6e7b7e3d5b81a685b"
+    },
+    {
+      "original_row": 22039,
+      "row_id": "batch-526.md:390f3371120d:285",
+      "lesson": "L1838",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1838:6"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-526.md",
+      "source_lines": [
+        285,
+        298
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "77eda48a1909b5ca75b89575c03619b231c40d27"
+    },
+    {
+      "original_row": 22292,
+      "row_id": "batch-529.md:167e37f70e91:517",
+      "lesson": "L1851",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1851:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-529.md",
+      "source_lines": [
+        517,
+        532
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "b4208598ebd89f819d2a619e9910515891283516"
+    },
+    {
+      "original_row": 22568,
+      "row_id": "batch-533.md:edecebaca256:475",
+      "lesson": "L1868",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1868:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-533.md",
+      "source_lines": [
+        475,
+        488
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4dc6faf4dfdd5f7eeec89050dc06f5aec010eb60"
+    },
+    {
+      "original_row": 22599,
+      "row_id": "batch-533.md:edecebaca256:922",
+      "lesson": "L1870",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1870:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-533.md",
+      "source_lines": [
+        922,
+        937
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4dc6faf4dfdd5f7eeec89050dc06f5aec010eb60"
+    },
+    {
+      "original_row": 22679,
+      "row_id": "batch-534.md:46bc865081f9:1047",
+      "lesson": "L1874",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1874:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-534.md",
+      "source_lines": [
+        1047,
+        1060
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "fff48303be84c3c9a3ea4a2bf69742ad4ae009c2"
+    },
+    {
+      "original_row": 23133,
+      "row_id": "batch-542.md:1009e1d10085:762",
+      "lesson": "L1912",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1912:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-542.md",
+      "source_lines": [
+        762,
+        774
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "e1e32765c39fbf08f4f50630eaefd3fc4b4eaa86"
+    },
+    {
+      "original_row": 23215,
+      "row_id": "batch-544.md:5c42faa2e3fc:501",
+      "lesson": "L1919",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1919:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-544.md",
+      "source_lines": [
+        501,
+        515
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "977cbf2d579c5c54c6f96e74702af2a98e1d1dbf"
+    },
+    {
+      "original_row": 25614,
+      "row_id": "batch-570.md:0a7e67d2ce2e:1002",
+      "lesson": "L2027",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2027:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-570.md",
+      "source_lines": [
+        1002,
+        1021
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4236cc32af82f0b431d76a172d00a4ab2751c57a"
+    },
+    {
+      "original_row": 25667,
+      "row_id": "batch-571.md:1eeee17156b9:273",
+      "lesson": "L2029",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2029:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        273,
+        292
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a"
+    },
+    {
+      "original_row": 25669,
+      "row_id": "batch-571.md:1eeee17156b9:313",
+      "lesson": "L2029",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2029:5"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        313,
+        332
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a"
+    },
+    {
+      "original_row": 26076,
+      "row_id": "batch-576.md:fd134dceb9a2:987",
+      "lesson": "L2052",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2052:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-576.md",
+      "source_lines": [
+        987,
+        996
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "51e67998c47de1ff04253cde3230e7dda093d299"
+    },
+    {
+      "original_row": 26143,
+      "row_id": "batch-577.md:3f7daf0a18ff:677",
+      "lesson": "L2055",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2055:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-577.md",
+      "source_lines": [
+        677,
+        686
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "7aaa5284dddc9bea17411bc8cab1efde2c2e8c0d"
+    },
+    {
+      "original_row": 26500,
+      "row_id": "batch-583.md:c4f6e43cd5ab:1151",
+      "lesson": "L2080",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2080:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-583.md",
+      "source_lines": [
+        1151,
+        1164
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "8d33773d03284536c2fd8f4b34f3859dfe5cf74f"
+    },
+    {
+      "original_row": 29569,
+      "row_id": "batch-628.md:3c8ee3126afc:236",
+      "lesson": "L2499",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2499:0",
+        "L2499:1",
+        "L2499:2",
+        "L2499:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-628.md",
+      "source_lines": [
+        236,
+        272
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "825c4a79db28fd8c81b3aa6d73c1c1b926da6597"
+    },
+    {
+      "original_row": 34894,
+      "row_id": "batch-674.md:ce00360e26ae:425",
+      "lesson": "L2687",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2687:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-674.md",
+      "source_lines": [
+        425,
+        436
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "998e413c4785124b1b76342c65ebc599f8593ca4"
+    },
+    {
+      "original_row": 13626,
+      "row_id": "batch-431-live.md:e606d475630c:392",
+      "lesson": "L1454",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1454:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431-live.md",
+      "source_lines": [
+        392,
+        397
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "985942705335389243cd68b90e84ebfc3a039853"
+    },
+    {
+      "original_row": 13811,
+      "row_id": "batch-432.md:a7f599708fda:194",
+      "lesson": "L1454",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1454:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        194,
+        198
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 12919,
+      "row_id": "batch-425.md:185a1b288bed:328",
+      "lesson": "L1426",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1426:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-425.md",
+      "source_lines": [
+        328,
+        336
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "7855b5659bbb34fa8e7c4b3d5aa86d8669eb6d24"
+    },
+    {
+      "original_row": 7992,
+      "row_id": "batch-332.md:f86b0d277f0e:324",
+      "lesson": "L1049",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1049:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-332.md",
+      "source_lines": [
+        324,
+        330
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "504b39c1710289fb10805008a5589fd2176ddef4"
+    },
+    {
+      "original_row": 12920,
+      "row_id": "batch-425.md:185a1b288bed:337",
+      "lesson": "L1426",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1426:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-425.md",
+      "source_lines": [
+        337,
+        345
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "7855b5659bbb34fa8e7c4b3d5aa86d8669eb6d24"
+    },
+    {
+      "original_row": 13792,
+      "row_id": "batch-432.md:a7f599708fda:91",
+      "lesson": "L1453",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1453:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        91,
+        95
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 8901,
+      "row_id": "batch-343.md:c530bd010ec7:362",
+      "lesson": "L1095",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1095:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        362,
+        372
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 22350,
+      "row_id": "batch-530.md:6408219c9482:217",
+      "lesson": "L1854",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1854:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-530.md",
+      "source_lines": [
+        217,
+        232
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "919e80c90c4ce903c85722d483ed7c09bd0eb516"
+    },
+    {
+      "original_row": 14929,
+      "row_id": "batch-441-live.md:448ded8f1c66:440",
+      "lesson": "L1492",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1492:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-441-live.md",
+      "source_lines": [
+        440,
+        446
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "fe97254e452a2cddf5cc16a1b1b17303a8a4d357"
+    },
+    {
+      "original_row": 26044,
+      "row_id": "batch-576.md:fd134dceb9a2:661",
+      "lesson": "L2050",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2050:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-576.md",
+      "source_lines": [
+        661,
+        670
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "51e67998c47de1ff04253cde3230e7dda093d299"
+    },
+    {
+      "original_row": 11500,
+      "row_id": "batch-388.md:ee8bd1758914:59",
+      "lesson": "L1278",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1278:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-388.md",
+      "source_lines": [
+        59,
+        66
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "0610234177aa8d5c1e24004489a3da62098f881f"
+    },
+    {
+      "original_row": 13859,
+      "row_id": "batch-432.md:a7f599708fda:461",
+      "lesson": "L1456",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1456:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        461,
+        465
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 6766,
+      "row_id": "batch-320.md:2d70ef88b271:171",
+      "lesson": "L1000",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1000:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-320.md",
+      "source_lines": [
+        171,
+        181
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "f281c2fd0012ff73b006b384bc21289705791301"
+    },
+    {
+      "original_row": 14008,
+      "row_id": "batch-433.md:311928445edb:593",
+      "lesson": "L1459",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1459:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        593,
+        599
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 16624,
+      "row_id": "batch-457-live.md:692b5d7707a2:275",
+      "lesson": "L1556",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1556:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-457-live.md",
+      "source_lines": [
+        275,
+        283
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "c24feedf9cad5715ce4e9bf90cb6c9e8551f76f8"
+    },
+    {
+      "original_row": 12627,
+      "row_id": "batch-419.md:34eb10ee7431:14",
+      "lesson": "L1400",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1400:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-419.md",
+      "source_lines": [
+        14,
+        19
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "94a01af881accbfdd0e75a5f3ecdc91b88af82db"
+    },
+    {
+      "original_row": 8918,
+      "row_id": "batch-343.md:c530bd010ec7:491",
+      "lesson": "L1096",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1096:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        491,
+        499
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 13674,
+      "row_id": "batch-431.md:fb969b8c2745:242",
+      "lesson": "L1451",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1451:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        242,
+        246
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 21341,
+      "row_id": "batch-515.md:6cdc5f3fa8a8:77",
+      "lesson": "L1790",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1790:6"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-515.md",
+      "source_lines": [
+        77,
+        82
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "cd2761d1a0c4331d42d6490747cdd8ec2d206bb4"
+    },
+    {
+      "original_row": 8747,
+      "row_id": "batch-341.md:3cbfa8fd0f90:338",
+      "lesson": "L1087",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1087:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-341.md",
+      "source_lines": [
+        338,
+        346
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "177c1b6debc254d342e3ecc954382d46bc18538a"
+    },
+    {
+      "original_row": 13644,
+      "row_id": "batch-431.md:fb969b8c2745:76",
+      "lesson": "L1449",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1449:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        76,
+        80
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 12837,
+      "row_id": "batch-424.md:49d053155b25:91",
+      "lesson": "L1420",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1420:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-424.md",
+      "source_lines": [
+        91,
+        96
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "79965a097470ba5e69335b77101ba4d01425af6c"
+    },
+    {
+      "original_row": 22190,
+      "row_id": "batch-528.md:f1a42cff8653:195",
+      "lesson": "L1846",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1846:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-528.md",
+      "source_lines": [
+        195,
+        210
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "9e85807bd6056ecd82dfa17cb59419c257c47ec6"
+    },
+    {
+      "original_row": 13984,
+      "row_id": "batch-433.md:311928445edb:404",
+      "lesson": "L1458",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1458:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        404,
+        411
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 12600,
+      "row_id": "batch-418.md:d3983f5b06f9:109",
+      "lesson": "L1399",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1399:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-418.md",
+      "source_lines": [
+        109,
+        114
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "dc7351622201fae556caadb6be0973c16e460910"
+    },
+    {
+      "original_row": 14096,
+      "row_id": "batch-434-live.md:b652e3953eaf:392",
+      "lesson": "L1466",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1466:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-434-live.md",
+      "source_lines": [
+        392,
+        397
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "5df81ceb0caf3f14afae81546b25203037783557"
+    },
+    {
+      "original_row": 12763,
+      "row_id": "batch-422.md:fa1bc4e33071:131",
+      "lesson": "L1415",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1415:0",
+        "L1415:2",
+        "L1415:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-422.md",
+      "source_lines": [
+        131,
+        136
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "119666d3108539414bfca271e0f84ef663ed3e55"
+    },
+    {
+      "original_row": 13561,
+      "row_id": "batch-430.md:20411c723b49:353",
+      "lesson": "L1448",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1448:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-430.md",
+      "source_lines": [
+        353,
+        357
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 14502,
+      "row_id": "batch-437-live.md:80554704ba6a:446",
+      "lesson": "L1476",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1476:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        446,
+        452
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 13926,
+      "row_id": "batch-433-live.md:09782fdbfbb2:404",
+      "lesson": "L1462",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1462:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-433-live.md",
+      "source_lines": [
+        404,
+        409
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "a97e3d15378d864a0854fddd40d476cc582b5660"
+    },
+    {
+      "original_row": 13858,
+      "row_id": "batch-432.md:a7f599708fda:456",
+      "lesson": "L1456",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1456:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        456,
+        460
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 19576,
+      "row_id": "batch-492-live.md:0727eb99bb01:111",
+      "lesson": "L1695",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1695:0",
+        "L1695:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-492-live.md",
+      "source_lines": [
+        111,
+        336
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "9b3bfdfc0b918eb27662d45032c542ba7a8f4e1c"
+    },
+    {
+      "original_row": 14068,
+      "row_id": "batch-434-live.md:b652e3953eaf:214",
+      "lesson": "L1464",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1464:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-434-live.md",
+      "source_lines": [
+        214,
+        219
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "5df81ceb0caf3f14afae81546b25203037783557"
+    },
+    {
+      "original_row": 14189,
+      "row_id": "batch-434.md:15a290c83016:743",
+      "lesson": "L1464",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1464:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        743,
+        749
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 27790,
+      "row_id": "batch-604.md:3558d5ccb2b5:874",
+      "lesson": "L2404",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2404:0",
+        "L2404:1",
+        "L2404:2",
+        "L2404:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-604.md",
+      "source_lines": [
+        874,
+        908
+      ],
+      "site_applied": false,
+      "confidence_priority": 1,
+      "source_blob_sha": "881173eabb4755c751c1caae140c904aa14dd344"
+    },
+    {
+      "original_row": 5594,
+      "row_id": "batch-307.md:a4f36a5cc908:385",
+      "lesson": "L951",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L951:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-307.md",
+      "source_lines": [
+        385,
+        392
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "c72fdc715b3ef0b4223c7b96811535055a9634f4"
+    },
+    {
+      "original_row": 5741,
+      "row_id": "batch-309.md:1f06363b8695:593",
+      "lesson": "L959",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L959:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        593,
+        600
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 6308,
+      "row_id": "batch-316.md:f1b036dac4ad:182",
+      "lesson": "L984",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L984:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. استكمال جواب اختلاف مشاهد بدر من الفقرة الثالثة، لا الوقوف عند السؤال.",
+      "source_report": "batch-316.md",
+      "source_lines": [
+        182,
+        190
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681"
+    },
+    {
+      "original_row": 7348,
+      "row_id": "batch-325.md:7dea3803a939:293",
+      "lesson": "L1021",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1021:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-325.md",
+      "source_lines": [
+        293,
+        301
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "febbf64ce04998982a3c39191c33c5459339f5d0"
+    },
+    {
+      "original_row": 7518,
+      "row_id": "batch-327.md:0f441dbb5bee:179",
+      "lesson": "L1030",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1030:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. اقتطاع شاهد العدل الصحيح وعزوه إلى المائدة 8 دون الوصل المضلل أو حكاية الخرص قبل جوابها.",
+      "source_report": "batch-327.md",
+      "source_lines": [
+        179,
+        187
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "2956e1c62746b034a0b73fd0e03e82fd441515b7"
+    },
+    {
+      "original_row": 7931,
+      "row_id": "batch-331.md:c5536d40f091:708",
+      "lesson": "L1047",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1047:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-331.md",
+      "source_lines": [
+        708,
+        716
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "33414b8818e4893bc281e08b84a1dc8096611073"
+    },
+    {
+      "original_row": 7932,
+      "row_id": "batch-331.md:c5536d40f091:717",
+      "lesson": "L1047",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1047:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-331.md",
+      "source_lines": [
+        717,
+        725
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "33414b8818e4893bc281e08b84a1dc8096611073"
+    },
+    {
+      "original_row": 8529,
+      "row_id": "batch-337.md:535856b33eac:263",
+      "lesson": "L1072",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1072:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-337.md",
+      "source_lines": [
+        263,
+        271
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "f5b94660568758930d9aaf16218bd3a4617b18da"
+    },
+    {
+      "original_row": 8805,
+      "row_id": "batch-342.md:1d4e7f021112:260",
+      "lesson": "L1090",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1090:2",
+        "L1090:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-342.md",
+      "source_lines": [
+        260,
+        268
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "127c698bcb462d955ce3d2f17a4e00978c8d9ac3"
+    },
+    {
+      "original_row": 9398,
+      "row_id": "batch-349.md:4845282e6d51:445",
+      "lesson": "L1119",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1119:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-349.md",
+      "source_lines": [
+        445,
+        453
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "adab4bcf643491a73080bd15f2ea420a194b86ff"
+    },
+    {
+      "original_row": 9399,
+      "row_id": "batch-349.md:4845282e6d51:454",
+      "lesson": "L1119",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1119:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-349.md",
+      "source_lines": [
+        454,
+        462
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "adab4bcf643491a73080bd15f2ea420a194b86ff"
+    },
+    {
+      "original_row": 10206,
+      "row_id": "batch-359.md:e819b047ce75:109",
+      "lesson": "L1162",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1162:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-359.md",
+      "source_lines": [
+        109,
+        117
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "190bd424d2ed408ddf4674e014a4b0b3620f3ca6"
+    },
+    {
+      "original_row": 10208,
+      "row_id": "batch-359.md:e819b047ce75:127",
+      "lesson": "L1162",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1162:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-359.md",
+      "source_lines": [
+        127,
+        136
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "190bd424d2ed408ddf4674e014a4b0b3620f3ca6"
+    },
+    {
+      "original_row": 10264,
+      "row_id": "batch-360.md:b2d67c470b9c:72",
+      "lesson": "L1166",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1166:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. ختم شرح العرض عند تمام المعنى وعزو الشواهد الموجودة دون اقتباس الحديث غير المعزو.",
+      "source_report": "batch-360.md",
+      "source_lines": [
+        72,
+        80
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "1b18849e3fc2c82e6bc278ea13aa3fb0fbe40064"
+    },
+    {
+      "original_row": 10278,
+      "row_id": "batch-360.md:b2d67c470b9c:184",
+      "lesson": "L1167",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1167:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-360.md",
+      "source_lines": [
+        184,
+        192
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "1b18849e3fc2c82e6bc278ea13aa3fb0fbe40064"
+    },
+    {
+      "original_row": 10308,
+      "row_id": "batch-360.md:b2d67c470b9c:411",
+      "lesson": "L1169",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1169:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-360.md",
+      "source_lines": [
+        411,
+        419
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "1b18849e3fc2c82e6bc278ea13aa3fb0fbe40064"
+    },
+    {
+      "original_row": 10372,
+      "row_id": "batch-361.md:afa658a0040d:409",
+      "lesson": "L1173",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1173:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-361.md",
+      "source_lines": [
+        409,
+        417
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "7b80db5732dce67441d315aa436e367cc9c14afc"
+    },
+    {
+      "original_row": 10489,
+      "row_id": "batch-363.md:d8e2e0e6ede3:274",
+      "lesson": "L1179",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1179:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-363.md",
+      "source_lines": [
+        274,
+        282
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "6359965c83d5472bf2086203426ed797a4b82c22"
+    },
+    {
+      "original_row": 10546,
+      "row_id": "batch-364.md:2586eef44a48:158",
+      "lesson": "L1183",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1183:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-364.md",
+      "source_lines": [
+        158,
+        166
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "3df290411ee628261b46fd191fee49087a026deb"
+    },
+    {
+      "original_row": 10556,
+      "row_id": "batch-364.md:2586eef44a48:236",
+      "lesson": "L1184",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1184:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-364.md",
+      "source_lines": [
+        236,
+        244
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "3df290411ee628261b46fd191fee49087a026deb"
+    },
+    {
+      "original_row": 10769,
+      "row_id": "batch-367.md:5ac31706bc6e:239",
+      "lesson": "L1195",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1195:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-367.md",
+      "source_lines": [
+        239,
+        247
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "a0f8266af76221acc64095a74c9443c539fa02d5"
+    },
+    {
+      "original_row": 10922,
+      "row_id": "batch-369.md:7f1d6ba371a4:183",
+      "lesson": "L1204",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1204:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-369.md",
+      "source_lines": [
+        183,
+        191
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "380b1cdf9eda81c65022c4d981b59ef470e1d958"
+    },
+    {
+      "original_row": 11061,
+      "row_id": "batch-372.md:88f6043abbc8:92",
+      "lesson": "L1215",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1215:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-372.md",
+      "source_lines": [
+        92,
+        100
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "682d32de73c0ddf08514bc9f04aa5ace4b7bc6a6"
+    },
+    {
+      "original_row": 11524,
+      "row_id": "batch-389.md:e28a94a60445:53",
+      "lesson": "L1282",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1282:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-389.md",
+      "source_lines": [
+        53,
+        62
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "214da2138435de22f057f7344e032acff25f3bbf"
+    },
+    {
+      "original_row": 12441,
+      "row_id": "batch-415.md:64c942fee9ee:204",
+      "lesson": "L1387",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1387:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-415.md",
+      "source_lines": [
+        204,
+        212
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "ddbed40c1ef906a15ddf08c9d696f74f9bb1b810"
+    },
+    {
+      "original_row": 12462,
+      "row_id": "batch-415.md:64c942fee9ee:403",
+      "lesson": "L1389",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1389:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-415.md",
+      "source_lines": [
+        403,
+        411
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "ddbed40c1ef906a15ddf08c9d696f74f9bb1b810"
+    },
+    {
+      "original_row": 12553,
+      "row_id": "batch-417.md:c059666fe68b:324",
+      "lesson": "L1396",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1396:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-417.md",
+      "source_lines": [
+        324,
+        332
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "a894c5f1b6b10fd0cb2632e1de8d82207dacc0ba"
+    },
+    {
+      "original_row": 20650,
+      "row_id": "batch-506.md:7eb42e35cc21:178",
+      "lesson": "L1752",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1752:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-506.md",
+      "source_lines": [
+        178,
+        186
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "da264a7f35c638f02373f207e8a1af26cb1b3efc"
+    },
+    {
+      "original_row": 22796,
+      "row_id": "batch-536.md:f637d6d51f24:755",
+      "lesson": "L1883",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1883:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-536.md",
+      "source_lines": [
+        755,
+        768
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "76c6e0ff903f140a0e864570b5295ae304a96532"
+    },
+    {
+      "original_row": 23271,
+      "row_id": "batch-545.md:2e1fb427d307:588",
+      "lesson": "L1924",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1924:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-545.md",
+      "source_lines": [
+        588,
+        600
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "ff71ce3d27c021dac75d0a2fa5cf1396fdac980b"
+    },
+    {
+      "original_row": 23478,
+      "row_id": "batch-549.md:64ff3a62f59f:231",
+      "lesson": "L1937",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1937:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-549.md",
+      "source_lines": [
+        231,
+        242
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "da51f41982fa80c31ff889805fc6b3d2434a2bb4"
+    },
+    {
+      "original_row": 23620,
+      "row_id": "batch-550.md:75a8bf4fab05:739",
+      "lesson": "L1943",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1943:6"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-550.md",
+      "source_lines": [
+        739,
+        750
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "9b61a953e1ec9911d74b865eccd577528d9a3af8"
+    },
+    {
+      "original_row": 25293,
+      "row_id": "batch-566.md:bfe3c7862a2b:1606",
+      "lesson": "L2012",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2012:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-566.md",
+      "source_lines": [
+        1606,
+        1625
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "3cf91d2eb535c2163df11abc86aaf6e948253281"
+    },
+    {
+      "original_row": 26078,
+      "row_id": "batch-576.md:fd134dceb9a2:1007",
+      "lesson": "L2052",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2052:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. استبقاء الشاهد الصحيح وحده من يونس 102 ثم 103، دون «قل» المقحمة داخل القوس.",
+      "source_report": "batch-576.md",
+      "source_lines": [
+        1007,
+        1016
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "51e67998c47de1ff04253cde3230e7dda093d299"
+    },
+    {
+      "original_row": 29490,
+      "row_id": "batch-626.md:16423c662875:842",
+      "lesson": "L2494",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2494:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-626.md",
+      "source_lines": [
+        842,
+        856
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "e6f0a1cd8db1c3bcb67b8ea2507e4d0ccdcf464f"
+    },
+    {
+      "original_row": 32748,
+      "row_id": "batch-657.md:a538c0b96979:588",
+      "lesson": "L2617",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2617:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-657.md",
+      "source_lines": [
+        588,
+        602
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "1b7a6d89cee5d04ef202b4bbdeba85fa08a66f66"
+    },
+    {
+      "original_row": 5926,
+      "row_id": "batch-312.md:8564a57cec0f:385",
+      "lesson": "L970",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L970:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-312.md",
+      "source_lines": [
+        385,
+        392
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "b4f84fcf46b578c02bbb517b3177dc8729d11546"
+    },
+    {
+      "original_row": 5485,
+      "row_id": "batch-306.md:c3a168ec3d54:142",
+      "lesson": "L944",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L944:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-306.md",
+      "source_lines": [
+        142,
+        149
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "4b1fd6efabd737be881192d7f4f0ea1f3c735e90"
+    },
+    {
+      "original_row": 12358,
+      "row_id": "batch-413.md:e0633cf88def:336",
+      "lesson": "L1381",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1381:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-413.md",
+      "source_lines": [
+        336,
+        344
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "adf718fb98150c5cf8b706cc7781cdecc4187851"
+    },
+    {
+      "original_row": 20158,
+      "row_id": "batch-500.md:f3f0ac438e00:128",
+      "lesson": "L1728",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1728:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-500.md",
+      "source_lines": [
+        128,
+        132
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "c74fa3d250ecff0186a8bdc8743c45d30e0e4e77"
+    },
+    {
+      "original_row": 24203,
+      "row_id": "batch-556.md:66731d98d759:217",
+      "lesson": "L1965",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1965:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-556.md",
+      "source_lines": [
+        217,
+        228
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "92489b6777e891775ef69e3d4264ea77f85fb838"
+    },
+    {
+      "original_row": 12530,
+      "row_id": "batch-417.md:c059666fe68b:108",
+      "lesson": "L1394",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1394:3"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-417.md",
+      "source_lines": [
+        108,
+        116
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "a894c5f1b6b10fd0cb2632e1de8d82207dacc0ba"
+    },
+    {
+      "original_row": 29436,
+      "row_id": "batch-625.md:786513bcbd2a:1073",
+      "lesson": "L2490",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2490:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-625.md",
+      "source_lines": [
+        1073,
+        1087
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "9fae30fad3875846e1a6d363d122a4dda484f7e9"
+    },
+    {
+      "original_row": 22212,
+      "row_id": "batch-528.md:f1a42cff8653:499",
+      "lesson": "L1847",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1847:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-528.md",
+      "source_lines": [
+        499,
+        514
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "9e85807bd6056ecd82dfa17cb59419c257c47ec6"
+    },
+    {
+      "original_row": 12531,
+      "row_id": "batch-417.md:c059666fe68b:117",
+      "lesson": "L1394",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1394:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-417.md",
+      "source_lines": [
+        117,
+        125
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "a894c5f1b6b10fd0cb2632e1de8d82207dacc0ba"
+    },
+    {
+      "original_row": 10265,
+      "row_id": "batch-360.md:b2d67c470b9c:81",
+      "lesson": "L1166",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1166:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-360.md",
+      "source_lines": [
+        81,
+        89
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "1b18849e3fc2c82e6bc278ea13aa3fb0fbe40064"
+    },
+    {
+      "original_row": 21563,
+      "row_id": "batch-518.md:25df72b786de:205",
+      "lesson": "L1803",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1803:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-518.md",
+      "source_lines": [
+        205,
+        211
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "79aea9a046782f7080aa4fc2ea4257582a41ce60"
+    },
+    {
+      "original_row": 22754,
+      "row_id": "batch-536.md:f637d6d51f24:169",
+      "lesson": "L1880",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1880:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-536.md",
+      "source_lines": [
+        169,
+        182
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "76c6e0ff903f140a0e864570b5295ae304a96532"
+    },
+    {
+      "original_row": 21267,
+      "row_id": "batch-513.md:6f1ce3194a5b:289",
+      "lesson": "L1784",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1784:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-513.md",
+      "source_lines": [
+        289,
+        295
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "aea4d6f3a305997f4c3fc2ae6e2ac823e554ad95"
+    },
+    {
+      "original_row": 4929,
+      "row_id": "batch-296.md:d9ba25abb12b:123",
+      "lesson": "L907",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L907:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-296.md",
+      "source_lines": [
+        123,
+        130
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "39ca23403a12cce3b257ed9b16bb70f2ee1fadef"
+    },
+    {
+      "original_row": 22466,
+      "row_id": "batch-531.md:cf111045af27:787",
+      "lesson": "L1862",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1862:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-531.md",
+      "source_lines": [
+        787,
+        800
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "75e7a821ff5448a805a4769d391ee61abd6a5b1d"
+    },
+    {
+      "original_row": 5242,
+      "row_id": "batch-303.md:6ae2a50be7c9:146",
+      "lesson": "L934",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L934:0"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. عنوان موضوعي مطابق لشرح تيسير الأرض، وبدء المقتطف من الجملة المستقلة.",
+      "source_report": "batch-303.md",
+      "source_lines": [
+        146,
+        153
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "03994f3bb7c0fba736db6e44f4239e7bf985ec9c"
+    },
+    {
+      "original_row": 9272,
+      "row_id": "batch-348.md:eedd03504b92:178",
+      "lesson": "L1113",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1113:4"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-348.md",
+      "source_lines": [
+        178,
+        188
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "39a1aadf55f2af7e2164198f9d360dbf90ecdde9"
+    },
+    {
+      "original_row": 20421,
+      "row_id": "batch-502.md:dfd459a04cfb:1317",
+      "lesson": "L1738",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1738:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-502.md",
+      "source_lines": [
+        1317,
+        1321
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "ef8ff650aa3805c936ae79561e34ed404fefbdd0"
+    },
+    {
+      "original_row": 7933,
+      "row_id": "batch-331.md:c5536d40f091:726",
+      "lesson": "L1047",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1047:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-331.md",
+      "source_lines": [
+        726,
+        736
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "33414b8818e4893bc281e08b84a1dc8096611073"
+    },
+    {
+      "original_row": 10557,
+      "row_id": "batch-364.md:2586eef44a48:245",
+      "lesson": "L1184",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1184:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched.",
+      "source_report": "batch-364.md",
+      "source_lines": [
+        245,
+        253
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "3df290411ee628261b46fd191fee49087a026deb"
+    },
+    {
+      "original_row": 10232,
+      "row_id": "batch-359.md:e819b047ce75:319",
+      "lesson": "L1164",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1164:2"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. نهاية مستقلة عند قاعدة حرمة الأذى دون افتتاح حديث الجلوس بالطرقات قبل استيفائه.",
+      "source_report": "batch-359.md",
+      "source_lines": [
+        319,
+        327
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "190bd424d2ed408ddf4674e014a4b0b3620f3ca6"
+    },
+    {
+      "original_row": 27025,
+      "row_id": "batch-592.md:a8fdd5be038d:177",
+      "lesson": "L2353",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2353:0",
+        "L2353:1"
+      ],
+      "evidence": "Source identity and literal coordinates independently verified against matching published corpus excerpt. The report’s named-source or source-bounded correction is satisfied by exact local excerpt and any explicitly required phrase/citation checks. The relocated card remains hidden; production untouched. ختم بطاقة الجزاء عند تمام تقرير اقتران الجزاءين، لا «وليس». بدء بطاقة السعادة من الجملة المستقلة لا ذيل الجملة السابقة.",
+      "source_report": "batch-592.md",
+      "source_lines": [
+        177,
+        196
+      ],
+      "site_applied": false,
+      "confidence_priority": 2,
+      "source_blob_sha": "f66928d067544fbe34d61c9d2fd4600999df178c"
+    }
+  ],
+  "site_applied": false
+}

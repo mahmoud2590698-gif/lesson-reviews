@@ -1,0 +1,79 @@
+{
+  "stage": 97,
+  "previous_stage": 96,
+  "original_rows": [
+    21039,
+    30330,
+    34003,
+    22331,
+    21742,
+    22078,
+    23250,
+    23128,
+    23164,
+    21820,
+    10036,
+    9307,
+    30264,
+    30134,
+    11576,
+    6200,
+    30411,
+    17493,
+    23057,
+    21910,
+    22169,
+    21639,
+    21996,
+    23789,
+    19924,
+    24502,
+    15392
+  ],
+  "files": [
+    {
+      "file": "structural-rows-stage97-part-1.json",
+      "commit": "3f33feca8e568a9ea1fff2ecc20184f673fcc608",
+      "blob_sha": "d32a5ae5c8d90208a6680730b78cc5016964ff7c"
+    },
+    {
+      "file": "structural-rows-stage97-part-2.json",
+      "commit": "098c45d6386945ac46163c27197d4cbf987e0a24",
+      "blob_sha": "aa9aaddb6c7988829dba595433fd803a975c3e02"
+    },
+    {
+      "file": "structural-rows-stage97-part-3.json",
+      "commit": "7d309e1a3d1809778c7484693eeff32570824cc7",
+      "blob_sha": "9fe40ebee04dd8fbe7049992f594969bff8df919"
+    },
+    {
+      "file": "structural-rows-stage97-part-4.json",
+      "commit": "12e44be3254cf15c63d7d66a73b6f9e9ba571924",
+      "blob_sha": "57b47907bc8f48645a7d6ca0da6565bf332b27d3"
+    },
+    {
+      "file": "structural-rows-stage97-part-5.json",
+      "commit": "c9d2340b2def2080dca855739fdd4b52ec71092a",
+      "blob_sha": "fd85cbe266558a9dbd15224de1e502f36d799e95"
+    },
+    {
+      "file": "structural-rows-stage97-part-6.json",
+      "commit": "3b4041f2902f645b9e88a53ada60c9f89ffa4f77",
+      "blob_sha": "fc19e1a1935d6330e554e0afc34304b0c17f12f4"
+    },
+    {
+      "file": "structural-rows-stage97-part-7.json",
+      "commit": "56cf6e1d287291a162494c2fe47a22bab86c4983",
+      "blob_sha": "ea4d6f3204a6cc7c3cb344e99d0d5970e3202e11"
+    }
+  ],
+  "validation": {
+    "rows": 27,
+    "operations": 89,
+    "exact_main_guards": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "site_applied": false
+}

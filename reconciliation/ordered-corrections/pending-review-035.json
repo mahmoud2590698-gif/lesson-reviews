@@ -1,0 +1,316 @@
+{
+  "round": "pending-review",
+  "batch": 35,
+  "base_review_head": "a8f3a923f56d9321eb576ca127559dff8a5104b4",
+  "observed_utc": "2026-12-15T20:43:14.785712+00:00",
+  "first_original_row": 1513,
+  "last_original_row": 1529,
+  "reviewed": 16,
+  "closed": 14,
+  "partial": 1,
+  "listening": 0,
+  "non_executable_context": 1,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1530,
+  "evidence_by_lesson": {
+    "L109": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L109/",
+        "sha256": "b3527c2c1c1ebbd8c9de6c98537b9976ee7fd305592e85aa1c15f806e329b575"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L109.json",
+        "sha256": "91fc5c12f57cc373b98a42487adec7f0741c007a22c9a740624d729bb3e13691"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L109.json",
+        "sha256": "2fbdc5ff9b173efbbfe960ead004a346b1e23a1bbb86cf65bdfd00639a86db79"
+      }
+    },
+    "L110": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L110/",
+        "sha256": "8932a291dcad0c4ba0b0646d836be93967f508ef09e1465ff9e282246824355e"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L110.json",
+        "sha256": "50491d0a4d1a3fd341f057f1fa10ef1b4131cfd7ccc833128c9bc4df184e807f"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L110.json",
+        "sha256": "dc06070dc7dddc8a38ac0a56e84f864346451212f5da8b02c0c0955ef39a4bdf"
+      }
+    },
+    "L111": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L111/",
+        "sha256": "3ab8eca2bb715b2d717c635337e5f9ef99f8a18c2555397231f5f917b9a62fa0"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L111.json",
+        "sha256": "d0a7f959f7e3707a59ec2baa34aeebaf44f6789f0428d8506b2ba42aef939013"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L111.json",
+        "sha256": "c5f19f7084dd7ba3c1a1cba9d83008625e75212a3d6c35d633308000a154d291"
+      }
+    },
+    "L112": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L112/",
+        "sha256": "f813c8d25d4f03e3d1d7dd5662977ebd083ff47ccf9b177af0de09b9d63a3fd0"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L112.json",
+        "sha256": "bdd9873c491228cf75332342332d1cc024f59501f016887b71d7eed22ef620fd"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L112.json",
+        "sha256": "f6bb72fe6f1bf18059a9030baf5be038ab1fccfdf44eb58544ab195f2dcb9df7"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1513,
+      "row_id": "batch-103.md:ddab9a5ae35b:1/P3-3",
+      "lesson": "L109 / L112",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أهم ما بقي: **L112 يجمع لفظين من صحيح مسلم في اقتباس واحد، وL111 أصلح عزو نداء الصيام في سطر لكن أبقاه معزوًّا للبقرة: ١٠٤ أربع مرات في السطر التالي.** وفي المقابل، اتصلحت إقحامات قرآنية في L109 وL110.",
+      "status": "non_executable_context",
+      "decision": "صف أولويات لا يمثل رقعة مستقلة؛ يُرجع إلى القيود المفردة، ولا يفيد أن كل المواضع الواردة فيه حُسمت.",
+      "evidence_lessons": [
+        "L109",
+        "L112"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1514,
+      "row_id": "batch-103.md:ddab9a5ae35b:6",
+      "lesson": "L109",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح موضعان:** رجعت «بين يدي الله» في [السطر ٧٠](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L109/index.html#L70) و[السطر ٧١](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L109/index.html#L71) بعد حذف إقحام الحجرات: ١ من [نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L109/index.html#L77).",
+      "status": "closed_no_new_edit",
+      "decision": "«بين يدي الله» متصلة في sec[1] وsec[2] والصفحة، ولا يفصلها إقحام الحجرات في الموضعين.",
+      "evidence_lessons": [
+        "L109"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1515,
+      "row_id": "batch-103.md:ddab9a5ae35b:7",
+      "lesson": "L109",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث عائشة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L109/index.html#L70) يذكر إن رواية الترمذي أكملت الآية، لكن الاقتباس يقف عند «يسارعون في الخيرات» ولا يعرض **«وهم لها سابقون»**. كمان تنبيه رواية أبي يعلى واقع بين جواب النبي والشاهد؛ يُفصل اللفظان، وتُعرض تتمة رواية الترمذي في موضعها. [الترمذي ٣١٧٥](https://sunnah.com/tirmidhi:3175)",
+      "status": "structural",
+      "decision": "sec[1] والصفحة يعرضان جزء المؤمنون:61، وإقحام عزو أبي يعلى المذكور لم يظهر في هذا الموضع الحالي. أثبت تتمة الشاهد في حاشية رواية الترمذي لا بزيادة على تفريغ الشيخ؛ المصدر نفسه يصل إلى «وهم لها سابقون».",
+      "evidence_lessons": [
+        "L109"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3175"
+      ]
+    },
+    {
+      "original_row": 1516,
+      "row_id": "batch-103.md:ddab9a5ae35b:8",
+      "lesson": "L109",
+      "original_location": "الحاشية [14]",
+      "report": "3. [شاهد المغفرة والعذاب](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L109/index.html#L75) صحيح في المتن، لكن الحاشية [١٤] تعرض آية المغفرة وحدها وتعزوها إلى **الحجر: ٤٩–٥٠**، والآية الثانية هي شاهد العذاب اللي عليه نصف المقابلة. [الحجر: ٤٩–٥٠](https://quran.com/15/49-50)",
+      "status": "closed_new_confirmed",
+      "decision": "العزو إلى 49–50 والمتن كلاهما صحيح. الرقم الحالي للحاشية 15 لا 14، وهي متصلة بالآيتين معًا بينما بيانات نصها تقتصر على الأولى. أثبت بقية الشاهد من المتن في نص الحاشية وحدها.",
+      "evidence_lessons": [
+        "L109"
+      ],
+      "comparison_refs": [
+        "https://quran.com/15/49",
+        "https://quran.com/15/50"
+      ],
+      "proposals": [
+        {
+          "scope": "L109 notes[14][0] فقط: الحاشية الظاهرة رقم 15",
+          "before": "آية: «نَبِّئْ عِبَادِىٓ أَنِّىٓ أَنَا ٱلْغَفُورُ ٱلرَّحِيمُ». الحجر 49-50.",
+          "after": "آية: «نَبِّئْ عِبَادِىٓ أَنِّىٓ أَنَا ٱلْغَفُورُ ٱلرَّحِيمُ وَأَنَّ عَذَابِى هُوَ ٱلْعَذَابُ ٱلْأَلِيمُ». الحجر 49-50.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1517,
+      "row_id": "batch-103.md:ddab9a5ae35b:9",
+      "lesson": "L109",
+      "original_location": "المقتطف 384",
+      "report": "4. [المقتطف ٣٨٤](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L109.json) يقف عند أخذ سفيان حفنةً من التراب؛ [جوابه عن الخوف من سلب الإيمان](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L109/index.html#L83) موجود في المتن. الاقتطاع هنا شال خلاصة القصة.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 384 في ls يضم جواب سفيان عن خوف سلب الإيمان كما في sec[5]؛ لم يعد ينتهي عند أخذ التراب.",
+      "evidence_lessons": [
+        "L109"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1518,
+      "row_id": "batch-103.md:ddab9a5ae35b:12",
+      "lesson": "L110",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح شاهد الحشر في موضعين:** [عاد «اتقوا الله» كاملًا](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L71)، و[عاد ختام الآية في موضعه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L80) بدل إدراج المائدة: ٨ الحاصل في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L110/index.html#L86). [الحشر: ١٨](https://quran.com/59/18)",
+      "status": "closed_no_new_edit",
+      "decision": "صدر شاهد الحشر وموضع ختام الآية في sec[0] وsec[5] متصلان في الصفحة وJSON؛ لا إدراج للمائدة في الموضعين.",
+      "evidence_lessons": [
+        "L110"
+      ],
+      "comparison_refs": [
+        "https://quran.com/59/18"
+      ]
+    },
+    {
+      "original_row": 1519,
+      "row_id": "batch-103.md:ddab9a5ae35b:13",
+      "lesson": "L110",
+      "original_location": "المقتطف 388",
+      "report": "2. [المقتطف ٣٨٨](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L110.json) يبدأ بآخر الآية وبقوس إغلاق من غير افتتاح، ثم يقول «قال بعضهم لتأكيد المعنى». القارئ مش شايف الأمرين بالتقوى اللي الشرح بيتكلم عن تكرارهما. [المتن الكامل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L80) يبيّن المرجع.",
+      "status": "structural",
+      "decision": "المقتطف 388 صار يبدأ بقوس افتتاح وآخر أمر بالتقوى وعزوه صحيح، لكنه لا يضم الأمر الأول. إذا عُرض دون المتن، أظهر شاهد الآية كاملًا في حاشية أو سياق مرتبط حتى يتضح وجه التكرار، دون تعديل ألفاظ المقتطف المسموعة.",
+      "evidence_lessons": [
+        "L110"
+      ],
+      "comparison_refs": [
+        "https://quran.com/59/18"
+      ]
+    },
+    {
+      "original_row": 1520,
+      "row_id": "batch-103.md:ddab9a5ae35b:14",
+      "lesson": "L110",
+      "original_location": "المقتطف 386",
+      "report": "3. «راكبها» في [خطوات محاسبة النفس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L75) تكررت في [المقتطف ٣٨٦](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L110.json). السياق و[الفقرة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L76) يدلان على **«راقبها»**؛ ده تصحيح نصي مرجّح، مش لفظ تحققت منه سمعيًا.",
+      "status": "closed_no_new_edit",
+      "decision": "موضع المحاسبة في sec[3] والمقتطف 386 يظهران «راقبها» الآن؛ لا تبديل إضافي.",
+      "evidence_lessons": [
+        "L110"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1521,
+      "row_id": "batch-103.md:ddab9a5ae35b:15",
+      "lesson": "L110",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [شاهد تقديم العمل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L110/index.html#L71) يوصل «وقدموا لأنفسكم» مباشرة بـ«وما تقدموا لأنفسكم من خير…» بعد «وقال». دي عبارتان من موضعين مختلفين، والأولى خارج القوس والثانية داخله. يتفصل العزو حتى ما يتقروش كشاهد واحد متصل. [البقرة: ٢٢٣](https://quran.com/2/223) · [البقرة: ١١٠](https://quran.com/2/110)",
+      "status": "structural",
+      "decision": "في sec[2] عبارة «وقدموا لأنفسكم» خارج القوس وتتبعها البقرة:110 داخل القوس. فصلهما في العرض مع عزو كل شاهد على حدة يحفظ الفارق؛ لا يُضم اللفظان في اقتباس واحد.",
+      "evidence_lessons": [
+        "L110"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/223",
+        "https://quran.com/2/110"
+      ]
+    },
+    {
+      "original_row": 1522,
+      "row_id": "batch-103.md:ddab9a5ae35b:18",
+      "lesson": "L111",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [صدر آية الصيام](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L77) اتصحح عزوه من البقرة: ١٠٤ إلى **١٨٣**، لكن [الشرح التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L78) ما زال يعزو نداء «يا أيها الذين آمنوا» إلى **١٠٤ أربع مرات**. النداء يرد في الموضعين، لكن هنا المقصود نداء آية الصيام. [البقرة: ١٨٣](https://quran.com/2/183)",
+      "status": "closed_no_new_edit",
+      "decision": "عزو صدر آية الصيام والنداءات الموسومة في sec[2] إلى 183، ولا يظهر عزو 104 في المواضع المبلّغ عنها على الصفحة أو في المتن.",
+      "evidence_lessons": [
+        "L111"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/183"
+      ]
+    },
+    {
+      "original_row": 1523,
+      "row_id": "batch-103.md:ddab9a5ae35b:19",
+      "lesson": "L111",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح عزو «لعلكم تتقون»** في [شرح الغاية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L92) و[مقابلة افتتاح آيات الصيام بختامها](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L95): الموضعان الآن للبقرة: ١٨٣ بدل البقرة: ٢١ في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L111/index.html#L103).",
+      "status": "closed_no_new_edit",
+      "decision": "خاتمة آية الصيام في شرحي الغاية والمقابلة في sec[5] وsec[6] مرتبطة بالبقرة:183 في الصفحة والبيانات.",
+      "evidence_lessons": [
+        "L111"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/183"
+      ]
+    },
+    {
+      "original_row": 1524,
+      "row_id": "batch-103.md:ddab9a5ae35b:20",
+      "lesson": "L111",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [بطاقة «لم يخاطب بالمشاق»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L58) تقف عند عبارة عامة. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L82) يقيّدها فورًا بكون التكليف في الوسع، ويذكر مثال «وهو كره لكم». الوقف قبل القيد يوهم نفي كل مشقة، مش المعنى اللي يكمله الدرس. [البقرة: ٢٨٦](https://quran.com/2/286)",
+      "status": "partial",
+      "decision": "البطاقة المنشورة وcards[6].q تحفظان قيد الوسع الآن، لكن مقتطف 10996 في ls يقف عند عموم المشاق والمكاره. لا تُعاد رقعة البطاقة؛ وسّع نطاق المقتطف قبل نشره مستقلًا.",
+      "evidence_lessons": [
+        "L111"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/286"
+      ]
+    },
+    {
+      "original_row": 1525,
+      "row_id": "batch-103.md:ddab9a5ae35b:21",
+      "lesson": "L111",
+      "original_location": "المقتطف 393",
+      "report": "4. [شرح جُنّة الصيام](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L111/index.html#L100) يضع «لم يأمرنا الله بالصيام ليعذبنا…» بين علامتي اقتباس عقب حديث «والصيام جُنّة». [المقتطف ٣٩٣](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L111.json) ينقل نفس العرض؛ الأفضل وسم الجملة كشرح حتى ما تتنسبش للحديث.",
+      "status": "structural",
+      "decision": "العبارة نثر في بيانات المقتطف 393، لكن HTML المتن ما زال يطبعها بوسم الحديث h. يُرفع الوسم عن كلام الشرح وحده مع حفظ نصه دون إعادة صياغة، ولا يُمس وسم الحديث السابق.",
+      "evidence_lessons": [
+        "L111"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1527,
+      "row_id": "batch-103.md:ddab9a5ae35b:25",
+      "lesson": "L112",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [قصة الرجل الذي أصاب قبلة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L112/index.html#L79) تنتهي من الحديث قبل سؤال الرجل: هل الحكم له وحده؟ جواب النبي ﷺ يبيّن عموم الحكم للأمة؛ ده جزء مهم من الاستدلال في الدرس، لا مجرد تفصيل في القصة. [البخاري ٥٢٦](https://sunnah.com/bukhari:526)",
+      "status": "structural",
+      "decision": "sec[4] يبدأ بالقصة ويصل إلى الاستدلال، ولا يسوق سؤال تخصيص الحكم وجوابه. يذكر تمام البخاري في حاشية مصدرية منفصلة بدل جعله تتمة في التفريغ بلا سماع.",
+      "evidence_lessons": [
+        "L112"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:526"
+      ]
+    },
+    {
+      "original_row": 1528,
+      "row_id": "batch-103.md:ddab9a5ae35b:26",
+      "lesson": "L112",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث إسلام عمرو بن العاص](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L112/index.html#L76) يورد «يهدم» ثم «يجبّ»، لكن [الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L112/index.html#L82) يضع لفظ «يجبّ» بجوار «رواه مسلم» رغم أنه يستشهد لأصل اللفظ بأحمد. مسلم هنا يقول **«يهدم»**؛ يُربط كل لفظ بمصدره. [مسلم ١٢١](https://sunnah.com/muslim:121)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يعزو «يهدم» لمسلم 121، والحاشية الختامية تفرق صراحة بين شاهد أحمد للفظ «يجبّ» ولفظ مسلم «يهدم». لا تغيير جديد في العزو.",
+      "evidence_lessons": [
+        "L112"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:121"
+      ]
+    },
+    {
+      "original_row": 1529,
+      "row_id": "batch-103.md:ddab9a5ae35b:27",
+      "lesson": "L112",
+      "original_location": "المقتطف 396",
+      "report": "4. في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L112/index.html#L74) اتذكرت مشيئة الله لمن مات على التوحيد، ثم فُرّق في [شرح التكفير](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L112/index.html#L76) بين الصغائر والكبائر. [المقتطف ٣٩٦](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L112.json) يحتفظ بالتمييز الثاني وحده. لو هيتعرض كشرح جامع لحكم الكبائر، ما يسقطش قيد المشيئة الوارد في السياق.\n",
+      "status": "structural",
+      "decision": "المقتطف 396 صالح لتمييز الصغائر والكبائر في باب التكفير، لا كجواب جامع عن مصير صاحب الكبيرة. اربطه بفقرة المشيئة في sec[3] إن عرض بهذا الوصف الأوسع؛ لا تدمج كلامًا متباعدًا على أنه مقطع متصل.",
+      "evidence_lessons": [
+        "L112"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

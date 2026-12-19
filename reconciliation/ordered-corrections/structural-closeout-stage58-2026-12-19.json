@@ -1,0 +1,282 @@
+{
+  "stage": 58,
+  "baseline": "e4ff8d35ef8fec1186b63be65b631f555d09f45a",
+  "site_applied": false,
+  "verification": "15 exact operations verified, 3 after prior intrusion restoration; 1 already-correct row. Preview and integrated release test still required.",
+  "rows": [
+    {
+      "original_row": 2165,
+      "row_id": "batch-141.md:60fcdd7ee77e:11",
+      "lesson": "L263",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L263",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "4ed727df46d205b62247398b9b847708ae9b6f9a",
+          "old": "على الطرف الآخر وهكذا",
+          "new": "على الطرف الآخر.",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L263",
+          "layer": "l",
+          "path": [
+            "reels",
+            0,
+            1
+          ],
+          "base_blob_sha": "4ed727df46d205b62247398b9b847708ae9b6f9a",
+          "old": "على الطرف الآخر وهكذا",
+          "new": "على الطرف الآخر.",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L263",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "764aa17aae3200953c2c28a54d8787a8ede479e1",
+          "old": "فقد يقع الإضرار من المرأة بسبب الولد.",
+          "new": "فقد يقع الإضرار من المرأة بسبب الولد. وقد يقع إضرار من الرجل من الزوج بسبب الولد فربنا سبحانه وتعالى، ينهى الزوجين عن أن يستعملا الولد كوسيلة للضغط ووسيلة للإضرار على الطرف الآخر.",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Current full card and clip contain both sides; dangling transition only removed from derivatives. Extend fw 11301 from literal paragraph, not invented content. Public preview remains release-test gate.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2173,
+      "row_id": "batch-141.md:60fcdd7ee77e:23",
+      "lesson": "L265",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Both current card 1 and fw 10380 already contain the corrected connected sentence and إِنَّمَا; no new replacement.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2180,
+      "row_id": "batch-142.md:fe23407513ff:9",
+      "lesson": "L267",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L267",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "95012e466d4bb24dc63a683f0c9f6bd0b52db5a1",
+          "old": "تقديم السارق لجرأة الرجل",
+          "new": "تمهيد التقديم والتأخير وشاهد السرقة",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L267",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            0
+          ],
+          "base_blob_sha": "95012e466d4bb24dc63a683f0c9f6bd0b52db5a1",
+          "old": "تقديم الزانية لشدة خطرها",
+          "new": "المقارنة بين تقديم السارق والزانية",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "The first section contains introduction and first verse only; the second contains the comparison. Headings only; paragraph coordinates and words unchanged.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2196,
+      "row_id": "batch-143.md:26ef5f762665:8",
+      "lesson": "L271",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L271",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            1
+          ],
+          "base_blob_sha": "b2a39f610d7584cf0ce07ee7386f3d287d2fa124",
+          "old": "أي: يوم يتبين ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ [النبأ: 40] وينظر",
+          "new": "أي: يوم يتبين المرء ما قدمت يداه، وينظر",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L271",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "b2a39f610d7584cf0ce07ee7386f3d287d2fa124",
+          "old": "أي: يوم يتبين ٱلْمَرْءُ مَا قَدَّمَتْ يَدَاهُ (النبأ: 40) وينظر",
+          "new": "أي: يوم يتبين المرء ما قدمت يداه، وينظر",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Actual preceding verse with ينظر and reference present in body. يتبين is the lecturer's explanatory paraphrase, not verse. Only misleading citation removed from paraphrase.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2197,
+      "row_id": "batch-143.md:26ef5f762665:9",
+      "lesson": "L271",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L271",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "b2a39f610d7584cf0ce07ee7386f3d287d2fa124",
+          "old": "التضمين وأوحى لها بمعنى أذن",
+          "new": "التضمين في «أوحى لها»: أوحى إليها وأذن لها",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Current paragraph explicitly says the two meanings combine; card 2 already expresses تضمين.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2202,
+      "row_id": "batch-143.md:26ef5f762665:16",
+      "lesson": "L272",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L272",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "2418c7150c4aba921797d769ea33a0fae0c77e9e",
+          "old": "﴿كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ﴾. وقال ﴿كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ﴾.",
+          "new": "﴿كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ﴾ [الشعراء: 105]. وقال ﴿كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ﴾ [الشعراء: 123].",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L272",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "0a79c4f0e7bbf0322480a607ca83146a2f259679",
+          "old": "﴿كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ﴾. وقال ﴿كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ﴾.",
+          "new": "﴿كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ﴾ [الشعراء: 105]. وقال ﴿كَذَّبَتْ عَادٌ ٱلْمُرْسَلِينَ﴾ [الشعراء: 123].",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Both references verified in body; edits scoped to citations, independent of prior restored attribution in same fields.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2203,
+      "row_id": "batch-143.md:26ef5f762665:17",
+      "lesson": "L272",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L272",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "2418c7150c4aba921797d769ea33a0fae0c77e9e",
+          "old": "وفي ذلك لطيفة تفسيرية وهي أن دعوة الرسل واحدة فالرسل جميعًا يدعون إلى دعوة واحدة إلى توحيد رب العباد سبحانه وتعالى، ونبذ الشرك",
+          "new": "وفي ذلك لطيفة تفسيرية وهي أن دعوة الرسل واحدة فالرسل جميعًا يدعون إلى دعوة واحدة إلى توحيد رب العباد سبحانه وتعالى، ونبذ الشرك. ولذلك كل واحد منهم يقول لقومه ﴿ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ﴾ [الأعراف: 59] وبناء على ذلك فمن كذب رسولًا واحدًا فقد كذب الرسل كلهم لأنَّ الدعوة متفقة غير مختلفة.",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L272",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "0a79c4f0e7bbf0322480a607ca83146a2f259679",
+          "old": "وفي ذلك لطيفة تفسيرية وهي أن دعوة الرسل واحدة فالرسل جميعا يدعون إلى دعوة واحدة إلى توحيد رب العباد سبحانه وتعالى، ونبذ الشرك.",
+          "new": "وفي ذلك لطيفة تفسيرية وهي أن دعوة الرسل واحدة فالرسل جميعا يدعون إلى دعوة واحدة إلى توحيد رب العباد سبحانه وتعالى، ونبذ الشرك. ولذلك كل واحد منهم يقول لقومه ﴿ٱعْبُدُوا۟ ٱللَّهَ مَا لَكُم مِّنْ إِلَٰهٍ غَيْرُهُۥٓ﴾ [الأعراف: 59] وبناء على ذلك فمن كذب رسولًا واحدًا فقد كذب الرسل كلهم لأنَّ الدعوة متفقة غير مختلفة.",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Extend approved card and fw 804 to the exact immediately following explanation of why denial of one messenger means denial of all. Stops before new example.",
+      "site_applied": false
+    },
+    {
+      "original_row": 2210,
+      "row_id": "batch-143.md:26ef5f762665:28",
+      "lesson": "L274",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L274",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            1
+          ],
+          "base_blob_sha": "8a1bd5d56c00ecd1def8bea6b82278b4f02a9a96",
+          "old": "زكاهم، فقال: في حقهم",
+          "new": "زكاهم، فقال في حقهم:",
+          "precondition": "after_intrusion_restore"
+        },
+        {
+          "lesson": "L274",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "8a1bd5d56c00ecd1def8bea6b82278b4f02a9a96",
+          "old": "زكاهم، فقال: في حقهم",
+          "new": "زكاهم، فقال في حقهم:",
+          "precondition": "after_intrusion_restore"
+        },
+        {
+          "lesson": "L274",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "a2fd958d60c8f11a583fe45030f4c0b861035c44",
+          "old": "زكاهم، فقال: في حقهم",
+          "new": "زكاهم، فقال في حقهم:",
+          "precondition": "after_intrusion_restore"
+        }
+      ],
+      "evidence": "Citation ص:45 is now present in body/card/fw. After historical attribution removal, punctuation is placed directly before verse, with no change to quote.",
+      "site_applied": false
+    }
+  ]
+}

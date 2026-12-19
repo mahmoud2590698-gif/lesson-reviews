@@ -1,0 +1,315 @@
+{
+  "round": "pending-review",
+  "batch": 31,
+  "base_review_head": "edafb2da6f773c3121e5d9610acb6d5f25e949f6",
+  "observed_utc": "2026-12-15T18:42:59.243348+00:00",
+  "first_original_row": 1418,
+  "last_original_row": 1436,
+  "reviewed": 16,
+  "closed": 12,
+  "partial": 3,
+  "listening": 1,
+  "non_executable_context": 0,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1437,
+  "evidence_by_lesson": {
+    "L85": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L85/",
+        "sha256": "f60bf6e0057d3a0b88f8d4bfbeaf8775ccc725dc6e86ffdb519c29ea993c7551"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L85.json",
+        "sha256": "f039a5c996133c296758461b3766c636ea33f305d4417b772c6e4ad525a50ec6"
+      }
+    },
+    "L86": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L86/",
+        "sha256": "5c010775bc1a4b9ff26762602592058384b40b349cf873894c51e6494d61fa69"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L86.json",
+        "sha256": "d5ced0027f746c40a2034fda79ab0bfc58199b00a182fab9b0b57ca066cbb6a9"
+      }
+    },
+    "L87": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L87/",
+        "sha256": "8c3b2b084d60c9c8cbb533a146e178f2cba1d01390011d55e2fc58e6aed5608c"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L87.json",
+        "sha256": "17b719c70dcccee0f9211328b2110954ded6223a8acac65e917ba8209bdc096d"
+      }
+    },
+    "L88": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L88/",
+        "sha256": "3a94580e2298207f3cb7407ac4be9f2d3a95aaaa6febf62ad2f759d92ece6f7b"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L88.json",
+        "sha256": "8942f598c9587225ef141251e8839ff08aaa0aaf3d64bb8710589ee5f0cd81b3"
+      }
+    },
+    "L89": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L89/",
+        "sha256": "0f3978dcd9ba1ee29402023dd94bbfca48f00daaa766e570d8d1166197b3b341"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L89.json",
+        "sha256": "37ec1d972c3e0ec1ee46a826fe05d6397451af00e43253f341398f068f9dcd6b"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1418,
+      "row_id": "batch-097.md:e1453cd43dbd:8",
+      "lesson": "L85",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث عذاب القبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L85/index.html#L86): «أن يريكم» واردة في النسائي، فمش خطأ مطلق. لكن مسلم يقول «أن يُسمعكم»، والصفحة تنسب اللفظ الواحد للكتابين. يتفصل العزو، خصوصًا إن الشرح بعده مبني على ما يُرى. [مسلم](https://sunnah.com/muslim:2867) · [النسائي](https://sunnah.com/nasai:2058)",
+      "status": "structural",
+      "decision": "المتن يطبع «أن يريكم» ويعزوه معًا إلى مسلم 7213 والنسائي 2058. الرابطان المقابلان يثبتان السماع لا الرؤية في الطريقين المذكورين؛ لذلك لا يُعتمد ادعاء التقرير أن النسائي 2058 يثبت «يريكم». يوضع الفرق في حاشية ويُحفظ التفريغ، ولا يُسوّى اللفظ بالمصدر دون سماع.",
+      "evidence_lessons": [
+        "L85"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2867",
+        "https://sunnah.com/nasai:2058"
+      ]
+    },
+    {
+      "original_row": 1419,
+      "row_id": "batch-097.md:e1453cd43dbd:9",
+      "lesson": "L85",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح في المتن:** [«موقوف بين يدي الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L85/index.html#L92) رجعت جملة سليمة بعد إزالة إقحام الحجرات: ١ من [الموضع القديم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L85/index.html#L98). لكن [البطاقة المعتمدة عن الإفك](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L85/index.html#L57) ما زالت تبدأ بالآية ثم تقفز إلى أبيات الروح والعقل؛ عنوانها يعد القارئ بموضوع غير اللي يشغل معظم البطاقة.",
+      "status": "disposition",
+      "decision": "المتن سليم عند «موقوف بين يدي الله». البطاقة المعتمدة cards[5] «براءة عائشة وقصة الإفك» تبدأ بالنور 11، لكن معظمها انتقال إلى أبيات الروح والعقل. لا تعتمد للنشر بهذا الجمع؛ يُعاد قص بطاقة الإفك من موضع قصتها، وتبقى أبيات الاستدلال مستقلة إن أُعدّ لها مقتطف.",
+      "evidence_lessons": [
+        "L85"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1420,
+      "row_id": "batch-097.md:e1453cd43dbd:12",
+      "lesson": "L86",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الأمر بترتيل القرآن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L86/index.html#L79): بعد «وقد أمر الله النبي» تظهر يونس: ٧٢، وهي من كلام نوح في سياق قصته، ثم يأتي الشاهد المتصل بالترتيل من المزمل. الإدراج موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L86/index.html#L87)؛ التسجيل يحسم اللفظ اللي كان في هذا الموضع. [يونس: ٧٢](https://quran.com/10/72) · [المزمل: ٤](https://quran.com/73/4)",
+      "status": "listening",
+      "decision": "يونس 72 ما زالت ظاهرة بعد «وقد أمر الله النبي ﷺ»، مع أن السياق عن الترتيل. تُعزل عن الشاهد في المقتطف، ولا يُستعاد ما تلاه الشيخ من توقع السياق.",
+      "evidence_lessons": [
+        "L86"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/72",
+        "https://quran.com/73/4"
+      ]
+    },
+    {
+      "original_row": 1422,
+      "row_id": "batch-097.md:e1453cd43dbd:14",
+      "lesson": "L86",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث تاج الكرامة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L86/index.html#L90): تنبيه «في الأصل» ما زال داخل الجملة بين «يطلب» و«القرآن»، وفيه إعادة لنص سبق طبعه. وفوق مشكلة العرض، الترمذي رجّح الطريق الموقوف على أبي هريرة؛ الصفحة تنقل المرفوع من غير ذكر الترجيح. [الترمذي ٢٩١٥](https://sunnah.com/tirmidhi:2915)",
+      "status": "structural",
+      "decision": "تنبيه «في الأصل» في حاشية [34] لا داخل المتن الآن، لكن علامتها تتوسط شرح «يطلب … القرآن». تُنقل إلى تمام الشاهد الأول، ويُذكر في الحاشية أن الترمذي روى المرفوع ثم قال عن طريق الوقف إنه أصح عنده، مع حفظ كلام الشيخ.",
+      "evidence_lessons": [
+        "L86"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2915"
+      ]
+    },
+    {
+      "original_row": 1423,
+      "row_id": "batch-097.md:e1453cd43dbd:15",
+      "lesson": "L86",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [افتتاح الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L86/index.html#L69): الاقتباس المعزو للأحزاب ٤١–٤٢ يقف عند «بكرة» ويسقط «وأصيلًا»، رغم ورودها في [ختام الصفحة نفسها](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L86/index.html#L100). السقط موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L86/index.html#L77). [الأحزاب: ٤٢](https://quran.com/33/42)",
+      "status": "structural",
+      "decision": "«وأصيلا» ثابتة في افتتاح المتن، لكن حاشية [2] ما زالت تنتهي بـ«بكرة» مع عزوها إلى 41–42. يُستكمل الشاهد في الحاشية وحدها من المصحف المطابق للمتن، دون إعادة تعديل المتن.",
+      "evidence_lessons": [
+        "L86"
+      ],
+      "comparison_refs": [
+        "https://quran.com/33/42"
+      ]
+    },
+    {
+      "original_row": 1424,
+      "row_id": "batch-097.md:e1453cd43dbd:18",
+      "lesson": "L87",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح موضعان:** [«وهو قائم بين يدي الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L87/index.html#L70) بدل [إقحام الحجرات: ١](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L87/index.html#L79)؛ و[«إذ يقول لصاحبه لا تحزن»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L87/index.html#L80) صارت داخل اقتباس واحد بعدما كانت «لصاحبه» خارجه في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L87/index.html#L89).",
+      "status": "partial",
+      "decision": "«وهو قائم بين يدي الله» سليمة. أما المظهر الحي فيضع «لِصَٰحِبِهِۦ» بين وسمين قرآنيين، لا داخلهما، في الظهور محل البلاغ. يُضم إلى الوسم عند إصلاح العرض دون تغيير حروف الآية.",
+      "evidence_lessons": [
+        "L87"
+      ],
+      "comparison_refs": [
+        "https://quran.com/9/40"
+      ]
+    },
+    {
+      "original_row": 1425,
+      "row_id": "batch-097.md:e1453cd43dbd:19",
+      "lesson": "L87",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [شاهد النجاة من النار](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L87/index.html#L73): بعد الملك: ١٠ تأتي «قال بعض المفسرين معنى الآية الكريمة»، ثم ذيل من القصص: ٦٤ بلا فصل. النتيجة إن القارئ ممكن ياخد الآية الثانية على إنها تتمة الأولى أو مجرد شرح لها. [الملك: ١٠](https://quran.com/67/10) · [القصص: ٦٤](https://quran.com/28/64)",
+      "status": "structural",
+      "decision": "خاتمة القصص الآن مميزة بأقواس وعزو مستقل، لكنها ملتصقة بتقديم تفسير الملك. يُفصل شاهد القصص بصريًا مع عزوه الحالي قبل استئناف شرح الملك؛ لا تدمج الآيتين ولا تستعد لفظًا شفهيًا من السياق.",
+      "evidence_lessons": [
+        "L87"
+      ],
+      "comparison_refs": [
+        "https://quran.com/67/10",
+        "https://quran.com/28/64"
+      ]
+    },
+    {
+      "original_row": 1426,
+      "row_id": "batch-097.md:e1453cd43dbd:20",
+      "lesson": "L87",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حديث «فاستهدوني»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L87/index.html#L78): الاقتباس يُغلق قبل «أهدكم» والتخريج يفصل الطلب عن جوابه. الجواب من الحديث نفسه، مش بداية شرح الشيخ. [صحيح مسلم](https://sunnah.com/muslim:2577a)",
+      "status": "closed_no_new_edit",
+      "decision": "العرض الحالي يطبع «فاستهدوني أهدكم» داخل اقتباس واحد، ثم يأتي التخريج. لا تعديل.",
+      "evidence_lessons": [
+        "L87"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2577a"
+      ]
+    },
+    {
+      "original_row": 1427,
+      "row_id": "batch-097.md:e1453cd43dbd:21",
+      "lesson": "L87",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [مثل الدار والمأدبة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L87/index.html#L82): اقتباس كلام الملائكة يُغلق بعد «الداعي محمد»، ثم يختلط باقي كلامهم بشرح «أي سيدخل المأدبة» وعبارة «وفي لفظ أو تبين فرق» غير المحررة. خاتمة البخاري «ومحمدٌ فَرْقٌ بين الناس»؛ يتفصل لفظها عن شرحها. [البخاري ٧٢٨١](https://sunnah.com/bukhari:7281)",
+      "status": "partial",
+      "decision": "القول الأول يقفل عند «الداعي محمد». يبقى باقي كلام الملائكة ممتزجًا بالشرح، والعبارة «وفي لفظ أو تبين فرق» لازمة للسماع؛ يمكن عرض لفظ البخاري في حاشية مستقلة دون استبدال التفريغ.",
+      "evidence_lessons": [
+        "L87"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:7281"
+      ]
+    },
+    {
+      "original_row": 1428,
+      "row_id": "batch-097.md:e1453cd43dbd:24",
+      "lesson": "L88",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [حديث «ذاق طعم الإيمان»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L88/index.html#L86): اللفظ المرفوع في مسلم يختم بـ«وبمحمدٍ رسولًا». أما «وبمحمدٍ نبيًّا» في البخاري ٩٣ فهي من كلام عمر، بدون «ذاق طعم الإيمان». الصفحة جمعت اللفظين تحت عزو واحد، وده موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L88/index.html#L96). [مسلم ٣٤](https://sunnah.com/muslim:34) · [البخاري ٩٣](https://sunnah.com/bukhari:93)",
+      "status": "closed_no_new_edit",
+      "decision": "الاقتباس المرفوع في العرض ينتهي بـ«رسولًا» بعزو مسلم 34؛ و«نبيًا» متميزة في العزو باعتبارها من قول عمر. لا استبدال.",
+      "evidence_lessons": [
+        "L88"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:34",
+        "https://sunnah.com/bukhari:93"
+      ]
+    },
+    {
+      "original_row": 1429,
+      "row_id": "batch-097.md:e1453cd43dbd:25",
+      "lesson": "L88",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث «عجبًا لأمر المؤمن»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L88/index.html#L87): بعد «إن أصابته سراء» ينتقل التفريغ إلى الشرح، فتختفي المقابلة اللي يقوم عليها الحديث: يشكر عند السراء ويصبر عند الضراء. لو المقصود اقتباس مختصر، ينتهي قبل الشرط بدل تركه بلا جواب. [صحيح مسلم](https://sunnah.com/muslim:2999)",
+      "status": "partial",
+      "decision": "وسم الحديث الحالي ينتهي قبل الشرط، فقول «إن أصابته سراء» يأتي في الشرح بعده. لو نُقل نص الحديث مستقلًا يُذكر تقابل الشكر والصبر من مسلم، ولا يدرج في التفريغ بلا سماع.",
+      "evidence_lessons": [
+        "L88"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2999"
+      ]
+    },
+    {
+      "original_row": 1430,
+      "row_id": "batch-097.md:e1453cd43dbd:26",
+      "lesson": "L88",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [قراءتا طه: ١٣٠](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L88/index.html#L79): النص يقول «قراءة أخرى» لكن يطبع اللفظ مرتين بلا فرق. موضع الفرق فتحة التاء أو ضمتها: **تَرضى / تُرضى**. هنا الضبط جزء من المعلومة، مش تحسين شكلي. [تفسير الطبري](<https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya130.html?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "تظهر فتحة التاء في الشاهد الأول وضمتها عند «قراءة أخرى متواترة» في الصفحة والبيانات. لا تعديل.",
+      "evidence_lessons": [
+        "L88"
+      ],
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya130.html"
+      ]
+    },
+    {
+      "original_row": 1431,
+      "row_id": "batch-097.md:e1453cd43dbd:27",
+      "lesson": "L88",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [معاينة التسليم للقضاء والهداية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L88/index.html#L58): المعاينة تقف عند «ومن يؤمن بالله»، وتحذف «يهد قلبه» اللي عليها الاستدلال. الشاهد كامل في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L88/index.html#L82)؛ الخلل هنا في الاقتطاع، مش في نص الآية داخل الدرس.\n\nالإجمالي ثابت عند **٢٩١ صفحة مميزة**؛ دي إعادة مراجعة. التالي **L89–L92**. المراجعة على GitHub فقط، من غير تعديل أو اختبار أو دمج.",
+      "status": "closed_new_confirmed",
+      "decision": "معاينة «التسليم للقضاء والهداية» reels[1][1] تقف عند الشرط دون جوابه. يكمل الشاهد فيها إلى «يَهْدِ قَلْبَهُۥ» من الآية والمتن، بلا تغيير في المتن ولا في باقي الوصف.",
+      "evidence_lessons": [
+        "L88"
+      ],
+      "comparison_refs": [
+        "https://quran.com/ar/at-taghabun/11"
+      ],
+      "proposals": [
+        {
+          "scope": "L88 data/l/L88.json reels[1][1] فقط: التسليم للقضاء والهداية",
+          "before": "﴿مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ﴾",
+          "after": "﴿مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ﴾",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1434,
+      "row_id": "batch-098.md:02d23921d7be:7",
+      "lesson": "L89",
+      "original_location": "الحاشية [11]",
+      "report": "2. [الحاشية [١١]](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L89/index.html#L79) تقطع جملة «نسأل الله» قبل بدء حديث النواس. ونص الحاشية يسند دعوة الدخول للداعي من فوق الصراط؛ في رواية أحمد، دعوة الدخول **للداعي على الباب**، والتحذير من فتح الأبواب **للداعي من فوقه**. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L89/index.html#L80) يميّز الدورين بصورة أوضح من الحاشية. [نص مسند أحمد ١٧٦٣٤](<https://dorar.net/h/jstvCRcg/osoul?utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "[11] ما زالت تفصل «نسأل الله»، لكن نص الحاشية الحالي صحح دعوة الدخول إلى الداعي على الباب. القرار الباقي نقل العلامة إلى تمام شاهد دعوة الدخول، لا تغيير جهة الدعوة التي صُححت.",
+      "evidence_lessons": [
+        "L89"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1435,
+      "row_id": "batch-098.md:02d23921d7be:8",
+      "lesson": "L89",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [شرح الداعي على الباب](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L89/index.html#L82): بعد «داع يدعوك يقول» يأتي «يا أيها الناس ادخلوا الصراط» متصلًا بشرح «ما لك وللأبواب… سر على الطريق». يفصل الشرح عن الاقتباس حتى ما يتقراش كله على إنه لفظ الحديث. [نص رواية أحمد](<https://dorar.net/h/jstvCRcg/osoul?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "العرض يقفل قول الداعي عند «يا أيها الناس ادخلوا الصراط» قبل «ما لك وللأبواب». لا تعديل.",
+      "evidence_lessons": [
+        "L89"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1436,
+      "row_id": "batch-098.md:02d23921d7be:9",
+      "lesson": "L89",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح الوسم في موضع:** [«يسير الناس عليه إلى الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L89/index.html#L78) رجعت جملة عادية، بعدما كانت [تتمتها معروضة كقرآن في النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L89/index.html#L86). لكن [الخاتمة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L89/index.html#L93) ما زالت تلصق «وقنا عذاب النار» بعبارة التبرع، من غير حد واضح بين النداء والدعاء.",
+      "status": "structural",
+      "decision": "«يسير الناس عليه إلى الله» غير موسومة كقرآن. في الخاتمة يُبدأ الدعاء على سطر مستقل عند «وقنا عذاب النار»، بعد انتهاء نداء التبرع. لا حذف ولا تبديل ألفاظ.",
+      "evidence_lessons": [
+        "L89"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

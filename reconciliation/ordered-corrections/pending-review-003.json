@@ -1,0 +1,890 @@
+{
+  "round": "pending-review",
+  "batch": "003",
+  "rows": [
+    {
+      "row": 17,
+      "row_id": "batch-003.md:9465d676496a:6",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "دعاء الاسم الأعظم ما زال مكررًا؛ وفي المتن «قال في من في الأصل — أحمد 12611». المقتطف يفصل جواب النبي ﷺ بوضوح. تُفصل ملاحظة النسخة عن نص الدرس، ويُراجع التسجيل قبل إسقاط تكرار أو جملة.",
+      "references": [
+        "https://sunnah.com/abudawud:1495"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1998",
+          "page": "https://drmohamedhamed.com/lesson/L1998/",
+          "data": "https://drmohamedhamed.com/data/l/L1998.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1998.json",
+          "sha256": [
+            "97039d719ec7ecf6c58d5204be4d337e9bfb029c9a71161ea940174247dc24b0",
+            "92f81a3dd0b03c1ce8cbe899ad3cc15082c1f5eb5766129f73b417d71df4ca8b",
+            "0de381d67a12eeed0bf008b78d01e4fb28020319a7666db9db60258bd5a76b12"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 19,
+      "row_id": "batch-004.md:6c7235d41601:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "عبارة الثأر «لكن يقتل مَن لم يقتل!» باقية للسماع؛ لا يُضاف نفي ولا تُحوّل إلى سؤال بالتخمين. جزء الطور غير ظاهر في المتن عند موضع التقرير، لكنه باقٍ في ls.refs[4] كتوضيح، لا يُحسب إقحامًا في المتن.",
+      "references": [
+        "https://quran.com/52/36"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1995",
+          "page": "https://drmohamedhamed.com/lesson/L1995/",
+          "data": "https://drmohamedhamed.com/data/l/L1995.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1995.json",
+          "sha256": [
+            "90a418468c2cd302a6aaab4321f6036cb7a41956afda7371cb3baa246c3346d8",
+            "98da9dd9e3163523dd73e2e909f63909a66be215e6a7fb2037087b7ac483dcda",
+            "e97b6512577195d62bf0c59ad606941aebf0875b43be91bcc565712346e703f6"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 22,
+      "row_id": "batch-004.md:6c7235d41601:6",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "اقتباس يوسف 26 المتصل صحيح نصًا، ويشمل انتقال السرد إلى الشاهد. المطلوب تمييز المتكلمين في الشرح؛ لا تغيير للآية. بند تكرار آية الرؤيا لا يُغلق قبل تعيين حد الشاهد في سؤاله.",
+      "references": [
+        "https://quran.com/12/26"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1990",
+          "page": "https://drmohamedhamed.com/lesson/L1990/",
+          "data": "https://drmohamedhamed.com/data/l/L1990.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1990.json",
+          "sha256": [
+            "beb8da5b08ed7ac13544f53e63438c3fd023665e9ce130270c2e256bfe9b02d9",
+            "f6a85a9e56022b00e3f25def9354e1f6d54068201eceab4879a9392304f9fd8d",
+            "af6ea1b4e078299a5d68a649453aa6a2a985b2860f51aaafffe30d99e42fdab7"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 24,
+      "row_id": "batch-005.md:1bfa81eaf2a7:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "في موضعَي هود 57 صار «حفيظ» داخل الأقواس فعليًا. بقي «قدير» خارج الشاهد وملتصقًا به؛ يُفصل العرض من غير حذفه من كلام الشيخ. نص «وهذا الرسول هو صالح» مثبت في المتن.",
+      "references": [
+        "https://quran.com/11/57"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1989",
+          "page": "https://drmohamedhamed.com/lesson/L1989/",
+          "data": "https://drmohamedhamed.com/data/l/L1989.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1989.json",
+          "sha256": [
+            "ef16eafb7ff756481c9587c223fb6e1a3abdefdb9eab4c405863aa42c9556607",
+            "5c3bf95e9fab2073f5fdc19769a095cd35e52727b97edce9d6906618021ff024",
+            "908374d09dc289e9af6ee7f954b2e33d82fb0ff9b7ecfea85bf1873f8042b427"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 25,
+      "row_id": "batch-005.md:1bfa81eaf2a7:4",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "الآية الكاملة 10:68 موجودة في المتن. «والوقوف سُبْحَانَهُ وَتَعَالَى» باقية في sec[4] وتحتاج سماعًا. سلامة متن الآية لا تثبت أن مقطع البطاقة يبدأ من أول الحجة.",
+      "references": [
+        "https://quran.com/10/68"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1988",
+          "page": "https://drmohamedhamed.com/lesson/L1988/",
+          "data": "https://drmohamedhamed.com/data/l/L1988.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1988.json",
+          "sha256": [
+            "39ec4de543cd858dfe226e8a782d2ac78b3faa850beb2a61cd5d59d262effc64",
+            "a63a7b35da2237e2a1711202fbb1c2d277b77f22890df2d79289642cbfef04cd",
+            "cd633a750bbaa0f7918430e57ec039d82eebdc5a7eafb7ffc259162cd3dc8d7c"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 26,
+      "row_id": "batch-005.md:1bfa81eaf2a7:5",
+      "status": "سماع",
+      "decision": "شرح الهرم والانتكاس متتابع، ثم يصرّح بحفظ أجر المؤمن مع الهرم. لا نفصل كلام الشيخ بإعادة صياغة المعنى؛ موضع «معقب» يحتاج مقابلة التسجيل قبل اعتباره اقتباسًا.",
+      "references": [
+        "https://quran.com/13/41"
+      ],
+      "evidence": [
+        {
+          "lesson": "L344",
+          "page": "https://drmohamedhamed.com/lesson/L344/",
+          "data": "https://drmohamedhamed.com/data/l/L344.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L344.json",
+          "sha256": [
+            "72fd58eabf9517cc14295bab0262804619e71bf82c65f5c9330d4dfa90c34b21",
+            "db037feee4c62ead417528dc559bd16a22851d32732de6a9ae20024032f14a57",
+            "886c3c6968526eee0ec90901c3b172b273c56bdf9326c058a49a30bdc2bfee92"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 27,
+      "row_id": "batch-005.md:1bfa81eaf2a7:6",
+      "status": "اتحسم جزئيًا",
+      "decision": "أُعدّ بديل يحذف العزو المكرر داخل الجواب ويُبقي العزو اللاحق. ضبط نسبة لفظ «بفضل ورحمة» يحتاج تمييز ألفاظ الطريقين؛ البخاري 6463 يطبع «برحمة».",
+      "references": [
+        "https://sunnah.com/bukhari:6463"
+      ],
+      "evidence": [
+        {
+          "lesson": "L2037",
+          "page": "https://drmohamedhamed.com/lesson/L2037/",
+          "data": "https://drmohamedhamed.com/data/l/L2037.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L2037.json",
+          "sha256": [
+            "5379fa2344c5d6b6df0667a60b7c3e4fc393ce70238653f34d82c26b77a13fb9",
+            "5bb308f935e4827331ec5df941b64b37827ff5cea444463b96439500b97c0da6",
+            "2a9d7a415d9d2b5b7fe9b0c57986a4639eb1587d462ca8cd76aed1e45b29a0e0"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L2037",
+          "scope": "data/l:sec[4][1]",
+          "before": "قَالَ: \" (رواه مسلم 7116)وَلاَ أَنَا",
+          "after": "قَالَ: \"وَلاَ أَنَا",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 29,
+      "row_id": "batch-006.md:46939c38077e:3",
+      "status": "اتحسم • لا تعديل",
+      "decision": "البطاقة الدخيلة لا تظهر في HTML الحالي للأنعام وليست ضمن بياناته، والبطاقة الصحيحة باقية مخفية في L299، cards[4]. لا نقل ولا استبدال إضافي لهذا البند.",
+      "references": [
+        "https://quran.com/2/249"
+      ],
+      "evidence": [
+        {
+          "lesson": "L298",
+          "page": "https://drmohamedhamed.com/lesson/L298/",
+          "data": "https://drmohamedhamed.com/data/l/L298.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L298.json",
+          "sha256": [
+            "f8b8d2c657b7b985ed9d6041c29b763ba702435e4cefd84303c737a434a89757",
+            "f5b083a5e60d88769fe383e47de0deefb4762973a42c660f1458343c5e8a2715",
+            "e76eee572c9300dca03d3b984b0ca666317168a6366f0c1a242aef4c4f74da80"
+          ]
+        },
+        {
+          "lesson": "L299",
+          "page": "https://drmohamedhamed.com/lesson/L299/",
+          "data": "https://drmohamedhamed.com/data/l/L299.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L299.json",
+          "sha256": [
+            "fb7f4714c9a221dab14c3bd14498d6b57753a9059ac533494ef7790174ee5de3",
+            "35426932c37fceb589263f5cb2e8b6a138dcc1c5f220dceb44538d876bc96e88",
+            "ce1b51f4ae420ee576f860822b375489992113557bb4d247ffcfcc64f5547ecc"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 30,
+      "row_id": "batch-006.md:46939c38077e:4",
+      "status": "اتحسم جزئيًا",
+      "decision": "«يشرب بها» عادت في المقابلة في الصفحة والمقتطف fw[0]. لكن «يقيدون في الأغلال والقيود» لا تزال بعد الدعاء لأهل الجنة؛ يُراجع مرجع الضمير بالسماع دون تعديل.",
+      "references": [
+        "https://quran.com/76/6"
+      ],
+      "evidence": [
+        {
+          "lesson": "L2036",
+          "page": "https://drmohamedhamed.com/lesson/L2036/",
+          "data": "https://drmohamedhamed.com/data/l/L2036.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L2036.json",
+          "sha256": [
+            "434044da437264f15d1f473d1025431cacf0032dad07dbf651764fbb1b089968",
+            "c4176896874bdaec4c40edd3b79c7a3f984f8fdb8daf81c38e4b8e046bbbf70f",
+            "4cc23c4900f29489b09edb710a701afa27dbe324c17e562cd77c3d07486b7020"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 31,
+      "row_id": "batch-006.md:46939c38077e:5",
+      "status": "اتحسم جزئيًا",
+      "decision": "وصف الدعوة يتجاوز القطع القديم ويذكر دعوة الدلالة العامة. عنوان «تسمية سورة الإسراء» لا يزال ضمن البيانات؛ يلزم عزل طبقة العرض عن المخفي، ومراجعة بقية البطاقات على حدة.",
+      "references": [
+        "https://quran.com/10/25"
+      ],
+      "evidence": [
+        {
+          "lesson": "L276",
+          "page": "https://drmohamedhamed.com/lesson/L276/",
+          "data": "https://drmohamedhamed.com/data/l/L276.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L276.json",
+          "sha256": [
+            "91ebb417a7b274a81836cb6b1740770278883db2d698ff6610f8cd5c9dfd5f6b",
+            "027b02b5619287532b5bd9125820aafc620aea64a3fe5f55b66663bebd82f713",
+            "cd6e328ad71562f040166501ba3ee0b5a016b54f1b73ba58405469294272dd17"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 32,
+      "row_id": "batch-006.md:46939c38077e:6",
+      "status": "اتحسم جزئيًا",
+      "decision": "اختفت آية الحجرات من هذا الموضع؛ بقي أثر الحذف «فانتم ستقفون جل وعلا»، وهو نفس التحذير في التقرير. لا تكميل لكلام الشيخ بالتخمين.",
+      "references": [
+        "https://quran.com/49/1"
+      ],
+      "evidence": [
+        {
+          "lesson": "L352",
+          "page": "https://drmohamedhamed.com/lesson/L352/",
+          "data": "https://drmohamedhamed.com/data/l/L352.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L352.json",
+          "sha256": [
+            "ca58eea9430396e0dfd5a60f34f464e24b263200740dcfbae17867d4173f2717",
+            "e8ecdd3114a730153ce5a47d3896b7ea6d34efca0fb9078092eda1b786d17d23",
+            "72323c8dc5cc5171fe767d326786343c72c326b2449cb40710ab0c0755a482f1"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 34,
+      "row_id": "batch-007.md:33f48431f41b:3",
+      "status": "سماع",
+      "decision": "عبارة الثأر باقية في الدرسين L329 وL1995. شرح السيد والعبد باقٍ أيضًا ويتضمن تمثيلًا للأدوار؛ يوضّح عزو الأثر مستقلاً عن اللفظ المنطوق قبل أي تغيير.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura17-aya23.html"
+      ],
+      "evidence": [
+        {
+          "lesson": "L329",
+          "page": "https://drmohamedhamed.com/lesson/L329/",
+          "data": "https://drmohamedhamed.com/data/l/L329.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L329.json",
+          "sha256": [
+            "936914ba59af9f3ca8a2e372885469189c035bba506cedce7e8b679dcff761f1",
+            "d74acffaaa0fcc2d8cd05122dcdef9d118068cd2a7a1bef9273861c38bc74e63",
+            "ac2b3b65edb37476bf4fc6a4ad934998d5a234050d5c1adb45725d8208f1999a"
+          ]
+        },
+        {
+          "lesson": "L1995",
+          "page": "https://drmohamedhamed.com/lesson/L1995/",
+          "data": "https://drmohamedhamed.com/data/l/L1995.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1995.json",
+          "sha256": [
+            "90a418468c2cd302a6aaab4321f6036cb7a41956afda7371cb3baa246c3346d8",
+            "98da9dd9e3163523dd73e2e909f63909a66be215e6a7fb2037087b7ac483dcda",
+            "e97b6512577195d62bf0c59ad606941aebf0875b43be91bcc565712346e703f6"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 36,
+      "row_id": "batch-007.md:33f48431f41b:5",
+      "status": "اتحسم جزئيًا",
+      "decision": "«اغتنم خمسًا قبل خمس» محاطة بقوسين مستقلين الآن؛ بعدها اضطراب «يوم ئذ عبد». بند استضافة الأنصاري وملاحظات الأصل لا يُغلق بمجرد إصلاح قوسي العبارة الأولى.",
+      "references": [],
+      "evidence": [
+        {
+          "lesson": "L337",
+          "page": "https://drmohamedhamed.com/lesson/L337/",
+          "data": "https://drmohamedhamed.com/data/l/L337.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L337.json",
+          "sha256": [
+            "3a1e590b30a5b5f450c6b0fc3a3427fbfd2cbe7595f70a6ffa704a295b191c87",
+            "cabc8b2e9231a24c5208d865a9f108242ca26f11928db053d9f10ff9e0ab86e1",
+            "d8566a5780a86efa48c8bf32af6562ef15ae40c6113a497f6ad292401862a14c"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 37,
+      "row_id": "batch-007.md:33f48431f41b:6",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "وُجد حد القوس بعد «دندنه معاذ» قبل الدعاء والجواب. لا تمديد آلي لقوس واحد على الراوي والسائل والجواب؛ تحتاج صياغة عرض متعددة الحدود دون نسبة شرح الشيخ للحديث.",
+      "references": [
+        "https://sunnah.com/abudawud:792"
+      ],
+      "evidence": [
+        {
+          "lesson": "L351",
+          "page": "https://drmohamedhamed.com/lesson/L351/",
+          "data": "https://drmohamedhamed.com/data/l/L351.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L351.json",
+          "sha256": [
+            "4af0156dca5ec96d346ec3858edbfdf82dc05ad120800afb7b25659c47600191",
+            "1fee28b070a92d9aca82c5e6904f63d19f2e8ec813beaafbf8cd76b98c193d0a",
+            "2feaf96248ea91ac375c9bcf9336590b95090e8c9c54e453b1c49f926b49cd1c"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 40,
+      "row_id": "batch-008.md:116f7c834deb:4",
+      "status": "اتحسم • لا تعديل",
+      "decision": "المتن والوصف الحي وreels[0] تعرض «فقيل لسعيد بن جبير» في الموضع المحدد. لا تغيير؛ السائل أبو بشر في الرواية.",
+      "references": [
+        "https://sunnah.com/bukhari:4966"
+      ],
+      "evidence": [
+        {
+          "lesson": "L374",
+          "page": "https://drmohamedhamed.com/lesson/L374/",
+          "data": "https://drmohamedhamed.com/data/l/L374.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L374.json",
+          "sha256": [
+            "ee4d073637fab6da5b3412106c27645c07d9ded2cb3d426f43a7c19eb900c10e",
+            "03833e17fcf3958024fb7beff954d97105787c96dc64865538297670ebe5e157",
+            "f08c3719752688d9a476e3111fd492239ae179c1ae662084b30da84389fb3f02"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 41,
+      "row_id": "batch-008.md:116f7c834deb:5",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "توحيد القوسين على نص مسلم 2153c وإبقاء «يعني» خارج الحديث. الكلمة في الشرح عادت «يستأذن» في البيانات؛ لا تعديل لها.",
+      "references": [
+        "https://sunnah.com/muslim:2153c"
+      ],
+      "evidence": [
+        {
+          "lesson": "L393",
+          "page": "https://drmohamedhamed.com/lesson/L393/",
+          "data": "https://drmohamedhamed.com/data/l/L393.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L393.json",
+          "sha256": [
+            "adcbe45c4fde5102cee78e44fca639a82bfe0e0cebe5f563c378b841abeafe60",
+            "9693bd8ae193d4d8f15227b039cea74114cd463cc85deaadff1c2369cc9eb6ba",
+            "e5e18acfe4696238113d84cb8603f20a0cb46c80fa9b188b158ce820d8cbd100"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L393",
+          "scope": "data/l:sec[0][1]",
+          "before": "«وقد علمنا الرسول ﷺ كما في مسلم: «الاستئذان ثلاث، فإن إذن له؛ وإلا فليرجع» يعني:",
+          "after": "وقد علمنا الرسول ﷺ كما في مسلم: «الاستئذان ثلاث، فإن أُذِن لك وإلا فارجع» يعني:",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "row_id": "batch-008.md:116f7c834deb:6",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "تُفتح الباء في القراءة الأخرى وحدها؛ القراءة الأولى باقية صحيحة. بنية الشرح بعدها موافقة للتسبيح المبني للمفعول.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya36.html"
+      ],
+      "evidence": [
+        {
+          "lesson": "L394",
+          "page": "https://drmohamedhamed.com/lesson/L394/",
+          "data": "https://drmohamedhamed.com/data/l/L394.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L394.json",
+          "sha256": [
+            "d7e853f18a564105c77c25a32ccf6873b6d68d10d232b09ed7ed3cb09553c105",
+            "9ff2bdbdec52b4e95e03f564529aada6aa208d2465a8a09074dcbba299d752db",
+            "4c0dbadaef973919159386e12c5743582122f053f97a4d4ccf05ef3ebf968b32"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L394",
+          "scope": "data/l:sec[1][1]",
+          "before": "والقراءة الأخرى يُسَبِّحُ لَهُۥ",
+          "after": "والقراءة الأخرى يُسَبَّحُ لَهُۥ",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "row_id": "batch-009.md:71f070796fce:5",
+      "status": "اتحسم جزئيًا",
+      "decision": "المتن الظاهر يطبع «إن ذلك في كتاب» داخل الشاهد كاملًا، لكن قراءة مقتطف mf[1] «وقال إن ذلك في كتابه» تحتاج تمييز الشرح من الاقتباس. سؤال الرسول الواحد ما زال موصولًا بالبديل «ولا عن عموم الرسول» ويحتاج سماع النبرة، لا إدراج نفي مفترض.",
+      "references": [
+        "https://quran.com/22/70"
+      ],
+      "evidence": [
+        {
+          "lesson": "L412",
+          "page": "https://drmohamedhamed.com/lesson/L412/",
+          "data": "https://drmohamedhamed.com/data/l/L412.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L412.json",
+          "sha256": [
+            "0b466cce76f7fb925faa24a482337a76abf75bd801c9d5786d9dec7e44640776",
+            "395b2a2aff3057b245dfbdfce490c13283008346f1b4ad4f1c58bdc1e9efa0fb",
+            "28dd21918214849bf96ac67f953c90969e7fdd499e6e8c73df1cd74991d5b48e"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 47,
+      "row_id": "batch-009.md:71f070796fce:6",
+      "status": "اتحسم جزئيًا",
+      "decision": "ضبط القراءة الأخرى بالضم في طه 130 دون المساس بالفتح. الخطاب في طه 42 مثنى، لكن صياغة الشيخ في شرحه «ولا تضعف في ذكري» لا تُبدَّل دون إثبات سياقه وسماعه.",
+      "references": [
+        "https://lib.rafed.net/view.php?b_id=3090&page=381&type=c_fbook"
+      ],
+      "evidence": [
+        {
+          "lesson": "L415",
+          "page": "https://drmohamedhamed.com/lesson/L415/",
+          "data": "https://drmohamedhamed.com/data/l/L415.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L415.json",
+          "sha256": [
+            "e593d0e0f85bef14f74df98f57b70cdb037da02a6684ad042bf5bdc73734f637",
+            "7a2e3c82987cceffd1d16e5f59f207c79f6ae2fff8664d2ac26adb4235f40154",
+            "38f9cb7e05f7b2d01ed6d8dd85bbd35dd93fde1e1748e390c39d95e0bd89aa88"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L415",
+          "scope": "data/l:sec[5][1]",
+          "before": "رواية متواترة لعلك ترضى، يعني: لعل الله، أن يرضيك",
+          "after": "رواية متواترة لعلك تُرضَى، يعني: لعل الله، أن يرضيك",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "row_id": "batch-010.md:45d030eb4bcf:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "الوصف الآن يحفظ «عهدًا» و«ولدًا». بقي ضبط قراءة النداء في موضع شرح الخلاف؛ لا يُحسم منه تعيين المنادي.",
+      "references": [
+        "https://quran.com/19/24"
+      ],
+      "evidence": [
+        {
+          "lesson": "L400",
+          "page": "https://drmohamedhamed.com/lesson/L400/",
+          "data": "https://drmohamedhamed.com/data/l/L400.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L400.json",
+          "sha256": [
+            "0ef98afb11ff3dcd9513433d2dc31d2c13c09f7b802c3eaf510e0c13f814ebc1",
+            "497ad0c9031d514dc3e043d1e25bf691140863a8efc9e11636a8d1a7a1c3adb9",
+            "ac2973dc101e907e31c2222516c41c50c8b791e1ab166d479fcafc4cd5930592"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 50,
+      "row_id": "batch-010.md:45d030eb4bcf:4",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "في L371 وL1996 المتن لا يزال يسمي أسيدًا قارئ الكهف. الروايتان تفصلان قارئ الكهف غير المسمّى عن أسيد وهو يقرأ البقرة. يثبت ذلك في عزو تحريري مع حفظ لفظ الشيخ؛ لا تبديل نصي له هنا.",
+      "references": [
+        "https://sunnah.com/bukhari:5011",
+        "https://sunnah.com/bukhari:5018"
+      ],
+      "evidence": [
+        {
+          "lesson": "L371",
+          "page": "https://drmohamedhamed.com/lesson/L371/",
+          "data": "https://drmohamedhamed.com/data/l/L371.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L371.json",
+          "sha256": [
+            "14db8ffaade60ba7fe3a9f62c0712cd2fd5118389a7f73e391b8f7a72af1c3a6",
+            "559a86c3b7fd60119835267c9df4a3c4c6db7df99fe2232f794a9b6d107e9f51",
+            "5778b7c14c0162b27f56c977f268e6f206fb096a52b7434fb726bba33c525359"
+          ]
+        },
+        {
+          "lesson": "L1996",
+          "page": "https://drmohamedhamed.com/lesson/L1996/",
+          "data": "https://drmohamedhamed.com/data/l/L1996.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1996.json",
+          "sha256": [
+            "cd268528ff8d246ae6a8245f002bbcac5332cf5a86161d0326d49d1e6f75a6be",
+            "0c881d11601b56063e9edd2c67f7ec6f4d57740c268e231e98809e1a9d213984",
+            "525394e6033b87958ff52583c8705e9c8c2b985dda6cbc7f1d0c37206434256f"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 51,
+      "row_id": "batch-010.md:45d030eb4bcf:5",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "يُفتح آخر «كُنتَ» فقط عند التصريح بقراءة أبي جعفر؛ الضم في صدر الشرح صحيح. الوجه من القراءة، وله تفصيل طريق ابن جماز.",
+      "references": [
+        "https://khzanah.com/books/923?pageIndex=662"
+      ],
+      "evidence": [
+        {
+          "lesson": "L372",
+          "page": "https://drmohamedhamed.com/lesson/L372/",
+          "data": "https://drmohamedhamed.com/data/l/L372.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L372.json",
+          "sha256": [
+            "11f422da638dd0db1fdfe655b8d6c270d1d0375507956786b34a63239f9b3ee7",
+            "e0bf8bbf787ae2a3ea8982366135ffe28c2052072403fc159a84b20c7b296722",
+            "4422254c5fb999e2c9e80a55f08841b0a7ab65a45386e3aba98c0eb8004c3c1a"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L372",
+          "scope": "data/l:sec[6][1]",
+          "before": "وهي قراءة أبي جعفر المدني من العشرة يقرأ ﴿وَمَا كُنتُ مُتَّخِذَ",
+          "after": "وهي قراءة أبي جعفر المدني من العشرة يقرأ ﴿وَمَا كُنتَ مُتَّخِذَ",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "row_id": "batch-010.md:45d030eb4bcf:6",
+      "status": "اتحسم جزئيًا",
+      "decision": "التصحيف «الشرع» في مقابل الخير ظاهر في موضعين، ويبين المقصود شاهد الجن ثم التصريح بخير القدر وشره. تُصلح الكلمتان فقط؛ تركيب التفريغ «آية اشر أريد ه» يُترك للسماع.",
+      "references": [
+        "https://quran.com/72/10"
+      ],
+      "evidence": [
+        {
+          "lesson": "L373",
+          "page": "https://drmohamedhamed.com/lesson/L373/",
+          "data": "https://drmohamedhamed.com/data/l/L373.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L373.json",
+          "sha256": [
+            "710eea8b2a19d73c81b7bfc70fb5a8fb53829dac2fab4262c1ddd6f11475492c",
+            "ffc08bbb55cab64bbfd9d3422abee30ffbf45e218eca2d375c978564654e1a30",
+            "b5741a404ff28af387a84796363eb03e9680b2fec0ab21f07da713f661d3163d"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L373",
+          "scope": "data/l:sec[4][1]",
+          "before": "وفي باب الشرع لا نضيفه إلى الله",
+          "after": "وفي باب الشر لا نضيفه إلى الله",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L373",
+          "scope": "data/l:sec[4][1]",
+          "before": "لما ذكروا الشرع قالوا",
+          "after": "لما ذكروا الشر قالوا",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "row_id": "batch-011.md:756eded776ed:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "مقتطف المحاور s5_t3_mahawir يحفظ آية هود 6 كاملة في الاستشهاد الأول؛ لم يعد «شهد الله» بعد «ما من دابة». لكنه ينتهي عند بداية شاهد هود 56 بعد «والموجود في قصة هود»؛ يبقى بند اكتمال المقتطف.",
+      "references": [
+        "https://quran.com/11/6",
+        "https://quran.com/11/56"
+      ],
+      "evidence": [
+        {
+          "lesson": "L404",
+          "page": "https://drmohamedhamed.com/lesson/L404/",
+          "data": "https://drmohamedhamed.com/data/l/L404.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L404.json",
+          "sha256": [
+            "dd060094a93b6acd06360681d0debac54e2982486e9e492ee3b7758fc361418b",
+            "1d1f12cd7c540d02b951c29e67c2334c4d12d5c94bd6d9bdf98130f18c5e49c9",
+            "d1c2061bfd0af9a9a742b8c628644ec78a5a16ad174fa84b51338195b29b7c52"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 57,
+      "row_id": "batch-011.md:756eded776ed:6",
+      "status": "سماع",
+      "decision": "«يدل على أنه من عند في أسلوبه» باقية في المتن وmf[4]. لا تملأ الفجوة من الكلام السابق ولو كان المعنى واضحًا.",
+      "references": [],
+      "evidence": [
+        {
+          "lesson": "L408",
+          "page": "https://drmohamedhamed.com/lesson/L408/",
+          "data": "https://drmohamedhamed.com/data/l/L408.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L408.json",
+          "sha256": [
+            "5c836ec9a873038f68222ccc9c59f8f6d4070b443fba2b85ec0ef7853e580fe7",
+            "9c64475312460d56098ab6aa5b5a27567892d99846c9fea6a208cdf8bf426de5",
+            "e8734071cadc513b74bbdea31c677afbcbf567dc448a6e0342fa5f799dbeddf3"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 59,
+      "row_id": "batch-012.md:9ce856c3a9b5:3",
+      "status": "اتحسم جزئيًا",
+      "decision": "لم تعد الحجرات 1 في الموضع؛ لكن المتن والمقتطف mf[10] لا يزالان «ليس معناه: من، ومن خلف الله»؛ يلزم سماع ما وقع بينهما.",
+      "references": [
+        "https://quran.com/49/1"
+      ],
+      "evidence": [
+        {
+          "lesson": "L311",
+          "page": "https://drmohamedhamed.com/lesson/L311/",
+          "data": "https://drmohamedhamed.com/data/l/L311.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L311.json",
+          "sha256": [
+            "537ad0748f02dfb3241501e8cc81f9da2b7124b1027068579365cfd00dc403a5",
+            "f03fe7e210ae28699614a1d90ed3f94659f1363cb57bec2bd50e7a32f22ad5f8",
+            "51ef45facae36e0a94bfae13b1737a76e820088bf1e23c62a97ec70ef27454a0"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 60,
+      "row_id": "batch-012.md:9ce856c3a9b5:4",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "فرض الذكر باقية في المتن وبطاقتين؛ لا تعتمد «فارق» قبل السماع. متن الحديث وعزوه وفليصل رحمه يحتاج فصل طبقات ومقابلة الرواية، لا نقل الجملة وحدها.",
+      "references": [
+        "https://sunnah.com/abudawud:1693"
+      ],
+      "evidence": [
+        {
+          "lesson": "L312",
+          "page": "https://drmohamedhamed.com/lesson/L312/",
+          "data": "https://drmohamedhamed.com/data/l/L312.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L312.json",
+          "sha256": [
+            "ba3352577a83bfc829680359e3f46aa91e07aa242f0900b2d6fc890135dadf12",
+            "a1c65b86b80acea90b53f935e84d899bdbc903fbfe0f2c8e377f0b7eced4696e",
+            "85e3f415675ac4c261ae99d8d694d7491177ea84048563f64ef7cf8150790545"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 61,
+      "row_id": "batch-012.md:9ce856c3a9b5:5",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "الوصف reels[2] يحفظ «أمد دون الموت» وتؤيده الجملة التالية في المتن نفسه بأن العبادة تستمر إلى الموت؛ استعادة «دون» في موضع المتن فقط.",
+      "references": [
+        "https://quran.com/15/99"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1993",
+          "page": "https://drmohamedhamed.com/lesson/L1993/",
+          "data": "https://drmohamedhamed.com/data/l/L1993.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1993.json",
+          "sha256": [
+            "c09f6e13471256140bf62d28af9210aa056363ec898d9eac4342ac4ae50e8353",
+            "eb984042dcf267519dfe3d33fa2a81d7feffebb6ebe549c7aefa1cfeb3d5cbf9",
+            "1ecbedcc331ad22fe22bf439b53a6063d456b567f60a0362a52b9d60109d86b1"
+          ]
+        }
+      ],
+      "corrections": [
+        {
+          "lesson": "L1993",
+          "scope": "data/l:sec[5][1]",
+          "before": "ليس لعبادة الله أمد الموت أو أجل دون الموت",
+          "after": "ليس لعبادة الله أمد دون الموت أو أجل دون الموت",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 62,
+      "row_id": "batch-012.md:9ce856c3a9b5:6",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "العزو «في رواية الشيخين» لا يزال قبل اللفظ مع إحالة مسلم وحدها. الحاشية تميز مصدر هذا اللفظ؛ لا نبدل كلام الشيخ قبل التحقق من طريقه.",
+      "references": [
+        "https://sunnah.com/muslim:2380a"
+      ],
+      "evidence": [
+        {
+          "lesson": "L1992",
+          "page": "https://drmohamedhamed.com/lesson/L1992/",
+          "data": "https://drmohamedhamed.com/data/l/L1992.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L1992.json",
+          "sha256": [
+            "2a78037da93b0448b3e0e8ab814919c09ea53c098cbd88b74ee6721e5fb648f4",
+            "a75e83378b495b98dc813866c3c46592a60dbe8286a0827a8c152231630c062b",
+            "ce801d08864ea77b4823b9f916371ad80c7669058ad576da8a2c7812a6452957"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 64,
+      "row_id": "batch-013.md:ac56f132cf0c:3",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "أثبتت sec[5] تكرار البقرة 180 عند الانتقال بين الوصية والصيام. لا يُستبدل كل ظهور؛ الشاهد الأول للوصية صحيح، والانتقالات الأخرى تحتاج تعيين حدود الفصل.",
+      "references": [
+        "https://quran.com/2/180",
+        "https://quran.com/2/183"
+      ],
+      "evidence": [
+        {
+          "lesson": "L305",
+          "page": "https://drmohamedhamed.com/lesson/L305/",
+          "data": "https://drmohamedhamed.com/data/l/L305.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L305.json",
+          "sha256": [
+            "f64933cf6a4ad23976963e5797d700698712e38ba739b0e5337430d2f9aa5715",
+            "d3285c36cfbe9fc68ae5660b6ebbb5702574b68b34b0d20683641f2c535685aa",
+            "f40c48f11392a44bec49843607525b6bb83da7ee0140667f6290b2a7c5ca08fc"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 65,
+      "row_id": "batch-013.md:ac56f132cf0c:4",
+      "status": "سماع",
+      "decision": "الحاقة 35 لا تزال داخل جملة الميراث؛ حذف الاقتباس وحده يترك المعمول ناقصًا. يُرجع للتسجيل قبل إعادة الحكم، ولا يُفترض أن كل تكرار للصيام خطأ.",
+      "references": [
+        "https://quran.com/69/35"
+      ],
+      "evidence": [
+        {
+          "lesson": "L306",
+          "page": "https://drmohamedhamed.com/lesson/L306/",
+          "data": "https://drmohamedhamed.com/data/l/L306.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L306.json",
+          "sha256": [
+            "5c587cdbdb3f8f93e3da4cb84e66c6536c005c2758902f704c87331c16a059b2",
+            "05ecee473ef4bf540aebcdad95c07f47ebd48443184e5f70d89c90ce8711118f",
+            "218a67bebc8902016533284d999395db0918481904dd01a795f958bc3d4eedc5"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 66,
+      "row_id": "batch-013.md:ac56f132cf0c:5",
+      "status": "اتحسم جزئيًا",
+      "decision": "طه 54 لم تعد في شاهد النحل داخل المتن، لكن قوس النحل 67 يقف قبل خاتمة الآية؛ بقيت طه 54 في مقتطف mf[6] في سياق مختلف. عبارة فساد طعام اليتيم باقية للسماع.",
+      "references": [
+        "https://quran.com/16/67",
+        "https://quran.com/20/54"
+      ],
+      "evidence": [
+        {
+          "lesson": "L307",
+          "page": "https://drmohamedhamed.com/lesson/L307/",
+          "data": "https://drmohamedhamed.com/data/l/L307.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L307.json",
+          "sha256": [
+            "7c144a123e2694c515d688ebaab8d115c53c1f9721aa2a59c7a8619c0481509d",
+            "4e39a2d2aae2a0090260a238f948891b09a4fd632895e45c4ca9f9cb26622d6d",
+            "876c9a3fb65ca05fa9578b41005c37c2c3ef27682f7d635d5ceabfe076edc626"
+          ]
+        }
+      ],
+      "corrections": []
+    },
+    {
+      "row": 67,
+      "row_id": "batch-013.md:ac56f132cf0c:6",
+      "status": "اتحسم • تصحيح من المرور الأول",
+      "decision": "المتن والوصف سليمان؛ التصحيف باقٍ في مقتطف المقاصد mf[1]. يُطابق هناك نص المتن دون مساس بالأصل؛ هذا الزوج موجود في ملف المرور الأول فلا يُصدَّر من جديد.",
+      "references": [],
+      "evidence": [
+        {
+          "lesson": "L304",
+          "page": "https://drmohamedhamed.com/lesson/L304/",
+          "data": "https://drmohamedhamed.com/data/l/L304.json",
+          "excerpts": "https://drmohamedhamed.com/data/ls/L304.json",
+          "sha256": [
+            "f571edddb906b387cbe9f1e2536314dd3b09b68dc68aba9730f77c522a5e8364",
+            "4c8dceee1e119ef94ca41cc1f9f8e1612ccb03bdbf3f0a06089815e305b81796",
+            "bca3db6be89c3ce782e7e749d1e3fe83564ca06eb5dcba5ae12ac16f7de33642"
+          ]
+        }
+      ],
+      "corrections": []
+    }
+  ],
+  "reviewed": 33,
+  "counts": {
+    "معلّق • تحرير أو عرض": 8,
+    "اتحسم جزئيًا": 14,
+    "سماع": 4,
+    "اتحسم • لا تعديل": 2,
+    "اتحسم • تصحيح جديد": 4,
+    "اتحسم • تصحيح من المرور الأول": 1
+  },
+  "new_occurrences": 8,
+  "next_pending_row_in_order": 69,
+  "already_in_first_pass": [
+    67
+  ],
+  "site_modified": false
+}

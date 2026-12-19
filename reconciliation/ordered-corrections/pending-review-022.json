@@ -1,0 +1,105 @@
+{
+  "round": "pending-review",
+  "batch": "022",
+  "base_review_head": "93980d3d30995fbde3d72c66647cc09027403cf6",
+  "observed_utc": "2026-12-15T14:12:12.445Z",
+  "first_original_row": 1236,
+  "last_original_row": 1244,
+  "reviewed": 5,
+  "closed": 2,
+  "partial": 2,
+  "listening": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1247,
+  "evidence_by_lesson": {
+    "L42": {
+      "https://drmohamedhamed.com/lesson/L42/": "159861b3c0d2be8c01dcc67354d90d69d1ab42c790598535873f631088f47df9",
+      "https://drmohamedhamed.com/data/l/L42.json": "95e6b51b71df8d0893dc5ceedeb70f3fb11ff584841bba703dfc5a18320f6310"
+    },
+    "L43": {
+      "https://drmohamedhamed.com/lesson/L43/": "32bb2acf889955fc7125aa6d08fccda8bfb7b36659cc41a1ec80b3df27da39b4",
+      "https://drmohamedhamed.com/data/l/L43.json": "68aaecce5fff66c0a7ded1439a9e262ec3649ecd8ffa5ab78b68eed9da2254c7"
+    },
+    "L44": {
+      "https://drmohamedhamed.com/lesson/L44/": "e428cfd35ebaea3896d3f8202a97a4fbfb5218bf068a09f20b145b909bc4712b",
+      "https://drmohamedhamed.com/data/l/L44.json": "5c50e4054e1f0994e41b546e384bbb96595d31d3bf78e08d21d6199efd35076d"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1236,
+      "row_id": "batch-086.md:21048e2edf0f:11",
+      "lesson": "L42",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 11–11",
+      "status": "partial",
+      "decision": "في sec[3] ثبت تكرار شاهد آل عمران 30 داخل حوار إنظار المعسر، وإقحام «في الأصل» والتخريج في العبارة. البخاري 3450 يثبت أصل الخبر لا لفظ التفريغ ولا موضع الاستشهاد عند الشيخ. يفصل الشاهد عن الرواية في العرض؛ تبقى إعادة بناء الحوار معلّقة على التسجيل، بلا استبدال شامل.",
+      "evidence_lessons": [
+        "L42"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3450",
+        "https://quran.com/3/30"
+      ]
+    },
+    {
+      "original_row": 1237,
+      "row_id": "batch-086.md:21048e2edf0f:12",
+      "lesson": "L42",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 12–12",
+      "status": "structural",
+      "decision": "في sec[3] يذكر النص أبا قتادة ثم ينتقل صراحةً إلى أبي اليسر. قصة محو صحيفة الدين لأبي اليسر (مسلم 3006)، وأصل إنظار المدين لأبي قتادة أيضًا (مسلم 1563). يفصل بين الطريقين بوقف تحريري قبل «وجاء في حديث أبي اليسر» دون حذف أبي قتادة أو تبديل الاسم.",
+      "evidence_lessons": [
+        "L42"
+      ],
+      "comparison_refs": [
+        "https://dorar.net/h/u01aL0dg/osoul",
+        "https://sunnah.com/muslim:1563"
+      ]
+    },
+    {
+      "original_row": 1241,
+      "row_id": "batch-086.md:21048e2edf0f:18",
+      "lesson": "L43",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 18–19",
+      "status": "closed_no_new_edit",
+      "decision": "«واو العطف» مثبتة بالفعل في sec[2] وفي نص الصفحة وفي بطاقة «تقديم الأكل على العمل»؛ لا استبدال ولا مساس بمرساة البطاقة ضمن هذا البند.",
+      "evidence_lessons": [
+        "L43"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1243,
+      "row_id": "batch-086.md:21048e2edf0f:22",
+      "lesson": "L44",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 22–22",
+      "status": "partial",
+      "decision": "زالت عبارة «متفق عليه: الطبراني» من العرض وفي sec[3]، والعزو الحالي إلى البخاري 269 ومسلم 303. البخاري 269 لا يسمّي المقداد في هذا الطريق ومسلم 303a يسمّيه. لا يكفي تغيير العزو لإغلاق حدود الاقتباس؛ لا تمدّ القوس لتجعل النص المركب نقلًا حرفيًا من أحدهما.",
+      "evidence_lessons": [
+        "L44"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:269",
+        "https://sunnah.com/muslim:303a"
+      ]
+    },
+    {
+      "original_row": 1244,
+      "row_id": "batch-086.md:21048e2edf0f:23",
+      "lesson": "L44",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 23–25",
+      "status": "listening",
+      "decision": "في sec[2] تعرض الصفحة «حياة القلب» ثم «حياء القلب» في سياق يشرح العلاقة بين الحياة والحياء. السياق يحتمل الانتقال؛ تحديد لفظ الثانية بالتسجيل، بلا تصحيح بالتخمين.",
+      "evidence_lessons": [
+        "L44"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

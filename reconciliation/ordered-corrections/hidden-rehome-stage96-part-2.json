@@ -1,0 +1,146 @@
+{
+  "stage": 96,
+  "plans": [
+    {
+      "original_lesson": "L1344",
+      "original_card_index": 0,
+      "original_lesson_blob_sha": "ead608e2d934600ac69e43e2767a5efadfc569f6",
+      "original_card": {
+        "t": "احفظ لفظتك وكلمتك وأربعة ضوابط قبل الكلام",
+        "h": "مدارسة قصة هود وعاد",
+        "q": "وننتقل الليلة — بفضل الله تعالى — إلى قصة رسول كريم من رسل الله الكرام، وهو هود عليه الصلاة والسلام، فنعيش — بفضل الله وتوفيقه — مع قصة هود عليه الصلاة والسلام.",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "فإنَّ الشيطان ينفذ إليه كثيرًا عن طريقها",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1838",
+      "target_lesson_blob_sha": "c38ccfbd8ea14869212d38efb9e3e30b628f0cfd",
+      "target_title_html_blob_sha": "d7eba7dbfe02598809916208ef2d2e3d758ae9ab",
+      "target_card": {
+        "t": "قصة هود عليه السلام الجزء الأول",
+        "h": "مدارسة قصة هود وعاد",
+        "q": "وننتقل الليلة — بفضل الله تعالى — إلى قصة رسول كريم من رسل الله الكرام، وهو هود عليه الصلاة والسلام. فنعيش — بفضل الله وتوفيقه — مع قصة هود عليه الصلاة والسلام.",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "وننتقل الليلة — بفضل الله تعالى — إلى قصة رسول كريم من رسل الله الكرام، وهو",
+        "sec": 0,
+        "p": 1
+      },
+      "source_paragraph": "﴿لَقَدْ كَانَ فِى قَصَصِهِمْ عِبْرَةٌۭ لِّأُو۟لِى ٱلْأَلْبَٰبِ﴾ [يوسف: 111]. الحمد لله رب العالمين، والصلاة والسلام على سيد المرسلين نبينا محمد وعلى آله وصحبه أجمعين. أمَّا بعدُ: فمرحبًا بكم، يا أيها الإخوة الكرام، في مجلسٍ جديد من مجالس هذه السلسلة.: «في قصصهم عبرة». وننتقل الليلة — بفضل الله تعالى — إلى قصة رسول كريم من رسل الله الكرام، وهو هود عليه الصلاة والسلام. فنعيش — بفضل الله وتوفيقه — مع قصة هود عليه الصلاة والسلام.",
+      "source_match": "unique whole excerpt normalized coverage 100.00%; exact source quotation and unique literal anchor",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        11880
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L1344",
+      "original_card_index": 1,
+      "original_lesson_blob_sha": "ead608e2d934600ac69e43e2767a5efadfc569f6",
+      "original_card": {
+        "t": "احفظ لفظتك وكلمتك وأربعة ضوابط قبل الكلام",
+        "h": "إنذار هود لقومه بالأحقاف",
+        "q": "والله قال في سورة الأحقاف: ﴿وَٱذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُۥ بِٱلْأَحْقَافِ﴾ (الأحقاف: 21)، فالأحقاف: مكان بعث نبي الله هود عليه الصلاة والسلام إلى عاد.",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "فإنَّ الأعضاء كلها تكفر اللسان إذا أصبح",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1838",
+      "target_lesson_blob_sha": "c38ccfbd8ea14869212d38efb9e3e30b628f0cfd",
+      "target_title_html_blob_sha": "d7eba7dbfe02598809916208ef2d2e3d758ae9ab",
+      "target_card": {
+        "t": "قصة هود عليه السلام الجزء الأول",
+        "h": "إنذار هود لقومه بالأحقاف",
+        "q": "والله قال في سورة الأحقاف: ﴿وَٱذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُۥ بِٱلْأَحْقَافِ﴾ [الأحقاف: 21]. فالأحقاف: مكان بعث نبي الله هود عليه الصلاة والسلام إلى عاد.",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "والله قال في سورة الأحقاف: ﴿وَٱذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُۥ بِٱلْأَحْقَافِ﴾ [الأحقاف: 21]. فالأحقاف: مكان",
+        "sec": 0,
+        "p": 3
+      },
+      "source_paragraph": "أرسله الله إلى عاد. فهود أرسله الله إلى عاد. وعندنا سورة في القرآن تسمى بسورة هود. وسورة تسمى بسورة الأحقاف. والله قال في سورة الأحقاف: ﴿وَٱذْكُرْ أَخَا عَادٍ إِذْ أَنذَرَ قَوْمَهُۥ بِٱلْأَحْقَافِ﴾ [الأحقاف: 21]. فالأحقاف: مكان بعث نبي الله هود عليه الصلاة والسلام إلى عاد. وهي باليمن. وكما يقولون: هي في جنوب شبه الجزيرة العربية. ما بين اليمن وعمان. وهي قريبة من منطقة الآن يقال لها: ظفار. في هذه المنطقة نشأت عاد.",
+      "source_match": "unique whole excerpt normalized coverage 100.00%; exact source quotation and unique literal anchor",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        11880
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L1371",
+      "original_card_index": 0,
+      "original_lesson_blob_sha": "90751cb8360279b15b2cf87c04f121eed853374f",
+      "original_card": {
+        "t": "المُداواة من الحسد - التفريق بين العين والحسد",
+        "h": "نجاة إبراهيم وبرد النار",
+        "q": "والمعنى أن الخليل إبراهيم حينما أُلقي في النار، وأنجاه الله منها وخرج سالمًا: ﴿قُلْنَا يَـٰنَارُ كُونِى بَرْدًا وَسَلَـٰمًا عَلَىٰٓ إِبْرَٰهِيمَ﴾ (الأنبياء: 69).",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "نسأل الله السلامة منها أن يستعين بالله",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L2545",
+      "target_lesson_blob_sha": "f5fa6a1ec402af8b53cd3a50a2ac5a2c3e965d8c",
+      "target_title_html_blob_sha": "d9c3777bd4dbfa18697a29da93d5b6c829a56a70",
+      "target_card": {
+        "t": "عبر وفوائد قصة الخليل إبراهيم عليه السلام الجزء الخامس (وقفات مع قصة الخليل إبراهيم وولده الذبيح)",
+        "h": "نجاة إبراهيم وبرد النار",
+        "q": "والمعنى أن الخليل إبراهيم حينما أُلقي في النار، وأنجاه الله منها وخرج سالمًا: ﴿قُلْنَا يَٰنَارُ كُونِى بَرْدًۭا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ﴾ [الأنبياء: 69].",
+        "status": "hidden",
+        "cat": "الآداب والرقائق",
+        "a": "والمعنى أن الخليل إبراهيم حينما أُلقي في النار، وأنجاه الله منها وخرج سالمًا: ﴿قُلْنَا",
+        "sec": 1,
+        "p": 2
+      },
+      "source_paragraph": "وأنت إذا تأمَّلت في القصة أيها الأخ الكريم، تجد إن الله عز وجل قبلها ذكر نجاة الخليل إبراهيم. والمعنى أن الخليل إبراهيم حينما أُلقي في النار، وأنجاه الله منها وخرج سالمًا: ﴿قُلْنَا يَٰنَارُ كُونِى بَرْدًۭا وَسَلَٰمًا عَلَىٰٓ إِبْرَٰهِيمَ﴾ [الأنبياء: 69]. كان المتوقع أن يؤمن قومه. هؤلاء رأوا الخليل إبراهيم عليه السلام وهو يسلم من النار يسلمه الله من النار ويخرج سالمًا معافًى. كان هذا وحده كافيًا في أن يتوبوا إلى ربهم، وفي أن يوحدوا الله عز وجل لكنهم مع ذلك عاندوا واستكبروا. فكثر الأعداء على الخليل إبراهيم عليه الصلاة والسلام، أو فكثر الأعداء على الخليل إبراهيم. فحينئذ آثر السفر والرحيل والهجرة في سبيل الله.",
+      "source_match": "unique whole excerpt normalized coverage 100.00%; exact source quotation and unique literal anchor",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        12246
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L1516",
+      "original_card_index": 4,
+      "original_lesson_blob_sha": "e4baf5a40e53c8775e1bb26fe9b214b1789360df",
+      "original_card": {
+        "t": "تفسير سورة النجم جزء9 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "التبرؤ من المعبودات الباطلة",
+        "q": "كلّ من عبد من دون الله ينكر على من عبده من الكافرين: وهذا في قوله: على ذلك أدلّةٌ كثيرةٌ",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "يعني: وانه هو الذي اوجد الضحك واوجد البكاء فلم يرد بذلك بيان من الذي يضحكه الله ومن الذي يبكيه وانه واضحك. يعني: جعل هناك خصله وصفه اسمها صفه الضحك واخري اسمها صفه البكاء وكم في الضحك من خيرات وفي بعض الاحوال تكون.",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L2463",
+      "target_lesson_blob_sha": "a1bcc796e84329909a3f701bfd4d50e2b024e921",
+      "target_title_html_blob_sha": "67770d44592d2f50aad359a2da42ed797b011ee7",
+      "target_card": {
+        "t": "سورة الأحقاف — الجزء 1",
+        "h": "التبرؤ من المعبودات الباطلة",
+        "q": "كلّ من عبد من دون الله ينكر على من عبده من الكافرين: وهذا في قوله: ﴿كَانُوا۟ لَهُمْ أَعْدَآءًۭ وَكَانُوا۟ بِعِبَادَتِهِمْ كَٰفِرِينَ﴾ [الأحقاف: 6] على ذلك أدلّةٌ كثيرةٌ",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "كلّ من عبد من دون الله ينكر على من عبده من الكافرين: وهذا في",
+        "sec": 2,
+        "p": 24
+      },
+      "source_paragraph": "كلّ من عبد من دون الله ينكر على من عبده من الكافرين: وهذا في قوله: ﴿كَانُوا۟ لَهُمْ أَعْدَآءًۭ وَكَانُوا۟ بِعِبَادَتِهِمْ كَٰفِرِينَ﴾ [الأحقاف: 6] على ذلك أدلّةٌ كثيرةٌ",
+      "source_match": "unique whole excerpt normalized coverage 100.00%; exact source quotation and unique literal anchor",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        15583
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    }
+  ],
+  "site_applied": false
+}

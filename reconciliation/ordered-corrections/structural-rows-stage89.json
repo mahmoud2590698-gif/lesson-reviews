@@ -1,0 +1,1182 @@
+{
+  "stage": 89,
+  "rows": [
+    {
+      "original_row": 22183,
+      "row_id": "batch-528.md:f1a42cff8653:107",
+      "lesson": "L1846",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1846",
+          "layer": "l",
+          "path": [
+            "sec",
+            3,
+            0
+          ],
+          "base_blob_sha": "a79bf0ea5f915a3826a14bb66e45f57245917a5f",
+          "old": "رحمه الله لا تتعارض مع الابتلاء",
+          "new": "رحمة الله لا تتعارض مع الابتلاء",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-528.md",
+      "source_lines": [
+        107,
+        120
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "9e85807bd6056ecd82dfa17cb59419c257c47ec6"
+    },
+    {
+      "original_row": 22799,
+      "row_id": "batch-537.md:ddf633f75d81:9",
+      "lesson": "L1884",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1884",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "64dafa4ae67275c7f781fd85c1c1d469f6bea9cf",
+          "old": "مقدمة وسيرة ابن عون",
+          "new": "مقدمة وسيرة ابن المبارك",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-537.md",
+      "source_lines": [
+        9,
+        24
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "54e6dd0a18d0e8c228a5cd78ba679753f2b4dda7"
+    },
+    {
+      "original_row": 23433,
+      "row_id": "batch-548.md:16f78e2a8595:618",
+      "lesson": "L1936",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1936",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "22c861eb52d295574f9b1f0d0ebaab1282babd47",
+          "old": "مدخل: أخبار عاد وثمود",
+          "new": "مدخل: استئناف قصة ثمود",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-548.md",
+      "source_lines": [
+        618,
+        631
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "60cccb82835cf6ee5bc2e536d860fc165da8250c"
+    },
+    {
+      "original_row": 23552,
+      "row_id": "batch-549.md:64ff3a62f59f:1106",
+      "lesson": "L1940",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1940",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "00208dfab40fa503893ebb0088e8e17aabbf1362",
+          "old": "مدخل: سورة الرحمن عروس القرآن",
+          "new": "مدخل إلى سورة الرحمن",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-549.md",
+      "source_lines": [
+        1106,
+        1117
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "da51f41982fa80c31ff889805fc6b3d2434a2bb4"
+    },
+    {
+      "original_row": 24097,
+      "row_id": "batch-555.md:eb4c4bc0c011:17",
+      "lesson": "L1961",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1961",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "f5ac59f2ff2ffd4c178cdc2d1e513dd8c0e7122f",
+          "old": "مدخل: لقد أرسلنا رسلنا بالبينات",
+          "new": "مدخل: إرسال نوح وإبراهيم وتتابع الرسل",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-555.md",
+      "source_lines": [
+        17,
+        32
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "ef5437cda92989c9cf5007daabd45ede718e9a8f"
+    },
+    {
+      "original_row": 26272,
+      "row_id": "batch-580.md:a14e87b61d9e:23",
+      "lesson": "L2065",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2065",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            0
+          ],
+          "base_blob_sha": "d7a7bb84eb4adfc412591cf4bf5a5fdb9a1346a9",
+          "old": "ميل حمزة وحده في الباب",
+          "new": "إمالة حمزة والكسائي وضابطها",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-580.md",
+      "source_lines": [
+        23,
+        33
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "e979fa78f200a28fbecf72da7d9a34c2254b7c39"
+    },
+    {
+      "original_row": 5211,
+      "row_id": "batch-302.md:4c894768cb36:371",
+      "lesson": "L931",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L931",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "9d11a8fb9721e1a0b3c21e244cc1efad8b9e8098",
+          "old": "قاعدة الشكر: منك العذر ومنه الشكر",
+          "new": "قاعدة الشكر: ما يأتي منك يستوجب اعتذارًا، وما يأتي من الله يستوجب شكرًا",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-302.md",
+      "source_lines": [
+        371,
+        378
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "2b67ca6a7831f20fd63190bb6703f271c618cdf3"
+    },
+    {
+      "original_row": 7475,
+      "row_id": "batch-326.md:76049c39384a:438",
+      "lesson": "L1027",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1027",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "99dcbd1846cf65b336701c9a747b133bf7372082",
+          "old": "الظن بمعنى الشك للكافرين",
+          "new": "معنى الظن في سياق الآيتين",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-326.md",
+      "source_lines": [
+        438,
+        444
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "bf05308057d7d533540994597a335544c2c779c2"
+    },
+    {
+      "original_row": 7816,
+      "row_id": "batch-330.md:c1188798561c:648",
+      "lesson": "L1043",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1043",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "0839d93793afd6e3ff379a2ad49312805cab7ccf",
+          "old": "معنيا نعمة فرعون المدعاة",
+          "new": "وجهان في معنى النعمة التي امتنّ بها فرعون",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-330.md",
+      "source_lines": [
+        648,
+        654
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "8b871e162a1dacf5f648d523a9ec1fb0c7ee41af"
+    },
+    {
+      "original_row": 9119,
+      "row_id": "batch-346.md:235aa00cae9c:148",
+      "lesson": "L1106",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1106",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "856a321bf20d989e65c56f29fe7b8e7978e836b7",
+          "old": "فرضية القتال ونفور الطبع",
+          "new": "افتتاح الدرس",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-346.md",
+      "source_lines": [
+        148,
+        154
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "58bd6b0bde2fd22dd0da0aa15ab7c98209719c96"
+    },
+    {
+      "original_row": 9523,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:559",
+      "lesson": "L1129",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1129",
+          "layer": "l",
+          "path": [
+            "sec",
+            3,
+            0
+          ],
+          "base_blob_sha": "2f788e80e5141bc9f6159bea3e5d0976c3d8f9c1",
+          "old": "الواقف أمام الماء",
+          "new": "الرجوع بعد الاستئذان وصور الزيارة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-350.md",
+      "source_lines": [
+        559,
+        565
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292"
+    },
+    {
+      "original_row": 9527,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:587",
+      "lesson": "L1129",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1129",
+          "layer": "l",
+          "path": [
+            "sec",
+            4,
+            0
+          ],
+          "base_blob_sha": "2f788e80e5141bc9f6159bea3e5d0976c3d8f9c1",
+          "old": "الصبر وعدم الرضا",
+          "new": "ضوابط الزيارة وآداب مجلس الضيافة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-350.md",
+      "source_lines": [
+        587,
+        593
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292"
+    },
+    {
+      "original_row": 11590,
+      "row_id": "batch-392.md:ba33e16909af:67",
+      "lesson": "L1295",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1295",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "1e83231c11247fa702f475198de7ec56a9b7f772",
+          "old": "أصلا الخشوع: الحضور والتفهم",
+          "new": "الأصلان الأولان للخشوع: الحضور والتفهُّم",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-392.md",
+      "source_lines": [
+        67,
+        80
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "c5b47262da9d3bc4958b9c20a2a517e1e0c86b92"
+    },
+    {
+      "original_row": 32908,
+      "row_id": "batch-659.md:fc5ee609e424:1049",
+      "lesson": "L2627",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2627",
+          "layer": "l",
+          "path": [
+            "sec",
+            2,
+            0
+          ],
+          "base_blob_sha": "3df8c288b65be85ed2073b8de2a191d26d308072",
+          "old": "الدعاء وخاتمة الخطبة",
+          "new": "محاسبة النفس وحفظ الجوارح وخاتمة الخطبة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-659.md",
+      "source_lines": [
+        1049,
+        1054
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "d274b999017dc6bc34781857c3b63ceab0f9f929"
+    },
+    {
+      "original_row": 24240,
+      "row_id": "batch-556.md:66731d98d759:648",
+      "lesson": "L1968",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1968",
+          "layer": "l",
+          "path": [
+            "sec",
+            1,
+            0
+          ],
+          "base_blob_sha": "9904808393873fc8399adb151f3bab84f3fa4230",
+          "old": "سؤال السلامة والعافية",
+          "new": "كتب الله الغلبة لرسله",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-556.md",
+      "source_lines": [
+        648,
+        661
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "92489b6777e891775ef69e3d4264ea77f85fb838"
+    },
+    {
+      "original_row": 25066,
+      "row_id": "batch-564.md:fd9bb54a8f83:841",
+      "lesson": "L2004",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2004",
+          "layer": "l",
+          "path": [
+            "sec",
+            4,
+            0
+          ],
+          "base_blob_sha": "59a257db52970291fae6b69f8830cb1bfb49ab33",
+          "old": "قصة هود وعاد",
+          "new": "من ختام موقف السحرة إلى قصة إبراهيم والأمر بالتقوى",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-564.md",
+      "source_lines": [
+        841,
+        854
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "bfbe434f544a637045510751983444454262a9dd"
+    },
+    {
+      "original_row": 12794,
+      "row_id": "batch-423.md:e91a7e1bf18d:71",
+      "lesson": "L1417",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1417",
+          "layer": "l",
+          "path": [
+            "sec",
+            5,
+            0
+          ],
+          "base_blob_sha": "79a1930761f8a010383d6942d7bdd3a1c6a89c9e",
+          "old": "صاحب الغار وثمرات التقوى",
+          "new": "ثمرات التقوى والحث على الصدقة والدعاء",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-423.md",
+      "source_lines": [
+        71,
+        76
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "45ccc25f60fc9b1814dff2bc7bf70756281ea6c8"
+    },
+    {
+      "original_row": 13678,
+      "row_id": "batch-431.md:fb969b8c2745:270",
+      "lesson": "L1452",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1452",
+          "layer": "l",
+          "path": [
+            "sec",
+            2,
+            0
+          ],
+          "base_blob_sha": "8db39f6fd3af88a4f1b49a4fc8f7a7d33d72fa82",
+          "old": "يسر الشريعة وحفت الجنة بالمكاره",
+          "new": "يسر الشريعة ورسالة لمن يستثقل الطاعة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1452",
+          "layer": "l",
+          "path": [
+            "sec",
+            3,
+            0
+          ],
+          "base_blob_sha": "8db39f6fd3af88a4f1b49a4fc8f7a7d33d72fa82",
+          "old": "استثقال الطاعة وتذوق حلاوة العبادة",
+          "new": "الاستعانة بالله وحلاوة العبادة وحقيقة الحرية",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-431.md",
+      "source_lines": [
+        270,
+        274
+      ],
+      "evidence": "Report explicitly permits retitling; both existing sections read, corresponding messages covered without altering body or coordinates.",
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 14027,
+      "row_id": "batch-433.md:311928445edb:739",
+      "lesson": "L1460",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1460",
+          "layer": "l",
+          "path": [
+            "sec",
+            2,
+            0
+          ],
+          "base_blob_sha": "896152a54af34c1a9adcaca55d16a4aadcdcb2f9",
+          "old": "كدح الإنسان وملاقاة جزاء العمل",
+          "new": "كدح الإنسان وبشارة أصحاب اليمين",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1460",
+          "layer": "l",
+          "path": [
+            "sec",
+            3,
+            0
+          ],
+          "base_blob_sha": "896152a54af34c1a9adcaca55d16a4aadcdcb2f9",
+          "old": "بشارة أصحاب اليمين والحساب اليسير",
+          "new": "الحساب اليسير وأخذ الكتاب وراء الظهر",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1460",
+          "layer": "l",
+          "path": [
+            "sec",
+            4,
+            0
+          ],
+          "base_blob_sha": "896152a54af34c1a9adcaca55d16a4aadcdcb2f9",
+          "old": "أخذ الكتاب وراء الظهر والثبور",
+          "new": "إنكار البعث والحور بعد الكور والدعاء",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1460",
+          "layer": "l",
+          "path": [
+            "sec",
+            5,
+            0
+          ],
+          "base_blob_sha": "896152a54af34c1a9adcaca55d16a4aadcdcb2f9",
+          "old": "شؤم الفرح الباطل وإنكار الرجوع",
+          "new": "ختام الدعاء والسلام",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-433.md",
+      "source_lines": [
+        739,
+        745
+      ],
+      "evidence": "All four misaligned headings changed to match actual contiguous section topics, permitted in report. No section/paragraph positions changed.",
+      "site_applied": false,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 13533,
+      "row_id": "batch-430.md:20411c723b49:206",
+      "lesson": "L1447",
+      "status": "already_correct_verified",
+      "operations": [],
+      "source_report": "batch-430.md",
+      "source_lines": [
+        206,
+        210
+      ],
+      "evidence": "Current title already matches section content and no longer claims preceding hadith; verified exact current heading and text.",
+      "site_applied": false,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 12638,
+      "row_id": "batch-419.md:34eb10ee7431:89",
+      "lesson": "L1403",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1403",
+          "layer": "l",
+          "path": [
+            "sec",
+            3,
+            1
+          ],
+          "base_blob_sha": "344a995af48ee115dc4cc89539eb473cc9d09107",
+          "old": "لا تقل: إنني من عائلة نسيبة ومن قبيلة عريقة؛ فأين عملك لسنا -وإن كانت أوائلنا على شرف- على أحسابهم نتَّكل؛ ننظر ماذا صنع آباؤنا وأجدادنا. الآن المسلمون يقولون: في تاريخنا الإسلامي كذا وكذا، ونحن نفخر بتاريخنا ونفخر بما لدينا وبما عندنا وبأوائلنا؛ نقول: كونوا كذلك مثلهم. ابنوا كما بنى الآباء، عمِّروا كما عمَّر الآباء، قدِّموا كما قدَّم هؤلاء؛ فإنَّ الله سائلكم عن أعمالكم. أما أن نفخر بحضارتنا ونفخر ببلادنا دون أن نقدِّم لها شيئًا، فسنُسأل: ماذا قدَّمنا لدين الله ماذا قدَّمنا لبلادنا ماذا قدَّمنا لأمتنا ماذا قدَّمنا لأنفسنا ماذا قدَّمنا لأولادنا هذا ما سيسألهم اللهُ عز وجل عنه. وقد حذَّرنا النبي ﷺ من الفخر بالأحزاب، فقال عليه الصلاة والسلام، كما في صحيح الإمام مسلم من حديث أبي مالك الأشعري رضي الله عنه: «أربع في أمتي من أمور الجاهلية لا يتركهن: الفخر بالأحساب، والطعن في الأنساب، والاستسقاء بالنجوم، والنياحة» الفخر بالأحزاب: يفخرون بأحسابهم، ويقول: أنا ابن فلان وابن فلان ومن قبيلة فلان. والطعن في الأنساب: يطعن في نسب فلان ويتَّهمه في عرضه. والاستسقاء بالنجوم: يظن أن النجم ينفع أو يضر، والذي بيده النفع والضر هو الله سبحانه وتعالى.\nوالنياحة على الأموات، وهذا كثير في النساء، إلا من عفا الله عنها ووفَّقها لما يحب ويرضى: ﴿تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْـَٔلُونَ عَمَّا كَانُوا۟ يَعْمَلُونَ﴾ [البقرة: 134].\nيا أيها الإخوة الكرام، إن نوحًا عليه الصلاة والسلام وهو أول رسول بعثه الله، لبث في قومه ﴿أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًۭا﴾ [العنكبوت: 14] كما أخبرنا ربنا جل وعلا ودعا قومه سرًا وجهارًا وليلًا ونهارًا وبكل الوسائل وبشتى الطرق، فكان ولده من المغرقين الكافرين بالله رب العالمين، وزوجه كذلك؛ فهلكت زوجه وهلك ولده. ﴿ضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ كَفَرُوا۟ ٱمْرَأَتَ نُوحٍۢ وَٱمْرَأَتَ لُوطٍۢ ۖ كَانَتَا تَحْتَ عَبْدَيْنِ مِنْ عِبَادِنَا صَٰلِحَيْنِ فَخَانَتَاهُمَا فَلَمْ يُغْنِيَا عَنْهُمَا مِنَ ٱللَّهِ شَيْـًۭٔا وَقِيلَ ٱدْخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ﴾ [التحريم: 10]. لم يقل: هذه زوجة نبي، هذا ابن نبي؛ فما بالك أنت، وأنت دون ذلك بكثير هذا لا ينفعك إذًا بطَّأ بك عملك. وامرأة فرعون كانت إلى جواره، وسكنت معه وعاشت معه وهي زوجة -أو هي امرأته على الصحيح- قال الله: ﴿وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ﴾ [التحريم: 11]؛ فهي من الناجيات المفلحات التقيّات، وهي امرأة فرعون. «من بطَّأ به عمله لم يسرع به نسبه».\nأقول ما تسمعون وأستغفر الله لي ولكم. الحمد لله رب العالمين، وأشهد أن لا إله إلا الله وحده لا شريك له، وليُّ الصالحين، وأشهد أنَّ نبينا محمدًا عبده ورسوله، إمام المتقين. اللهم صلِّ على محمد وعلى آل محمد، كما صلَّيت على إبراهيم وعلى آل إبراهيم، وبارك على محمد وعلى آل محمد، كما باركت على إبراهيم وعلى آل إبراهيم، إنَّك حميد مجيد.\nأمَّا بعدُ: فيا عباد الله،",
+          "new": "لا تقل: إنني من عائلة نسيبة ومن قبيلة عريقة؛ فأين عملك لسنا -وإن كانت أوائلنا على شرف- على أحسابهم نتَّكل؛ ننظر ماذا صنع آباؤنا وأجدادنا. الآن المسلمون يقولون: في تاريخنا الإسلامي كذا وكذا، ونحن نفخر بتاريخنا ونفخر بما لدينا وبما عندنا وبأوائلنا؛ نقول: كونوا كذلك مثلهم. ابنوا كما بنى الآباء، عمِّروا كما عمَّر الآباء، قدِّموا كما قدَّم هؤلاء؛ فإنَّ الله سائلكم عن أعمالكم. أما أن نفخر بحضارتنا ونفخر ببلادنا دون أن نقدِّم لها شيئًا، فسنُسأل: ماذا قدَّمنا لدين الله ماذا قدَّمنا لبلادنا ماذا قدَّمنا لأمتنا ماذا قدَّمنا لأنفسنا ماذا قدَّمنا لأولادنا هذا ما سيسألهم اللهُ عز وجل عنه. وقد حذَّرنا النبي ﷺ من الفخر بالأحساب، فقال عليه الصلاة والسلام، كما في صحيح الإمام مسلم من حديث أبي مالك الأشعري رضي الله عنه: «أربع في أمتي من أمور الجاهلية لا يتركهن: الفخر بالأحساب، والطعن في الأنساب، والاستسقاء بالنجوم، والنياحة» الفخر بالأحساب: يفخرون بأحسابهم، ويقول: أنا ابن فلان وابن فلان ومن قبيلة فلان. والطعن في الأنساب: يطعن في نسب فلان ويتَّهمه في عرضه. والاستسقاء بالنجوم: يظن أن النجم ينفع أو يضر، والذي بيده النفع والضر هو الله سبحانه وتعالى.\nوالنياحة على الأموات، وهذا كثير في النساء، إلا من عفا الله عنها ووفَّقها لما يحب ويرضى: ﴿تِلْكَ أُمَّةٌۭ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْـَٔلُونَ عَمَّا كَانُوا۟ يَعْمَلُونَ﴾ [البقرة: 134].\nيا أيها الإخوة الكرام، إن نوحًا عليه الصلاة والسلام وهو أول رسول بعثه الله، لبث في قومه ﴿أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًۭا﴾ [العنكبوت: 14] كما أخبرنا ربنا جل وعلا ودعا قومه سرًا وجهارًا وليلًا ونهارًا وبكل الوسائل وبشتى الطرق، فكان ولده من المغرقين الكافرين بالله رب العالمين، وزوجه كذلك؛ فهلكت زوجه وهلك ولده. ﴿ضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ كَفَرُوا۟ ٱمْرَأَتَ نُوحٍۢ وَٱمْرَأَتَ لُوطٍۢ ۖ كَانَتَا تَحْتَ عَبْدَيْنِ مِنْ عِبَادِنَا صَٰلِحَيْنِ فَخَانَتَاهُمَا فَلَمْ يُغْنِيَا عَنْهُمَا مِنَ ٱللَّهِ شَيْـًۭٔا وَقِيلَ ٱدْخُلَا ٱلنَّارَ مَعَ ٱلدَّٰخِلِينَ﴾ [التحريم: 10]. لم يقل: هذه زوجة نبي، هذا ابن نبي؛ فما بالك أنت، وأنت دون ذلك بكثير هذا لا ينفعك إذًا بطَّأ بك عملك. وامرأة فرعون كانت إلى جواره، وسكنت معه وعاشت معه وهي زوجة -أو هي امرأته على الصحيح- قال الله: ﴿وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ﴾ [التحريم: 11]؛ فهي من الناجيات المفلحات التقيّات، وهي امرأة فرعون. «من بطَّأ به عمله لم يسرع به نسبه».\nأقول ما تسمعون وأستغفر الله لي ولكم. الحمد لله رب العالمين، وأشهد أن لا إله إلا الله وحده لا شريك له، وليُّ الصالحين، وأشهد أنَّ نبينا محمدًا عبده ورسوله، إمام المتقين. اللهم صلِّ على محمد وعلى آل محمد، كما صلَّيت على إبراهيم وعلى آل إبراهيم، وبارك على محمد وعلى آل محمد، كما باركت على إبراهيم وعلى آل إبراهيم، إنَّك حميد مجيد.\nأمَّا بعدُ: فيا عباد الله،",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-419.md",
+      "source_lines": [
+        89,
+        94
+      ],
+      "evidence": "Two exact contextual occurrences in same paragraph; the quoted hadith and title contain الأحساب. Corrected only report locus and exact related fields.",
+      "site_applied": false,
+      "source_blob_sha": "94a01af881accbfdd0e75a5f3ecdc91b88af82db"
+    },
+    {
+      "original_row": 6669,
+      "row_id": "batch-319.md:388e222bdd3e:244",
+      "lesson": "L997",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L997",
+          "layer": "l",
+          "path": [
+            "sec",
+            2,
+            0
+          ],
+          "base_blob_sha": "edd7a62afea42955ad463dc96528d3554995a0a1",
+          "old": "القصص الذي حدث الله رسوله",
+          "new": "القصص الذي حدّث اللهُ به رسولَه محمدًا ﷺ",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-319.md",
+      "source_lines": [
+        244,
+        250
+      ],
+      "evidence": "Report identifies exact wrong heading and supplies or explicitly permits a content-aligned title. Full section confirmed; title only, no body, anchor indices or references altered.",
+      "site_applied": false,
+      "source_blob_sha": "bebe8c4e21df6768916f446e7e6521a185e88f57"
+    },
+    {
+      "original_row": 21273,
+      "row_id": "batch-513.md:6f1ce3194a5b:330",
+      "lesson": "L1785",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1785",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "90f0e23aa15022015c00b0bad7b48cc12064839e",
+          "old": "وبعضهم ادعي العبقريه لرسول الله صلي الله",
+          "new": "وبعضهم ادعى العبقرية لرسول الله ﷺ وقالوا إنه لفرط ذكائه وتوقد ذهنه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1785",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "90f0e23aa15022015c00b0bad7b48cc12064839e",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1785",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "90f0e23aa15022015c00b0bad7b48cc12064839e",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-513.md",
+      "source_lines": [
+        330,
+        335
+      ],
+      "evidence": "Exact named location in section six; card q untouched.",
+      "site_applied": false,
+      "source_blob_sha": "aea4d6f3a305997f4c3fc2ae6e2ac823e554ad95"
+    },
+    {
+      "original_row": 25447,
+      "row_id": "batch-568.md:33f9e12ae946:945",
+      "lesson": "L2019",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2019",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "a"
+          ],
+          "base_blob_sha": "33feec29b717b87a60ffb5bb7e6bd2aedad307b1",
+          "old": "وهنا لفته لطيفه في قول ربنا: ﴿وقالا ٱلحمد لله﴾ (النمل: 15) ربما كان المتوقع ان تاتي الايه هكذا: ﴿ولقد ءاتينا داوۥد وسليمن علما ۖ وقالا ٱلحمد لله﴾",
+          "new": "هذا يدل على أن لهم دولة، ولهم مكانة، ولهم قوة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2019",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "sec"
+          ],
+          "base_blob_sha": "33feec29b717b87a60ffb5bb7e6bd2aedad307b1",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2019",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "p"
+          ],
+          "base_blob_sha": "33feec29b717b87a60ffb5bb7e6bd2aedad307b1",
+          "old": 0,
+          "new": 17,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-568.md",
+      "source_lines": [
+        945,
+        964
+      ],
+      "evidence": "Report exact source phrase under local Fath discussion; card q unchanged.",
+      "site_applied": false,
+      "source_blob_sha": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928"
+    },
+    {
+      "original_row": 25551,
+      "row_id": "batch-569.md:de094663e1a9:1341",
+      "lesson": "L2024",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2024",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "ec5fa3f448700ac26dbcc1ddc22ab3e6f1c04c3b",
+          "old": "وهنا قال ﴿لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا﴾ لم",
+          "new": "فالكذب هنا مخالفة ما في القلب لما نطق به اللسان",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2024",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "ec5fa3f448700ac26dbcc1ddc22ab3e6f1c04c3b",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2024",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "ec5fa3f448700ac26dbcc1ddc22ab3e6f1c04c3b",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-569.md",
+      "source_lines": [
+        1341,
+        1364
+      ],
+      "evidence": "Exact local source phrase of approved card; no content alteration.",
+      "site_applied": false,
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6"
+    },
+    {
+      "original_row": 25950,
+      "row_id": "batch-575.md:f4b8c5a58d43:635",
+      "lesson": "L2046",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2046",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "7f649e6b61f4a0048a240bfc86e5fd997a7aecb2",
+          "old": "وقال ﴿ذَٰلِكَ مِنْ أَنۢبَآءِ ٱلْغَيْبِ نُوحِيهِ إِلَيْكَ﴾",
+          "new": "فهناك مجموعة من مباحث علوم القرآن تتعلق بنزول القرآن الكريم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2046",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "7f649e6b61f4a0048a240bfc86e5fd997a7aecb2",
+          "old": 0,
+          "new": 9,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-575.md",
+      "source_lines": [
+        635,
+        658
+      ],
+      "evidence": "Exact source of temporal definition. Existing q ends with temporal criterion and no examples.",
+      "site_applied": false,
+      "source_blob_sha": "662c97e2b43ce22e302848cec2852ba31d825110"
+    },
+    {
+      "original_row": 26407,
+      "row_id": "batch-582.md:b50eacf90ef9:489",
+      "lesson": "L2074",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2074",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "639eebe3f7cddb356daee395cb6ca77afc977f99",
+          "old": "الحقيقه ان الترادف استعمله اللغويون واست",
+          "new": "الحقيقة أن الترادف استعمله اللغويون واستعمله الأصوليون",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2074",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "sec"
+          ],
+          "base_blob_sha": "639eebe3f7cddb356daee395cb6ca77afc977f99",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2074",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "639eebe3f7cddb356daee395cb6ca77afc977f99",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-582.md",
+      "source_lines": [
+        489,
+        505
+      ],
+      "evidence": "Unique literal complete requested phrase from section 2, paragraph 6.",
+      "site_applied": false,
+      "source_blob_sha": "11dd5c8de2b1b5199b9a03943d897f479f9faecb"
+    },
+    {
+      "original_row": 24732,
+      "row_id": "batch-561.md:b345688bacae:270",
+      "lesson": "L1989",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1989",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "5170af35b9591ce94c5991eb6660b4f696f45e4b",
+          "old": "إذا البركات والخيرات والأرزاق وزيادة الأموال وزيادة",
+          "new": "تقرر ما هو معروف في السور المكية، وقد عرفنا مرارًا أن السور المكية تتحدث عن ماذا؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1989",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "sec"
+          ],
+          "base_blob_sha": "5170af35b9591ce94c5991eb6660b4f696f45e4b",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1989",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "p"
+          ],
+          "base_blob_sha": "5170af35b9591ce94c5991eb6660b4f696f45e4b",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1989",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "q"
+          ],
+          "base_blob_sha": "5170af35b9591ce94c5991eb6660b4f696f45e4b",
+          "old": "قد عرفنا مرارًا أن السور المكية تتحدث عن ماذا؟ عن اصول العقيدة عن الإيمان بالله التوحيد وعن ذكر الرسالات النبوات وعن ذكر الإيمان باليوم الآخر.",
+          "new": "قد عرفنا مرارًا أن السور المكية تتحدث عن ماذا؟ عن أصول العقيدة عن الإيمان بالله التوحيد وعن ذكر الرسالات النبوات وعن ذكر الإيمان باليوم الآخر.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-561.md",
+      "source_lines": [
+        270,
+        281
+      ],
+      "evidence": "Exact body anchor and spelling correction in card; matching fw updated where present.",
+      "site_applied": false,
+      "source_blob_sha": "48db952f31dd78dd59b63f3e40814ddaf2484010"
+    },
+    {
+      "original_row": 24942,
+      "row_id": "batch-563.md:f5ea275ee62a:421",
+      "lesson": "L1998",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1998",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "035cf9bb4d99f149a384f4e3be197020ecddbbd8",
+          "old": "الشرك ليس عليه دليل لا من نقل",
+          "new": "استفاد من ذلك بعض العلماء أن الصلاة طريق من طرق الرزق",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1998",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "035cf9bb4d99f149a384f4e3be197020ecddbbd8",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1998",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "035cf9bb4d99f149a384f4e3be197020ecddbbd8",
+          "old": 0,
+          "new": 8,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1998",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "035cf9bb4d99f149a384f4e3be197020ecddbbd8",
+          "old": "استفاد من ذلك بعض العلماء أن الصلاة طريق من طرق الرزق وأن الصلاة سبب من أسباب توسيع الرزق بفضل الله سبحانه أو من سعه الأرزاق بفضل الله جل وعلا.",
+          "new": "استفاد من ذلك بعض العلماء أن الصلاة طريق من طرق الرزق وأن الصلاة سبب من أسباب توسيع الرزق بفضل الله سبحانه أو من سعة الأرزاق بفضل الله جل وعلا.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1998",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "d6a215fe77d3003ae19d1802a831caf4b0e43188",
+          "old": "استفاد من ذلك بعض العلماء أن الصلاة طريق من طرق الرزق وأن الصلاة سبب من أسباب توسيع الرزق بفضل الله سبحانه أو من سعه الأرزاق بفضل الله جل وعلا.",
+          "new": "استفاد من ذلك بعض العلماء أن الصلاة طريق من طرق الرزق وأن الصلاة سبب من أسباب توسيع الرزق بفضل الله سبحانه أو من سعة الأرزاق بفضل الله جل وعلا.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-563.md",
+      "source_lines": [
+        421,
+        434
+      ],
+      "evidence": "Exact body contains verse 20:132 and its explanation. Spelling repaired in all exact q copies including fw.",
+      "site_applied": false,
+      "source_blob_sha": "c531a899d773ca087b0633d66a5bea59849f33bf"
+    },
+    {
+      "original_row": 21817,
+      "row_id": "batch-523.md:6d8dabf35712:235",
+      "lesson": "L1823",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1823",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "68945235d8085b520d4e74869d4c7c81523d3d2e",
+          "old": "الأمر سيُوسَّد إلى غير أهله وأن الناس",
+          "new": "ما الذي يمنعكم أن تدخلوا في دين نوحٍ وأن تكونوا أسبق إلى الخير",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1823",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "sec"
+          ],
+          "base_blob_sha": "68945235d8085b520d4e74869d4c7c81523d3d2e",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1823",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "68945235d8085b520d4e74869d4c7c81523d3d2e",
+          "old": 0,
+          "new": 16,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1823",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "68945235d8085b520d4e74869d4c7c81523d3d2e",
+          "old": "ما الذي يمنعكم أن تدخلوا في دين نوحٍ وأن تكونوا أسبق إلى الخير وأن تكونوا أفضل ممن اتبع نوحًا، إن أهل الضلال دومًا لا يرضَون إلا أن يكونوا مقدَّمين متقدمين بزعمهم، وهيهات أن يكون لهم التقدم، فإنَّ الذي يقدّم ويؤخّر هو الله، والله هو المقدِّم والمؤخِّر سبحانه وتعالى.",
+          "new": "ما الذي يمنعكم أن تدخلوا في دين نوحٍ وأن تكونوا أسبق إلى الخير وأن تكونوا أفضل ممن اتبع نوحًا؟ ما المانع؟ إن أهل الضلال دومًا لا يرضَون إلا أن يكونوا مقدَّمين متقدمين بزعمهم، وهيهات أن يكون لهم التقدم، فإنَّ الذي يقدّم ويؤخّر هو الله، والله هو المقدِّم والمؤخِّر سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1823",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "890f893fd2a2c4c55d28ac9688c8d8a6aacae1a9",
+          "old": "ما الذي يمنعكم أن تدخلوا في دين نوحٍ وأن تكونوا أسبق إلى الخير وأن تكونوا أفضل ممن اتبع نوحًا، إن أهل الضلال دومًا لا يرضَون إلا أن يكونوا مقدَّمين متقدمين بزعمهم، وهيهات أن يكون لهم التقدم، فإنَّ الذي يقدّم ويؤخّر هو الله، والله هو المقدِّم والمؤخِّر سبحانه وتعالى.",
+          "new": "ما الذي يمنعكم أن تدخلوا في دين نوحٍ وأن تكونوا أسبق إلى الخير وأن تكونوا أفضل ممن اتبع نوحًا؟ ما المانع؟ إن أهل الضلال دومًا لا يرضَون إلا أن يكونوا مقدَّمين متقدمين بزعمهم، وهيهات أن يكون لهم التقدم، فإنَّ الذي يقدّم ويؤخّر هو الله، والله هو المقدِّم والمؤخِّر سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-523.md",
+      "source_lines": [
+        235,
+        248
+      ],
+      "evidence": "Exact contiguous excerpt from actual paragraph, including missing question; same matching fw updated if present.",
+      "site_applied": false,
+      "source_blob_sha": "b913146c1f033a916442b890f7f183412ba58243"
+    }
+  ],
+  "validation": {
+    "rows": 30,
+    "operations": 53,
+    "exact_main_guards": true,
+    "no_geometry_change": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "integration_policy": "Exact per-field guard; supersede previous anchor-only plan only if original card identity verified, no body/section coordinate shifting; if exact new value already present, idempotent."
+}

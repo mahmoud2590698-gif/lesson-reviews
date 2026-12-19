@@ -1,0 +1,456 @@
+{
+  "round": "pending-review",
+  "batch": 47,
+  "base_review_head": "4a4287d36c498b308606bad3ed35e13b40fb6a9f",
+  "observed_utc": "2026-12-16T02:43:03.160634+00:00",
+  "first_original_row": 1750,
+  "last_original_row": 1767,
+  "reviewed": 17,
+  "closed": 10,
+  "partial": 5,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 14,
+  "site_applied": 0,
+  "next_original_row": 1768,
+  "evidence_by_lesson": {
+    "L164": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L164/",
+        "sha256": "a6b7682b62c5ec008ff53c34940102e76058f54abb5ba732ceecb1611d605538"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L164.json",
+        "sha256": "902b644654f564459b04c458527effc97dc7fce667f2fbaca57561555406c67a"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L164.json",
+        "sha256": "62134e281f116bcd6cd32fb0829d40d964079a9d18a53cbf0da39b06dbef7202"
+      }
+    },
+    "L166": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L166/",
+        "sha256": "2a03171a41b9bb58824fda1a5e60b498a1e70616f3f0e09e97a27c5a5b82c476"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L166.json",
+        "sha256": "3aae8a83d7a588d5937538cb8a407341791e18ce73dc3226c59da4486879ad8b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L166.json",
+        "sha256": "4a6d09fff16517cfffb607762acafec252a1be4b6e91a5c0e12ad7a7140ea378"
+      }
+    },
+    "L168": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L168/",
+        "sha256": "639824c24a8ffc122a8df9e428fd63d336f1235b7aeb69833948317974808f22"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L168.json",
+        "sha256": "7327e871b74cb7d8ee1d2f5b0afad252d3d28f63fd8f148a9e15c7d323c5a0ad"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L168.json",
+        "sha256": "d4a6032d475dee62d4c0b878ece37b03ba3b208e9531d9321f4b24550a334e53"
+      }
+    },
+    "L165": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L165/",
+        "sha256": "a6edc74bb5959342c06b6b1f02d1278941ec5d9b518cb2d4684e8dcc4af7cdf3"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L165.json",
+        "sha256": "c9aa66bf789775b1053299255e9a89a732a03ac59ccbb0333b180edff28eaed2"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L165.json",
+        "sha256": "2fd18a3411e802f4f49391e1e53b0dc48cd8627e4acfe4d8a19ecfe2a7ed0420"
+      }
+    },
+    "L167": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L167/",
+        "sha256": "03ce371f6823ca8720e19b6da481ec516dc06da82bc97901157b335f06957fe6"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L167.json",
+        "sha256": "699531640e48af0b81db673da2cb09d8c2c25f4b2eea2283a72217b62c66043f"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L167.json",
+        "sha256": "78c954b104c1264790bfc0d369dba791c80497cba0098eb881cae4020e34d49d"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1750,
+      "row_id": "batch-116.md:fab1c57f00da:27",
+      "lesson": "L164",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L164/index.html#L104) يبدأ بـ«أحد رجلين»، لكن النص لا يعلن الانتقال إلى الثاني، فيوصل «لا يريد أن يثبت المشيئة» بكلام الأول الذي **يثبتها**. السياق قبل وبعد الفقرة يفرّق بينهما. ده خلل في فصل القولين؛ صيغة الانتقال نفسها تُراجع بالسماع.\n\n**قديم ولا نتيجة تصحيح؟** نسخة 7 ديسمبر فيها بالفعل «لا من الياء» في [L162](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L162/index.html#L72) والانتقال الملتبس في [L164](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L164/index.html#L108). أما تصحيح صيغة المد في L164 فظاهر في النسخة الحالية، لكنه لم يصل إلى الخلاصة.\n\nمراجعة GitHub فقط. لا تعديل ولا اختبار ولا دمج. التالي **L165–L168**.",
+      "status": "listening",
+      "decision": "قسم تفسير الإذن بالعلم: الظاهر يجمع «وأنه يثبت مشيئة الله» مع «لأنه لا يريد أن يثبت المشيئة». السياق يميز مذهبين ويمنع نسبة النفي إلى الأول؛ لا يمكن تعيين لفظ الانتقال أو حد بدايته بالسياق وحده. يُعلَّق التفريغ للسماع دون إضافة كلام.",
+      "evidence_lessons": [
+        "L164"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1751,
+      "row_id": "batch-117.md:cbd41fb6b3b1:1/P3-3",
+      "lesson": "L166 / L168",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر: L168 فيه سبعة إقحامات لآية النحل: 103 وسط الكلام عن الأسماء الأعجمية.** الآية نفسها صحيحة، لكن موضعها يقطع الجملة، وانتقل الخلل من المتن إلى الفائدة. وفي L166 خلل في حدود الاقتباس يوهم بأن ابن القيم يتبنّى قولًا هو يردّه.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص إنذار لا موضع مستقل؛ أحكامه موثقة في 1756 و1764 دون عد مزدوج.",
+      "evidence_lessons": [
+        "L166",
+        "L168"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1752,
+      "row_id": "batch-117.md:cbd41fb6b3b1:6",
+      "lesson": "L165",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L97): شرح «لا يؤوده» يطبع «آدني كذا أودًا **يأيد**». وفي الفقرة التالية اتصلح نقل ابن فارس إلى **«آدني الشيء يؤودني»**. بقي ضبط الصيغة في الشرح الأول لازمًا حتى لا تختلط مادة **الأَوْد** بمادة **الأَيْد** التي بعدها. [مقاييس اللغة](<https://ablibrary.net/book_content/b/8056/157?lang=ar&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "مادة الأَوْد بمعنى الثقل. «يأيد» باقية في المثال الأول، بينما نقل ابن فارس الملاصق صحيح. التصويب المحلي في صيغة المضارع لا يطال مادة الأَيْد.",
+      "evidence_lessons": [
+        "L165"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/8056/157?lang=ar",
+        "https://ar.wikisource.org/wiki/لسان_العرب/أبا-أمس"
+      ],
+      "proposals": [
+        {
+          "scope": "L165 sec[5][1]",
+          "before": "آدني كذا أودا يأيد",
+          "after": "آدني كذا أَوْدًا يؤود",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1753,
+      "row_id": "batch-117.md:cbd41fb6b3b1:7",
+      "lesson": "L165",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [نقل مختار الصحاح](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L101): في تفسير «بأيد» طُبع **«آد يأيد»** بدل **«آد يئيد»**. وبعده [في كلام الرازي عن الأزهري](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L102) طُبع **«بمعنى المصدّق»** بدل **«بمعنى المصدر»**. هنا الخطأ يمس أصل الاستدلال اللغوي، مش مجرد تشكيل. [مختار الصحاح، مادة يدي](<https://ablibrary.net/book_content/b/4047/380?utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "تصحيفان في نقل مختار الصحاح في مادة يدي: «يئيد» من القوة، و«المصدر» لفظ الرازي في حكاية الأزهري.",
+      "evidence_lessons": [
+        "L165"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/4047/380"
+      ],
+      "proposals": [
+        {
+          "scope": "L165 sec[6][1]",
+          "before": "وهو مصدر آد يأيد إذا قوي",
+          "after": "وهو مصدر آد يَئِيد إذا قوي",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L165 sec[6][1]",
+          "before": "في الأيد بمعنى المصدق",
+          "after": "في الأيد بمعنى المصدر",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1754,
+      "row_id": "batch-117.md:cbd41fb6b3b1:8",
+      "lesson": "L165",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L79): «بدل من **وأو**» تتكرر في [سياق النفي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L80) و[نقل صيغة الإثبات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L88). الصواب **واو**، ويُحفظ فرق أبي حيان: همزة «أحد» في المثال المثبت منقلبة عن واو عنده، وهمزة «أحد» المختص بالنفي أصلية. [تحفة الأريب](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "ثبتت كتابة «وأو» خمس مرات في القسمين؛ كل موضع يعني اسم حرف الواو، مع بقاء الفرق بين همزة النفي الأصلية والمبدلة في نحو الإثبات المذكور. لا استبدال عام خارج القسمين.",
+      "evidence_lessons": [
+        "L165"
+      ],
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "proposals": [
+        {
+          "scope": "L165 sec[2][1]",
+          "before": "وهمزته بدل من وأو أصله وحد",
+          "after": "وهمزته بدل من واو، أصله وحد",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L165 sec[2][1]",
+          "before": "وليست بدلًا من وأو فهو مؤلف",
+          "after": "وليست بدلًا من واو، فهو مؤلف",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L165 sec[3][1]",
+          "before": "قال وهمزته بدل من وأو، يعني",
+          "after": "قال وهمزته بدل من واو، يعني",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L165 sec[3][1]",
+          "before": "وليست بدلًا من وأو، يعني",
+          "after": "وليست بدلًا من واو، يعني",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L165 sec[3][1]",
+          "before": "ولا منقلبة عن وأو",
+          "after": "ولا منقلبة عن واو",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1755,
+      "row_id": "batch-117.md:cbd41fb6b3b1:9",
+      "lesson": "L165",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L165/index.html#L85): آخر قسم النفي فقرة مستقلة فيها حرف **«إ»** فقط، قبل عنوان القسم التالي. بقايا تفريغ موجودة كذلك في النسخة السابقة؛ لا مبرر لإبقائها سطرًا مطبوعًا.\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "لم يعد الحرف «إ» فقرة قائمة بنفسها، لا في ختام القسم ولا في المقطع المعروض؛ لا تصحيح جديد.",
+      "evidence_lessons": [
+        "L165"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1756,
+      "row_id": "batch-117.md:cbd41fb6b3b1:12",
+      "lesson": "L166",
+      "original_location": "الفقرة الأول",
+      "report": "1. [آخر الفقرة الأولى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L166/index.html#L76) ثم [أول الفقرة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L166/index.html#L77): الاقتباس الجديد يبدأ بـ«وقال يجب أن تكون الآية… من باب المقلوب» بعد تسمية ابن القيم، فيبدو أنه قوله. في الرسالة هو **يحكي اعتراض غيره** ثم يردّه بـ«ومعاذ الله…». المطلوب تمييز الحكاية من الرد، لا تغيير تفسير مجاهد. [رسالة ابن القيم إلى أحد إخوانه](<https://khzanah.com/books/6666?utm_source=chatgpt.com>)\n",
+      "status": "structural",
+      "decision": "أعد فصل حدود حكاية ابن القيم: «وقال يجب...» متصل بوصف صاحب الاعتراض، أما «ومعاذ الله» فمن الرد. يُبيَّن ذلك بعلامات الاقتباس أو تعليق تحريري مستقل، لا بكلام يُنسب للشيخ.",
+      "evidence_lessons": [
+        "L166"
+      ],
+      "comparison_refs": [
+        "https://khzanah.com/books/6666"
+      ]
+    },
+    {
+      "original_row": 1758,
+      "row_id": "batch-117.md:cbd41fb6b3b1:14",
+      "lesson": "L166",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L166/index.html#L84): في نقل الزمخشري طُبع «يا أصحاب كتاب **الشرع**» بدل «يا أصحاب كتاب **الشرّ**»، وهو المقابل لـ«كتاب الخير». [الكشاف، الإسراء: 71](<https://www.altafsir.com/Tafasir.asp?LanguageId=1&amp;UserProfile=0&amp;tAyahNo=71&amp;tDisplay=yes&amp;tMadhNo=1&amp;tSoraNo=17&amp;tTafsirNo=2&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "الكشاف يقابل كتاب الخير بكتاب الشرّ. تصحيح محلي داخل الاقتباس.",
+      "evidence_lessons": [
+        "L166"
+      ],
+      "comparison_refs": [
+        "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=71&LanguageID=1&MadhabNo=1&SoraNo=17&TafsirNo=2"
+      ],
+      "proposals": [
+        {
+          "scope": "L166 sec[3][1]",
+          "before": "يا أصحاب كتاب الخير ويا أصحاب كتاب الشرع",
+          "after": "يا أصحاب كتاب الخير ويا أصحاب كتاب الشرّ",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1759,
+      "row_id": "batch-117.md:cbd41fb6b3b1:15",
+      "lesson": "L166",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L166/index.html#L117): الوجه الثالث عند ابن عاشور هو **مُؤْلَم** بفتح اللام، اسم مفعول. من غير ضبط، يظهر مطابقًا للوجه الأول **مُؤْلِم** بكسرها، فتعدّ الصفحة ثلاثة أوجه ولا تُظهر الفرق بين اثنين منها. وفي [نفس النقل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L166/index.html#L104) «خيل قد **لفت** لها» والصواب «خيل قد **دلفت** لها». [التحرير والتنوير، البقرة: 10](<https://www.islamweb.net/ar/library/content/61/45/jquery.cookie.js?utm_source=chatgpt.com>)\n\n",
+      "status": "closed_new_confirmed",
+      "decision": "ابن عاشور يورد البيت بدال «دلفت»، ويفرّق بين مُؤْلِم ومُؤْلَم. في نقل الوجه المفعولي ثبتت أيضًا كسرة لام «مُفعِل» وخالفها المصدر: «مُفعَل». ضبط هذه الجملة وحدها يحفظ الوجه الآخر.",
+      "evidence_lessons": [
+        "L166"
+      ],
+      "comparison_refs": [
+        "https://quran.com/ar/2%3A10/tafsirs/arabic-tanweer-tafseer"
+      ],
+      "proposals": [
+        {
+          "scope": "L166 sec[6][1]",
+          "before": "وخيل قد لفت لها بخيل",
+          "after": "وخيل قد دلفت لها بخيل",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L166 sec[7][1]",
+          "before": "أن الرباعية بمعنى مُفعِل وأصله عذاب مؤلم بصيغة اسم المفعول",
+          "after": "أن الرباعية بمعنى مُفعَل وأصله عذاب مُؤْلَم بصيغة اسم المفعول",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1760,
+      "row_id": "batch-117.md:cbd41fb6b3b1:18",
+      "lesson": "L167",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L167/index.html#L74): طُبع «أوّاب رجع» و«أوّبي **سبحت**». نص أبي حيان يشرح **«أوّاب: رجّاع»** و**«أوّبي: سبّحي»**. الثانية فعل أمر كما يقول الدرس نفسه؛ إبقاؤها ماضيًا يفسد المثال. [تحفة الأريب](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "القرينة داخل الفقرة نفسها، ولفظ تحفة الأريب: أوّاب بمعنى رجّاع وأوّبي بمعنى سبّحي. ضبط النقل الآتي بعد بيان صيغة الأمر دون المساس بشرح الرجوع.",
+      "evidence_lessons": [
+        "L167"
+      ],
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "proposals": [
+        {
+          "scope": "L167 sec[0][1]",
+          "before": "أواب رجع. وقال أوبي سبحت",
+          "after": "أوّاب: رجّاع. وقال: أوّبي: سبّحي",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1761,
+      "row_id": "batch-117.md:cbd41fb6b3b1:19",
+      "lesson": "L167",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L167/index.html#L93): تغيّر نص الكشاف إلى «الاستعمال **المهملة** من **كومه** مهملا». الصواب: «كما أخرج الاستعمال **المهمل من كونه مهملًا**». ده المثال اللي يشرح كيف تصير الكلمة الأعجمية عربية بالاستعمال. [الكشاف، الزمر: 63](<https://beta.tafsir.app/kashaf/39/63?utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "الكشاف في الزمر:63 يثبت «الاستعمال المهمل من كونه مهملا». أصل الفقرة محفوظ.",
+      "evidence_lessons": [
+        "L167"
+      ],
+      "comparison_refs": [
+        "https://quran-tafsir.net/zamakhshary/sura39-aya63.html"
+      ],
+      "proposals": [
+        {
+          "scope": "L167 sec[4][1]",
+          "before": "كما أخرج الاستعمال المهملة من كومه مهملا",
+          "after": "كما أخرج الاستعمال المهمل من كونه مهمَلًا",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1762,
+      "row_id": "batch-117.md:cbd41fb6b3b1:20",
+      "lesson": "L167",
+      "original_location": "الحاشية [10]",
+      "report": "3. [الطور: 21](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L167/index.html#L97): اتصلحت **أَلِتْنَاهُمْ** بالكسر في الشرح، لكن الاقتباس الملاصق والحاشية [10] لسه بالفتح. وفي [إعادة الشاهد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L167/index.html#L98) يشرح كسر ابن كثير بعد مثال مطبوع بالفتح وحده. يُعرض الوجهان متجاورين مع اسم القارئ. [الدر المصون](<https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=21&amp;FromMainTafsir=1&amp;LanguageID=1&amp;MadhabNo=2&amp;SoraNo=52&amp;TafsirNo=79&amp;utm_source=chatgpt.com>)\n",
+      "status": "partial",
+      "decision": "لفظ الكسر صحيح في كلام الشرح، لكن الشاهد الملحق بشرح الكسر وحاشية 10 بالفتح؛ يُبيَّن مرجع الكسر دون تغيير شاهد حفص الأول. لا تُسوّى شواهد الفتح والكسر ولا يُجزم بحدود إعادة التلاوة دون سماع.",
+      "evidence_lessons": [
+        "L167"
+      ],
+      "comparison_refs": [
+        "https://tafsir.app/aldur-almasoon/52/21"
+      ]
+    },
+    {
+      "original_row": 1763,
+      "row_id": "batch-117.md:cbd41fb6b3b1:21",
+      "lesson": "L167",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الحجرات: 14](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L167/index.html#L97): فرّق بين **يَلِتْكُم** بلا همز، و**يَأْلِتْكُم** بالهمز لأبي عمرو ويعقوب، و**يَالِتْكُم** بالألف عند تخفيف الهمزة. الصفحة تسوّي الأخير بالأول، مع أن الإبدال غير الحذف. [تحبير التيسير لابن الجزري](<https://app.turath.io/book/5556?page=474&amp;utm_source=chatgpt.com>)\n\n",
+      "status": "partial",
+      "decision": "النص يثبت نسبة الهمز للبصريين، لكنه يرسم الإبدال مثل الحذف. يُميَّز في شرح الأداء: يَأْلِتْكُم، وإبدال همزته ألفًا، ويَلِتْكُم بلا همز. لا تُستبدل شواهد حفص، وتكرارات التلاوة للسماع.",
+      "evidence_lessons": [
+        "L167"
+      ],
+      "comparison_refs": [
+        "https://books.rafed.net/view/1106/page/312"
+      ]
+    },
+    {
+      "original_row": 1764,
+      "row_id": "batch-117.md:cbd41fb6b3b1:24",
+      "lesson": "L168",
+      "original_location": "المقتطف 602",
+      "report": "1. [النحل: 103](https://quran.com/16/103) تقطع كلام الأسماء **7 مرات في المتن**: مرتان عند [آزر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L110)، ومرتان عند [إبراهيم وآزر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L111)، ومرتان عند [طالوت](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L112)، ومرة عند [خلاصة القاعدة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L114). وموجودة أيضًا **مرتين في [المقتطف 602](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L168.json)**، ومرة في [الفائدة المعروضة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L59). المقابلة داخل الفقرة نفسها تُظهر التركيب السليم: **«اسم أعجمي»**. إصلاح المتن وحده يترك نسخًا من الإقحام.\n",
+      "status": "partial",
+      "decision": "سبعة إقحامات في متن الأسماء في HTML وsec[6][1]. النسخة الحالية من ls للمقتطف 602 سليمة في الموضعين وتثبت «اسم أعجمي»؛ لا تُمس. تُستعمل قرينة المقتطف في موضعيه، وتبقى استعادة الوصل الحرفي لسائر المواضع معلقة حتى ثبوته، ولا تُحذف فقرة شرح.",
+      "evidence_lessons": [
+        "L168"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/103"
+      ]
+    },
+    {
+      "original_row": 1765,
+      "row_id": "batch-117.md:cbd41fb6b3b1:25",
+      "lesson": "L168",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L81): في حكاية كلام الزمخشري، طُبع «أن يقول لهم **فسقوا**» والمصدر **«افسقوا»**، صيغة أمر. ولازم يبقى معها القيد **«وهذا لا يكون»**؛ الكلام مثال فرضي مرفوض، مش تقريرًا أن الله يأمر بالفسق. [البحر المحيط، الإسراء: 16](<https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=16&amp;MadhabNo=2&amp;SoraNo=17&amp;TafsirNo=19&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "النقل عن الكشاف يقتضي صيغة الأمر «افسقوا» في الفرض المردود. أبقي القيد «وهذا لا يكون» والشرح بعده.",
+      "evidence_lessons": [
+        "L168"
+      ],
+      "comparison_refs": [
+        "https://tafsir.app/kashaf/17/16",
+        "https://quran-tafsir.net/hayyan/sura17-aya16.html"
+      ],
+      "proposals": [
+        {
+          "scope": "L168 sec[2][1]",
+          "before": "أن يقول لهم فسقوا. وهذا لا يكون",
+          "after": "أن يقول لهم: افسقوا. وهذا لا يكون",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1766,
+      "row_id": "batch-117.md:cbd41fb6b3b1:26",
+      "lesson": "L168",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L85): «دلالة النذير على النذير» اتصلحت إلى **«دلالة النظير على النظير»**. لكن المثال المطبوع بعدها «أمرته فأساء **إليه**» لا يطابق نقل أبي حيان: «أمرته فأساء **إليَّ**». تغيير الضمير يغيّر طرف المثال. [البحر المحيط](<https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=16&amp;MadhabNo=2&amp;SoraNo=17&amp;TafsirNo=19&amp;utm_source=chatgpt.com>)\n",
+      "status": "partial",
+      "decision": "المثال في البحر المحيط بضمير المتكلم «إليّ»، و«إليه» تتكرر في حكاية الشيخ وشرحه. يمكن بيان نص المصدر في هامش؛ لا نحول ضمائر جميع الأمثلة قبل السماع.",
+      "evidence_lessons": [
+        "L168"
+      ],
+      "comparison_refs": [
+        "https://quran-tafsir.net/hayyan/sura17-aya16.html"
+      ]
+    },
+    {
+      "original_row": 1767,
+      "row_id": "batch-117.md:cbd41fb6b3b1:27",
+      "lesson": "L168",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الموضع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L168/index.html#L109): «وأما هشام فاختلف عنه فقد اختلف عن طيب» جملة مقطوعة قبل الانتقال إلى طه. **القصر ثابت لابن ذكوان، وعن هشام وجهان في نقل الداني**. لا تُحذف الإشارة إلى هشام؛ يُحرّر عرض الوجهين بدل ترك العبارة ناقصة. [جامع البيان للداني](<https://ablibrary.net/book_content/b/8359/190?utm_source=chatgpt.com>)\n\n**القديم والجديد:** الإقحامات السبعة موجودة بالفعل في [نسخة L168 يوم 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L168/index.html#L113)، فلا أنسبها للتصحيح الأخير. وثبتت إصلاحات جزئية في الأود، وكسر «أَلِتْناهم»، ولفظ «النظير»، لكن بقيت المواضع المذكورة.\n\nمراجعة GitHub فقط، من غير تعديل أو اختبار أو دمج. التالي **L169–L172**.",
+      "status": "partial",
+      "decision": "الداني ينقل القصر لابن ذكوان ووجهي المد والقصر عن هشام في الفتح:29. يمكن إثبات ذلك في تعليق وفصل بدء شرح أزري؛ لا تخمين للفظ بعد «فقد اختلف عن».",
+      "evidence_lessons": [
+        "L168"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/8359/190"
+      ]
+    }
+  ]
+}

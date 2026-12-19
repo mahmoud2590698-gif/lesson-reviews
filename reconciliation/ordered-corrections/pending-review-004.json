@@ -1,0 +1,3022 @@
+{
+  "round": "pending-review",
+  "batch": "004",
+  "triage_first": 69,
+  "triage_last": 689,
+  "triaged": 500,
+  "next_triage_row": 691,
+  "next_live_review_row": 99,
+  "triage_counts": {
+    "مقابلة النص والمصدر": 352,
+    "سماع": 138,
+    "بند مركّب / طبقة عرض": 10
+  },
+  "triage_rows": [
+    {
+      "row": 69,
+      "lesson_group": "L299",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 70,
+      "lesson_group": "L299",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 71,
+      "lesson_group": "L299",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 73,
+      "lesson_group": "L300",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 74,
+      "lesson_group": "L300",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 75,
+      "lesson_group": "L301",
+      "route": "سماع"
+    },
+    {
+      "row": 76,
+      "lesson_group": "L301",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 77,
+      "lesson_group": "L301",
+      "route": "سماع"
+    },
+    {
+      "row": 78,
+      "lesson_group": "L302",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 80,
+      "lesson_group": "L302",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 82,
+      "lesson_group": "L303",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 83,
+      "lesson_group": "L303",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 84,
+      "lesson_group": "L303",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 85,
+      "lesson_group": "L303",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 87,
+      "lesson_group": "L2662",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 89,
+      "lesson_group": "L2662",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 91,
+      "lesson_group": "L392",
+      "route": "سماع"
+    },
+    {
+      "row": 92,
+      "lesson_group": "L392",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 93,
+      "lesson_group": "L392",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 94,
+      "lesson_group": "L392",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 95,
+      "lesson_group": "L385",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 96,
+      "lesson_group": "L385",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 97,
+      "lesson_group": "L385",
+      "route": "سماع"
+    },
+    {
+      "row": 98,
+      "lesson_group": "L385",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 99,
+      "lesson_group": "L366",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 100,
+      "lesson_group": "L366",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 101,
+      "lesson_group": "L366",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 102,
+      "lesson_group": "L366",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 104,
+      "lesson_group": "L365",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 105,
+      "lesson_group": "L365",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 106,
+      "lesson_group": "L365",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 107,
+      "lesson_group": "L365",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 108,
+      "lesson_group": "L360",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 109,
+      "lesson_group": "L360",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 110,
+      "lesson_group": "L360",
+      "route": "سماع"
+    },
+    {
+      "row": 112,
+      "lesson_group": "L395",
+      "route": "سماع"
+    },
+    {
+      "row": 113,
+      "lesson_group": "L395",
+      "route": "سماع"
+    },
+    {
+      "row": 114,
+      "lesson_group": "L395",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 115,
+      "lesson_group": "L395",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 116,
+      "lesson_group": "L350",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 117,
+      "lesson_group": "L350",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 118,
+      "lesson_group": "L350",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 119,
+      "lesson_group": "L350",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 121,
+      "lesson_group": "L287",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 122,
+      "lesson_group": "L287",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 123,
+      "lesson_group": "L287",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 124,
+      "lesson_group": "L287",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 126,
+      "lesson_group": "L288",
+      "route": "سماع"
+    },
+    {
+      "row": 127,
+      "lesson_group": "L288",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 129,
+      "lesson_group": "L289",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 130,
+      "lesson_group": "L289",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 131,
+      "lesson_group": "L289",
+      "route": "سماع"
+    },
+    {
+      "row": 132,
+      "lesson_group": "L289",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 133,
+      "lesson_group": "L290",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 134,
+      "lesson_group": "L290",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 136,
+      "lesson_group": "L290",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 139,
+      "lesson_group": "L291",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 140,
+      "lesson_group": "L291",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 141,
+      "lesson_group": "L291",
+      "route": "سماع"
+    },
+    {
+      "row": 143,
+      "lesson_group": "L292",
+      "route": "سماع"
+    },
+    {
+      "row": 144,
+      "lesson_group": "L292",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 145,
+      "lesson_group": "L292",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 146,
+      "lesson_group": "L293",
+      "route": "سماع"
+    },
+    {
+      "row": 147,
+      "lesson_group": "L293",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 148,
+      "lesson_group": "L293",
+      "route": "سماع"
+    },
+    {
+      "row": 149,
+      "lesson_group": "L293",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 150,
+      "lesson_group": "L294",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 151,
+      "lesson_group": "L294",
+      "route": "سماع"
+    },
+    {
+      "row": 152,
+      "lesson_group": "L294",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 153,
+      "lesson_group": "L294",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 155,
+      "lesson_group": "L297",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 156,
+      "lesson_group": "L297",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 157,
+      "lesson_group": "L297",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 158,
+      "lesson_group": "L297",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 159,
+      "lesson_group": "L296",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 160,
+      "lesson_group": "L296",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 161,
+      "lesson_group": "L296",
+      "route": "سماع"
+    },
+    {
+      "row": 162,
+      "lesson_group": "L296",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 163,
+      "lesson_group": "L2613",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 164,
+      "lesson_group": "L2613",
+      "route": "سماع"
+    },
+    {
+      "row": 165,
+      "lesson_group": "L2613",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 166,
+      "lesson_group": "L2613",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 167,
+      "lesson_group": "L2614",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 168,
+      "lesson_group": "L2614",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 170,
+      "lesson_group": "L2614",
+      "route": "سماع"
+    },
+    {
+      "row": 173,
+      "lesson_group": "L2616",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 175,
+      "lesson_group": "L2616",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 176,
+      "lesson_group": "L2617",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 177,
+      "lesson_group": "L2617",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 179,
+      "lesson_group": "L2617",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 180,
+      "lesson_group": "L314",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 181,
+      "lesson_group": "L314",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 182,
+      "lesson_group": "L314",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 183,
+      "lesson_group": "L314",
+      "route": "سماع"
+    },
+    {
+      "row": 185,
+      "lesson_group": "L315",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 186,
+      "lesson_group": "L315",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 187,
+      "lesson_group": "L315",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 189,
+      "lesson_group": "L316",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 190,
+      "lesson_group": "L316",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 191,
+      "lesson_group": "L316",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 192,
+      "lesson_group": "L316",
+      "route": "سماع"
+    },
+    {
+      "row": 193,
+      "lesson_group": "L317",
+      "route": "سماع"
+    },
+    {
+      "row": 194,
+      "lesson_group": "L317",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 195,
+      "lesson_group": "L317",
+      "route": "سماع"
+    },
+    {
+      "row": 196,
+      "lesson_group": "L317",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 197,
+      "lesson_group": "L277",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 198,
+      "lesson_group": "L277",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 199,
+      "lesson_group": "L277",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 200,
+      "lesson_group": "L277",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 201,
+      "lesson_group": "L278",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 202,
+      "lesson_group": "L278",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 203,
+      "lesson_group": "L278",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 204,
+      "lesson_group": "L278",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 206,
+      "lesson_group": "L279",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 207,
+      "lesson_group": "L279",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 208,
+      "lesson_group": "L279",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 209,
+      "lesson_group": "L279",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 210,
+      "lesson_group": "L280",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 211,
+      "lesson_group": "L280",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 212,
+      "lesson_group": "L280",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 213,
+      "lesson_group": "L280",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 214,
+      "lesson_group": "L281",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 215,
+      "lesson_group": "L281",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 216,
+      "lesson_group": "L281",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 217,
+      "lesson_group": "L281",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 218,
+      "lesson_group": "L282",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 219,
+      "lesson_group": "L282",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 220,
+      "lesson_group": "L282",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 221,
+      "lesson_group": "L282",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 223,
+      "lesson_group": "L283",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 224,
+      "lesson_group": "L283",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 225,
+      "lesson_group": "L283",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 226,
+      "lesson_group": "L283",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 227,
+      "lesson_group": "L284",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 228,
+      "lesson_group": "L284",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 229,
+      "lesson_group": "L284",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 230,
+      "lesson_group": "L284",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 231,
+      "lesson_group": "L285",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 232,
+      "lesson_group": "L285",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 233,
+      "lesson_group": "L285",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 234,
+      "lesson_group": "L285",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 235,
+      "lesson_group": "L286",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 236,
+      "lesson_group": "L286",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 237,
+      "lesson_group": "L286",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 238,
+      "lesson_group": "L286",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 240,
+      "lesson_group": "L1763",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 241,
+      "lesson_group": "L1763",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 242,
+      "lesson_group": "L1763",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 243,
+      "lesson_group": "L1763",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 245,
+      "lesson_group": "L370",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 246,
+      "lesson_group": "L370",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 247,
+      "lesson_group": "L370",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 248,
+      "lesson_group": "L326",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 249,
+      "lesson_group": "L326",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 250,
+      "lesson_group": "L326",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 251,
+      "lesson_group": "L326",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 252,
+      "lesson_group": "L386",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 253,
+      "lesson_group": "L386",
+      "route": "سماع"
+    },
+    {
+      "row": 254,
+      "lesson_group": "L386",
+      "route": "سماع"
+    },
+    {
+      "row": 255,
+      "lesson_group": "L386",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 257,
+      "lesson_group": "L410",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 258,
+      "lesson_group": "L410",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 259,
+      "lesson_group": "L410",
+      "route": "سماع"
+    },
+    {
+      "row": 260,
+      "lesson_group": "L410",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 261,
+      "lesson_group": "L414",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 262,
+      "lesson_group": "L414",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 263,
+      "lesson_group": "L414",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 264,
+      "lesson_group": "L414",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 265,
+      "lesson_group": "L2610",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 266,
+      "lesson_group": "L2610",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 267,
+      "lesson_group": "L2610",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 269,
+      "lesson_group": "L2615",
+      "route": "سماع"
+    },
+    {
+      "row": 270,
+      "lesson_group": "L2615",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 271,
+      "lesson_group": "L2615",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 272,
+      "lesson_group": "L2615",
+      "route": "سماع"
+    },
+    {
+      "row": 274,
+      "lesson_group": "L185",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 275,
+      "lesson_group": "L185",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 276,
+      "lesson_group": "L185",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 277,
+      "lesson_group": "L185",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 278,
+      "lesson_group": "L186",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 279,
+      "lesson_group": "L186",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 280,
+      "lesson_group": "L186",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 281,
+      "lesson_group": "L186",
+      "route": "سماع"
+    },
+    {
+      "row": 282,
+      "lesson_group": "L187",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 283,
+      "lesson_group": "L187",
+      "route": "سماع"
+    },
+    {
+      "row": 284,
+      "lesson_group": "L187",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 285,
+      "lesson_group": "L187",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 286,
+      "lesson_group": "L188",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 287,
+      "lesson_group": "L188",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 288,
+      "lesson_group": "L188",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 289,
+      "lesson_group": "L188",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 291,
+      "lesson_group": "L181",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 292,
+      "lesson_group": "L181",
+      "route": "سماع"
+    },
+    {
+      "row": 293,
+      "lesson_group": "L181",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 294,
+      "lesson_group": "L181",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 295,
+      "lesson_group": "L182",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 296,
+      "lesson_group": "L182",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 297,
+      "lesson_group": "L182",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 298,
+      "lesson_group": "L182",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 301,
+      "lesson_group": "L183",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 302,
+      "lesson_group": "L183",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 303,
+      "lesson_group": "L184",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 304,
+      "lesson_group": "L184",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 305,
+      "lesson_group": "L184",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 306,
+      "lesson_group": "L184",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 308,
+      "lesson_group": "L177",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 309,
+      "lesson_group": "L177",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 310,
+      "lesson_group": "L177",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 311,
+      "lesson_group": "L177",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 312,
+      "lesson_group": "L178",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 313,
+      "lesson_group": "L178",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 314,
+      "lesson_group": "L178",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 315,
+      "lesson_group": "L178",
+      "route": "سماع"
+    },
+    {
+      "row": 316,
+      "lesson_group": "L179",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 317,
+      "lesson_group": "L179",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 318,
+      "lesson_group": "L179",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 319,
+      "lesson_group": "L179",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 320,
+      "lesson_group": "L180",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 321,
+      "lesson_group": "L180",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 322,
+      "lesson_group": "L180",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 323,
+      "lesson_group": "L180",
+      "route": "سماع"
+    },
+    {
+      "row": 325,
+      "lesson_group": "L173",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 326,
+      "lesson_group": "L173",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 327,
+      "lesson_group": "L173",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 329,
+      "lesson_group": "L174",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 330,
+      "lesson_group": "L174",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 331,
+      "lesson_group": "L174",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 332,
+      "lesson_group": "L174",
+      "route": "سماع"
+    },
+    {
+      "row": 333,
+      "lesson_group": "L175",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 334,
+      "lesson_group": "L175",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 335,
+      "lesson_group": "L175",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 336,
+      "lesson_group": "L175",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 337,
+      "lesson_group": "L176",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 338,
+      "lesson_group": "L176",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 339,
+      "lesson_group": "L176",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 340,
+      "lesson_group": "L176",
+      "route": "سماع"
+    },
+    {
+      "row": 341,
+      "lesson_group": "L171",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 342,
+      "lesson_group": "L169",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 343,
+      "lesson_group": "L169",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 344,
+      "lesson_group": "L169",
+      "route": "سماع"
+    },
+    {
+      "row": 345,
+      "lesson_group": "L169",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 347,
+      "lesson_group": "L170",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 348,
+      "lesson_group": "L170",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 349,
+      "lesson_group": "L170",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 350,
+      "lesson_group": "L171",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 351,
+      "lesson_group": "L171",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 354,
+      "lesson_group": "L172",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 355,
+      "lesson_group": "L172",
+      "route": "سماع"
+    },
+    {
+      "row": 356,
+      "lesson_group": "L172",
+      "route": "سماع"
+    },
+    {
+      "row": 357,
+      "lesson_group": "L172",
+      "route": "سماع"
+    },
+    {
+      "row": 358,
+      "lesson_group": "L167",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 359,
+      "lesson_group": "L165",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 360,
+      "lesson_group": "L165",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 361,
+      "lesson_group": "L165",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 362,
+      "lesson_group": "L165",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 363,
+      "lesson_group": "L166",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 364,
+      "lesson_group": "L166",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 366,
+      "lesson_group": "L166",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 367,
+      "lesson_group": "L167",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 369,
+      "lesson_group": "L167",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 370,
+      "lesson_group": "L167",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 373,
+      "lesson_group": "L168",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 374,
+      "lesson_group": "L168",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 375,
+      "lesson_group": "L168",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 376,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 377,
+      "lesson_group": "L161",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 378,
+      "lesson_group": "L161",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 380,
+      "lesson_group": "L161",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 382,
+      "lesson_group": "L162",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 383,
+      "lesson_group": "L162",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 384,
+      "lesson_group": "L162",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 387,
+      "lesson_group": "L163",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 389,
+      "lesson_group": "L163",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 391,
+      "lesson_group": "L164",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 392,
+      "lesson_group": "L164",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 393,
+      "lesson_group": "L164",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 394,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 395,
+      "lesson_group": "L157",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 396,
+      "lesson_group": "L157",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 397,
+      "lesson_group": "L157",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 398,
+      "lesson_group": "L157",
+      "route": "سماع"
+    },
+    {
+      "row": 400,
+      "lesson_group": "L158",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 402,
+      "lesson_group": "L158",
+      "route": "سماع"
+    },
+    {
+      "row": 403,
+      "lesson_group": "L158",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 404,
+      "lesson_group": "L159",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 406,
+      "lesson_group": "L159",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 407,
+      "lesson_group": "L159",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 409,
+      "lesson_group": "L160",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 410,
+      "lesson_group": "L160",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 411,
+      "lesson_group": "L160",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 412,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 413,
+      "lesson_group": "L153",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 414,
+      "lesson_group": "L153",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 415,
+      "lesson_group": "L153",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 416,
+      "lesson_group": "L153",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 418,
+      "lesson_group": "L154",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 419,
+      "lesson_group": "L154",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 420,
+      "lesson_group": "L154",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 423,
+      "lesson_group": "L155",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 424,
+      "lesson_group": "L155",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 425,
+      "lesson_group": "L156",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 427,
+      "lesson_group": "L156",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 428,
+      "lesson_group": "L156",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 429,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 430,
+      "lesson_group": "L149",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 431,
+      "lesson_group": "L149",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 433,
+      "lesson_group": "L149",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 434,
+      "lesson_group": "L150",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 435,
+      "lesson_group": "L150",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 437,
+      "lesson_group": "L150",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 438,
+      "lesson_group": "L151",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 439,
+      "lesson_group": "L151",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 441,
+      "lesson_group": "L151",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 442,
+      "lesson_group": "L152",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 443,
+      "lesson_group": "L152",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 444,
+      "lesson_group": "L152",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 445,
+      "lesson_group": "L152",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 446,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 448,
+      "lesson_group": "L145",
+      "route": "سماع"
+    },
+    {
+      "row": 449,
+      "lesson_group": "L145",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 450,
+      "lesson_group": "L145",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 452,
+      "lesson_group": "L146",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 453,
+      "lesson_group": "L146",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 454,
+      "lesson_group": "L146",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 455,
+      "lesson_group": "L147",
+      "route": "سماع"
+    },
+    {
+      "row": 457,
+      "lesson_group": "L147",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 458,
+      "lesson_group": "L147",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 459,
+      "lesson_group": "L148",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 460,
+      "lesson_group": "L148",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 461,
+      "lesson_group": "L148",
+      "route": "سماع"
+    },
+    {
+      "row": 462,
+      "lesson_group": "L148",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 463,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 466,
+      "lesson_group": "L141",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 467,
+      "lesson_group": "L141",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 468,
+      "lesson_group": "L142",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 469,
+      "lesson_group": "L142",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 470,
+      "lesson_group": "L142",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 471,
+      "lesson_group": "L142",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 474,
+      "lesson_group": "L143",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 475,
+      "lesson_group": "L143",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 476,
+      "lesson_group": "L144",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 478,
+      "lesson_group": "L144",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 479,
+      "lesson_group": "L144",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 480,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 481,
+      "lesson_group": "L137",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 482,
+      "lesson_group": "L137",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 483,
+      "lesson_group": "L137",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 484,
+      "lesson_group": "L137",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 486,
+      "lesson_group": "L138",
+      "route": "سماع"
+    },
+    {
+      "row": 487,
+      "lesson_group": "L138",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 488,
+      "lesson_group": "L138",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 491,
+      "lesson_group": "L139",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 492,
+      "lesson_group": "L139",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 495,
+      "lesson_group": "L140",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 496,
+      "lesson_group": "L140",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 497,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 498,
+      "lesson_group": "L133",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 499,
+      "lesson_group": "L133",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 500,
+      "lesson_group": "L133",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 501,
+      "lesson_group": "L133",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 502,
+      "lesson_group": "L134",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 503,
+      "lesson_group": "L134",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 504,
+      "lesson_group": "L134",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 505,
+      "lesson_group": "L134",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 506,
+      "lesson_group": "L135",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 507,
+      "lesson_group": "L135",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 508,
+      "lesson_group": "L135",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 509,
+      "lesson_group": "L135",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 511,
+      "lesson_group": "L136",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 512,
+      "lesson_group": "L136",
+      "route": "سماع"
+    },
+    {
+      "row": 513,
+      "lesson_group": "L136",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 514,
+      "lesson_group": "L129",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 515,
+      "lesson_group": "L129",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 516,
+      "lesson_group": "L129",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 517,
+      "lesson_group": "L129",
+      "route": "سماع"
+    },
+    {
+      "row": 518,
+      "lesson_group": "L129",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 519,
+      "lesson_group": "L130",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 520,
+      "lesson_group": "L130",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 521,
+      "lesson_group": "L130",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 522,
+      "lesson_group": "L130",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 523,
+      "lesson_group": "L131",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 525,
+      "lesson_group": "L131",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 526,
+      "lesson_group": "L131",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 527,
+      "lesson_group": "L132",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 528,
+      "lesson_group": "L132",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 529,
+      "lesson_group": "L132",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 530,
+      "lesson_group": "L132",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 531,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 532,
+      "lesson_group": "L125",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 534,
+      "lesson_group": "L125",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 535,
+      "lesson_group": "L125",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 537,
+      "lesson_group": "L126",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 538,
+      "lesson_group": "L126",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 539,
+      "lesson_group": "L126",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 542,
+      "lesson_group": "L127",
+      "route": "سماع"
+    },
+    {
+      "row": 543,
+      "lesson_group": "L127",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 544,
+      "lesson_group": "L128",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 545,
+      "lesson_group": "L128",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 547,
+      "lesson_group": "L128",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 548,
+      "lesson_group": "أكثر من درس",
+      "route": "بند مركّب / طبقة عرض"
+    },
+    {
+      "row": 550,
+      "lesson_group": "L121",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 551,
+      "lesson_group": "L121",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 552,
+      "lesson_group": "L121",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 553,
+      "lesson_group": "L122",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 554,
+      "lesson_group": "L122",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 555,
+      "lesson_group": "L122",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 556,
+      "lesson_group": "L122",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 557,
+      "lesson_group": "L123",
+      "route": "سماع"
+    },
+    {
+      "row": 560,
+      "lesson_group": "L123",
+      "route": "مقابلة النص والمصدر"
+    },
+    {
+      "row": 563,
+      "lesson_group": "L124",
+      "route": "سماع"
+    },
+    {
+      "row": 564,
+      "lesson_group": "L124",
+      "route": "سماع"
+    },
+    {
+      "row": 565,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 568,
+      "lesson_group": "L117",
+      "route": "سماع"
+    },
+    {
+      "row": 569,
+      "lesson_group": "L117",
+      "route": "سماع"
+    },
+    {
+      "row": 571,
+      "lesson_group": "L118",
+      "route": "سماع"
+    },
+    {
+      "row": 572,
+      "lesson_group": "L118",
+      "route": "سماع"
+    },
+    {
+      "row": 573,
+      "lesson_group": "L118",
+      "route": "سماع"
+    },
+    {
+      "row": 577,
+      "lesson_group": "L119",
+      "route": "سماع"
+    },
+    {
+      "row": 578,
+      "lesson_group": "L120",
+      "route": "سماع"
+    },
+    {
+      "row": 579,
+      "lesson_group": "L120",
+      "route": "سماع"
+    },
+    {
+      "row": 581,
+      "lesson_group": "L120",
+      "route": "سماع"
+    },
+    {
+      "row": 582,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 584,
+      "lesson_group": "L113",
+      "route": "سماع"
+    },
+    {
+      "row": 585,
+      "lesson_group": "L113",
+      "route": "سماع"
+    },
+    {
+      "row": 586,
+      "lesson_group": "L113",
+      "route": "سماع"
+    },
+    {
+      "row": 587,
+      "lesson_group": "L114",
+      "route": "سماع"
+    },
+    {
+      "row": 589,
+      "lesson_group": "L114",
+      "route": "سماع"
+    },
+    {
+      "row": 590,
+      "lesson_group": "L114",
+      "route": "سماع"
+    },
+    {
+      "row": 592,
+      "lesson_group": "L115",
+      "route": "سماع"
+    },
+    {
+      "row": 594,
+      "lesson_group": "L115",
+      "route": "سماع"
+    },
+    {
+      "row": 595,
+      "lesson_group": "L116",
+      "route": "سماع"
+    },
+    {
+      "row": 597,
+      "lesson_group": "L116",
+      "route": "سماع"
+    },
+    {
+      "row": 598,
+      "lesson_group": "L116",
+      "route": "سماع"
+    },
+    {
+      "row": 599,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 600,
+      "lesson_group": "L109",
+      "route": "سماع"
+    },
+    {
+      "row": 601,
+      "lesson_group": "L109",
+      "route": "سماع"
+    },
+    {
+      "row": 602,
+      "lesson_group": "L109",
+      "route": "سماع"
+    },
+    {
+      "row": 603,
+      "lesson_group": "L109",
+      "route": "سماع"
+    },
+    {
+      "row": 604,
+      "lesson_group": "L110",
+      "route": "سماع"
+    },
+    {
+      "row": 605,
+      "lesson_group": "L110",
+      "route": "سماع"
+    },
+    {
+      "row": 606,
+      "lesson_group": "L110",
+      "route": "سماع"
+    },
+    {
+      "row": 610,
+      "lesson_group": "L111",
+      "route": "سماع"
+    },
+    {
+      "row": 611,
+      "lesson_group": "L111",
+      "route": "سماع"
+    },
+    {
+      "row": 614,
+      "lesson_group": "L112",
+      "route": "سماع"
+    },
+    {
+      "row": 615,
+      "lesson_group": "L112",
+      "route": "سماع"
+    },
+    {
+      "row": 616,
+      "lesson_group": "L106",
+      "route": "سماع"
+    },
+    {
+      "row": 617,
+      "lesson_group": "L105",
+      "route": "سماع"
+    },
+    {
+      "row": 618,
+      "lesson_group": "L105",
+      "route": "سماع"
+    },
+    {
+      "row": 619,
+      "lesson_group": "L105",
+      "route": "سماع"
+    },
+    {
+      "row": 620,
+      "lesson_group": "L105",
+      "route": "سماع"
+    },
+    {
+      "row": 622,
+      "lesson_group": "L106",
+      "route": "سماع"
+    },
+    {
+      "row": 623,
+      "lesson_group": "L106",
+      "route": "سماع"
+    },
+    {
+      "row": 624,
+      "lesson_group": "L106",
+      "route": "سماع"
+    },
+    {
+      "row": 625,
+      "lesson_group": "L107",
+      "route": "سماع"
+    },
+    {
+      "row": 626,
+      "lesson_group": "L107",
+      "route": "سماع"
+    },
+    {
+      "row": 628,
+      "lesson_group": "L107",
+      "route": "سماع"
+    },
+    {
+      "row": 632,
+      "lesson_group": "L108",
+      "route": "سماع"
+    },
+    {
+      "row": 633,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 634,
+      "lesson_group": "L101",
+      "route": "سماع"
+    },
+    {
+      "row": 635,
+      "lesson_group": "L101",
+      "route": "سماع"
+    },
+    {
+      "row": 637,
+      "lesson_group": "L101",
+      "route": "سماع"
+    },
+    {
+      "row": 638,
+      "lesson_group": "L102",
+      "route": "سماع"
+    },
+    {
+      "row": 639,
+      "lesson_group": "L102",
+      "route": "سماع"
+    },
+    {
+      "row": 641,
+      "lesson_group": "L102",
+      "route": "سماع"
+    },
+    {
+      "row": 644,
+      "lesson_group": "L103",
+      "route": "سماع"
+    },
+    {
+      "row": 645,
+      "lesson_group": "L103",
+      "route": "سماع"
+    },
+    {
+      "row": 647,
+      "lesson_group": "L104",
+      "route": "سماع"
+    },
+    {
+      "row": 649,
+      "lesson_group": "L104",
+      "route": "سماع"
+    },
+    {
+      "row": 650,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 654,
+      "lesson_group": "L97",
+      "route": "سماع"
+    },
+    {
+      "row": 655,
+      "lesson_group": "L98",
+      "route": "سماع"
+    },
+    {
+      "row": 656,
+      "lesson_group": "L98",
+      "route": "سماع"
+    },
+    {
+      "row": 658,
+      "lesson_group": "L98",
+      "route": "سماع"
+    },
+    {
+      "row": 659,
+      "lesson_group": "L99",
+      "route": "سماع"
+    },
+    {
+      "row": 660,
+      "lesson_group": "L99",
+      "route": "سماع"
+    },
+    {
+      "row": 661,
+      "lesson_group": "L99",
+      "route": "سماع"
+    },
+    {
+      "row": 662,
+      "lesson_group": "L99",
+      "route": "سماع"
+    },
+    {
+      "row": 663,
+      "lesson_group": "L100",
+      "route": "سماع"
+    },
+    {
+      "row": 665,
+      "lesson_group": "L100",
+      "route": "سماع"
+    },
+    {
+      "row": 666,
+      "lesson_group": "L100",
+      "route": "سماع"
+    },
+    {
+      "row": 667,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 668,
+      "lesson_group": "L93",
+      "route": "سماع"
+    },
+    {
+      "row": 670,
+      "lesson_group": "L93",
+      "route": "سماع"
+    },
+    {
+      "row": 671,
+      "lesson_group": "L93",
+      "route": "سماع"
+    },
+    {
+      "row": 672,
+      "lesson_group": "L94",
+      "route": "سماع"
+    },
+    {
+      "row": 674,
+      "lesson_group": "L94",
+      "route": "سماع"
+    },
+    {
+      "row": 675,
+      "lesson_group": "L94",
+      "route": "سماع"
+    },
+    {
+      "row": 677,
+      "lesson_group": "L95",
+      "route": "سماع"
+    },
+    {
+      "row": 678,
+      "lesson_group": "L95",
+      "route": "سماع"
+    },
+    {
+      "row": 679,
+      "lesson_group": "L95",
+      "route": "سماع"
+    },
+    {
+      "row": 680,
+      "lesson_group": "L96",
+      "route": "سماع"
+    },
+    {
+      "row": 681,
+      "lesson_group": "L96",
+      "route": "سماع"
+    },
+    {
+      "row": 682,
+      "lesson_group": "L96",
+      "route": "سماع"
+    },
+    {
+      "row": 683,
+      "lesson_group": "L96",
+      "route": "سماع"
+    },
+    {
+      "row": 684,
+      "lesson_group": "أكثر من درس",
+      "route": "سماع"
+    },
+    {
+      "row": 685,
+      "lesson_group": "L89",
+      "route": "سماع"
+    },
+    {
+      "row": 686,
+      "lesson_group": "L89",
+      "route": "سماع"
+    },
+    {
+      "row": 687,
+      "lesson_group": "L89",
+      "route": "سماع"
+    },
+    {
+      "row": 688,
+      "lesson_group": "L89",
+      "route": "سماع"
+    },
+    {
+      "row": 689,
+      "lesson_group": "L90",
+      "route": "سماع"
+    }
+  ],
+  "reviewed": 24,
+  "closed": 12,
+  "partial": 6,
+  "new_occurrences": 4,
+  "rows": [
+    {
+      "row": 69,
+      "row_id": "batch-014.md:afd776f6b143:6",
+      "lesson": "L299",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الآية 255 متصلة في المتن. مقطع 284 الذي كان مدسوسًا قرب «من ذا الذي يشفع» لم يعد في الموضع المنشور.",
+      "references": [
+        "https://quran.com/2/255"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L299/",
+      "data": "https://drmohamedhamed.com/data/l/L299.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L299.json",
+      "sha256": [
+        "c79aef5f49ae27d87550a73f13f74d8c4f2c7968777e464ef4e49a6d944162d4",
+        "35426932c37fceb589263f5cb2e8b6a138dcc1c5f220dceb44538d876bc96e88",
+        "ce1b51f4ae420ee576f860822b375489992113557bb4d247ffcfcc64f5547ecc"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 70,
+      "row_id": "batch-014.md:afd776f6b143:7",
+      "lesson": "L299",
+      "status": "اتحسم جزئيًا",
+      "decision": "لا يظهر إقحام آل عمران 18 في سياق العدّ الحالي. البطاقة تحفظ «إلا هو»، لكنها ساقطة من fw[3] وmf[2] قبل «جملة الحي القيوم». اقتُرح استدراكها في المقتطفين فقط.",
+      "references": [
+        "https://quran.com/2/255"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L299/",
+      "data": "https://drmohamedhamed.com/data/l/L299.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L299.json",
+      "sha256": [
+        "c79aef5f49ae27d87550a73f13f74d8c4f2c7968777e464ef4e49a6d944162d4",
+        "35426932c37fceb589263f5cb2e8b6a138dcc1c5f220dceb44538d876bc96e88",
+        "ce1b51f4ae420ee576f860822b375489992113557bb4d247ffcfcc64f5547ecc"
+      ],
+      "corrections": [
+        {
+          "lesson": "L299",
+          "scope": "data/ls:fw[3].t",
+          "before": "لَّآ إِلَٰهَ جملة الحي القيوم",
+          "after": "لَّآ إِلَٰهَ إِلَّا هُوَ جملة الحي القيوم",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "lesson": "L299",
+          "scope": "data/ls:mf[2].text",
+          "before": "لَّآ إِلَٰهَ جملة الحي القيوم",
+          "after": "لَّآ إِلَٰهَ إِلَّا هُوَ جملة الحي القيوم",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "row_id": "batch-014.md:afd776f6b143:8",
+      "lesson": "L299",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "الوصف يقفل الاقتباس فعلًا. في المتن يُغلق لفظ الحديث قبل العزو والشرح، دون تغيير اللفظ أو كلام الشيخ.",
+      "references": [
+        "https://sunnah.com/bukhari:4537"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L299/",
+      "data": "https://drmohamedhamed.com/data/l/L299.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L299.json",
+      "sha256": [
+        "c79aef5f49ae27d87550a73f13f74d8c4f2c7968777e464ef4e49a6d944162d4",
+        "35426932c37fceb589263f5cb2e8b6a138dcc1c5f220dceb44538d876bc96e88",
+        "ce1b51f4ae420ee576f860822b375489992113557bb4d247ffcfcc64f5547ecc"
+      ],
+      "corrections": [
+        {
+          "lesson": "L299",
+          "scope": "data/l:sec[4][1]",
+          "before": "قال النبي ﷺ: نحن أحق بالشك من إبراهيم (رواه البخاري 4537، مسلم 382) إبراهيم ما شك",
+          "after": "قال النبي ﷺ: «نحن أحق بالشك من إبراهيم» (رواه البخاري 4537، مسلم 382). إبراهيم ما شك",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "row_id": "batch-014.md:afd776f6b143:13",
+      "lesson": "L300",
+      "status": "اتحسم جزئيًا",
+      "decision": "الملخص يميز بالفعل «لا تَضُرّ ولا تُضَرّ»، لكن الزوج الأخير «لا تضارر، ولا تضارر» ما زال دون ضبط في نفس الفقرة؛ يُراجع وصف الوجهين دون إسقاط أي قراءة.",
+      "references": [
+        "https://quran.com/2/233"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L300/",
+      "data": "https://drmohamedhamed.com/data/l/L300.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L300.json",
+      "sha256": [
+        "20d25055de30a9d2c14c378c03eafc3322021a6e48e635092b34fc5d8826dee3",
+        "6870a66236b9e55c8609279c5426f5dcecd523705cf81b24666707f674f4b695",
+        "ab94cc74478e4aa00fc4f8913c02ca9922c7873e371acc37db437821c17de8f4"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 74,
+      "row_id": "batch-014.md:afd776f6b143:14",
+      "lesson": "L300",
+      "status": "اتحسم • لا تعديل",
+      "decision": "موضع فلا تعضلوهن معزو إلى 232، وموضع المقارنة خالٍ من الإقحام محل التقرير. لا تُعاد كتابة الموضع المصحح.",
+      "references": [
+        "https://quran.com/2/232"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L300/",
+      "data": "https://drmohamedhamed.com/data/l/L300.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L300.json",
+      "sha256": [
+        "20d25055de30a9d2c14c378c03eafc3322021a6e48e635092b34fc5d8826dee3",
+        "6870a66236b9e55c8609279c5426f5dcecd523705cf81b24666707f674f4b695",
+        "ab94cc74478e4aa00fc4f8913c02ca9922c7873e371acc37db437821c17de8f4"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 75,
+      "row_id": "batch-014.md:afd776f6b143:17",
+      "lesson": "L301",
+      "status": "سماع",
+      "decision": "البقرة 102 ما زالت بعد «ولم يأتهم الخطاب الذي». السماع لازم لوصل جملة الشرح؛ لا حذف آلي يتركها ناقصة.",
+      "references": [
+        "https://quran.com/2/102"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L301/",
+      "data": "https://drmohamedhamed.com/data/l/L301.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L301.json",
+      "sha256": [
+        "f66384290c89528edf327343ea7d2a768d387e3a118bbe097afcefaff9825291",
+        "61e68c932c81737f37b0741133f723c9ebee3146a07cbfaf81e375d64cbceb53",
+        "ea9d8323bdc1c7bb355fb456f15408ee4b426f6e87b646ed70d8bd40a0ec4a4a"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 76,
+      "row_id": "batch-014.md:afd776f6b143:18",
+      "lesson": "L301",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "اتصال «فارهبون وآمنوا» داخل قوس واحد باقٍ. على الحاشية وحدود العرض أن تميّزا 40 و41. «فارهبون» ليست خطأ في آخر 40.",
+      "references": [
+        "https://quran.com/2/40-41"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L301/",
+      "data": "https://drmohamedhamed.com/data/l/L301.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L301.json",
+      "sha256": [
+        "f66384290c89528edf327343ea7d2a768d387e3a118bbe097afcefaff9825291",
+        "61e68c932c81737f37b0741133f723c9ebee3146a07cbfaf81e375d64cbceb53",
+        "ea9d8323bdc1c7bb355fb456f15408ee4b426f6e87b646ed70d8bd40a0ec4a4a"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 77,
+      "row_id": "batch-014.md:afd776f6b143:19",
+      "lesson": "L301",
+      "status": "سماع",
+      "decision": "«بأي جزء منه» باقية في المتن والبطاقة والمقتطف. مرجع «ببعضها» القرآني البقرة، لكن هذا لا يثبت اللفظ الذي قاله الشيخ في الشرح.",
+      "references": [
+        "https://quran.com/2/73"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L301/",
+      "data": "https://drmohamedhamed.com/data/l/L301.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L301.json",
+      "sha256": [
+        "f66384290c89528edf327343ea7d2a768d387e3a118bbe097afcefaff9825291",
+        "61e68c932c81737f37b0741133f723c9ebee3146a07cbfaf81e375d64cbceb53",
+        "ea9d8323bdc1c7bb355fb456f15408ee4b426f6e87b646ed70d8bd40a0ec4a4a"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 78,
+      "row_id": "batch-014.md:afd776f6b143:22",
+      "lesson": "L302",
+      "status": "اتحسم جزئيًا",
+      "decision": "«فإذا أمنتم» ثابتة، وخاتمة القرض صحيحة في المتن والبطاقة. في fw[1] كلمات «ويبسط واليه ترجعون» موجودة لكن بعد قوس الإغلاق؛ حدود اقتباس المقتطف تبقى للمراجعة.",
+      "references": [
+        "https://quran.com/2/239",
+        "https://quran.com/2/245"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L302/",
+      "data": "https://drmohamedhamed.com/data/l/L302.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L302.json",
+      "sha256": [
+        "05c52e56e2db6fac84da96c0fbeb54d7392f493d619e9754246f21a3c0e0b7ac",
+        "f9467518fbedba6e216d40c72fc34f4c220cdecb17b83edf57edeaf4c398811e",
+        "483d32f97e20bd8f5e73373d09d736c9e145e4f4ae241ee5bcc2681e7a61987e"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 80,
+      "row_id": "batch-014.md:afd776f6b143:24",
+      "lesson": "L302",
+      "status": "اتحسم • لا تعديل",
+      "decision": "في الموضعين المتصلين بسياق قصة الخارجين، «أَلَمْ تَرَ إِلَى» داخل الاقتباس الحالي؛ لم تبق «ألم ترى» خارج قوس الشاهد.",
+      "references": [
+        "https://quran.com/2/243"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L302/",
+      "data": "https://drmohamedhamed.com/data/l/L302.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L302.json",
+      "sha256": [
+        "05c52e56e2db6fac84da96c0fbeb54d7392f493d619e9754246f21a3c0e0b7ac",
+        "f9467518fbedba6e216d40c72fc34f4c220cdecb17b83edf57edeaf4c398811e",
+        "483d32f97e20bd8f5e73373d09d736c9e145e4f4ae241ee5bcc2681e7a61987e"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 82,
+      "row_id": "batch-015.md:b16c5913a358:6",
+      "lesson": "L303",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الوصف والبطاقة يحفظان الآن «وَلَٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ» في الشاهد. بداية البطاقة ليست «َهْدِي»، ولا يظهر 269 مدسوسًا في الوصف المعني.",
+      "references": [
+        "https://quran.com/2/272"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L303/",
+      "data": "https://drmohamedhamed.com/data/l/L303.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L303.json",
+      "sha256": [
+        "4f48e579026c90dfc3701b95024ddd9709871d9e8c6952fccf096b69d6d2b12c",
+        "5ec200b91c5c77278952d393e36b831e7ef2f5b79660f4ee89a25d48d1f26027",
+        "b2bddb3b54e97e142f8673bd0a3ff41c2aacfc3c857866baaf741898ebecec88"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 83,
+      "row_id": "batch-015.md:b16c5913a358:7",
+      "lesson": "L303",
+      "status": "اتحسم • لا تعديل",
+      "decision": "مقطع «وملائكته وكتبه ورسله لا نفرق بين أحد» يظهر مرة في القوس المعني. تكرار كلمات الشرح خارج القوس لا يصح حذفه بهذا القرار.",
+      "references": [
+        "https://quran.com/2/285"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L303/",
+      "data": "https://drmohamedhamed.com/data/l/L303.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L303.json",
+      "sha256": [
+        "4f48e579026c90dfc3701b95024ddd9709871d9e8c6952fccf096b69d6d2b12c",
+        "5ec200b91c5c77278952d393e36b831e7ef2f5b79660f4ee89a25d48d1f26027",
+        "b2bddb3b54e97e142f8673bd0a3ff41c2aacfc3c857866baaf741898ebecec88"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 84,
+      "row_id": "batch-015.md:b16c5913a358:8",
+      "lesson": "L303",
+      "status": "اتحسم • لا تعديل",
+      "decision": "في اقتباس الدين الحالي طُبعت «وليتق» بلا ياء زائدة، وشاهد الرهن لا يعود إلى ضبط الدين المختلف. لا يُعاد تنفيذ مقترح قديم.",
+      "references": [
+        "https://quran.com/2/282-283"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L303/",
+      "data": "https://drmohamedhamed.com/data/l/L303.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L303.json",
+      "sha256": [
+        "4f48e579026c90dfc3701b95024ddd9709871d9e8c6952fccf096b69d6d2b12c",
+        "5ec200b91c5c77278952d393e36b831e7ef2f5b79660f4ee89a25d48d1f26027",
+        "b2bddb3b54e97e142f8673bd0a3ff41c2aacfc3c857866baaf741898ebecec88"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 85,
+      "row_id": "batch-015.md:b16c5913a358:9",
+      "lesson": "L303",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "إغلاق رواية مسلم عند انتهاء «وإليك المصير» يفصل شرح نزول التخفيف عنها. قوس الآية محفوظ ولم يتغير لفظ الشيخ.",
+      "references": [
+        "https://sunnah.com/muslim:125a"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L303/",
+      "data": "https://drmohamedhamed.com/data/l/L303.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L303.json",
+      "sha256": [
+        "4f48e579026c90dfc3701b95024ddd9709871d9e8c6952fccf096b69d6d2b12c",
+        "5ec200b91c5c77278952d393e36b831e7ef2f5b79660f4ee89a25d48d1f26027",
+        "b2bddb3b54e97e142f8673bd0a3ff41c2aacfc3c857866baaf741898ebecec88"
+      ],
+      "corrections": [
+        {
+          "lesson": "L303",
+          "scope": "data/l:sec[5][1]",
+          "before": "وَإِلَيْكَ ٱلْمَصِيرُ﴾ [البقرة: 285] فلما قرأها القوم",
+          "after": "وَإِلَيْكَ ٱلْمَصِيرُ﴾» [البقرة: 285] فلما قرأها القوم",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 87,
+      "row_id": "batch-015.md:b16c5913a358:13",
+      "lesson": "L2662",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "بطاقة بطلان الأماني تحتاج إلحاق قيد الشرح من الفقرة التالية إذا بقيت مستقلة في العرض. لا يُكتب تفسير جديد ولا تُعامل الآية نفسها كناقصة.",
+      "references": [
+        "https://quran.com/2/81"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L2662/",
+      "data": "https://drmohamedhamed.com/data/l/L2662.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L2662.json",
+      "sha256": [
+        "d28dacc21abc5af84b05837c58f32b7eb61a9673adbb5b39b4b5ee24ad7d4a3d",
+        "414beb28d4f069ba8c917c2c54b475d41b04448cdc072720e34bbd74f60d5e29",
+        "294bdf45db66e404546d92c86a8d6164990fe7a18417aacaac467c4e5bfdc347"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 89,
+      "row_id": "batch-015.md:b16c5913a358:15",
+      "lesson": "L2662",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«آية» في 118 موجودة، وعزو التذكير في 122 صحيح، ومرجع حديث العشرة مسجل في الحاشية. «ببعض هذه البقرة» ظاهرة في الشرح، ولا تثبت لفظ L301.",
+      "references": [
+        "https://quran.com/2/118",
+        "https://quran.com/2/122",
+        "https://sunnah.com/bukhari:3941"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L2662/",
+      "data": "https://drmohamedhamed.com/data/l/L2662.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L2662.json",
+      "sha256": [
+        "d28dacc21abc5af84b05837c58f32b7eb61a9673adbb5b39b4b5ee24ad7d4a3d",
+        "414beb28d4f069ba8c917c2c54b475d41b04448cdc072720e34bbd74f60d5e29",
+        "294bdf45db66e404546d92c86a8d6164990fe7a18417aacaac467c4e5bfdc347"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 91,
+      "row_id": "batch-016.md:6b023017cf85:6",
+      "lesson": "L392",
+      "status": "اتحسم جزئيًا",
+      "decision": "«لا، أشهد» مفصولة في المتن والبطاقة والمقتطفات، لكن الوصف reels[0] لا يزال «تقول لا أشهد بالله أنه لكاذب أنه لمن الكاذبين». يُترك للسماع وتحديد اللفظ قبل إقراره.",
+      "references": [
+        "https://quran.com/24/8-9"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L392/",
+      "data": "https://drmohamedhamed.com/data/l/L392.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L392.json",
+      "sha256": [
+        "2f129d1c2c7ff2559a2cfb5a2cb5c402ab3ad0edaa584c61a004a59b82775091",
+        "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 92,
+      "row_id": "batch-016.md:6b023017cf85:7",
+      "lesson": "L392",
+      "status": "اتحسم • لا تعديل",
+      "decision": "البطاقة الحالية تحفظ «لَمِنَ ٱلْكَٰذِبِينَ» داخل القوس، ولم يعد «الله رب العالمين» وسمًا قرآنيًا في البطاقة المتنازع عليها.",
+      "references": [
+        "https://quran.com/24/8"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L392/",
+      "data": "https://drmohamedhamed.com/data/l/L392.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L392.json",
+      "sha256": [
+        "2f129d1c2c7ff2559a2cfb5a2cb5c402ab3ad0edaa584c61a004a59b82775091",
+        "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 93,
+      "row_id": "batch-016.md:6b023017cf85:8",
+      "lesson": "L392",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "لفظ «البينة أو حد في ظهرك» مغلق في المتن قبل «هات البينة هات الشهداء». لا تزال الحاجة إلى فصل نسبة قصتي هلال وعويمر مستقلة عن إغلاق القوس.",
+      "references": [
+        "https://sunnah.com/bukhari:4747",
+        "https://sunnah.com/bukhari:5259"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L392/",
+      "data": "https://drmohamedhamed.com/data/l/L392.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L392.json",
+      "sha256": [
+        "2f129d1c2c7ff2559a2cfb5a2cb5c402ab3ad0edaa584c61a004a59b82775091",
+        "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 94,
+      "row_id": "batch-016.md:6b023017cf85:9",
+      "lesson": "L392",
+      "status": "اتحسم جزئيًا",
+      "decision": "خاتمة يوسف 18 مثبتة داخل الاقتباس. «أبو يوسف» لا يزال داخل أول اقتباس من الرواية مع تكرار في الشرح؛ يصحح عزو الصيغة بعد تعيين موضعها، لا استبدال كل ظهور.",
+      "references": [
+        "https://sunnah.com/bukhari:4690"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L392/",
+      "data": "https://drmohamedhamed.com/data/l/L392.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L392.json",
+      "sha256": [
+        "2f129d1c2c7ff2559a2cfb5a2cb5c402ab3ad0edaa584c61a004a59b82775091",
+        "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 95,
+      "row_id": "batch-016.md:6b023017cf85:12",
+      "lesson": "L385",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«صاروا على ظهر الأرض» خارج القوس، و«وما أمر الساعة» تبدأ الشاهد. اختلاف حدّ المقتطف في موضع آخر لا يعيد إقحام كلمة «الأرض».",
+      "references": [
+        "https://quran.com/16/77"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L385/",
+      "data": "https://drmohamedhamed.com/data/l/L385.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L385.json",
+      "sha256": [
+        "4218e676f12592f199728eab5f82f0ea592505544d13434c2c9339388421f2bb",
+        "3375e93d01e2ebf4f3934709446d758dd9d5533b70db312e8b6106ea2eb43c39",
+        "33c352d10a551ab67582c3c7deb3278b6e38bed3160a77521dd36cd8797c7525"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 96,
+      "row_id": "batch-016.md:6b023017cf85:13",
+      "lesson": "L385",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الوصف الحالي يطبع «خاف القيام سبحانه ومقام الله عليه» ثم يستأنف النازعات 40؛ لا توجد الحجرات 1 بعد «خاف القيام».",
+      "references": [
+        "https://quran.com/79/40"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L385/",
+      "data": "https://drmohamedhamed.com/data/l/L385.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L385.json",
+      "sha256": [
+        "4218e676f12592f199728eab5f82f0ea592505544d13434c2c9339388421f2bb",
+        "3375e93d01e2ebf4f3934709446d758dd9d5533b70db312e8b6106ea2eb43c39",
+        "33c352d10a551ab67582c3c7deb3278b6e38bed3160a77521dd36cd8797c7525"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 97,
+      "row_id": "batch-016.md:6b023017cf85:14",
+      "lesson": "L385",
+      "status": "اتحسم جزئيًا",
+      "decision": "أما الشرح عن الإيمان بالساعة فالوصف الحالي يحفظ «لا يؤمنون بها». التكرار في المتن يتضمن «فيما أنت من ذكراها» في الشرح؛ لا يُضاف نص الآية إلى كلام الشرح دون تعيين حد الاقتباس والسماع.",
+      "references": [
+        "https://quran.com/79/43-44"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L385/",
+      "data": "https://drmohamedhamed.com/data/l/L385.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L385.json",
+      "sha256": [
+        "4218e676f12592f199728eab5f82f0ea592505544d13434c2c9339388421f2bb",
+        "3375e93d01e2ebf4f3934709446d758dd9d5533b70db312e8b6106ea2eb43c39",
+        "33c352d10a551ab67582c3c7deb3278b6e38bed3160a77521dd36cd8797c7525"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 98,
+      "row_id": "batch-016.md:6b023017cf85:15",
+      "lesson": "L385",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "فحص خريطة روابط الفهرس والرجوع للمواضع مستقل عن مقابلة متن الآيتين؛ لم يُغلق بند الربط من قراءة النص فقط.",
+      "references": [
+        "https://quran.com/79/44-45"
+      ],
+      "page": "https://drmohamedhamed.com/lesson/L385/",
+      "data": "https://drmohamedhamed.com/data/l/L385.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L385.json",
+      "sha256": [
+        "4218e676f12592f199728eab5f82f0ea592505544d13434c2c9339388421f2bb",
+        "3375e93d01e2ebf4f3934709446d758dd9d5533b70db312e8b6106ea2eb43c39",
+        "33c352d10a551ab67582c3c7deb3278b6e38bed3160a77521dd36cd8797c7525"
+      ],
+      "corrections": []
+    }
+  ],
+  "site_modified": false
+}
