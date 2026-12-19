@@ -1,0 +1,67 @@
+{
+  "stage": 132,
+  "source_main_commit": "b8065a34e8027a752721465e828f5c76ab130877",
+  "review_manifest": "structural-stage132-scoped-manifest.json",
+  "same_rows_no_additional_credit": true,
+  "scope": "Rechecked all exact touched path values and card destinations on the pinned source tree. For this specific pinned main, use verified_live_blob as file checksum in place of stage132_guarded_blob only when every original field and guard still matches. Other earlier repairs remain separate dependencies. Nothing applied to live site.",
+  "validation": "forward and reverse exact field replay plus unique card destinations on current source",
+  "rows": [
+    {
+      "row": 24799,
+      "files": {
+        "l/L1991": {
+          "stage132_guarded_blob": "3c699b65726b43ddc7ee05c5bfafc945c6cc2ba4",
+          "verified_live_blob": "bc68300d6f8e465a2b5ecc16e9d043d99acc34c8"
+        },
+        "ls/L1991": {
+          "stage132_guarded_blob": "98af9d69cefaebc2518a1e1e5e5bc6143c341cb6",
+          "verified_live_blob": "86f96903c12766a094d62aeef80dcf273ed7ab13"
+        }
+      }
+    },
+    {
+      "row": 27247,
+      "files": {
+        "l/L2369": {
+          "stage132_guarded_blob": "b9e9b121ece2a1013cfa9d88465ca577f37e9bec",
+          "verified_live_blob": "13f64823c0fe450558875fc000606d4873c90620"
+        }
+      }
+    },
+    {
+      "row": 20614,
+      "files": {
+        "l/L1749": {
+          "stage132_guarded_blob": "be808adc18dddad6dd90b23ec7cb1bffb779c298",
+          "verified_live_blob": "be808adc18dddad6dd90b23ec7cb1bffb779c298"
+        },
+        "ls/L1749": {
+          "stage132_guarded_blob": "de436047066e3b9e1933dfbd95645f6b3affe1bd",
+          "verified_live_blob": "de436047066e3b9e1933dfbd95645f6b3affe1bd"
+        }
+      }
+    },
+    {
+      "row": 18236,
+      "files": {
+        "l/L1638": {
+          "stage132_guarded_blob": "8bfb8074f414425656910aef91bd762c50c954df",
+          "verified_live_blob": "8bfb8074f414425656910aef91bd762c50c954df"
+        },
+        "ls/L1638": {
+          "stage132_guarded_blob": "bea97cfef4a812f948a461509fd96605c7bd6b85",
+          "verified_live_blob": "bea97cfef4a812f948a461509fd96605c7bd6b85"
+        }
+      }
+    },
+    {
+      "row": 11317,
+      "files": {
+        "l/L1251": {
+          "stage132_guarded_blob": "50809d049d381d9df203b114c1f8841ec465b1eb",
+          "verified_live_blob": "50809d049d381d9df203b114c1f8841ec465b1eb"
+        }
+      }
+    }
+  ]
+}
