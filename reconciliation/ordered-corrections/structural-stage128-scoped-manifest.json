@@ -1,0 +1,74 @@
+{
+  "stage": 128,
+  "format": "scoped-row-edits-gzip-base64",
+  "site_applied": false,
+  "part_files": [
+    "structural-stage128-scoped-part-01.json",
+    "structural-stage128-scoped-part-02.json",
+    "structural-stage128-scoped-part-03.json",
+    "structural-stage128-scoped-part-04.json"
+  ],
+  "shardRows": [
+    {
+      "row": 34930,
+      "sha256": "95728fe9d5dbcd025e08ebb9916bd199183f13d32e51b4ee13ef76c9557bc358",
+      "chunks": [
+        "structural-stage128-row34930-part01.b64",
+        "structural-stage128-row34930-part02.b64"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "structural-stage128-scoped-part-01.json": "1381c7647ebfab013d9042bf31715ac625a48929ea145c61fda11e7168ebe770",
+    "structural-stage128-scoped-part-02.json": "d8c1165174d66d80db07902d56329d019bea267a351bec43473ffdc893780801",
+    "structural-stage128-scoped-part-03.json": "24c98d188fe454d364dd5ee5dc68a144d096457207204fefc7c14d8a7a48e6c2",
+    "structural-stage128-row34930-part01.b64": "f2718d9a726602a68c3eb48d9b6e7b1baeb7507e53b6c72eb59bcb66a3c82739",
+    "structural-stage128-row34930-part02.b64": "46149bd042e21ae57687a9e0d3e3cd950993d22289c98777b2aa960f606ebad6",
+    "structural-stage128-scoped-part-04.json": "6d9fba0bfecd75a78ca31f8c0789e61dc2ad762e3994ae6263d37fed9a0c3bb8"
+  },
+  "original_rows": [
+    13171,
+    13383,
+    19996,
+    20576,
+    28950,
+    29190,
+    29213,
+    29060,
+    37222,
+    37274,
+    37290,
+    37414,
+    12817,
+    29442,
+    34930,
+    29113,
+    29606
+  ],
+  "validation": {
+    "rows": 17,
+    "operations": 166,
+    "full_forward_reverse_replay": true,
+    "exact_main_guards": true,
+    "site_applied": false,
+    "lesson_totals": {
+      "L1442": 2,
+      "L1719": 1,
+      "L1747": 1,
+      "L2462": 1,
+      "L2475": 1,
+      "L2476": 1,
+      "L2468": 1,
+      "L2484": 1,
+      "L2481": 1,
+      "L2480": 1,
+      "L2473": 1,
+      "L1424": 1,
+      "L2491": 1,
+      "L2689": 1,
+      "L2471": 1,
+      "L2503": 1
+    }
+  },
+  "scope": "Grouped repair and anchors by lesson. Exact guard requires absent leaf for action=add and post-stage56 values if dependency listed. Shared report rows do not repeat edits."
+}
