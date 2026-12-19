@@ -1,0 +1,35 @@
+{
+  "format": "scoped-row-edits-gzip-base64",
+  "stage": 122,
+  "parent": "2dfeee9bec946362d00ea94c6a9f1762c2d9bd9d",
+  "site_applied": false,
+  "validation": {
+    "rows": 8,
+    "operations": 37,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "stage56_rebased_rows": [
+      11620
+    ],
+    "prior_row_dependencies": {
+      "20059": [
+        20060
+      ]
+    }
+  },
+  "part_files": [
+    "structural-stage122-scoped-part-1.json"
+  ],
+  "original_rows": [
+    11620,
+    20059,
+    21481,
+    21947,
+    30315,
+    11604,
+    24263,
+    26717
+  ],
+  "note": "L1301 expects composed stage56 body. L1721 uses the anchor already prepared under 20060. Never write to the live site."
+}
