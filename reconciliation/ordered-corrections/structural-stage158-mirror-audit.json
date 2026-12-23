@@ -1,0 +1,3 @@
+{
+  "local_MF_FW_LP": "current LP overlay cfd1a85c433c6efe73fb96b350396449dc76fbea prior historical incompatible 14 latest exact assets 16\nCHECK verify-local158.py\nhistorical 100 rows 184 fields 73 metadata 2f21dbf7c5ac5a94b19a2e98727dab5ef30e3171 roundtrip\ncurrent 100 rows 184 fields 74 metadata 6cc4be4f8b48ebd120f9511708d5832e8d50b0a1 roundtrip\nCHECK audit-fw-lp158.py\nCHECK audit-local-mirror158.py\nhistorical flags 0\ncurrent flags 0\nCHECK audit-fw-proofs158.py\nCHECK audit-fw-mf158.py\nALL_DONE\n"
+}
