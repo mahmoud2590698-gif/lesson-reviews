@@ -1,0 +1,49 @@
+{
+  "stage": 95,
+  "previous_stage": 94,
+  "original_rows": [
+    12566,
+    20654,
+    22683,
+    6140,
+    16939,
+    19780,
+    11873,
+    29866,
+    33618,
+    18260,
+    18262,
+    17579
+  ],
+  "files": [
+    {
+      "file": "structural-sections-stage95-part-1.json",
+      "commit": "ab01a44e80120ca5ae545d3d0fe0a62ee2b3bb68",
+      "blob_sha": "eb76ff7d051026b627a303919fba84d80cbdfa95"
+    },
+    {
+      "file": "structural-sections-stage95-part-2.json",
+      "commit": "fb375dfd91e51bd5c304c89d81bea36f37662dbf",
+      "blob_sha": "a06280bb370116badf72b04603194a1b1a0759d5"
+    },
+    {
+      "file": "structural-sections-stage95-part-3.json",
+      "commit": "7df7dacbc20455fb226f3e3de7278a0ecbed25aa",
+      "blob_sha": "b044383629481a47f09e44e884b10128c8009fd9"
+    },
+    {
+      "file": "structural-sections-stage95-part-4.json",
+      "commit": "80b2e29704a31132afed3f69e3c6a883202ceec9",
+      "blob_sha": "92c90ad3adad166671caa526df6d0f218457ba3f"
+    }
+  ],
+  "validation": {
+    "rows": 12,
+    "operations": 21,
+    "exact_main_guards": true,
+    "unchanged_word_stream": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "site_applied": false
+}

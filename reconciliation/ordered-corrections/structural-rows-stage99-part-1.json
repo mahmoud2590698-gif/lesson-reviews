@@ -1,0 +1,289 @@
+{
+  "stage": 99,
+  "rows": [
+    {
+      "original_row": 24875,
+      "row_id": "batch-562.md:56f7825a3bca:632",
+      "lesson": "L1995",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": "فإنَّ الله حي لا يموت وها أنت",
+          "new": "والعاقل يعلم أن في هذا دليلًا واضحًا وبرهانًا ساطعًا",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": 0,
+          "new": 19,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1995",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "6ed5c544dd1d454e45b4eac7401572d728d49b5a",
+          "old": "والعاقل يعلم، أن في هذا دليلا واضحًا وبرهانا ساطعا على أن البعث حق لأن الذي خلقنا أول مره قادر على إعادتنا.",
+          "new": "والعاقل يعلم، أن في هذا دليلا واضحًا وبرهانا ساطعا على أن البعث حق لأن الذي خلقنا أول مرة قادر على إعادتنا.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-562.md",
+      "source_lines": [
+        632,
+        643
+      ],
+      "evidence": "Exact row-specific correction verified from source paragraph; corresponding exact matching derived text updated. No global replacement.",
+      "site_applied": false
+    },
+    {
+      "original_row": 25612,
+      "row_id": "batch-570.md:0a7e67d2ce2e:958",
+      "lesson": "L2027",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2027",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "4da8ae37b7f975f51bd102114f67f31785a825ee",
+          "old": "الأمر ليس كما يتمنى هؤلاء فالإنسان يتمنى",
+          "new": "نجد أن السورة في أولها ولاء وبراء، وفي آخرها ولاء وبراء",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2027",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "4da8ae37b7f975f51bd102114f67f31785a825ee",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2027",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "4da8ae37b7f975f51bd102114f67f31785a825ee",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2027",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "4da8ae37b7f975f51bd102114f67f31785a825ee",
+          "old": "نجد أن السورة في اولها، ولاء وبراء، وفي اخرها، ولاء وبراء، وفي وسطها توجيهات عظيمة للمؤمنين كيف يتعاملون مع غيرهم.",
+          "new": "نجد أن السورة في أولها، ولاء وبراء، وفي آخرها، ولاء وبراء، وفي وسطها توجيهات عظيمة للمؤمنين كيف يتعاملون مع غيرهم.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-570.md",
+      "source_lines": [
+        958,
+        981
+      ],
+      "evidence": "Both hamzas verified in current local source, source navigation unique. Report card-only; other independent derivatives preserved.",
+      "site_applied": false
+    },
+    {
+      "original_row": 26374,
+      "row_id": "batch-581.md:16473e37d25a:515",
+      "lesson": "L2072",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2072",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "4ce29e80852796ecb8ab4c16b4ac2b7589a74111",
+          "old": "المشترك والقرائن",
+          "new": "الرد على من نفى المشترك: القرينة ترفع الإبهام",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-581.md",
+      "source_lines": [
+        515,
+        527
+      ],
+      "evidence": "Exact proposed title. Card itself explicitly attributes both opposed claims, verified in source and matching fw.",
+      "site_applied": false
+    },
+    {
+      "original_row": 26009,
+      "row_id": "batch-576.md:fd134dceb9a2:278",
+      "lesson": "L2049",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2049",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "25d8a07ced66b0f344aff4ac0af505b713a11efa",
+          "old": "فالإيمان باليوم الآخر سبب في فعل الخيرات",
+          "new": "لكن على كلٍّ ذهب كثير من المفسرين إلى استثناء هذه الآيات من سورة النحل",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2049",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "25d8a07ced66b0f344aff4ac0af505b713a11efa",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2049",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "25d8a07ced66b0f344aff4ac0af505b713a11efa",
+          "old": 0,
+          "new": 51,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2049",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "25d8a07ced66b0f344aff4ac0af505b713a11efa",
+          "old": "لكن على كلٍّ ذهب كثير من المفسرين إلى استثناء هذه الآيات من سورة النحل؛ لأن ما وقع لحمزة رضي الله عنه أَنَّمَا كان في غزوة أحد وعليه فتكون الآيات نزلت في السنة الثالثة من هجرة الرسول عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فتكون الآيات مدنية، ومن قبل قلنا إن وجود آيات مدنية في سورة مكية خلاف الأصل ولا يثبت ذلك إلا بدليلٍ صحيح فمن صحح هذه الروايات بطرقها المتعددة؛ ولأن أكثر المفسرين على قولها وكذا أهل السير كما ذكر ابن إسحاق وغيره فإنهم يقولون باستثنائها وإلا مع عدم ثبوتها فالأصل أن يُقال الآية عامة وليست خاصةً بحمزة ولا بغيره وإنما هي من جنس الآيات الداعية إلى العفو والتي تنهى عن الاعتداء عند الثأر أو عند الأخذ بالحق والله تعالى أعلم.",
+          "new": "لكن على كلٍّ ذهب كثير من المفسرين إلى استثناء هذه الآيات من سورة النحل؛ لأن ما وقع لحمزة رضي الله عنه إِنَّمَا كان في غزوة أحد وعليه فتكون الآيات نزلت في السنة الثالثة من هجرة الرسول عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فتكون الآيات مدنية، ومن قبل قلنا إن وجود آيات مدنية في سورة مكية خلاف الأصل ولا يثبت ذلك إلا بدليلٍ صحيح فمن صحح هذه الروايات بطرقها المتعددة؛ ولأن أكثر المفسرين على قولها وكذا أهل السير كما ذكر ابن إسحاق وغيره فإنهم يقولون باستثنائها وإلا مع عدم ثبوتها فالأصل أن يُقال الآية عامة وليست خاصةً بحمزة ولا بغيره وإنما هي من جنس الآيات الداعية إلى العفو والتي تنهى عن الاعتداء عند الثأر أو عند الأخذ بالحق والله تعالى أعلم.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2049",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "b196f6d03aa076fe82064a000a3aecd533614f7a",
+          "old": "لكن على كلٍّ ذهب كثير من المفسرين إلى استثناء هذه الآيات من سورة النحل؛ لأن ما وقع لحمزة رضي الله عنه أَنَّمَا كان في غزوة أحد وعليه فتكون الآيات نزلت في السنة الثالثة من هجرة الرسول عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فتكون الآيات مدنية، ومن قبل قلنا إن وجود آيات مدنية في سورة مكية خلاف الأصل ولا يثبت ذلك إلا بدليلٍ صحيح فمن صحح هذه الروايات بطرقها المتعددة؛ ولأن أكثر المفسرين على قولها وكذا أهل السير كما ذكر ابن إسحاق وغيره فإنهم يقولون باستثنائها وإلا مع عدم ثبوتها فالأصل أن يُقال الآية عامة وليست خاصةً بحمزة ولا بغيره وإنما هي من جنس الآيات الداعية إلى العفو والتي تنهى عن الاعتداء عند الثأر أو عند الأخذ بالحق والله تعالى أعلم.",
+          "new": "لكن على كلٍّ ذهب كثير من المفسرين إلى استثناء هذه الآيات من سورة النحل؛ لأن ما وقع لحمزة رضي الله عنه إِنَّمَا كان في غزوة أحد وعليه فتكون الآيات نزلت في السنة الثالثة من هجرة الرسول عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ فتكون الآيات مدنية، ومن قبل قلنا إن وجود آيات مدنية في سورة مكية خلاف الأصل ولا يثبت ذلك إلا بدليلٍ صحيح فمن صحح هذه الروايات بطرقها المتعددة؛ ولأن أكثر المفسرين على قولها وكذا أهل السير كما ذكر ابن إسحاق وغيره فإنهم يقولون باستثنائها وإلا مع عدم ثبوتها فالأصل أن يُقال الآية عامة وليست خاصةً بحمزة ولا بغيره وإنما هي من جنس الآيات الداعية إلى العفو والتي تنهى عن الاعتداء عند الثأر أو عند الأخذ بالحق والله تعالى أعلم.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-576.md",
+      "source_lines": [
+        278,
+        287
+      ],
+      "evidence": "Exact row-specific correction verified from source paragraph; corresponding exact matching derived text updated. No global replacement.",
+      "site_applied": false
+    },
+    {
+      "original_row": 15239,
+      "row_id": "batch-444-live.md:99fe6cff378a:459",
+      "lesson": "L1504",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1504",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "0bf11627a30344fdba3a56497b4a90fd9285af9a",
+          "old": "أي: حينما يرون يوم القيامة ويشاهدون ما في يوم القيامة من أهوال يرون أنهم ما مكثوا في الدنيا إلا مدةً يسيرة لا تزيد عن يوم بل هي عشية أو ضحى ذلك اليوم فسبحان الله العظيم ﴿وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ﴾",
+          "new": "أي: حينما يرون يوم القيامة ويشاهدون ما في يوم القيامة من أهوال يرون أنهم ما مكثوا في الدنيا إلا مدةً يسيرة لا تزيد عن يوم بل هي عشية أو ضحى ذلك اليوم فسبحان الله العظيم ﴿وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ﴾ [يونس: 45]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1504",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "c48a4336485f999abd6e8c25519bf5c2b24baadb",
+          "old": "أي: حينما يرون يوم القيامة ويشاهدون ما في يوم القيامة من أهوال يرون أنهم ما مكثوا في الدنيا إلا مدةً يسيرة لا تزيد عن يوم بل هي عشية أو ضحى ذلك اليوم فسبحان الله العظيم ﴿وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ﴾",
+          "new": "أي: حينما يرون يوم القيامة ويشاهدون ما في يوم القيامة من أهوال يرون أنهم ما مكثوا في الدنيا إلا مدةً يسيرة لا تزيد عن يوم بل هي عشية أو ضحى ذلك اليوم فسبحان الله العظيم ﴿وَيَوْمَ يَحْشُرُهُمْ كَأَن لَّمْ يَلْبَثُوٓا۟ إِلَّا سَاعَةً مِّنَ ٱلنَّهَارِ﴾ [يونس: 45]",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        459,
+        467
+      ],
+      "evidence": "Exact row-specific correction verified from source paragraph; corresponding exact matching derived text updated. No global replacement.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

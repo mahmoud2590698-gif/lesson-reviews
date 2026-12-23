@@ -1,0 +1,38 @@
+{
+  "stage": 131,
+  "format": "scoped-row-edits-gzip-base64",
+  "site_applied": false,
+  "part_files": [
+    "structural-stage131-scoped-part-01.json"
+  ],
+  "shardRows": [
+    {
+      "row": 28104,
+      "sha256": "98d1e2e09151efb757725af763cfc9f7545ec2651afdebfe7c1656cb12a71c63",
+      "chunks": [
+        "structural-stage131-row28104-part01.b64",
+        "structural-stage131-row28104-part02.b64"
+      ]
+    }
+  ],
+  "file_sha256": {
+    "structural-stage131-row28104-part01.b64": "7c5cd15cea3fbc2b220a5ace9076723fa3ba60850db99841b4cd32dcb2fc8988",
+    "structural-stage131-row28104-part02.b64": "ee7cb5a04d1338a735402f213d361e2daf68d69f9e238286a79722ead7fdfe4f",
+    "structural-stage131-scoped-part-01.json": "124c4d4ae9fbffa2eed6fc64a70e79ef72716dca4b129b49fd23c5303614852d"
+  },
+  "original_rows": [
+    28104,
+    28107
+  ],
+  "validation": {
+    "rows": 2,
+    "operations": 14,
+    "full_forward_reverse_replay": true,
+    "exact_main_guards": true,
+    "site_applied": false,
+    "lesson_totals": {
+      "L2422": 2
+    }
+  },
+  "scope": "Grouped repair and anchors by lesson. Exact guard requires absent leaf for action=add and post-stage56 values if dependency listed. Shared report rows do not repeat edits."
+}

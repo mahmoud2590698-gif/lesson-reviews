@@ -1,0 +1,5704 @@
+[
+  {
+    "row": 24004,
+    "lesson": "L1958",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-554.md",
+      "blob": "5946c0ee8c58f2ae84c949d71d655ffa4b67b631",
+      "first_line": 392,
+      "last_line": 401
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1958",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "7d6e90cdd9b7184c84ae5dbc69f4a16ae46acd42"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        9
+      ],
+      [
+        "rx",
+        9,
+        9
+      ],
+      [
+        "t",
+        9,
+        9
+      ]
+    ]
+  },
+  {
+    "row": 24082,
+    "lesson": "L1960",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-554.md",
+      "blob": "5946c0ee8c58f2ae84c949d71d655ffa4b67b631",
+      "first_line": 1311,
+      "last_line": 1320
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1960",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "f82de16e140fa7464a54cfa94906fe16d160a286"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        27,
+        27
+      ],
+      [
+        "rx",
+        27,
+        27
+      ],
+      [
+        "t",
+        27,
+        27
+      ]
+    ]
+  },
+  {
+    "row": 25110,
+    "lesson": "L2005",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 265,
+      "last_line": 279
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2005",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "98f45174524123e2fe5586f9a1d1523461920512"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2005",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "98f45174524123e2fe5586f9a1d1523461920512"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        54,
+        54
+      ],
+      [
+        "rx",
+        54,
+        54
+      ],
+      [
+        "t",
+        54,
+        54
+      ]
+    ]
+  },
+  {
+    "row": 25112,
+    "lesson": "L2005",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 291,
+      "last_line": 301
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2005",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "98f45174524123e2fe5586f9a1d1523461920512"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        54,
+        54
+      ],
+      [
+        "rx",
+        54,
+        54
+      ],
+      [
+        "t",
+        54,
+        54
+      ]
+    ]
+  },
+  {
+    "row": 25122,
+    "lesson": "L2006",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 448,
+      "last_line": 462
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2006",
+        "path": [
+          "mf",
+          14
+        ],
+        "source_blob": "a8c21bfcd481d0fc3a19f849f40dcc91f670b179"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        48,
+        48
+      ],
+      [
+        "rx",
+        48,
+        48
+      ],
+      [
+        "t",
+        48,
+        48
+      ]
+    ]
+  },
+  {
+    "row": 25135,
+    "lesson": "L2006",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 612,
+      "last_line": 625
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2006",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "a8c21bfcd481d0fc3a19f849f40dcc91f670b179"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        48,
+        48
+      ],
+      [
+        "rx",
+        48,
+        48
+      ],
+      [
+        "t",
+        48,
+        48
+      ]
+    ]
+  },
+  {
+    "row": 25162,
+    "lesson": "L2007",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 973,
+      "last_line": 987
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2007",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "79b7e3f743201123e98698a37a43451e848f2ad9"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        46,
+        46
+      ],
+      [
+        "rx",
+        46,
+        46
+      ],
+      [
+        "t",
+        46,
+        46
+      ]
+    ]
+  },
+  {
+    "row": 25163,
+    "lesson": "L2007",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-565.md",
+      "blob": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "first_line": 988,
+      "last_line": 998
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2007",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "79b7e3f743201123e98698a37a43451e848f2ad9"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        46,
+        46
+      ],
+      [
+        "rx",
+        46,
+        46
+      ],
+      [
+        "t",
+        46,
+        46
+      ]
+    ]
+  },
+  {
+    "row": 25233,
+    "lesson": "L2010",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-566.md",
+      "blob": "3cf91d2eb535c2163df11abc86aaf6e948253281",
+      "first_line": 660,
+      "last_line": 679
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2010",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "bc2bba3afbe62e9d49cd4ece86f5084aa9f6a05d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2010",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "bc2bba3afbe62e9d49cd4ece86f5084aa9f6a05d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2010",
+        "path": [
+          "cards",
+          3,
+          "sec"
+        ],
+        "source_blob": "bc2bba3afbe62e9d49cd4ece86f5084aa9f6a05d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2010",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "bc2bba3afbe62e9d49cd4ece86f5084aa9f6a05d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2010",
+        "path": [
+          "fw",
+          2
+        ],
+        "source_blob": "4e962a8082af8161813ecda552e61bdf05592bc6"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        39,
+        39
+      ],
+      [
+        "rx",
+        39,
+        39
+      ],
+      [
+        "t",
+        39,
+        39
+      ]
+    ]
+  },
+  {
+    "row": 25316,
+    "lesson": "L2013",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-567.md",
+      "blob": "d87c964c96983858d870f9f604dfcbf084f7a2a8",
+      "first_line": 298,
+      "last_line": 315
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2013",
+        "path": [
+          "mf",
+          9
+        ],
+        "source_blob": "c6219487f8671452183c47a28a1c84e8e94b6014"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        52,
+        52
+      ],
+      [
+        "rx",
+        52,
+        52
+      ],
+      [
+        "t",
+        52,
+        52
+      ]
+    ]
+  },
+  {
+    "row": 25341,
+    "lesson": "L2014",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-567.md",
+      "blob": "d87c964c96983858d870f9f604dfcbf084f7a2a8",
+      "first_line": 712,
+      "last_line": 729
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2014",
+        "path": [
+          "mf",
+          13
+        ],
+        "source_blob": "00c0c753b79ce7341f56e8440c3cd381318552c4"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2014",
+        "path": [
+          "mf",
+          14
+        ],
+        "source_blob": "00c0c753b79ce7341f56e8440c3cd381318552c4"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        80,
+        80
+      ],
+      [
+        "rx",
+        80,
+        80
+      ],
+      [
+        "t",
+        80,
+        80
+      ]
+    ]
+  },
+  {
+    "row": 25348,
+    "lesson": "L2015",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-567.md",
+      "blob": "d87c964c96983858d870f9f604dfcbf084f7a2a8",
+      "first_line": 826,
+      "last_line": 841
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2015",
+        "path": [
+          "mf",
+          7
+        ],
+        "source_blob": "bb9d262d122f280b036fe486c5a5b124ca2fb384"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        102,
+        102
+      ],
+      [
+        "rx",
+        102,
+        102
+      ],
+      [
+        "t",
+        102,
+        102
+      ]
+    ]
+  },
+  {
+    "row": 25451,
+    "lesson": "L2019",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-568.md",
+      "blob": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928",
+      "first_line": 1034,
+      "last_line": 1054
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          19
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          21
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-mahawir-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        220,
+        220
+      ],
+      [
+        "rx",
+        220,
+        220
+      ],
+      [
+        "t",
+        220,
+        220
+      ]
+    ]
+  },
+  {
+    "row": 25452,
+    "lesson": "L2019",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-568.md",
+      "blob": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928",
+      "first_line": 1055,
+      "last_line": 1078
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          43
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          44
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          45
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2019",
+        "path": [
+          "mf",
+          46
+        ],
+        "source_blob": "f6fea1ca39f0846a1f3cde6aa939f3f09dedec35"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        220,
+        220
+      ],
+      [
+        "rx",
+        220,
+        220
+      ],
+      [
+        "t",
+        220,
+        220
+      ]
+    ]
+  },
+  {
+    "row": 25459,
+    "lesson": "L2020",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-568.md",
+      "blob": "e1c799e103a3879ec7dddea2cfb1a02bc9ace928",
+      "first_line": 1207,
+      "last_line": 1223
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2020",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "c83c604b99058f8672ff3eb04b25601a983fa526"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lamha-fawaid-data.js",
+      "publish/assets/js/lamha-nazair-data.js",
+      "publish/data/lamha_fawaid.json"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        68,
+        68
+      ],
+      [
+        "rx",
+        68,
+        68
+      ],
+      [
+        "t",
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "row": 26723,
+    "lesson": "L2333",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-587.md",
+      "blob": "54d50dd1a6e27be955882765255f658403b88d1d",
+      "first_line": 197,
+      "last_line": 211
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2333",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "8dc6e760f18ca0283027e2bfb2fab4f809a53bb3"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2333",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "8dc6e760f18ca0283027e2bfb2fab4f809a53bb3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26754,
+    "lesson": "L2335",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-587.md",
+      "blob": "54d50dd1a6e27be955882765255f658403b88d1d",
+      "first_line": 684,
+      "last_line": 697
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2335",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "ab807ec981d324de100bda88b23826130b465bfc"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2335",
+        "path": [
+          "mf",
+          7
+        ],
+        "source_blob": "ab807ec981d324de100bda88b23826130b465bfc"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26766,
+    "lesson": "L2336",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-587.md",
+      "blob": "54d50dd1a6e27be955882765255f658403b88d1d",
+      "first_line": 838,
+      "last_line": 852
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2336",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "42741ac1a49d24bf0f55b7cdbd38ac6a4f7e6a16"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2336",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "f5ec3550b9f0f6896458c2260a342327501d02a2"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26777,
+    "lesson": "L2337",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-588.md",
+      "blob": "fb812a72d65cb111daa9a0b5a5eba210b0d1ff2d",
+      "first_line": 16,
+      "last_line": 32
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2337",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "c9c7d63a0bdae505df8f9164bfd49add15a33099"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26788,
+    "lesson": "L2337",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-588.md",
+      "blob": "fb812a72d65cb111daa9a0b5a5eba210b0d1ff2d",
+      "first_line": 203,
+      "last_line": 217
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2337",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "470b05384c6ef68aea335695c226ffa266f9e4dd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2337",
+        "path": [
+          "mf",
+          5
+        ],
+        "source_blob": "470b05384c6ef68aea335695c226ffa266f9e4dd"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26800,
+    "lesson": "L2338",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-588.md",
+      "blob": "fb812a72d65cb111daa9a0b5a5eba210b0d1ff2d",
+      "first_line": 382,
+      "last_line": 392
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2338",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "d46dc2455387cfbe86673a77062e58344e345141"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26809,
+    "lesson": "L2339",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-588.md",
+      "blob": "fb812a72d65cb111daa9a0b5a5eba210b0d1ff2d",
+      "first_line": 506,
+      "last_line": 522
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2339",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "65bfacba18d9e8e3604931c6f59688348598645f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2339",
+        "path": [
+          "mf",
+          17
+        ],
+        "source_blob": "65bfacba18d9e8e3604931c6f59688348598645f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26847,
+    "lesson": "L2341",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-589.md",
+      "blob": "ec4b023e93c3d1d5e49e38e727560a313dff8716",
+      "first_line": 154,
+      "last_line": 170
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2341",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "380a015a05f2766a57d003d8423aef72cfe6fb3d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2341",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "380a015a05f2766a57d003d8423aef72cfe6fb3d"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26869,
+    "lesson": "L2343",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-589.md",
+      "blob": "ec4b023e93c3d1d5e49e38e727560a313dff8716",
+      "first_line": 513,
+      "last_line": 532
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2343",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "2d9e052291719fcb3d2279023c536350fc7e8710"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2343",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "2d9e052291719fcb3d2279023c536350fc7e8710"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2343",
+        "path": [
+          "fw",
+          2
+        ],
+        "source_blob": "7db304523135184efaf01757f14984116c6b83df"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2343",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "2d9e052291719fcb3d2279023c536350fc7e8710"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2343",
+        "path": [
+          "mf",
+          7
+        ],
+        "source_blob": "7db304523135184efaf01757f14984116c6b83df"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26877,
+    "lesson": "L2344",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-589.md",
+      "blob": "ec4b023e93c3d1d5e49e38e727560a313dff8716",
+      "first_line": 642,
+      "last_line": 659
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2344",
+        "path": [
+          "cards",
+          6,
+          "q"
+        ],
+        "source_blob": "f12d995c42bf454d818c5e9fe02207e8c5838e81"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2344",
+        "path": [
+          "cards",
+          6,
+          "a"
+        ],
+        "source_blob": "f12d995c42bf454d818c5e9fe02207e8c5838e81"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2344",
+        "path": [
+          "cards",
+          6,
+          "p"
+        ],
+        "source_blob": "f12d995c42bf454d818c5e9fe02207e8c5838e81"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2344",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "c24d95c5b2a01cc8b4a93f19ca93830316d15910"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26884,
+    "lesson": "L2344",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-589.md",
+      "blob": "ec4b023e93c3d1d5e49e38e727560a313dff8716",
+      "first_line": 759,
+      "last_line": 779
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2344",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "c24d95c5b2a01cc8b4a93f19ca93830316d15910"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2344",
+        "path": [
+          "mf",
+          7
+        ],
+        "source_blob": "c24d95c5b2a01cc8b4a93f19ca93830316d15910"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26899,
+    "lesson": "L2345",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 205,
+      "last_line": 219
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2345",
+        "path": [
+          "mf",
+          5
+        ],
+        "source_blob": "57f8dc0f82f537b1bf5795c7cf84cc06abf91a8a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2345",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "57f8dc0f82f537b1bf5795c7cf84cc06abf91a8a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26916,
+    "lesson": "L2347",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 488,
+      "last_line": 501
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2347",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "3bb94943bf446f1bdb1d18b880e13936bfe7cdbd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2347",
+        "path": [
+          "mf",
+          17
+        ],
+        "source_blob": "d6154cdb4e99c2d277006965635d110f292c4d2a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26926,
+    "lesson": "L2348",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 688,
+      "last_line": 701
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2348",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "5065838bc782304890b7c333d2c0115faac8e592"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26927,
+    "lesson": "L2348",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 702,
+      "last_line": 718
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2348",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "723867c24c0d53aa962299c42c7c2c267dba86aa"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2348",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "5065838bc782304890b7c333d2c0115faac8e592"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26930,
+    "lesson": "L2348",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 747,
+      "last_line": 760
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2348",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "723867c24c0d53aa962299c42c7c2c267dba86aa"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2348",
+        "path": [
+          "mf",
+          11
+        ],
+        "source_blob": "5065838bc782304890b7c333d2c0115faac8e592"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26933,
+    "lesson": "L2348",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-590.md",
+      "blob": "8ec02309ce00247eebc35b9498bcc60ce784313c",
+      "first_line": 801,
+      "last_line": 814
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2348",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "5065838bc782304890b7c333d2c0115faac8e592"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26948,
+    "lesson": "L2349",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-591.md",
+      "blob": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "first_line": 119,
+      "last_line": 132
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2349",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "bb2aa7792eed907706e37ca1f1a76330093aa0a3"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2349",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "23c302ce90f231596f1d922d541b64d754554458"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26978,
+    "lesson": "L2351",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-591.md",
+      "blob": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "first_line": 543,
+      "last_line": 561
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2351",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "53935426411d7ee62975a0ff88c9688f5cf203a9"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          35
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26979,
+    "lesson": "L2351",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-591.md",
+      "blob": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "first_line": 562,
+      "last_line": 578
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2351",
+        "path": [
+          "cards",
+          7,
+          "q"
+        ],
+        "source_blob": "53935426411d7ee62975a0ff88c9688f5cf203a9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2351",
+        "path": [
+          "cards",
+          7,
+          "a"
+        ],
+        "source_blob": "53935426411d7ee62975a0ff88c9688f5cf203a9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2351",
+        "path": [
+          "cards",
+          7,
+          "p"
+        ],
+        "source_blob": "53935426411d7ee62975a0ff88c9688f5cf203a9"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "fw",
+          4
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 26986,
+    "lesson": "L2351",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-591.md",
+      "blob": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "first_line": 670,
+      "last_line": 695
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          23
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          26
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          31
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          43
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2351",
+        "path": [
+          "mf",
+          45
+        ],
+        "source_blob": "3e9977619abdac3cd84da2cc80d41170f9140aff"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27000,
+    "lesson": "L2352",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-591.md",
+      "blob": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "first_line": 904,
+      "last_line": 930
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2352",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "51983b85bb7538781a3ed2226bb9525bf8effe51"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2352",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "51983b85bb7538781a3ed2226bb9525bf8effe51"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27258,
+    "lesson": "L2370",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-596.md",
+      "blob": "86b79a96b878a877c63c1b642931a1c07a0b5d96",
+      "first_line": 314,
+      "last_line": 332
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2370",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "1171e174533d29244c6f0eb30c929c6b2cff999c"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2370",
+        "path": [
+          "mf",
+          29
+        ],
+        "source_blob": "1171e174533d29244c6f0eb30c929c6b2cff999c"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27267,
+    "lesson": "L2370",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-596.md",
+      "blob": "86b79a96b878a877c63c1b642931a1c07a0b5d96",
+      "first_line": 482,
+      "last_line": 492
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2370",
+        "path": [
+          "mf",
+          22
+        ],
+        "source_blob": "1171e174533d29244c6f0eb30c929c6b2cff999c"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27295,
+    "lesson": "L2372",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-596.md",
+      "blob": "86b79a96b878a877c63c1b642931a1c07a0b5d96",
+      "first_line": 950,
+      "last_line": 966
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2372",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "42ea582d8c4bc97ecb2f63277c939bc234afa5c5"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2372",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "42ea582d8c4bc97ecb2f63277c939bc234afa5c5"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27628,
+    "lesson": "L2393",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-602.md",
+      "blob": "3cebb7610bf8803c8cf1119b7fc18ac31f899cd3",
+      "first_line": 186,
+      "last_line": 197
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2393",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "66869326e08cf0f6213405ce7c834684d8ff64d5"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27658,
+    "lesson": "L2395",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-602.md",
+      "blob": "3cebb7610bf8803c8cf1119b7fc18ac31f899cd3",
+      "first_line": 667,
+      "last_line": 686
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2395",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "3938f251ecb2fed5b86e9191936902737bc41470"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2395",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "3938f251ecb2fed5b86e9191936902737bc41470"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2395",
+        "path": [
+          "mf",
+          7
+        ],
+        "source_blob": "3938f251ecb2fed5b86e9191936902737bc41470"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 27667,
+    "lesson": "L2396",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-602.md",
+      "blob": "3cebb7610bf8803c8cf1119b7fc18ac31f899cd3",
+      "first_line": 797,
+      "last_line": 817
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2396",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "a95425a6283d24a401dc5e2b9763e959e7d50055"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2396",
+        "path": [
+          "mf",
+          11
+        ],
+        "source_blob": "10688194631899a3766972ec041ba9b2d29c9524"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27671,
+    "lesson": "L2396",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-602.md",
+      "blob": "3cebb7610bf8803c8cf1119b7fc18ac31f899cd3",
+      "first_line": 861,
+      "last_line": 877
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2396",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "a95425a6283d24a401dc5e2b9763e959e7d50055"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2396",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "a95425a6283d24a401dc5e2b9763e959e7d50055"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2396",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "10688194631899a3766972ec041ba9b2d29c9524"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27703,
+    "lesson": "L2398",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-603.md",
+      "blob": "f06dba9b9a6dc86645dfcf0a306b245653f7d7a6",
+      "first_line": 413,
+      "last_line": 425
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2398",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "eb8046fc27e9b9b6e09200cfe14756c1bc283799"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27704,
+    "lesson": "L2398",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-603.md",
+      "blob": "f06dba9b9a6dc86645dfcf0a306b245653f7d7a6",
+      "first_line": 426,
+      "last_line": 448
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2398",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "eb8046fc27e9b9b6e09200cfe14756c1bc283799"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2398",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "eb8046fc27e9b9b6e09200cfe14756c1bc283799"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2398",
+        "path": [
+          "mf",
+          11
+        ],
+        "source_blob": "eb8046fc27e9b9b6e09200cfe14756c1bc283799"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2398",
+        "path": [
+          "mf",
+          16
+        ],
+        "source_blob": "eb8046fc27e9b9b6e09200cfe14756c1bc283799"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27728,
+    "lesson": "L2400",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-603.md",
+      "blob": "f06dba9b9a6dc86645dfcf0a306b245653f7d7a6",
+      "first_line": 850,
+      "last_line": 863
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2400",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "621a02e986dba533b817aee814c5ea2a137472cf"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2400",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "b4e77eaed85d22d683e4458a7f833bf613445ad1"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27738,
+    "lesson": "L2401",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-604.md",
+      "blob": "881173eabb4755c751c1caae140c904aa14dd344",
+      "first_line": 53,
+      "last_line": 66
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2401",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "8428c0a2a64d5f4bd4460470d45f1ab2aacc047a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2401",
+        "path": [
+          "mf",
+          19
+        ],
+        "source_blob": "4ade4dfecef59457c051fa91e5f848f848ca3dd7"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27745,
+    "lesson": "L2401",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-604.md",
+      "blob": "881173eabb4755c751c1caae140c904aa14dd344",
+      "first_line": 164,
+      "last_line": 180
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2401",
+        "path": [
+          "cards",
+          9,
+          "q"
+        ],
+        "source_blob": "8428c0a2a64d5f4bd4460470d45f1ab2aacc047a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2401",
+        "path": [
+          "cards",
+          9,
+          "a"
+        ],
+        "source_blob": "8428c0a2a64d5f4bd4460470d45f1ab2aacc047a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2401",
+        "path": [
+          "cards",
+          9,
+          "p"
+        ],
+        "source_blob": "8428c0a2a64d5f4bd4460470d45f1ab2aacc047a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2401",
+        "path": [
+          "mf",
+          25
+        ],
+        "source_blob": "4ade4dfecef59457c051fa91e5f848f848ca3dd7"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2401",
+        "path": [
+          "mf",
+          29
+        ],
+        "source_blob": "4ade4dfecef59457c051fa91e5f848f848ca3dd7"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27759,
+    "lesson": "L2402",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-604.md",
+      "blob": "881173eabb4755c751c1caae140c904aa14dd344",
+      "first_line": 419,
+      "last_line": 438
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2402",
+        "path": [
+          "mf",
+          5
+        ],
+        "source_blob": "c99cda785c0e95d0befdfcee1b186f42231d1926"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2402",
+        "path": [
+          "mf",
+          18
+        ],
+        "source_blob": "c99cda785c0e95d0befdfcee1b186f42231d1926"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2402",
+        "path": [
+          "mf",
+          19
+        ],
+        "source_blob": "c99cda785c0e95d0befdfcee1b186f42231d1926"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27788,
+    "lesson": "L2404",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-604.md",
+      "blob": "881173eabb4755c751c1caae140c904aa14dd344",
+      "first_line": 842,
+      "last_line": 856
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2404",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "d034e979b105b100c868aadaa8388320c14278d5"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2404",
+        "path": [
+          "cards",
+          4,
+          "p"
+        ],
+        "source_blob": "d034e979b105b100c868aadaa8388320c14278d5"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2404",
+        "path": [
+          "mf",
+          5
+        ],
+        "source_blob": "f833f0c34794b25bf4a32c2a6fac0334338388e4"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27789,
+    "lesson": "L2404",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-604.md",
+      "blob": "881173eabb4755c751c1caae140c904aa14dd344",
+      "first_line": 857,
+      "last_line": 873
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2404",
+        "path": [
+          "mf",
+          8
+        ],
+        "source_blob": "f833f0c34794b25bf4a32c2a6fac0334338388e4"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27895,
+    "lesson": "L2409",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-606.md",
+      "blob": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc",
+      "first_line": 307,
+      "last_line": 320
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2409",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "7307ce234ea4fbaad979a5042b270e020c2cfd19"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2409",
+        "path": [
+          "mf",
+          17
+        ],
+        "source_blob": "7307ce234ea4fbaad979a5042b270e020c2cfd19"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27898,
+    "lesson": "L2410",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-606.md",
+      "blob": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc",
+      "first_line": 353,
+      "last_line": 367
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2410",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "5ecd29d5d374c1eb99100a05d26b018d0ab54fed"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27922,
+    "lesson": "L2411",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-606.md",
+      "blob": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc",
+      "first_line": 741,
+      "last_line": 755
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2411",
+        "path": [
+          "mf",
+          22
+        ],
+        "source_blob": "93b04ebe819df9805d35d5a83df93409426857f2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2411",
+        "path": [
+          "mf",
+          30
+        ],
+        "source_blob": "93b04ebe819df9805d35d5a83df93409426857f2"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27923,
+    "lesson": "L2411",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-606.md",
+      "blob": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc",
+      "first_line": 756,
+      "last_line": 769
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2411",
+        "path": [
+          "mf",
+          34
+        ],
+        "source_blob": "93b04ebe819df9805d35d5a83df93409426857f2"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27940,
+    "lesson": "L2412",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-606.md",
+      "blob": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc",
+      "first_line": 987,
+      "last_line": 1014
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2412",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "120afeb4a3e7d7de4e7c93eb3548acbf62b637cb"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2412",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "120afeb4a3e7d7de4e7c93eb3548acbf62b637cb"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2412",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "120afeb4a3e7d7de4e7c93eb3548acbf62b637cb"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2412",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "120afeb4a3e7d7de4e7c93eb3548acbf62b637cb"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 27961,
+    "lesson": "L2413",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-607.md",
+      "blob": "72648b35254732287c47b166350f429075df5714",
+      "first_line": 263,
+      "last_line": 274
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2413",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "e6b5e2f1f2ba0da65ab905dbc6ca00b9d813ce8b"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27976,
+    "lesson": "L2414",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-607.md",
+      "blob": "72648b35254732287c47b166350f429075df5714",
+      "first_line": 484,
+      "last_line": 497
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2414",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "cb6a9fcb48269a127d6ab291141e44bbe1023232"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 27978,
+    "lesson": "L2415",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-607.md",
+      "blob": "72648b35254732287c47b166350f429075df5714",
+      "first_line": 513,
+      "last_line": 535
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2415",
+        "path": [
+          "cards",
+          5,
+          "h"
+        ],
+        "source_blob": "9b7efa9dbba73cde1396c364d7927ae86ca9c97a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2415",
+        "path": [
+          "cards",
+          5,
+          "q"
+        ],
+        "source_blob": "9b7efa9dbba73cde1396c364d7927ae86ca9c97a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2415",
+        "path": [
+          "cards",
+          5,
+          "a"
+        ],
+        "source_blob": "9b7efa9dbba73cde1396c364d7927ae86ca9c97a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2415",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "9b7efa9dbba73cde1396c364d7927ae86ca9c97a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2415",
+        "path": [
+          "fw",
+          3
+        ],
+        "source_blob": "66e03176a0be64a164feff02a8840f631407692b"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2415",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "66e03176a0be64a164feff02a8840f631407692b"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28001,
+    "lesson": "L2416",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-607.md",
+      "blob": "72648b35254732287c47b166350f429075df5714",
+      "first_line": 893,
+      "last_line": 908
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2416",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "babc0e92767403e7227a4dd365e71a16a004be1a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2416",
+        "path": [
+          "mf",
+          44
+        ],
+        "source_blob": "2ad3d616a3a0ec5d124d5b90b84a97c7da0eb9b3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28007,
+    "lesson": "L2416",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-607.md",
+      "blob": "72648b35254732287c47b166350f429075df5714",
+      "first_line": 1004,
+      "last_line": 1017
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2416",
+        "path": [
+          "mf",
+          21
+        ],
+        "source_blob": "2ad3d616a3a0ec5d124d5b90b84a97c7da0eb9b3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28017,
+    "lesson": "L2417",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-608.md",
+      "blob": "32cef471477c40db21ce001a1aa34c71999dd74f",
+      "first_line": 135,
+      "last_line": 156
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2417",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "8e18ced22eeb350d1df9b2243e7125fbb0a31d77"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2417",
+        "path": [
+          "mf",
+          23
+        ],
+        "source_blob": "f7f57fb53870608271b59a5c3aaeb947cab61a69"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28097,
+    "lesson": "L2421",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-609.md",
+      "blob": "433be2ac12817ea9b4b24d582aaa818f0850bbd6",
+      "first_line": 513,
+      "last_line": 529
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2421",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "ceea4078af766989e7023daf394a3554af97e89f"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2421",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "ceea4078af766989e7023daf394a3554af97e89f"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2421",
+        "path": [
+          "cards",
+          4,
+          "p"
+        ],
+        "source_blob": "ceea4078af766989e7023daf394a3554af97e89f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2421",
+        "path": [
+          "fw",
+          3
+        ],
+        "source_blob": "8845d153bcf2ca0390fb7d4f95d43315f8c41a45"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2421",
+        "path": [
+          "mf",
+          12
+        ],
+        "source_blob": "8845d153bcf2ca0390fb7d4f95d43315f8c41a45"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2421",
+        "path": [
+          "mf",
+          28
+        ],
+        "source_blob": "8845d153bcf2ca0390fb7d4f95d43315f8c41a45"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28142,
+    "lesson": "L2424",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-609.md",
+      "blob": "433be2ac12817ea9b4b24d582aaa818f0850bbd6",
+      "first_line": 1545,
+      "last_line": 1567
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          13
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28144,
+    "lesson": "L2424",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-609.md",
+      "blob": "433be2ac12817ea9b4b24d582aaa818f0850bbd6",
+      "first_line": 1585,
+      "last_line": 1604
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2424",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "18efff2c3c22a0fda1112c774f8fa298af05f09c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2424",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "18efff2c3c22a0fda1112c774f8fa298af05f09c"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          31
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28154,
+    "lesson": "L2424",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-609.md",
+      "blob": "433be2ac12817ea9b4b24d582aaa818f0850bbd6",
+      "first_line": 1753,
+      "last_line": 1776
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          11
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          19
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          38
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2424",
+        "path": [
+          "mf",
+          40
+        ],
+        "source_blob": "3cb29496fdb6772dab2e2da75262bc5a46df8561"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28259,
+    "lesson": "L2430",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-611.md",
+      "blob": "a8597ea7dc893c65d7b109b63335cf4675b579f9",
+      "first_line": 358,
+      "last_line": 379
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2430",
+        "path": [
+          "mf",
+          35
+        ],
+        "source_blob": "bebe2e5093c08b6ad94a12e024b22d359503e243"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28314,
+    "lesson": "L2433",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-612.md",
+      "blob": "bc47476dd5a59550a5f56c421b3fc2499293f0e7",
+      "first_line": 11,
+      "last_line": 27
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2433",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "7effece7a8ae118253f5fc60d703d1bceffc25de"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2433",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "7effece7a8ae118253f5fc60d703d1bceffc25de"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28322,
+    "lesson": "L2433",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-612.md",
+      "blob": "bc47476dd5a59550a5f56c421b3fc2499293f0e7",
+      "first_line": 127,
+      "last_line": 142
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2433",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "7effece7a8ae118253f5fc60d703d1bceffc25de"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28328,
+    "lesson": "L2434",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-612.md",
+      "blob": "bc47476dd5a59550a5f56c421b3fc2499293f0e7",
+      "first_line": 246,
+      "last_line": 270
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2434",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "6678e557d970e36e6c73df242f16fda17d00cb56"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2434",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "6678e557d970e36e6c73df242f16fda17d00cb56"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2434",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "6678e557d970e36e6c73df242f16fda17d00cb56"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2434",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "29a287c39e12b631464770718732f9b04f8c33ee"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2434",
+        "path": [
+          "mf",
+          12
+        ],
+        "source_blob": "29a287c39e12b631464770718732f9b04f8c33ee"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28393,
+    "lesson": "L2437",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-613.md",
+      "blob": "7573f2763dbdc0946d38164fd543024b22fba607",
+      "first_line": 126,
+      "last_line": 142
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2437",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "21ad7280b56ada2381ed4c814bc66d2a1139fe64"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2437",
+        "path": [
+          "mf",
+          2
+        ],
+        "source_blob": "b8fde6555ab3530fddff66853dee0cd55e487dfd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2437",
+        "path": [
+          "mf",
+          16
+        ],
+        "source_blob": "b8fde6555ab3530fddff66853dee0cd55e487dfd"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28407,
+    "lesson": "L2438",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-613.md",
+      "blob": "7573f2763dbdc0946d38164fd543024b22fba607",
+      "first_line": 367,
+      "last_line": 389
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2438",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "c7ffcd81dc2918926eb64cbb8b2c97d2422319c4"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "mf",
+          24
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "mf",
+          31
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28412,
+    "lesson": "L2438",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-613.md",
+      "blob": "7573f2763dbdc0946d38164fd543024b22fba607",
+      "first_line": 443,
+      "last_line": 462
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2438",
+        "path": [
+          "cards",
+          6,
+          "q"
+        ],
+        "source_blob": "c7ffcd81dc2918926eb64cbb8b2c97d2422319c4"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2438",
+        "path": [
+          "cards",
+          6,
+          "a"
+        ],
+        "source_blob": "c7ffcd81dc2918926eb64cbb8b2c97d2422319c4"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2438",
+        "path": [
+          "cards",
+          6,
+          "p"
+        ],
+        "source_blob": "c7ffcd81dc2918926eb64cbb8b2c97d2422319c4"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "fw",
+          1
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "mf",
+          28
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2438",
+        "path": [
+          "mf",
+          37
+        ],
+        "source_blob": "a2d1e39a5682c138c67caeefa45aba7f7d60b9bd"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28437,
+    "lesson": "L2440",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-613.md",
+      "blob": "7573f2763dbdc0946d38164fd543024b22fba607",
+      "first_line": 1020,
+      "last_line": 1037
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2440",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "8bfb271045823571223558bacce9166c3b7865e7"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2440",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "9901ad0e88498afd87a8713ee2ee4f9446521c62"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2440",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "9901ad0e88498afd87a8713ee2ee4f9446521c62"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28475,
+    "lesson": "L2442",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-614.md",
+      "blob": "4839e7963610204f6e94a079e6a93bcf722d3ab9",
+      "first_line": 436,
+      "last_line": 447
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2442",
+        "path": [
+          "mf",
+          4
+        ],
+        "source_blob": "90c0c6fed62c000cccef6c1cb9945583e8d6bfe5"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28506,
+    "lesson": "L2444",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-614.md",
+      "blob": "4839e7963610204f6e94a079e6a93bcf722d3ab9",
+      "first_line": 1284,
+      "last_line": 1305
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2444",
+        "path": [
+          "cards",
+          6,
+          "q"
+        ],
+        "source_blob": "eaac89ffd5abfc6e91d29034638dc351a548944b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2444",
+        "path": [
+          "cards",
+          6,
+          "a"
+        ],
+        "source_blob": "eaac89ffd5abfc6e91d29034638dc351a548944b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2444",
+        "path": [
+          "cards",
+          6,
+          "p"
+        ],
+        "source_blob": "eaac89ffd5abfc6e91d29034638dc351a548944b"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2444",
+        "path": [
+          "mf",
+          27
+        ],
+        "source_blob": "0068d99cf6d4700febf4467bed3c5950a2ef8ce2"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28558,
+    "lesson": "L2445",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-615.md",
+      "blob": "ef1bd45719bd8879217b2f0d503176eca0127fb2",
+      "first_line": 402,
+      "last_line": 421
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2445",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "8a62d0ae17eff3648dc3028275fc909aea033b24"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2445",
+        "path": [
+          "mf",
+          8
+        ],
+        "source_blob": "8a62d0ae17eff3648dc3028275fc909aea033b24"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28569,
+    "lesson": "L2446",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-615.md",
+      "blob": "ef1bd45719bd8879217b2f0d503176eca0127fb2",
+      "first_line": 625,
+      "last_line": 655
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2446",
+        "path": [
+          "cards",
+          8,
+          "q"
+        ],
+        "source_blob": "763cc71065b20042ce4d06cdee289b4265400e0a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2446",
+        "path": [
+          "cards",
+          8,
+          "a"
+        ],
+        "source_blob": "763cc71065b20042ce4d06cdee289b4265400e0a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2446",
+        "path": [
+          "cards",
+          8,
+          "p"
+        ],
+        "source_blob": "763cc71065b20042ce4d06cdee289b4265400e0a"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2446",
+        "path": [
+          "mf",
+          23
+        ],
+        "source_blob": "37c57d8bc3c58c2bdce659fa0d74a187028b38f9"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28615,
+    "lesson": "L2448",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-615.md",
+      "blob": "ef1bd45719bd8879217b2f0d503176eca0127fb2",
+      "first_line": 1503,
+      "last_line": 1517
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2448",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "4d2b09e5f2d8626d024c0a7c6fd40c68b370868f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28672,
+    "lesson": "L2451",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-616.md",
+      "blob": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c",
+      "first_line": 1057,
+      "last_line": 1083
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2451",
+        "path": [
+          "mf",
+          12
+        ],
+        "source_blob": "9ef6f1a432a4a49e0b0cb86933caf622f636989f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2451",
+        "path": [
+          "mf",
+          14
+        ],
+        "source_blob": "9ef6f1a432a4a49e0b0cb86933caf622f636989f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2451",
+        "path": [
+          "mf",
+          18
+        ],
+        "source_blob": "9ef6f1a432a4a49e0b0cb86933caf622f636989f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2451",
+        "path": [
+          "mf",
+          20
+        ],
+        "source_blob": "9ef6f1a432a4a49e0b0cb86933caf622f636989f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28677,
+    "lesson": "L2452",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-616.md",
+      "blob": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c",
+      "first_line": 1150,
+      "last_line": 1173
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2452",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "bf43418141c906dad2ef539451180b2517bb984e"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2452",
+        "path": [
+          "mf",
+          10
+        ],
+        "source_blob": "bf43418141c906dad2ef539451180b2517bb984e"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28685,
+    "lesson": "L2452",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-616.md",
+      "blob": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c",
+      "first_line": 1296,
+      "last_line": 1313
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2452",
+        "path": [
+          "mf",
+          11
+        ],
+        "source_blob": "bf43418141c906dad2ef539451180b2517bb984e"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28687,
+    "lesson": "L2452",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-616.md",
+      "blob": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c",
+      "first_line": 1326,
+      "last_line": 1358
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2452",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "e0a1c275239fd064a790bf381085029a58a7a3bf"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2452",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "e0a1c275239fd064a790bf381085029a58a7a3bf"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2452",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "bf43418141c906dad2ef539451180b2517bb984e"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2452",
+        "path": [
+          "mf",
+          12
+        ],
+        "source_blob": "bf43418141c906dad2ef539451180b2517bb984e"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 28753,
+    "lesson": "L2455",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-617.md",
+      "blob": "292f07e9c8cf1d9bfb91a9c059cc903befb99fda",
+      "first_line": 1116,
+      "last_line": 1143
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2455",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "4c2f922adf67a88e209174542d54ac71a7ee5292"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2455",
+        "path": [
+          "mf",
+          33
+        ],
+        "source_blob": "97e4ee44a55ba94142a3f68e20392e2c76640921"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 29021,
+    "lesson": "L2465",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-620.md",
+      "blob": "8a96f3c871dcf99c8c137ad88219ed8d7fd4bcaf",
+      "first_line": 526,
+      "last_line": 542
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2465",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "d0de49ecfe4b07c3bb3930ba5080d0264547ea89"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2465",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "d0de49ecfe4b07c3bb3930ba5080d0264547ea89"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2465",
+        "path": [
+          "cards",
+          2,
+          "sec"
+        ],
+        "source_blob": "d0de49ecfe4b07c3bb3930ba5080d0264547ea89"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2465",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "d0de49ecfe4b07c3bb3930ba5080d0264547ea89"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2465",
+        "path": [
+          "fw",
+          1
+        ],
+        "source_blob": "687c9c85ba0411f69d2acc17755f7123ebe912f3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 29372,
+    "lesson": "L2486",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-625.md",
+      "blob": "9fae30fad3875846e1a6d363d122a4dda484f7e9",
+      "first_line": 43,
+      "last_line": 56
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2486",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "d826d2e747435dc2ffc7c6a1e49b0eb466aec683"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2486",
+        "path": [
+          "mf",
+          15
+        ],
+        "source_blob": "02b45984dde3e1496825630b6576c176640190d3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 29398,
+    "lesson": "L2488",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-625.md",
+      "blob": "9fae30fad3875846e1a6d363d122a4dda484f7e9",
+      "first_line": 471,
+      "last_line": 484
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2488",
+        "path": [
+          "mf",
+          6
+        ],
+        "source_blob": "a722fd09237300fed9fc0f0e1996c53e479b2a08"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 29410,
+    "lesson": "L2488",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-625.md",
+      "blob": "9fae30fad3875846e1a6d363d122a4dda484f7e9",
+      "first_line": 635,
+      "last_line": 654
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2488",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "a722fd09237300fed9fc0f0e1996c53e479b2a08"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 29432,
+    "lesson": "L2490",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-625.md",
+      "blob": "9fae30fad3875846e1a6d363d122a4dda484f7e9",
+      "first_line": 1001,
+      "last_line": 1021
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2490",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "233c67f4a0441dcfbdb78606415cbd166694b51d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2490",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "233c67f4a0441dcfbdb78606415cbd166694b51d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2490",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "233c67f4a0441dcfbdb78606415cbd166694b51d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2490",
+        "path": [
+          "fw",
+          1
+        ],
+        "source_blob": "eca4a06beb51ca1653ae054b1d095d90faae7ae3"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2490",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "233c67f4a0441dcfbdb78606415cbd166694b51d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2490",
+        "path": [
+          "mf",
+          9
+        ],
+        "source_blob": "eca4a06beb51ca1653ae054b1d095d90faae7ae3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 29515,
+    "lesson": "L2496",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-627.md",
+      "blob": "d11b085f3372aae8dc3ca0405c74daf3b35e5449",
+      "first_line": 388,
+      "last_line": 403
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2496",
+        "path": [
+          "mf",
+          14
+        ],
+        "source_blob": "a7c7b32e8d4724563beb92bd9c3268aa6434d8f8"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "row": 29523,
+    "lesson": "L2496",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-627.md",
+      "blob": "d11b085f3372aae8dc3ca0405c74daf3b35e5449",
+      "first_line": 522,
+      "last_line": 541
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2496",
+        "path": [
+          "mf",
+          0
+        ],
+        "source_blob": "a7c7b32e8d4724563beb92bd9c3268aa6434d8f8"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2496",
+        "path": [
+          "mf",
+          1
+        ],
+        "source_blob": "a7c7b32e8d4724563beb92bd9c3268aa6434d8f8"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "row": 29751,
+    "lesson": "L2516",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-632.md",
+      "blob": "bad43cef51ef4b10507eb135db7dacce4da5b6b6",
+      "first_line": 48,
+      "last_line": 61
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2516",
+        "path": [
+          "fw",
+          0
+        ],
+        "source_blob": "7f82be46e042ef5c085e4200c60003b99141573f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "row": 29753,
+    "lesson": "L2516",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-632.md",
+      "blob": "bad43cef51ef4b10507eb135db7dacce4da5b6b6",
+      "first_line": 77,
+      "last_line": 96
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2516",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "6597324e8ea92f6e884aa242679a627c5807c01d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2516",
+        "path": [
+          "mf",
+          3
+        ],
+        "source_blob": "7f82be46e042ef5c085e4200c60003b99141573f"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2516",
+        "path": [
+          "mf",
+          5
+        ],
+        "source_blob": "7f82be46e042ef5c085e4200c60003b99141573f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ]
+  },
+  {
+    "row": 32233,
+    "lesson": "L2596",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 71,
+      "last_line": 76
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2596",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "051c71e593dcd3bb19e52b73b5e94aabce207a85"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2596",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "051c71e593dcd3bb19e52b73b5e94aabce207a85"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2596",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "051c71e593dcd3bb19e52b73b5e94aabce207a85"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "row": 32234,
+    "lesson": "L2596",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 77,
+      "last_line": 82
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2596",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "051c71e593dcd3bb19e52b73b5e94aabce207a85"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2596",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "051c71e593dcd3bb19e52b73b5e94aabce207a85"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2596",
+        "path": [
+          "fw",
+          0
+        ],
+        "source_blob": "3af07c55c5aed8338ea0c7a1f8a5091c94c86b21"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ]
+  },
+  {
+    "row": 32247,
+    "lesson": "L2597",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 210,
+      "last_line": 215
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2597",
+        "path": [
+          "cards",
+          0,
+          "h"
+        ],
+        "source_blob": "b125d9b16f3dc6b73abdea677869327ee30f5341"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2597",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "b125d9b16f3dc6b73abdea677869327ee30f5341"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2597",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "b125d9b16f3dc6b73abdea677869327ee30f5341"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "row": 32260,
+    "lesson": "L2598",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 353,
+      "last_line": 358
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2598",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "eab2da52089018b3ae0f981dfb40e47d2d784e69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2598",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "eab2da52089018b3ae0f981dfb40e47d2d784e69"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 32261,
+    "lesson": "L2598",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 359,
+      "last_line": 366
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2598",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "eab2da52089018b3ae0f981dfb40e47d2d784e69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2598",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "eab2da52089018b3ae0f981dfb40e47d2d784e69"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2598",
+        "path": [
+          "fw",
+          0
+        ],
+        "source_blob": "1398d7cee6174dc0a08e7f2170878e90299e2fc3"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "row": 32273,
+    "lesson": "L2599",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-652.md",
+      "blob": "0b9b16c20affbc82da7061d1a0dbfb4a9b321505",
+      "first_line": 491,
+      "last_line": 496
+    },
+    "proof": "Guarded literal source match, mirrored projections, reversible field operations",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2599",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "f07f53d450f460a85a55a36e8e1a07eb363f826d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2599",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "f07f53d450f460a85a55a36e8e1a07eb363f826d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2599",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "f07f53d450f460a85a55a36e8e1a07eb363f826d"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ]
+  }
+]

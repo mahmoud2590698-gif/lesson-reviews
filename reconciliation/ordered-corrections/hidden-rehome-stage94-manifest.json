@@ -1,0 +1,230 @@
+{
+  "stage": 94,
+  "previous_stage": 93,
+  "rows": [
+    {
+      "original_row": 18889,
+      "row_id": "batch-484-live.md:9873747e3d37:1148",
+      "lesson": "L1666",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1666:1"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-484-live.md",
+      "source_lines": [
+        1148,
+        1152
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 19197,
+      "row_id": "batch-486-live.md:855f6e1a97b4:1895",
+      "lesson": "L1674",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1674:0",
+        "L1674:1"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-486-live.md",
+      "source_lines": [
+        1895,
+        1899
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 19354,
+      "row_id": "batch-488-live.md:6f38a9a1d7c4:909",
+      "lesson": "L1682",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1682:0"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-488-live.md",
+      "source_lines": [
+        909,
+        913
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 19939,
+      "row_id": "batch-496-live.md:427b429b85f8:632",
+      "lesson": "L1714",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1714:1"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-496-live.md",
+      "source_lines": [
+        632,
+        636
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 21648,
+      "row_id": "batch-519.md:ff30ed4eb1a8:331",
+      "lesson": "L1809",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1809:1"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-519.md",
+      "source_lines": [
+        331,
+        337
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 12611,
+      "row_id": "batch-419-live.md:7b77df92f978:70",
+      "lesson": "L1403",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1403:1"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-419-live.md",
+      "source_lines": [
+        70,
+        79
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 12901,
+      "row_id": "batch-425.md:185a1b288bed:181",
+      "lesson": "L1425",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1425:4"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-425.md",
+      "source_lines": [
+        181,
+        187
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 15372,
+      "row_id": "batch-445-live.md:60000eee9ded:428",
+      "lesson": "L1508",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1508:0"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-445-live.md",
+      "source_lines": [
+        428,
+        436
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 15530,
+      "row_id": "batch-446-live.md:fc4ffa237506:932",
+      "lesson": "L1514",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1514:4"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-446-live.md",
+      "source_lines": [
+        932,
+        944
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 15615,
+      "row_id": "batch-447-live.md:0bc7b3d5fbd2:743",
+      "lesson": "L1517",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1517:2"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-447-live.md",
+      "source_lines": [
+        743,
+        753
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 8746,
+      "row_id": "batch-341.md:3cbfa8fd0f90:329",
+      "lesson": "L1087",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1087:0"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-341.md",
+      "source_lines": [
+        329,
+        337
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 10534,
+      "row_id": "batch-364.md:2586eef44a48:65",
+      "lesson": "L1182",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1182:0"
+      ],
+      "evidence": "All explicitly named hidden cards resolved to unique source excerpts with verified literal coordinates; all still-executable cited text or boundary demands checked against exact source excerpt; no audio uncertainty closed. Cards remain hidden. No publication.",
+      "source_report": "batch-364.md",
+      "source_lines": [
+        65,
+        74
+      ],
+      "site_applied": false
+    }
+  ],
+  "files": [
+    {
+      "file": "hidden-rehome-stage94-part-1.json",
+      "commit": "1a0f890f4a9e7fb7fe64a143f06f5b1b224ac3b5",
+      "blob_sha": "01afdc41c2453a23c9ecd30801f7fdf41dd75a46"
+    },
+    {
+      "file": "hidden-rehome-stage94-part-2.json",
+      "commit": "01d0f632a4cc01266597511125c249b4b00a130c",
+      "blob_sha": "211bb98a18bcd5467541145ae1a3738ab6bb10fc"
+    },
+    {
+      "file": "hidden-rehome-stage94-part-3.json",
+      "commit": "6e56afc01beb7001610dc12d7c85dd4d71fda81b",
+      "blob_sha": "f639d8ea80d9b2bb4a4aada1053b42eda8e63888"
+    },
+    {
+      "file": "hidden-rehome-stage94-part-4.json",
+      "commit": "8fe4f3e38910ca555b824c1e8eac07ee602a5136",
+      "blob_sha": "88e755ca5dca16fcb5ae8bf908f098bc7e497561"
+    }
+  ],
+  "validation": {
+    "rows": 12,
+    "plans": 13,
+    "verified_against_main": true,
+    "main_semantic_comparison_for_byte_differences": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true
+  },
+  "site_applied": false
+}

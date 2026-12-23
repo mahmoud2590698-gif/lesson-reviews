@@ -1,0 +1,17 @@
+{
+  "move": "current LP overlay 0c5c54aff0189eef0ad0ddbed3bd83daff241589 prior historical incompatible 14 latest exact assets 14\nhistorical checked 592 flags 0 []\ncurrent checked 747 flags 0 []\n",
+  "local_MF": "current LP overlay 0c5c54aff0189eef0ad0ddbed3bd83daff241589 prior historical incompatible 14 latest exact assets 14\nhistorical flags 3\n24518 L1982 lamha_L1982_s0_c138_istihsan publish/assets/js/lamha-fawaid-data.js 20 20 674 440 486\n24518 L1982 lamha_L1982_s0_c138_istihsan publish/data/lamha_fawaid.json 20 20 674 440 486\n24518 L1982 lamha_L1982_s0_c138_istihsan LS:21 20 20 674 440 486\ncurrent flags 3\n24518 L1982 lamha_L1982_s0_c138_istihsan publish/assets/js/lamha-fawaid-data.js 20 20 674 440 486\n24518 L1982 lamha_L1982_s0_c138_istihsan publish/data/lamha_fawaid.json 20 20 674 440 486\n24518 L1982 lamha_L1982_s0_c138_istihsan LS:21 20 20 674 440 486\n",
+  "local_FW_LP": "current LP overlay 0c5c54aff0189eef0ad0ddbed3bd83daff241589 prior historical incompatible 14 latest exact assets 14\nhistorical 24986 L2000 FW 0 2616 6 6 200 156 ل من ماله ويبذل من بدنه، فيجتمع في الحج بذل المال وبذل البدن، وهذا جليل جدًا في الحج.\ncurrent 24986 L2000 FW 0 2616 6 6 200 156 ل من ماله ويبذل من بدنه، فيجتمع في الحج بذل المال وبذل البدن، وهذا جليل جدًا في الحج.\n",
+  "preserved_independent_variants": [
+    {
+      "row": 24518,
+      "id": "lamha_L1982_s0_c138_istihsan",
+      "reason": "Original report is incomplete card excerpt ending mid-2:195. This wider independent thematic variant already contains the complete 2:195 and then a separate explanation and 4:30; no scope-overwrite or deletion."
+    },
+    {
+      "row": 24986,
+      "id": 2616,
+      "reason": "Independent wider first الحج excerpt already complete, retains its own text; second card now actual تعظيم الحرمات paragraph, no repeat."
+    }
+  ]
+}

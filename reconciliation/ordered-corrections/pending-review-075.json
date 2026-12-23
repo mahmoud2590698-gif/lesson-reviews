@@ -1,0 +1,515 @@
+{
+  "round": "pending-review",
+  "batch": 75,
+  "base_review_head": "9d94e88090805b898d41f7a38b258111a6e8fe73",
+  "observed_utc": "2026-12-16T16:43:16.096677+00:00",
+  "first_original_row": 2436,
+  "last_original_row": 2462,
+  "reviewed": 25,
+  "closed": 17,
+  "partial": 4,
+  "listening": 4,
+  "non_executable_context": 0,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 2464,
+  "evidence_by_lesson": {
+    "L329": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L329/",
+        "sha256": "118398685ed2f65ab1617718942d00c273a6a6fa0acc11030405498628c94d47"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L329.json",
+        "sha256": "d74acffaaa0fcc2d8cd05122dcdef9d118068cd2a7a1bef9273861c38bc74e63"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L329.json",
+        "sha256": "ac2b3b65edb37476bf4fc6a4ad934998d5a234050d5c1adb45725d8208f1999a"
+      }
+    },
+    "L330": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L330/",
+        "sha256": "3540f9c937ed7646223897199c956300491f9ea89db100b1427837e7aa43e4b1"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L330.json",
+        "sha256": "16ba1e1172d87c3cab5d4b0f05da40690e1f264c322c90c3853e8aa01addd76e"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L330.json",
+        "sha256": "37d235e11e74c628ce3f230e60d10b1c00640d28bb9d6a631e77cd2b49f8c7d1"
+      }
+    },
+    "L331": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L331/",
+        "sha256": "d868359f54b65cab949751a57a5eef652e2c49bd178e617be7a3a5e525e92d6b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L331.json",
+        "sha256": "71b0d2b88a21c1389519834e91f551c2a80e467a9a4767147879ed54a43c85cf"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L331.json",
+        "sha256": "9ebd64ff4d98ae7aa4d237126dc543a9b64c4783b6cdef6c9069a4c3bd98bc04"
+      }
+    },
+    "L332": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L332/",
+        "sha256": "cf443f5e1ae715497db20e4e08d06b0134cbe81b1f528a78806cda94b6e37057"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L332.json",
+        "sha256": "947b7f563b4a7061ef49b371bb9be03d234d9e5a84e52c2cd2578d24de9f1ec6"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L332.json",
+        "sha256": "c94476110234f87e0fb3c4f6a265ebd7937b288be8fad10e17891416d6c55672"
+      }
+    },
+    "L333": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L333/",
+        "sha256": "fe2be125ddb15a5440b71fba6daec6a04faa690da916ba5202421d35a98ff683"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L333.json",
+        "sha256": "36b6626a79d22fa86f936782e73621bc31a807edaeee402ba3c25d209c2b7efa"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L333.json",
+        "sha256": "a87facb4e0c36c2fe0ec52f07c992fec915ce277734f93a24abcdcfac18a5ae5"
+      }
+    },
+    "L334": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L334/",
+        "sha256": "f53a57e5a72544435a5ac7f04f2c722749eae5599f6500babc2bb5d52a49c9a0"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L334.json",
+        "sha256": "3fc809cdb3ee6e3f6b928af6de34c9eaef6c60b12fa9033b301619e45876641d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L334.json",
+        "sha256": "864f03e10f53b8d0476f7f33a6bc242bdaf8bffb3b57c2164244002398b9bf03"
+      }
+    },
+    "L335": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L335/",
+        "sha256": "36b276f00b916230298f66f838b8e28b14b96258b1a14ae78b90cb8026b9cbed"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L335.json",
+        "sha256": "6c1a513a3eabfb74641c30dce2f74a32430398c5384ce6ed07ef1e5c158c9145"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L335.json",
+        "sha256": "0d720edc752d567b57185916851d5fad4620615a1e10547327718ef986e5e4fc"
+      }
+    },
+    "L336": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L336/",
+        "sha256": "5cbe67ecd65ddcc2b8b0bce0782b8e351ce4fe8d5864a7a25261c242fb6f2b88"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L336.json",
+        "sha256": "5636309f5fba618cb8a51d621059fd44287b883c04d336b5e37d5367c8c0355f"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L336.json",
+        "sha256": "5913d848a10c61c62fe7f824fa309da9c9b64d6d170b1c9edd584ee368ee40c5"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2436,
+      "row_id": "batch-157.md:634e70ba04b8:10",
+      "lesson": "L329",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «أدب الخطاب مع الوالدين» يبدأ بتشبيه العبد مع سيده، وينتهي عند «هو مش عارف ي»، قبل تطبيق التشبيه على أدب مخاطبة الوالدين. العنوان لا يتحقق في النص المحفوظ.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الكامل الآن يصل إلى تطبيق التشبيه على مخاطبة الوالدين والقول الكريم والتواضع؛ ليس كما تقف المعاينة المختصرة.",
+      "evidence_lessons": [
+        "L329"
+      ],
+      "comparison_refs": [
+        "https://quran.com/17/23-24"
+      ]
+    },
+    {
+      "original_row": 2437,
+      "row_id": "batch-157.md:634e70ba04b8:11",
+      "lesson": "L329",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. فائدة التربية **980** تنتهي عند «وقل ربي ارحمهما كما ربيا». لفظ الدعاء كامل في المتن؛ تُستعاد خاتمة «كما ربياني صغيرًا» في الفائدة. [الإسراء: 24](https://quran.com/17/24)",
+      "status": "closed_no_new_edit",
+      "decision": "الفائدة 980 تختم بالفعل بتمام دعاء الوالدين حتى «صغيرًا». لا رقعة للمتن.",
+      "evidence_lessons": [
+        "L329"
+      ],
+      "comparison_refs": [
+        "https://quran.com/17/24"
+      ]
+    },
+    {
+      "original_row": 2438,
+      "row_id": "batch-157.md:634e70ba04b8:14",
+      "lesson": "L330",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. افتتاح المتن يقول «على موعد مع سورة **المطففين**، نعم سورة المطففين»، بينما العنوان والآية والشرح كلها للانشقاق. الموضع واضح، ويُقابل افتتاح التسجيل لاستعادة الصياغة.",
+      "status": "listening",
+      "decision": "تسمية المطففين لازالت مرتين في افتتاح تفريغ الانشقاق؛ السورة المعنية ثابتة لكن طريقة نطق المقدمة لا تستعاد بالتخمين.",
+      "evidence_lessons": [
+        "L330"
+      ],
+      "comparison_refs": [
+        "https://quran.com/84/1"
+      ]
+    },
+    {
+      "original_row": 2439,
+      "row_id": "batch-157.md:634e70ba04b8:15",
+      "lesson": "L330",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. وصف «الحساب اليسير هو العرض» ينتهي عند **سؤال عائشة** قبل جواب النبي ﷺ: «إنما ذلك العرض». الجواب موجود في المتن، وهو تحديدًا ما يعد به عنوان المقطع. [البخاري 6537](https://sunnah.com/bukhari:6537)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف الحساب يتجاوز سؤال عائشة إلى الجواب عن العرض ونقاش الحساب.",
+      "evidence_lessons": [
+        "L330"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6537"
+      ]
+    },
+    {
+      "original_row": 2440,
+      "row_id": "batch-157.md:634e70ba04b8:16",
+      "lesson": "L330",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. الفائدة الموضوعية **985** تبدأ «إذا أراد شيئًا أن يقول له كن فيكون﴾» بقوس ختام بلا افتتاح، ثم تنتقل إلى أخذ الكتاب باليمين. المتن الموازي يبدأ «أردت أن تأخذ كتابك بيمينك» بلا هذا الذيل. يُعزل الذيل؛ والتداخل القديم من هود لم يعد ظاهرًا، لكن الفائدة لسه غير نظيفة. [يس: 82](https://quran.com/ya-sin/82)",
+      "status": "closed_no_new_edit",
+      "decision": "بداية 985 الآن مطابقة لبداية المقطع عن أخذ الكتاب باليمين، بلا ذيل يس أو قوس مفرد.",
+      "evidence_lessons": [
+        "L330"
+      ],
+      "comparison_refs": [
+        "https://quran.com/36/82"
+      ]
+    },
+    {
+      "original_row": 2441,
+      "row_id": "batch-157.md:634e70ba04b8:17",
+      "lesson": "L330",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بعد دعاء «الحور بعد الكور» يأتي «ترجع لورا **لا تسأل الله الثبات**». الصياغة الحالية تُقرأ كنهي عن الدعاء بالثبات، عكس سياق التحذير من الرجوع. يُراجع التسجيل والوقف قبل التصحيح.",
+      "status": "listening",
+      "decision": "الجملة باقية؛ لا يحوّل «لا» بالفاصلة إلى استدراك أو نفي جازم بلا سماع الوقف والنبرة.",
+      "evidence_lessons": [
+        "L330"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2442,
+      "row_id": "batch-157.md:634e70ba04b8:20",
+      "lesson": "L331",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في حديث كتابة السيئة، المطبوع «يقول الله **فرضبوه**». لفظ مسلم **«ارقبوه»**، وبعده بيان ما يُكتب إن عملها أو تركها. ده تغيير في معنى الحديث، مش خطأ شكلي. [مسلم 129](https://sunnah.com/muslim:129)",
+      "status": "closed_no_new_edit",
+      "decision": "«ارقبوه» الآن في المتن الحي والتفريغ؛ المقترح القديم مطبق في النص الذي راجعناه فلا يعاد إرساله.",
+      "evidence_lessons": [
+        "L331"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:129"
+      ]
+    },
+    {
+      "original_row": 2443,
+      "row_id": "batch-157.md:634e70ba04b8:21",
+      "lesson": "L331",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. رواية مشاهد القيامة منسوبة الآن إلى **عبد الله بن عمرو بن العاص**، لا ابن عمر. بقي أن الاقتباس ينتهي قبل **«فليقرأ»**، مع أن الأمر والذكر اللاحق للسور الثلاثة تتمة الرواية. [الترمذي 3333](https://sunnah.com/tirmidhi:3333)",
+      "status": "structural",
+      "decision": "الأمر «فليقرأ» والسور الثلاث موجودة في التفريغ؛ موضع حد الحديث وعلاماته يحتاج إغلاقًا بعد اسم الثالثة قبل شرح «إذا أردت»، دون توحيد ألفاظ الرواية أو حذف المنطوق.",
+      "evidence_lessons": [
+        "L331"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3333"
+      ]
+    },
+    {
+      "original_row": 2444,
+      "row_id": "batch-157.md:634e70ba04b8:22",
+      "lesson": "L331",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. جملة الخبر عن تأخير كتابة السيئة فيها «أن ملك السي» ثم إعادة، وعلامتا إغلاق، وتكرار «القلم ست ساعات». يلزم فصل لفظ الخبر عن شرحه وتوثيق الرواية المقصودة؛ ما ينفعش تتلحم الكلمات بالتخمين.",
+      "status": "listening",
+      "decision": "تشويه «أن ملك السي» وتكرار القلم والعلامة الزائدة باقية في المتن. لا تُحذف إعادة متعاقبة ولا يُعاد بناء لفظ الرواية قبل السماع.",
+      "evidence_lessons": [
+        "L331"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2445,
+      "row_id": "batch-157.md:634e70ba04b8:23",
+      "lesson": "L331",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «كتابة الأعمال ولطف الله» يبدأ «فإن تاب العبد» من غير ما يعرّف ما الذي لم يُكتب، ثم ينتهي عند «علمهم الله». اختياره من منتصف الشرح جعل أوله وآخره معلقين.",
+      "status": "partial",
+      "decision": "الوصف يصل الآن إلى «يعلمون ما تفعلون»؛ مطلعه ما زال شرطًا عن التوبة بلا تمهيد يصرح بأن المقصود كتابة السيئة. يضبط المقتطف فقط.",
+      "evidence_lessons": [
+        "L331"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2446,
+      "row_id": "batch-157.md:634e70ba04b8:26",
+      "lesson": "L332",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. «ينتصر لأوليائه وسيحرقهم ويعذبهم» موجودة في **المتن والوصف**. ظاهر الضمير يرجع للأولياء، بينما الآية تجعل الوعيد **للذين فتنوا المؤمنين والمؤمنات ثم لم يتوبوا**. يُصرَّح بالفاعل المقصود بدل الضمير، ويُستعاد قيد التوبة في الوصف. [البروج: 10](https://quran.com/al-buruj/10)",
+      "status": "closed_no_new_edit",
+      "decision": "التفريغ والوصف الآن يصرحان بالـفاتنين، والوصف يذكر شرط عدم التوبة. لا تعميم للاستبدال على سائر الضمائر.",
+      "evidence_lessons": [
+        "L332"
+      ],
+      "comparison_refs": [
+        "https://quran.com/85/10"
+      ]
+    },
+    {
+      "original_row": 2447,
+      "row_id": "batch-157.md:634e70ba04b8:27",
+      "lesson": "L332",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **بقي إقحام آية الخطبة من البقرة: 235** داخل شرح «إن بطش ربك لشديد». لو المقصود الاستشهاد بالتحذير، يُستبقى منه القدر المقصود بعزو واضح، لا أن تدخل أحكام الخطبة في وسط الفقرة. [البقرة: 235](https://quran.com/al-baqarah/235)",
+      "status": "closed_no_new_edit",
+      "decision": "البقرة 235 لم تظهر في شرح البروج 12 في النسخة الحالية؛ لا يشمل هذا الحكم الإدخال المختلف في قسم آخر.",
+      "evidence_lessons": [
+        "L332"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/235",
+        "https://quran.com/85/12"
+      ]
+    },
+    {
+      "original_row": 2449,
+      "row_id": "batch-157.md:634e70ba04b8:29",
+      "lesson": "L332",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في المبحث نفسه عبارة «إذًا عذّب هؤلاء الأولياء» قبل شرح الابتلاء ورفع الدرجات. دي جملة ثانية تحتاج مقابلة التسجيل؛ لا يُنسب ظاهرها للشيخ من التفريغ وحده.\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L333–L336.**",
+      "status": "listening",
+      "decision": "بقي «إذًا عذب هؤلاء الأولياء»؛ التفسير التالي يوضح الابتلاء لكنه لا يحسم الأداة أو بناء الفعل؛ يلزم السماع.",
+      "evidence_lessons": [
+        "L332"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2450,
+      "row_id": "batch-158.md:0335d51e8ab3:1/P3-3",
+      "lesson": "L335 / L336",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح: في L335 عبارتان تقلبان المعنى، وفي L336 دخلت آية من المجادلة وسط اقتباس من التغابن، وتغيّر لفظ حديث «نعمتان مغبون فيهما».** دي أخطاء مثبتة في النص المنشور، ولا أنسبها للتسجيل من غير سماعه.",
+      "status": "partial",
+      "decision": "L336 لا يورد المجادلة هنا ولفظ الحديث في التفريغ مطابق. عكس المعنى في L335 باقٍ ولا تكفي المقارنة لتعيين اللفظ الساقط؛ لا يُعامل رأس التقرير كبديل نصي.",
+      "evidence_lessons": [
+        "L335",
+        "L336"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2304"
+      ]
+    },
+    {
+      "original_row": 2451,
+      "row_id": "batch-158.md:0335d51e8ab3:6",
+      "lesson": "L333",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. فقرة حرمة مكة تقتبس «ولا تحل لأحد من بعدي» وتترك القيد الوارد قبلها: **«لم تحلل لي إلا ساعةً من نهار»**. حذف القيد يجعل الشرح بعدها أوسع من الحديث. الأفضل عرض الاستثناء كاملًا وفصل الشرح عنه. [البخاري 1832](https://sunnah.com/bukhari:1832)",
+      "status": "closed_no_new_edit",
+      "decision": "التفريغ الحالي يورد اختصاص النبي ﷺ بساعة من نهار في السياق نفسه وإن فصل الشاهدين؛ لا يستبدل عزو الطبراني بعزو البخاري دون تعيين اللفظ.",
+      "evidence_lessons": [
+        "L333"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1832"
+      ]
+    },
+    {
+      "original_row": 2452,
+      "row_id": "batch-158.md:0335d51e8ab3:7",
+      "lesson": "L333",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح شاهد «يتيمًا ذا مقربة»** في المتن. لكن وصف «معنى اقتحام العقبة» يقف عند «يوم يُدَعّون إلى نار»، قبل بيان ما هي العقبة وما الأعمال التي يذكرها الدرس لاقتحامها. [البلد: 11–16](https://quran.com/90/11-16)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الآن يبلغ تفسير العقبة وفك الرقبة والإطعام وشاهد اليتيم والمسكين.",
+      "evidence_lessons": [
+        "L333"
+      ],
+      "comparison_refs": [
+        "https://quran.com/90/11-16"
+      ]
+    },
+    {
+      "original_row": 2453,
+      "row_id": "batch-158.md:0335d51e8ab3:8",
+      "lesson": "L333",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. بطاقة «الأعمال الصالحة والتواصي بالمرحمة» فيها الرمز الدخيل **«H0...)»** بعد «ولذلك». ده أثر ظاهر في البطاقة المنشورة؛ يُزال ويُراجع اتصال الجملة قبله وبعده.",
+      "status": "closed_no_new_edit",
+      "decision": "الرمز H0 لم يظهر في البطاقة المعتمدة الحالية أو HTML؛ لا قاعدة حذف عامة.",
+      "evidence_lessons": [
+        "L333"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2454,
+      "row_id": "batch-158.md:0335d51e8ab3:9",
+      "lesson": "L333",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «الابتلاء وخطر الاغترار بالمال» يقف في منتصف عزو **«(العنك»**، ولا يصل إلى الاغترار بالمال أصلًا. النص المناظر في المتن يواصل إلى «أهلكت مالًا لُبدًا». [البلد: 6](https://quran.com/90/6)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يتجاوز العزو القديم المقطوع ويصل إلى «أهلكت مالًا لبدًا» كاملًا.",
+      "evidence_lessons": [
+        "L333"
+      ],
+      "comparison_refs": [
+        "https://quran.com/90/6"
+      ]
+    },
+    {
+      "original_row": 2455,
+      "row_id": "batch-158.md:0335d51e8ab3:12",
+      "lesson": "L334",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في حديث أُبيّ بن كعب يظل الاقتباس مفتوحًا بعد جواب النبي ﷺ، فيضم «فبكى أُبيّ» ثم كلام الشُّرّاح عن سبب البكاء. يُغلق كلام النبي عند الجواب، ويُفصل خبر البكاء عن تفسيره. الحاشية تورد الرواية أوضح. [البخاري 3809](https://sunnah.com/bukhari:3809)",
+      "status": "closed_new_confirmed",
+      "decision": "في التفريغ تُبيَّن حدود كلام أُبيّ وجواب النبي وخبر البكاء بعلامات الاقتباس فقط مع ضبط اسم أُبيّ. لا يُعاد تركيب نص الرواية من الحاشية ولا يُغيَّر ترتيب المنطوق.",
+      "evidence_lessons": [
+        "L334"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3809"
+      ],
+      "proposals": [
+        {
+          "scope": "L334 sec[0][1] (lesson transcript only)",
+          "before": "«وسماني لك؟ قال: نعم، فبكى أبي»",
+          "after": "«وسماني لك؟» قال: «نعم». فبكى أُبيٌّ",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2456,
+      "row_id": "batch-158.md:0335d51e8ab3:13",
+      "lesson": "L334",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. وصف «الجمع بين آيتي البينة» يعرض **الإشكال بلا جواب**. والبطاقة والفائدة **10616** تنتهيان عند «فثم أجوبة عديدة»، من غير ذكر واحد منها. الأفضل اختيار جواب واضح من المتن ووضعه مع الإشكال في نفس المقتطف.",
+      "status": "partial",
+      "decision": "الوصف والفائدة 10616 يبلغان جوابًا عن التفرق بعد مجيء البينة؛ البطاقة وحدها تبقى عند «فثم أجوبة عديدة». يعالج عرض البطاقة بلا تعديل للتفريغ.",
+      "evidence_lessons": [
+        "L334"
+      ],
+      "comparison_refs": [
+        "https://quran.com/98/1",
+        "https://quran.com/98/4"
+      ]
+    },
+    {
+      "original_row": 2457,
+      "row_id": "batch-158.md:0335d51e8ab3:14",
+      "lesson": "L334",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «الرضوان ثمرة الخشية» ينتهي عند «جنات عدن فهي»، قبل الرضوان وقبل جملة **«ذلك لمن خشي ربه»**. فُقد من الوصف الطرفان اللذان يقوم عليهما العنوان. [البينة: 8](https://quran.com/al-bayyinah/8)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يذكر الرضوان ويبلغ خاتمة «ذلك لمن خشي ربه».",
+      "evidence_lessons": [
+        "L334"
+      ],
+      "comparison_refs": [
+        "https://quran.com/98/8"
+      ]
+    },
+    {
+      "original_row": 2458,
+      "row_id": "batch-158.md:0335d51e8ab3:15",
+      "lesson": "L334",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح في الموضع المراجع:** شاهد جزاء المؤمنين في آخر المتن خالٍ من إقحام المجادلة القديم، ومثبت فيه «رضي الله عنهم ورضوا عنه». الباقي هنا في حدود الاقتباس واختيار المقتطف، مش في نص الشاهد نفسه.",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهد المراجع في ختام المتن كامل في موضعه وخالٍ من إقحام المجادلة.",
+      "evidence_lessons": [
+        "L334"
+      ],
+      "comparison_refs": [
+        "https://quran.com/98/8"
+      ]
+    },
+    {
+      "original_row": 2459,
+      "row_id": "batch-158.md:0335d51e8ab3:18",
+      "lesson": "L335",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في المقدمة: «أن يوالي الله ورسوله ﷺ **وأن يعادي الله ورسوله ﷺ**». العبارة المنشورة تناقض أولها وسياق الحث على الطاعة. تُراجع على التسجيل لتعيين الكلام الساقط، لا لتخمين مفعول «يعادي».",
+      "status": "partial",
+      "decision": "العبارة عن المعاداة باقية للسماع، ولا يُعيَّن مفعول جديد. في الجملة التالية وحدها إصلاح إملائي مستقل للموالاة بلا تغيير الكلام.",
+      "evidence_lessons": [
+        "L335"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L335 sec[0][1] (lesson transcript only)",
+          "before": "والموالاه تكون بالطاعة وبالدعوة إلى الطاعة",
+          "after": "والموالاة تكون بالطاعة وبالدعوة إلى الطاعة",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2461,
+      "row_id": "batch-158.md:0335d51e8ab3:20",
+      "lesson": "L335",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «معنى تحريم الحلال» ينتهي عند «وليس معنى الآية»، قبل التمييز الذي يذكره المتن بين **منع النفس من شيء مباح** و**الحكم على الحلال بأنه حرام**. ده لبّ المقطع، فلا يُترك خارج الوصف.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يصرّح بالفرق بين ترك المباح وتحريم ما أحل الله، ولا يقف عند «ليس معنى الآية».",
+      "evidence_lessons": [
+        "L335"
+      ],
+      "comparison_refs": [
+        "https://quran.com/66/1"
+      ]
+    },
+    {
+      "original_row": 2462,
+      "row_id": "batch-158.md:0335d51e8ab3:21",
+      "lesson": "L335",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقة «مقدمة سورة التحريم» والفائدة **10241** تبدأان من منتصف كلمة: «يتهما نداء للرسول». تُعاد البداية التي تُعيّن سورتي الطلاق والتحريم، أو يبدأ المقتطف عند جملة مكتملة.",
+      "status": "closed_no_new_edit",
+      "decision": "الفائدة 10241 والبطاقة تبدأان من جملة كاملة عن المناسبة وتسمّيان السورتين؛ القطع القديم غير قائم.",
+      "evidence_lessons": [
+        "L335"
+      ],
+      "comparison_refs": []
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

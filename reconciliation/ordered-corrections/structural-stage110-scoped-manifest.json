@@ -1,0 +1,82 @@
+{
+  "stage": 110,
+  "row_ids": [
+    20167,
+    20731,
+    24517,
+    24614,
+    25637,
+    25664,
+    25707
+  ],
+  "parts": [
+    {
+      "file": "structural-stage110-scoped-part01.json",
+      "commit": "089580fc11325cf628d06b4c51fbe3a036f29ff8",
+      "blob_sha": "2024e2d059d3758a4d7be4b89056c59f5313bfe8"
+    },
+    {
+      "file": "structural-stage110-scoped-part02.json",
+      "commit": "606bf1b99a3101330bf3bffd35ce165d6f6dbc25",
+      "blob_sha": "91113ad19eb00d601d22dc2e5d6cd2edf8b9e796"
+    },
+    {
+      "file": "structural-stage110-scoped-part03.json",
+      "commit": "f45c8b3a9ba2077297ab4b56c40e72ef295718d4",
+      "blob_sha": "2e80cbfc41663187b6ccf0e072b1f367410a6270"
+    }
+  ],
+  "validation": {
+    "rows": 7,
+    "operations": 35,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "verified_main_blobs": [
+    {
+      "file": "L1729:l",
+      "sha": "91f21a53039d8b7aec11a89a6432826405927c3d"
+    },
+    {
+      "file": "L1729:ls",
+      "sha": "d16bb3c98df6dcf1d7c2ad317e93b808338c979a"
+    },
+    {
+      "file": "L1758:l",
+      "sha": "1bf4092650a3eb7360006cb890c9e945b5b336a8"
+    },
+    {
+      "file": "L1758:ls",
+      "sha": "364956d990260b2ef1ec14223d87ed747d92278c"
+    },
+    {
+      "file": "L1982:l",
+      "sha": "202393d231c7ca16ff6fcb32c31b815ee62f5a70"
+    },
+    {
+      "file": "L1982:ls",
+      "sha": "11ba197e3491a9d500466f1756eb9215588f28f3"
+    },
+    {
+      "file": "L1985:l",
+      "sha": "19f7bbf228ae3c1428670fbf3c610a639be1a2e0"
+    },
+    {
+      "file": "L2028:l",
+      "sha": "0040a3c1d8f5063d72b2516b6479d14d7011147b"
+    },
+    {
+      "file": "L2028:ls",
+      "sha": "febcb7cc7f82c7fbea074cde48460674e13252ac"
+    },
+    {
+      "file": "L2029:l",
+      "sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49"
+    },
+    {
+      "file": "L2031:l",
+      "sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad"
+    }
+  ]
+}

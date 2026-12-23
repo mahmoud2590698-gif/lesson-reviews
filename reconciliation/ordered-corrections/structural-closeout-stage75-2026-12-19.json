@@ -1,0 +1,1370 @@
+{
+  "stage": 75,
+  "rows": [
+    {
+      "original_row": 18111,
+      "row_id": "batch-475-live.md:3c991775d80d:443",
+      "lesson": "L1630",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": "فالآنتثار بمعنى التساقط. وقد مضى معنى ﴿وَإِذَا",
+          "new": "مما يتعلق بأحكام العيد. أولًا التكبير فالله قال",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": "﴿وَإِذَا ٱلْبِحَارُ فُجِّرَتْ وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ﴾ فُجَّرَتْ",
+          "new": "لكن الجمهور يقولون ليس هناك دليل على ذلك إلا قول الله",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1630",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "b863ae8ec8910fd94be3c327b9f78c7c854cfef0",
+          "old": "صيغ التكبير المأثورة بالعيد",
+          "new": "حكم التكبير المطلق ووقته",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "المقتطفان محليان في قسم التكبير؛ عنوان الثاني يصف توقيت التكبير وحكمه لا صيغته.",
+      "source_report": "batch-475-live.md",
+      "source_lines": [
+        443,
+        448
+      ],
+      "source_blob_sha": "872db19d1e367ff4b4e95f5c385126c076da01e4",
+      "site_applied": false
+    },
+    {
+      "original_row": 18894,
+      "row_id": "batch-484-live.md:9873747e3d37:1173",
+      "lesson": "L1666",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1666",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "a"
+          ],
+          "base_blob_sha": "8e3a86494763c1bfd19fff8058efa8a24016a7dd",
+          "old": "﴿نحن جعلنها ت",
+          "new": "سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى نعم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1666",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "p"
+          ],
+          "base_blob_sha": "8e3a86494763c1bfd19fff8058efa8a24016a7dd",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1666",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "q"
+          ],
+          "base_blob_sha": "8e3a86494763c1bfd19fff8058efa8a24016a7dd",
+          "old": "﴿وَذَكِّرْ فَإِنَّ ٱلذِّكْرَىٰ تَنفَعُ ٱلْمُؤْمِنِينَ﴾ (الذاريات: 55)\nسورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى نعم سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى هذه السورة.",
+          "new": "سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1666",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "644b1e616c899cfb1724c73dd88a6752484ff589",
+          "old": "سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى نعم سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى هذه السورة.",
+          "new": "سورة الفاتحة سورة مكية من مقاصد السورة تحقيق العبودية الخالصة لله تعالى",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "اقتطاع تقرير المقصد وحده، دون آية الذاريات أو تكرار التقرير في الفائدة.",
+      "source_report": "batch-484-live.md",
+      "source_lines": [
+        1173,
+        1177
+      ],
+      "source_blob_sha": "cd3e69191432082b4a7770457f531501435d9444",
+      "site_applied": false
+    },
+    {
+      "original_row": 19649,
+      "row_id": "batch-493-live.md:d6d6530d84c3:56",
+      "lesson": "L1699",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1699",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "8de3efed5ab228a9edbbd3f1f7ff8ec38d5cddbc",
+          "old": "ولذلك لما قال الله له ما منعك الا تسجد ا",
+          "new": "ولذلك لما قال الله له ﴿مَا مَنَعَكَ أَلَّا تَسْجُدَ إِذْ أَمَرْتُكَ﴾",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1699",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "8de3efed5ab228a9edbbd3f1f7ff8ec38d5cddbc",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1699",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "8de3efed5ab228a9edbbd3f1f7ff8ec38d5cddbc",
+          "old": "فضل شهر رمضان المبارك",
+          "new": "قياس إبليس ومعارضة الأمر الإلهي",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "الاستدلال في القسم الأول، الفقرة الثانية لا في الذاريات؛ عنوان مطابق للموضوع.",
+      "source_report": "batch-493-live.md",
+      "source_lines": [
+        56,
+        60
+      ],
+      "source_blob_sha": "37260f3fd018e28b0aeeb6152b326043d757661e",
+      "site_applied": false
+    },
+    {
+      "original_row": 20637,
+      "row_id": "batch-506.md:7eb42e35cc21:69",
+      "lesson": "L1751",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1751",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "efde2f42b29365bce65779c11b3bf6c5e8f96ef0",
+          "old": "وهذا من خلل في هذا الشخص ومن جهله بمعاني القران الكريم وما فيه من معان عظيمه قال الله سبحانه قد جاءتكم موعظه من ربكم وهذا وصف للقران فمن اوصاف القران انه موعظه وشفاء لما في الصدور",
+          "new": "وهذا من خلل في هذا الشخص ومن جهله بمعاني القرآن الكريم وما فيه من معان عظيمة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1751",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "efde2f42b29365bce65779c11b3bf6c5e8f96ef0",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة مطابقة حرفيًا قبل اختلاف رسم الشاهد.",
+      "source_report": "batch-506.md",
+      "source_lines": [
+        69,
+        75
+      ],
+      "source_blob_sha": "da264a7f35c638f02373f207e8a1af26cb1b3efc",
+      "site_applied": false
+    },
+    {
+      "original_row": 20726,
+      "row_id": "batch-507.md:23a37b596572:92",
+      "lesson": "L1757",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1757",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "1276e936eb0e985feaf435ea09f865be95e2af96",
+          "old": "وقد يكون لديه اشياء يتخذها قنيه عنده لا ",
+          "new": "وقد يكون لديه أشياء يتخذها قنية عنده لا يفرط فيها",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1757",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "1276e936eb0e985feaf435ea09f865be95e2af96",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1757",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "1276e936eb0e985feaf435ea09f865be95e2af96",
+          "old": "كمال غنى الله تعالى",
+          "new": "الفرق بين أغنى وأقنى",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1757",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "1276e936eb0e985feaf435ea09f865be95e2af96",
+          "old": "وقد يكون لديه أشياء يتخذها قنية عنده لا يفرط فيها فجمع الله عز وجل بين الأمرين وَأَنَّهُۥ هو أَغْنَىٰ وَأَقْنَىٰ.",
+          "new": "وقد يكون لديه أشياء يتخذها قنية عنده لا يفرط فيها فجمع الله عز وجل بين الأمرين ﴿وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ﴾ [النجم: 48].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1757",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "be1fa84e7edaa31174c682f32ab4834fd9c82df8",
+          "old": "وقد يكون لديه أشياء يتخذها قنية عنده لا يفرط فيها فجمع الله عز وجل بين الأمرين وَأَنَّهُۥ هو أَغْنَىٰ وَأَقْنَىٰ.",
+          "new": "وقد يكون لديه أشياء يتخذها قنية عنده لا يفرط فيها فجمع الله عز وجل بين الأمرين ﴿وَأَنَّهُۥ هُوَ أَغْنَىٰ وَأَقْنَىٰ﴾ [النجم: 48].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1757",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "ty"
+          ],
+          "base_blob_sha": "be1fa84e7edaa31174c682f32ab4834fd9c82df8",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "نقل اقتباس الشرح والآية المميزة بعزوها من المتن، وتصنيف الفائدة تفسيرًا لا حديثًا.",
+      "source_report": "batch-507.md",
+      "source_lines": [
+        92,
+        102
+      ],
+      "source_blob_sha": "e85225f664c59cf059d54413ec6d7122bc33862f",
+      "site_applied": false
+    },
+    {
+      "original_row": 21288,
+      "row_id": "batch-514.md:82d04e8c1212:95",
+      "lesson": "L1786",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1786",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "8a5430b751df2da8e7071edfec58c0dbfe7c5699",
+          "old": "ومع ذلك، فإنَّ هذه الأفضلية بيّن الله",
+          "new": "فإذا كنتم لا تعلمون وإذا كان آباؤكم لا يعلمون فربي يعلم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1786",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "8a5430b751df2da8e7071edfec58c0dbfe7c5699",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1786",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "8a5430b751df2da8e7071edfec58c0dbfe7c5699",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1786",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "8a5430b751df2da8e7071edfec58c0dbfe7c5699",
+          "old": "قالوا: ﴿مَا هَـٰذَآ إِلَّا سِحْرٌ مُّفْتَرًى وَمَا سَمِعْنَا بِهَـٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ﴾ (القصص: 36). وقال موسى: ﴿رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن تَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ﴾ (القصص: 37). موسى الكريم عليه الصلاة والسلام يردّ عليهم ردّاً جليّاً واضحاً: هب أنَّ آباءكم لم يعلموا فالله يعلم، هب أنَّ آباءكم لم يعلموا فالله يعلم. أنتم تقولون: ﴿مَّا سَمِعْنَا بِهَـٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ﴾ ، آباؤنا الأوّلون ما عرفوا ذلك وما علموا بذلك، لكن الله يعلم، وربّنا يعلم من على الهدى ومن على الضلال. فإذا كنتم لا تعلمون وإذا كان آباؤكم لا يعلمون فربّي يعلم، ولو كنت على غير الحقّ فالله سيعاقبني.",
+          "new": "فإذا كنتم لا تعلمون وإذا كان آباؤكم لا يعلمون فربي يعلم ولو كنت على غير الحق فالله سيعاقبني ﴿وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ﴾ [القصص: 37].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1786",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "t"
+          ],
+          "base_blob_sha": "d2d4013124f8f3219b8592e59374291dc22a2a50",
+          "old": "قالوا: ﴿مَا هَـٰذَآ إِلَّا سِحْرٌ مُّفْتَرًى وَمَا سَمِعْنَا بِهَـٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ﴾ (القصص: 36). وقال موسى: ﴿رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ وَمَن تَكُونُ لَهُۥ عَـٰقِبَةُ ٱلدَّارِ ۖ إِنَّهُۥ لَا يُفْلِحُ ٱلظَّـٰلِمُونَ﴾ (القصص: 37). موسى الكريم عليه الصلاة والسلام يردّ عليهم ردّاً جليّاً واضحاً: هب أنَّ آباءكم لم يعلموا فالله يعلم، هب أنَّ آباءكم لم يعلموا فالله يعلم. أنتم تقولون: ﴿مَّا سَمِعْنَا بِهَـٰذَا فِىٓ ءَابَآئِنَا ٱلْأَوَّلِينَ﴾ ، آباؤنا الأوّلون ما عرفوا ذلك وما علموا بذلك، لكن الله يعلم، وربّنا يعلم من على الهدى ومن على الضلال. فإذا كنتم لا تعلمون وإذا كان آباؤكم لا يعلمون فربّي يعلم، ولو كنت على غير الحقّ فالله سيعاقبني.",
+          "new": "فإذا كنتم لا تعلمون وإذا كان آباؤكم لا يعلمون فربي يعلم ولو كنت على غير الحق فالله سيعاقبني ﴿وَقَالَ مُوسَىٰ رَبِّىٓ أَعْلَمُ بِمَن جَآءَ بِٱلْهُدَىٰ مِنْ عِندِهِۦ﴾ [القصص: 37].",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "رد موسى في الفقرة السادسة من القسم الرابع يتضمن شاهد القصص 37 كامل العزو.",
+      "source_report": "batch-514.md",
+      "source_lines": [
+        95,
+        100
+      ],
+      "source_blob_sha": "3a85575339c1fdb6f07d613157346eec62d68a94",
+      "site_applied": false
+    },
+    {
+      "original_row": 21413,
+      "row_id": "batch-516.md:d00af2d95c59:151",
+      "lesson": "L1795",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1795",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "5e69d18d1e523c6bc1755386763061b4d7203c26",
+          "old": "قال رسولكم محمد عليه الصلاة والسلام، «المؤمن",
+          "new": "وإياكم ومحدثات الأمور، فإنَّ كلَّ مُحدَثةٍ بدعةٌ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1795",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "5e69d18d1e523c6bc1755386763061b4d7203c26",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1795",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "5e69d18d1e523c6bc1755386763061b4d7203c26",
+          "old": "فضل مجالسة أهل العلم",
+          "new": "التحذير من محدثات الأمور",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "المقتطف يتناول التحذير من البدع لا مجالسة أهل العلم.",
+      "source_report": "batch-516.md",
+      "source_lines": [
+        151,
+        157
+      ],
+      "source_blob_sha": "8a4fe98ae7181950198d3d871ed5413506631f0d",
+      "site_applied": false
+    },
+    {
+      "original_row": 21508,
+      "row_id": "batch-517.md:ccf265a3446e:309",
+      "lesson": "L1800",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1800",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "d0227ecd8dfe05b080097e509303e5f43b7fc78e",
+          "old": "﴿وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَـٰضِبًا فَظَنَّ أَن",
+          "new": "فما زال الحديث موصولًا، يا أيها الإخوة الكرام، بشرح الأربعين النووية",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1800",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "d0227ecd8dfe05b080097e509303e5f43b7fc78e",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1800",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "d0227ecd8dfe05b080097e509303e5f43b7fc78e",
+          "old": "مكانة الأربعين النووية وشروحها",
+          "new": "استئناف شرح الأربعين النووية",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مطابقة افتتاح شرح الحديث 32؛ العنوان يصف استئناف الدرس.",
+      "source_report": "batch-517.md",
+      "source_lines": [
+        309,
+        316
+      ],
+      "source_blob_sha": "cc560971ae831aee11a423cb43939ce9694b6bd3",
+      "site_applied": false
+    },
+    {
+      "original_row": 21757,
+      "row_id": "batch-522.md:927319ab1fbe:56",
+      "lesson": "L1819",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1819",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "7267e71f8003cb3514043bbf2ff1945d3d551a97",
+          "old": "هذا معناه ان الله يريد ان يلقنهما درسا ر",
+          "new": "هذا معناه: إن الله يريد أن يلقنهما درسًا رأياه عمليًا.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1819",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "7267e71f8003cb3514043bbf2ff1945d3d551a97",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1819",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "7267e71f8003cb3514043bbf2ff1945d3d551a97",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة جملة كاملة بفقرة التربية بالواقع العملي.",
+      "source_report": "batch-522.md",
+      "source_lines": [
+        56,
+        65
+      ],
+      "source_blob_sha": "92517b0d742a8f2da0f7ec2985837c24d9014f52",
+      "site_applied": false
+    },
+    {
+      "original_row": 21769,
+      "row_id": "batch-522.md:927319ab1fbe:146",
+      "lesson": "L1820",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1820",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "ba139b229bcff162890447989502396147006c56",
+          "old": "تامل! الايه الكريمه، ﴿ان لك ال",
+          "new": "رب العزة سبحانه طمأن أبانا آدم، الذي تحتاج إليه سيكون مكفولًا لك",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1820",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "sec"
+          ],
+          "base_blob_sha": "ba139b229bcff162890447989502396147006c56",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1820",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "ba139b229bcff162890447989502396147006c56",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمييز هذا الموضع عن تكرار القصة في القسم 13 باختلاف لفظ وعلامة الوقف.",
+      "source_report": "batch-522.md",
+      "source_lines": [
+        146,
+        153
+      ],
+      "source_blob_sha": "92517b0d742a8f2da0f7ec2985837c24d9014f52",
+      "site_applied": false
+    },
+    {
+      "original_row": 22722,
+      "row_id": "batch-535.md:f8f6b75ad1d6:591",
+      "lesson": "L1878",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1878",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "d47d3b4a0cf9e7dd120171ca9bdb1256a6b05ce2",
+          "old": "توفي الليث بن سعد رحمه الله سنه 175 من هجره نبينا صلي الله عليه وسلم ونسال الله سبحانه وتعالي ان يرزقنا العلم النافع والعمل الصالح وان يحفظ بلادنا من الفتن ما ظهر منها وما بطن",
+          "new": "توفي الليث بن سعد رحمه الله سنة 175 من هجرة نبينا ﷺ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1878",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "d47d3b4a0cf9e7dd120171ca9bdb1256a6b05ce2",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1878",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "d47d3b4a0cf9e7dd120171ca9bdb1256a6b05ce2",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1878",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "d47d3b4a0cf9e7dd120171ca9bdb1256a6b05ce2",
+          "old": "أولئك آبائي فجئني بمثلهم - (الحسن البصري) رحمه الله",
+          "new": "أولئك آبائي فجئني بمثلهم - (الليث بن سعد) رحمه الله",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "القسم الأول عنوانه سيرة الليث بن سعد والختام ينص على وفاته؛ تغيير نسبة المصدر دون تغيير صاحب الدعاء.",
+      "source_report": "batch-535.md",
+      "source_lines": [
+        591,
+        606
+      ],
+      "source_blob_sha": "78daf49df90ec0c9ed6db79476e06f9ca067d9a4",
+      "site_applied": false
+    },
+    {
+      "original_row": 25514,
+      "row_id": "batch-569.md:de094663e1a9:675",
+      "lesson": "L2022",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2022",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "36621e8dbea193505e1d3e94f8081945f4f31cfa",
+          "old": "«اذا اويت الي فراشك، وفي لفظ اذ»ا اتيت م",
+          "new": "ولذلك إذا قال قائل: هل هناك دليل على أن العين تؤثر بإذن الله؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2022",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "p"
+          ],
+          "base_blob_sha": "36621e8dbea193505e1d3e94f8081945f4f31cfa",
+          "old": 4,
+          "new": 11,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "سؤال الدليل في الفقرة 12، لا مرساة النوم.",
+      "source_report": "batch-569.md",
+      "source_lines": [
+        675,
+        694
+      ],
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6",
+      "site_applied": false
+    },
+    {
+      "original_row": 26422,
+      "row_id": "batch-582.md:b50eacf90ef9:715",
+      "lesson": "L2075",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2075",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "abf98b37cb8210fa247f9a78bae72ecf6b52c1f9",
+          "old": "لكن السورة الواحدة أو الوحيدة التي ابتدأها",
+          "new": "وأما إذا التفتنا إلى ختام الآية:",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2075",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "abf98b37cb8210fa247f9a78bae72ecf6b52c1f9",
+          "old": 0,
+          "new": 26,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2075",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "t"
+          ],
+          "base_blob_sha": "abf98b37cb8210fa247f9a78bae72ecf6b52c1f9",
+          "old": "لمحة في سورة النور (الجزء الأول)",
+          "new": "منظومة الزمزمي الدرس الثامن والثلاثون",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "عنوان المصدر يطابق بقية بطاقات الدرس وافتتاحه؛ المرساة في ختام تحليل الأنعام 1.",
+      "source_report": "batch-582.md",
+      "source_lines": [
+        715,
+        731
+      ],
+      "source_blob_sha": "11dd5c8de2b1b5199b9a03943d897f479f9faecb",
+      "site_applied": false
+    },
+    {
+      "original_row": 26980,
+      "row_id": "batch-591.md:fdf67cf0394a:579",
+      "lesson": "L2351",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2351",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "a"
+          ],
+          "base_blob_sha": "a3ff77116c3738dabefee41fab474cfbca2b92c6",
+          "old": "وذلك في قوله ﴿سانبئك بتاويل ما لم تستطع عليه صبرا﴾. ثم قال في الايه الاخري ﴿ذلك تاويل ما لم تسطع عليه صبرا﴾. وذلك انه لما فسر له كل المسائل قال ما لم تسطع لان المساله صارت اسهل. واما قبلها قال تستطع لانه بقي عليه ما يشكل من امر هذه المسائل التي وقع حلها والتي وقعت بين موسي والخضر عليهم الصلاه والسلام وبهذا فقد فهمت الايات وان كل حرف في القران اذا وضع فلمغزي ولسر ولطيفه قد تظهر لبعض الناس وتخفي علي كثيرين ﴿وٱلحمد لله رب ٱلعلمين﴾",
+          "new": "هناك فريق من أهل العلم يقولون: سورة آل عمران مقصودها الأعظم ليس الحديث عن التوحيد فقط",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2351",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "sec"
+          ],
+          "base_blob_sha": "a3ff77116c3738dabefee41fab474cfbca2b92c6",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2351",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "p"
+          ],
+          "base_blob_sha": "a3ff77116c3738dabefee41fab474cfbca2b92c6",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "موضع تقرير مقصد السورة مستقل عن قصة موسى والخضر.",
+      "source_report": "batch-591.md",
+      "source_lines": [
+        579,
+        592
+      ],
+      "source_blob_sha": "59fcd4870d87e241db9b01fde563b7d602ceb643",
+      "site_applied": false
+    },
+    {
+      "original_row": 27039,
+      "row_id": "batch-592.md:a8fdd5be038d:393",
+      "lesson": "L2354",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2354",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "939c94775afa9e501c302b0bc75f8d301b0c3e2b",
+          "old": "54) من باب أن تقديم ما حقه التأخير يفيد",
+          "new": "من باب أن تقديم ما حقه التأخير يفيد الحصر كما تقدم التنبيه عليه مرارًا،",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "p"
+          ],
+          "base_blob_sha": "939c94775afa9e501c302b0bc75f8d301b0c3e2b",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "ls",
+          "path": [
+            "mf",
+            9,
+            "text"
+          ],
+          "base_blob_sha": "f3cd8f5055d5b9e0c4ce43a4ae9007489e692b89",
+          "old": "54) من باب أن تقديم ما حقه التأخير يفيد الحصر كما تقدم التنبيه عليه مراراً، ﴿وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ﴾ (آل عمران: 109) إليه تعالى مصير أمر كل خلقه فيُجازي كلاً منهم على قدر استحقاقه. كما قال ﴿أَلَآ إِلَى ٱللَّهِ تَصِيرُ ٱلْأُمُورُ﴾ (الشورى: 53) [الشورى: 53]",
+          "new": "من باب أن تقديم ما حقه التأخير يفيد الحصر كما تقدم التنبيه عليه مراراً، ﴿وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ﴾ (آل عمران: 109) إليه تعالى مصير أمر كل خلقه فيُجازي كلاً منهم على قدر استحقاقه. كما قال ﴿أَلَآ إِلَى ٱللَّهِ تَصِيرُ ٱلْأُمُورُ﴾ [الشورى: 53]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "ls",
+          "path": [
+            "mf",
+            9,
+            "textLen"
+          ],
+          "base_blob_sha": "f3cd8f5055d5b9e0c4ce43a4ae9007489e692b89",
+          "old": 269,
+          "new": 252,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "ls",
+          "path": [
+            "mf",
+            9,
+            "highlightAnchor"
+          ],
+          "base_blob_sha": "f3cd8f5055d5b9e0c4ce43a4ae9007489e692b89",
+          "old": "54) من باب أن تقديم ما حقه التأخير يفيد الحصر كما تقدم التنبيه عليه م",
+          "new": "من باب أن تقديم ما حقه التأخير يفيد الحصر كما تقدم التنبيه عليه مرارًا،",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "ls",
+          "path": [
+            "mf",
+            9,
+            "chunkIndex"
+          ],
+          "base_blob_sha": "f3cd8f5055d5b9e0c4ce43a4ae9007489e692b89",
+          "old": 1,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2354",
+          "layer": "ls",
+          "path": [
+            "mf",
+            9,
+            "secTitle"
+          ],
+          "base_blob_sha": "f3cd8f5055d5b9e0c4ce43a4ae9007489e692b89",
+          "old": "سورة آل عمران — الجزء 4",
+          "new": "الاعتصام بحبل الله جميعًا",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "عزو البطاقة والفائدة مرة واحدة أصلًا؛ إزالة بقايا رقم الأعراف وعزو الشورى المكرر من المقتطف الموضوعي، مع إحداثياته.",
+      "source_report": "batch-592.md",
+      "source_lines": [
+        393,
+        412
+      ],
+      "source_blob_sha": "f66928d067544fbe34d61c9d2fd4600999df178c",
+      "site_applied": false
+    },
+    {
+      "original_row": 27127,
+      "row_id": "batch-593.md:6d0ceb30a24b:765",
+      "lesson": "L2360",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2360",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "16fb35ec189ccfff50ad5d8cea88b751f972ffd2",
+          "old": "من فضل الله وتوفيقه لعباده أن ارتبطت",
+          "new": "قالوا: السيئات المراد بها الصغائر، ولذلك قالوا هنا",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2360",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "16fb35ec189ccfff50ad5d8cea88b751f972ffd2",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2360",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "16fb35ec189ccfff50ad5d8cea88b751f972ffd2",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2360",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "ef83c9c9640131fbbfc16f050a11f7a7e2ff522a",
+          "old": "قالوا : السيئات المراد بها الصغائر، ولذلك قالوا هنا \" إن تبتعدوا أيها المؤمنون عن فعل كبائر المعاصي مثل الشرك بالله وعقوق الوالدين وقتل النفس وأكل الربا نتجاوز عما ترتكبونه من صغائرها \" وقد تقدم من قبل أن السيئة وردت في القرآن الكريم على معان : - 1 - فقد جاءت السيئة بمعنى : الشرك كما في قوله ﴿بَلَىٰ مَن كَسَبَ سَيِّئَةً وَأَحَـٰطَتْ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ﴾ (البقرة: 81) [ البقرة : 81 ] فالمراد بالسيئة :الشرك. 2 - وقد تأتي السيئة بمعنى الكبائر ﴿وَمِن قَبْلُ كَانُوا۟ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ﴾ (هود: 78) [ هود : 78 ] الفواحش.",
+          "new": "قالوا : السيئات المراد بها الصغائر، ولذلك قالوا هنا \" إن تبتعدوا أيها المؤمنون عن فعل كبائر المعاصي مثل الشرك بالله وعقوق الوالدين وقتل النفس وأكل الربا نتجاوز عما ترتكبونه من صغائرها \" وقد تقدم من قبل أن السيئة وردت في القرآن الكريم على معان : - 1 - فقد جاءت السيئة بمعنى : الشرك كما في قوله ﴿بَلَىٰ مَن كَسَبَ سَيِّئَةً وَأَحَـٰطَتْ بِهِۦ خَطِيٓـَٔتُهُۥ فَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ﴾ [البقرة: 81] فالمراد بالسيئة :الشرك. 2 - وقد تأتي السيئة بمعنى الكبائر ﴿وَمِن قَبْلُ كَانُوا۟ يَعْمَلُونَ ٱلسَّيِّـَٔاتِ﴾ [هود: 78] الفواحش.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة تعريف الصغائر؛ إزالة العزو المكرر في الفائدة فقط، والبطاقة تحمل عزوًا واحدًا.",
+      "source_report": "batch-593.md",
+      "source_lines": [
+        765,
+        781
+      ],
+      "source_blob_sha": "29e45b02e80a54d91f371f695d083344811612fb",
+      "site_applied": false
+    },
+    {
+      "original_row": 28329,
+      "row_id": "batch-612.md:89e0aebde7ef:271",
+      "lesson": "L2434",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2434",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "7059581246c013500fc0077dc56c648443f4282f",
+          "old": ") ﴿وَأَنَّا ظَنَنَّآ أَن لَّن تَقُولَ﴾ ٱلإنس وٱلجنّ",
+          "new": "والمتأمل أيضًا في هذه السورة الكريمة يمكن والعلم عند الله تعالى أن يستخرج شيئًا من ذلك",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2434",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "7059581246c013500fc0077dc56c648443f4282f",
+          "old": 0,
+          "new": 18,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "موضع مقاصد طه وفق التقرير، لا مقتطف سورة الجن.",
+      "source_report": "batch-612.md",
+      "source_lines": [
+        271,
+        284
+      ],
+      "source_blob_sha": "bc47476dd5a59550a5f56c421b3fc2499293f0e7",
+      "site_applied": false
+    },
+    {
+      "original_row": 28813,
+      "row_id": "batch-618.md:ed0869d2e78e:368",
+      "lesson": "L2457",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2457",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "e466e2cb4c19bf24d0a58ae613a8f25a27a79f54",
+          "old": "«كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ»",
+          "new": "وهذه السورة هي السورة التي تحدثت عن مراتب الوحي، وأنواع الوحي",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2457",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "e466e2cb4c19bf24d0a58ae613a8f25a27a79f54",
+          "old": 0,
+          "new": 11,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2457",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "e466e2cb4c19bf24d0a58ae613a8f25a27a79f54",
+          "old": "وهذه السورة هي السورة التي تحدثت عن مراتب الوحي، وأنواع الوحي كما قال الله سبحانه وتعالى: ﴿وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌ﴾ [الشورى: 51]. كل هذا في سورة الشورى، وكأن السورة السابقة، سورة فصلت تحدثت عن القرآن الكريم، ثم جاءت السورة؛ لتبين أن ما قرره القرآن قررته الكتب من قبله، فالوحي كله متفق على الدعوة إلى أصل واحد وهو توحيد الله الواحد سبحانه وتعالى. وأيضًا سورة الشورى من اسمها تدل أيضًا على فضل الشورى، والشورى فيها التعاون، وفيها الوصول إلى الاتفاق، وهذا مدعاة إلى أصل دعوتهم، فدعوتهم قائمة على أصل واحد وهو توحيد الله سبحانه وتعالى؛ فلماذا يتفرقون عن دعوة الأنبياء والمرسلين؟",
+          "new": "وهذه السورة هي السورة التي تحدثت عن مراتب الوحي، وأنواع الوحي كما قال الله سبحانه وتعالى: ﴿وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًۭا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌۭ﴾ [الشورى: 51]. كل هذا في سورة الشورى.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2457",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "651b5a27c254266ac0363edf7e68687ba6a9d327",
+          "old": "وهذه السورة هي السورة التي تحدثت عن مراتب الوحي، وأنواع الوحي كما قال الله سبحانه وتعالى: ﴿وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌ﴾ [الشورى: 51]. كل هذا في سورة الشورى، وكأن السورة السابقة، سورة فصلت تحدثت عن القرآن الكريم، ثم جاءت السورة؛ لتبين أن ما قرره القرآن قررته الكتب من قبله، فالوحي كله متفق على الدعوة إلى أصل واحد وهو توحيد الله الواحد سبحانه وتعالى. وأيضًا سورة الشورى من اسمها تدل أيضًا على فضل الشورى، والشورى فيها التعاون، وفيها الوصول إلى الاتفاق، وهذا مدعاة إلى أصل دعوتهم، فدعوتهم قائمة على أصل واحد وهو توحيد الله سبحانه وتعالى؛ فلماذا يتفرقون عن دعوة الأنبياء والمرسلين؟",
+          "new": "وهذه السورة هي السورة التي تحدثت عن مراتب الوحي، وأنواع الوحي كما قال الله سبحانه وتعالى: ﴿وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًۭا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ ۚ إِنَّهُۥ عَلِىٌّ حَكِيمٌۭ﴾ [الشورى: 51]. كل هذا في سورة الشورى.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "اقتطاع بيان مراتب الوحي عند تمام الآية وجملة كل هذا في سورة الشورى، دون الانتقال إلى وحدة الرسالات.",
+      "source_report": "batch-618.md",
+      "source_lines": [
+        368,
+        386
+      ],
+      "source_blob_sha": "363390c35ea65bbfc35d00b5bf0210d912abe4f7",
+      "site_applied": false
+    },
+    {
+      "original_row": 29042,
+      "row_id": "batch-620.md:561d02d3ecce:875",
+      "lesson": "L2467",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": "الحمد لله رب العالمين، وأشهد أن لا",
+          "new": "وتأمل قوله: ﴿وَنِسَآءٌۭ مُّؤْمِنَٰتٌۭ﴾ [الفتح: 25] لأن المعرة بالنساء أشد",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": "هذه القصه جاءت في سوره المائده، واول فائده نعرض لها في هذا المجلس ان نعلم ان القصه القرانيه حينما ترد في سوره من سور القران فان لها صله وثيقه بمقصود السوره. وهناك ارتباط قوي وتناسب جلي -وقد يخفي علي بعض الناس- بين القصه ومقصود السوره وسياق الايات الكريمه في داخلها.",
+          "new": "وأيضًا قوله سبحانه: ﴿إِنَّا لَنَنصُرُ رُسُلَنَا وَٱلَّذِينَ ءَامَنُوا۟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2467",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "6bd01c7c44360791b0df3a52943d6b0a9186fd54",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "موضعان منفصلان للنساء والنصرة، بدون تغيير النص.",
+      "source_report": "batch-620.md",
+      "source_lines": [
+        875,
+        900
+      ],
+      "source_blob_sha": "8a96f3c871dcf99c8c137ad88219ed8d7fd4bcaf",
+      "site_applied": false
+    },
+    {
+      "original_row": 29716,
+      "row_id": "batch-631.md:8473a3f0916b:204",
+      "lesson": "L2512",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2512",
+          "layer": "ls",
+          "path": [
+            "refs",
+            0,
+            "secIndex"
+          ],
+          "base_blob_sha": "4c6bf79aaa54ca7e8b1b2e61cb08e6d5b5113395",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2512",
+          "layer": "ls",
+          "path": [
+            "refs",
+            0,
+            "paraIndex"
+          ],
+          "base_blob_sha": "4c6bf79aaa54ca7e8b1b2e61cb08e6d5b5113395",
+          "old": 14,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2512",
+          "layer": "ls",
+          "path": [
+            "refs",
+            0,
+            "phrase"
+          ],
+          "base_blob_sha": "4c6bf79aaa54ca7e8b1b2e61cb08e6d5b5113395",
+          "old": "وسيأتينا",
+          "new": "وستأتينا سورة الشرح وسيأتينا فيها ذلك أيضًا",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "إحداثيات الإحالة الاستشرافية إلى سورة الشرح في فائدة منزلة النبي، والهدف محفوظ.",
+      "source_report": "batch-631.md",
+      "source_lines": [
+        204,
+        219
+      ],
+      "source_blob_sha": "01c9b0330862cb21e1926d674044a86a33bb9145",
+      "site_applied": false
+    },
+    {
+      "original_row": 29488,
+      "row_id": "batch-626.md:16423c662875:812",
+      "lesson": "L2494",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2494",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "e355361a82c02f89958f6254584323b9894181d0",
+          "old": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+          "new": "(مِنْ مَقَاصِدِ السُّورَةِ) إظهار قدرة الله سبحانه على بعث الخلق وجمعهم يوم القيامة.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2494",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "e355361a82c02f89958f6254584323b9894181d0",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تقرير المقصد بعنوانه الكامل يميز الموضع من التكرار في الفقرة الثامنة.",
+      "source_report": "batch-626.md",
+      "source_lines": [
+        812,
+        826
+      ],
+      "source_blob_sha": "e6f0a1cd8db1c3bcb67b8ea2507e4d0ccdcf464f",
+      "site_applied": false
+    }
+  ],
+  "verification": {
+    "baseline": "drmohamedhamed-site/main exact blobs",
+    "rows": 21,
+    "operations": 78,
+    "checks": [
+      "active original row ids",
+      "exact old field preconditions",
+      "literal unique anchors at target coordinates",
+      "card counts and visibility unchanged",
+      "body and notes unchanged",
+      "matching fw excerpts synchronized where recut"
+    ],
+    "site_changes": 0
+  },
+  "site_applied": false
+}

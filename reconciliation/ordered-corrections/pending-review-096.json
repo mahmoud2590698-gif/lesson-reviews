@@ -1,0 +1,499 @@
+{
+  "round": "pending-review",
+  "batch": 96,
+  "base_review_head": "1c7289a212e27d43e3f38efb1660cc6397ba53e1",
+  "observed_utc": "2026-12-17T03:10:42.598320+00:00",
+  "first_original_row": 2985,
+  "last_original_row": 3009,
+  "reviewed": 25,
+  "closed": 18,
+  "partial": 4,
+  "listening": 3,
+  "non_executable_context": 0,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 3010,
+  "evidence_by_lesson": {
+    "L457": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L457/",
+        "sha256": "d7bc9103021ba6960a813f3eede9810901571671991b3acf5fefc6e6a582e8af"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L457.json",
+        "sha256": "78cf1c75ff325b8de29ae995fcc796e29ed63bb0d3e77de9c79014ea1f8f9f44"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L457.json",
+        "sha256": "ff9f07bba8370a70bfd272b56614acc8641aa7d58fde551b85a375c76d9807e4"
+      }
+    },
+    "L458": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L458/",
+        "sha256": "bfc2d7faaaa3080403b2325ffe47a8f2a7a9c9cb6004bd676315004be7fc2c7b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L458.json",
+        "sha256": "1816d9a252fc077b276cdcbb472b6ea4c6bba538ddf2dfe7166612ba2aa3406d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L458.json",
+        "sha256": "1dbe54985068d5292c864188920718def6c0fc16d21fbee2c44587d36c6eaf3f"
+      }
+    },
+    "L459": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L459/",
+        "sha256": "0a3fb36da721a90ae51b125e9c9b8a823bb277f000e71e6545cdae920cc4a51c"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L459.json",
+        "sha256": "511da6a346011d0b4f7addfe94a895be0dbf7f0fa4158df87ec9b1e839bda043"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L459.json",
+        "sha256": "d643c553b09ab8a3aab8d8d54e38f0e0250a64b329a17880ba8eb23ae541e718"
+      }
+    },
+    "L460": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L460/",
+        "sha256": "36e9666bf77b2441629ef27ef4e14707b12637f5569f37bfd1df632fa475cab7"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L460.json",
+        "sha256": "ad00d489b59d1c1b41e916a64131a03876e29e58e704f024688f37af79e1b7be"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L460.json",
+        "sha256": "d936947e3758168f4d7d645246d051a565be5de0c98480ed34819bc227b8f484"
+      }
+    },
+    "L461": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L461/",
+        "sha256": "5fadb2a6b9445542eb4ebc71f77c7460d31408328d18dd88c948afd4b719aba1"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L461.json",
+        "sha256": "676eeaba3e837c0c1fa8abb07e07c0f7ce90cea83f3e0d1dc1dfac57016ee011"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L461.json",
+        "sha256": "2dfbf24b96cad78a8d1a5995c81814301a9517205ad96251fdcef462afad664b"
+      }
+    },
+    "L462": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L462/",
+        "sha256": "f9bf51b42663bebef0ac66912060739263b1ac3eb5800ed08efb724c10b57f24"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L462.json",
+        "sha256": "5d6ee5ef664e2167e9c74e5ad705c9d0fdbc74a1cf8ad01e32cb7780eb19a827"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L462.json",
+        "sha256": "4600b83e4c3086759b0db9a20cfb3019679323f57050c423e73801c6c83e8d03"
+      }
+    },
+    "L463": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L463/",
+        "sha256": "d8fb713847d11f38b3735545b2379e3980c247df036f656d41e342047c67316b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L463.json",
+        "sha256": "62fd78f740d8058a02b22277132bae3d08e4aa7c8504ac5c01fef02f44e96dca"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L463.json",
+        "sha256": "50998c343f63247acbdc96085cd5489bc4f5c72dad9742be13f4fdb3b885269a"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2985,
+      "row_id": "batch-188.md:8d4931e32023:8",
+      "lesson": "L457",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. «أحصاه الله ونسوه والله» يقفل الاقتباس بعد «والله»، ثم يلتحم بـ«عز وجل هو المهيمن». الصواب إما الوقوف عند «ونسوه» كما في الحاشية، أو إكمال «والله على كل شيء شهيد». [المجادلة: 6](https://quran.com/58/6)",
+      "status": "partial",
+      "decision": "استُكملت آية المجادلة في المتن، لكن بقي بعدها «عز وجل هو المهيمن» بلا اسم ظاهر. لا تُحذف الآية ولا يُزاد اسم منطوق قبل السماع.",
+      "evidence_lessons": [
+        "L457"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/6"
+      ]
+    },
+    {
+      "original_row": 2986,
+      "row_id": "batch-188.md:8d4931e32023:9",
+      "lesson": "L457",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. قول امرأة فرعون ينقطع عند «أو نتخذه»، ويحذف **«ولدًا»** التي تتم بها الجملة. نفس القطع موجود في الشاهد. [القصص: 9](https://quran.com/28/9)",
+      "status": "closed_no_new_edit",
+      "decision": "قول امرأة فرعون يتضمن «ولدًا» في المتن الحالي؛ لا استبدال.",
+      "evidence_lessons": [
+        "L457"
+      ],
+      "comparison_refs": [
+        "https://quran.com/28/9"
+      ]
+    },
+    {
+      "original_row": 2987,
+      "row_id": "batch-188.md:8d4931e32023:10",
+      "lesson": "L457",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في الخاتمة، وسم الأنعام: 101 يقسم «الشهيد على كل شيء وهو بكل شيء محيط»، فيُدخل آخر العبارة الأولى وأول الثانية في قوس واحد. الأنعام تختم بـ«عليم»، لا «محيط». [الوصف المخزّن](https://drmohamedhamed.com/data/l/L457.json) أوضح هنا: يورد الكلام كله بلا أقواس قرآنية. [الأنعام: 101](https://quran.com/6/101) · [فصلت: 54](https://quran.com/41/54)",
+      "status": "closed_new_confirmed",
+      "decision": "أصبح عليم ومحيط شاهدين مستقلين، لكن القوس الأول يبدأ بمفعول من كلام الشيخ «كل شيء» فيربطه بمفعول خلق في الآية. أبقِ المفعول في النثر وابدأ الشاهد من «وهو» دون حذف أي لفظ.",
+      "evidence_lessons": [
+        "L457"
+      ],
+      "comparison_refs": [
+        "https://quran.com/6/101",
+        "https://quran.com/41/54"
+      ],
+      "proposals": [
+        {
+          "scope": "L457 sec[1][1], boundary between prose and Quran 6:101",
+          "before": "والشهيد على ﴿كُلَّ شَىْءٍۢ ۖ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ﴾",
+          "after": "والشهيد على كل شيء. ﴿وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ﴾",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2988,
+      "row_id": "batch-188.md:8d4931e32023:11",
+      "lesson": "L457",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. عنوان «المهيمن وسؤال الحفظ» يبدأ بجواب شرط من القسم السابق: «فإن التعويل يكون في القرآن» تتمة «فإذا خالف القرآن ما قبله…». يُترك الشرط وجوابه معًا، ويبدأ العنوان عند «إذا علمنا أن الله…».",
+      "status": "structural",
+      "decision": "الشرط في آخر القسم الأول وجوابه في أول الثاني فعلًا. انقل حد عنوان القسم إلى «إذا علمنا إن الله» مع حفظ النص وتسلسله؛ ليس استبدالًا.",
+      "evidence_lessons": [
+        "L457"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2989,
+      "row_id": "batch-188.md:8d4931e32023:14",
+      "lesson": "L458",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. آية غافر تقفل عند «في»، ثم تظهر بقيتها كنثر: «الحياة الدنيا ويوم الأشهاد». الصواب داخل الاقتباس **«في الحياة الدنيا ويوم يقوم الأشهاد»**. [غافر: 51](https://quran.com/40/51)",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد غافر موجود متصلًا وفيه «يقوم».",
+      "evidence_lessons": [
+        "L458"
+      ],
+      "comparison_refs": [
+        "https://quran.com/40/51"
+      ]
+    },
+    {
+      "original_row": 2990,
+      "row_id": "batch-188.md:8d4931e32023:15",
+      "lesson": "L458",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. شاهد آل عمران يقف عند «وإن يخذلكم»، فيترك الشرط بلا جواب. إما الوقوف عند «فلا غالب لكم» كما في الحاشية، أو إكمال «فمن ذا الذي ينصركم من بعده»، وهو لبّ المعنى الذي شرحه المتن قبل الآية. [آل عمران: 160](https://quran.com/3/160)",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد آل عمران متصل حتى جواب الشرط «من بعده». لا يلزم إتمام الآية بعد موضع الاستشهاد.",
+      "evidence_lessons": [
+        "L458"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/160"
+      ]
+    },
+    {
+      "original_row": 2991,
+      "row_id": "batch-188.md:8d4931e32023:16",
+      "lesson": "L458",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. الدعاء المأثور يبدأ في الصفحة بـ«اللهم أنت **عضضي**» ثم يعيد العبارة صحيحة بـ«عضدي». تُحذف البداية التالفة ويُفصل نص الدعاء عن الشرح. [أبو داود 2632](https://sunnah.com/abudawud:2632)",
+      "status": "closed_new_confirmed",
+      "decision": "البداية التالفة لا تظهر الآن. في المدخل بقي «كان إذًا غزا»؛ هي إذا الشرطية الزمنية مع الفعل وجوابه، لا إذًا الجوابية. لا تعديل في الدعاء المنطوق.",
+      "evidence_lessons": [
+        "L458"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:2632"
+      ],
+      "proposals": [
+        {
+          "scope": "L458 sec[1][1], temporal conditional before the invocation",
+          "before": "ولذلك ﷺ كان إذًا غزا يقول ﷺ اللهم أنت عضدي",
+          "after": "ولذلك ﷺ كان إذا غزا يقول ﷺ اللهم أنت عضدي",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2992,
+      "row_id": "batch-188.md:8d4931e32023:17",
+      "lesson": "L458",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «النصر الحقيقي من الله» بطاقة معتمدة، لكن [مرساتها](https://drmohamedhamed.com/data/l/L458.json) تبدأ بـ«ومن لطف الله عز وجل بك»، وهي من سياق درس اللطيف L454، لا موضع الاستشهاد هنا.",
+      "status": "structural",
+      "decision": "مرساة البطاقة عن لطف الله لا تقع في موضع الشاهد؛ يربط بعنوان شرح النصر وعبارة «أن النصر الحقيقي نصره» في القسم الأول. البطاقة فقط.",
+      "evidence_lessons": [
+        "L458"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2993,
+      "row_id": "batch-188.md:8d4931e32023:20",
+      "lesson": "L459",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. دعاء استفتاح الليل يبدأ مطبوعًا بـ«اللهم فاطر السماوات والأرض»، ثم يأتي صدره «اللهم رب جبريل وميكائيل وإسرافيل» متأخرًا، وتُوسم «فاطر السماوات والأرض عالم الغيب والشهادة» في الإعادة بالزمر: 46. العبارة مشتركة مع الآية، لكن السياق هنا **دعاء واحد** يبدأ برب جبريل وميكائيل وإسرافيل. والعزو مكرر؛ يُجمع بجوار النص. [مسلم 770](https://sunnah.com/muslim:770) · [الترمذي 3420](https://sunnah.com/tirmidhi:3420)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن الحالي يبدأ الدعاء برب جبريل وميكائيل وإسرافيل، ولا يوسم عبارته المشتركة بالزمر. لا تغيّر رواية مكتملة إلى أخرى.",
+      "evidence_lessons": [
+        "L459"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:770",
+        "https://sunnah.com/tirmidhi:3420"
+      ]
+    },
+    {
+      "original_row": 2994,
+      "row_id": "batch-188.md:8d4931e32023:21",
+      "lesson": "L459",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «يدعو الجميع يعني يهدي الجميع» تقع بعد النصف الأول من آية يونس. لفظ الآية يكمل بـ«ويهدي من يشاء إلى صراط مستقيم». إيراد الشطرين يوضح الفرق الذي يقصده الدرس بين عموم الدعوة وخصوص التوفيق. [يونس: 25](https://quran.com/10/25)",
+      "status": "closed_no_new_edit",
+      "decision": "شطر «ويهدي من يشاء» موجود في المتن. تفسير عموم الدلالة يأتي بعد القوس ولا يستبدل بلفظ القرآن.",
+      "evidence_lessons": [
+        "L459"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/25"
+      ]
+    },
+    {
+      "original_row": 2995,
+      "row_id": "batch-188.md:8d4931e32023:22",
+      "lesson": "L459",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. بعد قول الدرس إن غير الله يدلّ ويرشد، يطبع «وهذه الهداية تكل العلماء تكل الأنبياء للأولياء». العبارة غير مستقيمة ولا تُظهر جهة الفعل. السياق يبين أنها عن **الدلالة والإرشاد**، لكن اللفظ نفسه يحتاج التسجيل.",
+      "status": "listening",
+      "decision": "«وهذه الهداية تكل العلماء تكل الأنبياء للأولياء» ما زالت كذلك. المعنى الإجمالي واضح لكن ترتيب الجهات واللفظ المنطوق لا يحسمان بالسياق.",
+      "evidence_lessons": [
+        "L459"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2996,
+      "row_id": "batch-188.md:8d4931e32023:23",
+      "lesson": "L459",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «الهداية العامة وهداية الدلالة»](https://drmohamedhamed.com/data/l/L459.json) يقف وسط «لجميع»، قبل شرح الهداية العامة أصلًا، ولا يصل إلى هداية الدلالة.",
+      "status": "structural",
+      "decision": "الوصف يقف حرفيًا عند «لجمي». يُعاد اقتطاعه من شرح القسم الأول حتى بيان هداية الدلالة؛ لا مساس بالتفريغ.",
+      "evidence_lessons": [
+        "L459"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2997,
+      "row_id": "batch-188.md:8d4931e32023:26",
+      "lesson": "L460",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في مدخل مثل الشركاء، المتن يقف عند «وأنه لا إله» ثم يدخل آية آل عمران كاملة. [الوصف المخزّن](https://drmohamedhamed.com/data/l/L460.json) يحفظ انتقالًا متصلًا: «وأنه لا إله إلا هو، فمن ذلك…». الفصل المقترح يُعيد الجملة ويمنع دخول الشاهد في وسطها.",
+      "status": "closed_no_new_edit",
+      "decision": "صدر الجملة يتضمن «إلا هو». فُصل الشاهد باقتراح ترقيم موثق في 2984 من الدفعة 095؛ لا يُصدّر مرة ثانية.",
+      "evidence_lessons": [
+        "L460"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/18"
+      ]
+    },
+    {
+      "original_row": 2998,
+      "row_id": "batch-188.md:8d4931e32023:27",
+      "lesson": "L460",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في شرح حال صاحب السيد الواحد، «إليك يكلمه له إيه يقول له أنا أخذت. إذن من سيدي، مع الشيء حد له عنده حاجة» جملة غير قابلة للقراءة. لا يُخمّن لفظها؛ تُراجع من التسجيل لأنها تحمل طرف المقابلة مع الشركاء المتشاكسين.",
+      "status": "listening",
+      "decision": "الجملة من «إليك يكلمه» حتى «حاجة» مطبوعة بالفعل ولا يتعين لفظها من المثال وحده.",
+      "evidence_lessons": [
+        "L460"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2999,
+      "row_id": "batch-188.md:8d4931e32023:28",
+      "lesson": "L460",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «مثل الشركاء والسيد الواحد» ينتهي بـ«شركاء متشاكسون»، ويحذف الطرف الثاني «ورجلًا سلمًا لرجل». كده بيعرض نصف المثل تحت عنوان يعد بالمقارنة. [الزمر: 29](https://quran.com/39/29)",
+      "status": "structural",
+      "decision": "الوصف ينتهي بعد الشركاء المتشاكسين ولا يعرض الرجل السلم لسيد واحد، وهو موجود في شاهد المتن. استكمال مقتطف لا استبدال.",
+      "evidence_lessons": [
+        "L460"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/29"
+      ]
+    },
+    {
+      "original_row": 3000,
+      "row_id": "batch-188.md:8d4931e32023:29",
+      "lesson": "L460",
+      "original_location": "القسم الأول",
+      "report": "4. بطاقة «معنى كلمة التوحيد» معتمدة، لكن مرساتها «كل ذهب الأموال الأطيان العقارات…» من خاتمة درس الملك L456. موضعها هنا هو شرح «لا إله إلا الله: نفي وإثبات» في القسم الأول.",
+      "status": "structural",
+      "decision": "مرساة البطاقة من سياق الملك. يربط نص البطاقة بشرح النفي والإثبات في L460 بعد مطابقة موضعه؛ لا تعديل في التفريغ.",
+      "evidence_lessons": [
+        "L460"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 3001,
+      "row_id": "batch-189.md:86120ef17801:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "نسخة أرشيفية من التقرير وقت المراجعة. الحصر أدناه تاريخي ولا تضاف دروس هذه الدفعة إلى الحصر الحالي مرة أخرى.",
+      "status": "disposition",
+      "decision": "تذييل أرشيفي لا يمثل خطأ ولا يدخل في عداد تصحيحات المتن.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 3002,
+      "row_id": "batch-189.md:86120ef17801:1/P5-5",
+      "lesson": "L462 / L463",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح:** في L463 دخلت ملاحظة تحريرية طويلة وسط جملة الشرح بعد حديث الجبار. وفي L462 اتخلط عدد مرات الاستغفار في المجلس الواحد بألفاظ روايات اليوم، واتعرضت خاتمتان مختلفتان للدعاء كأنهما لفظ واحد.",
+      "status": "disposition",
+      "decision": "تمهيد جامع لا يُعد قرار تنفيذ مستقلًا. L463 في قسم عظمة الجبار ما زال يتضمن «في الأصل» داخل جملة الشرح ويعيد الاقتباس؛ يُفرّق بين الحاشية المنقولة والقول بالسماع قبل نقل أو حذف أي نص. تفاصيل L462 في 3007–3008.",
+      "evidence_lessons": [
+        "L462",
+        "L463"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6520"
+      ]
+    },
+    {
+      "original_row": 3003,
+      "row_id": "batch-189.md:86120ef17801:8",
+      "lesson": "L461",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. أول اقتباس يجمع «من أحصاها»، و«في لفظ من حفظها»، و«إن الله وتر يحب الوتر» تحت علامتي اقتباس واحدة. «وفي لفظ» كلام المحرر، مش من الحديث. ولفظ البخاري في العزو المذكور يقف عند «دخل الجنة»؛ زيادة الوتر ثابتة في مسلم. [البخاري 2736](https://sunnah.com/bukhari:2736) · [مسلم 2677](https://sunnah.com/muslim:2677a)",
+      "status": "partial",
+      "decision": "حدود الاقتباس الآن منفصلة. بقي عزو مشترك بعد لفظ الوتر؛ يربط البخاري بلفظ الإحصاء ومسلم بالوتر في التوثيق، مع حفظ أرقام الطبعات وعدم تغيير الحديث المنطوق.",
+      "evidence_lessons": [
+        "L461"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2736",
+        "https://sunnah.com/muslim:2677a"
+      ]
+    },
+    {
+      "original_row": 3004,
+      "row_id": "batch-189.md:86120ef17801:9",
+      "lesson": "L461",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «لأنه يوم وتر أينما كان. الأمر فالسنة…» تلحق «أينما كان» بيوم عرفة، مع أن السياق ينتقل من اختلاف المفسرين إلى الاستدلال بالسنة. القطع عند «الأمر» خطأ ظاهر؛ والصياغة المنطوقة تُحسم بالسماع.",
+      "status": "listening",
+      "decision": "الوقف بعد «أينما كان» ثم البدء بـ«الأمر» موجود. لا ننقل العبارة بين الجمل قبل تثبيت اتصالها في التسجيل.",
+      "evidence_lessons": [
+        "L461"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 3005,
+      "row_id": "batch-189.md:86120ef17801:10",
+      "lesson": "L461",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. «يحب من عباده سبحانه جل وعلا ﴿أأرباب متفرقون خير…﴾» تقفل الجملة قبل ذكر الشيء المحبوب. المعنى مذكور قبلها وبعدها: «يحب من عباده أن يوحدوه». يُفصل الشاهد عن نهاية الجملة. [يوسف: 39](https://quran.com/12/39)",
+      "status": "closed_no_new_edit",
+      "decision": "تتمة «أن يوحدوه» تظهر قبل الشاهد الحالي فلا حاجة للتكميل أو إعادة صياغة الشرح.",
+      "evidence_lessons": [
+        "L461"
+      ],
+      "comparison_refs": [
+        "https://quran.com/12/39"
+      ]
+    },
+    {
+      "original_row": 3006,
+      "row_id": "batch-189.md:86120ef17801:11",
+      "lesson": "L461",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «الوتر ومحبة التوحيد»](https://drmohamedhamed.com/data/l/L461.json) ينتهي عند «وفي أفعاله سبحانه»، قبل شرح «يحب الوتر» الذي يعد به العنوان.",
+      "status": "structural",
+      "decision": "المقتطف لا يزال يقف عند «وفي أفعاله سبحانه» قبل موضوع المحبة؛ يُستكمل من القسم نفسه حتى الجملة الموافقة للعنوان.",
+      "evidence_lessons": [
+        "L461"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 3007,
+      "row_id": "batch-189.md:86120ef17801:14",
+      "lesson": "L462",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. المتن يقول **«أكثر من مئة مرة» في المجلس الواحد**. أبو داود والترمذي في العزو المذكور يقولان **«مئة مرة»**. و«أكثر من سبعين مرة» في البخاري تتعلق **باليوم**، لا بالمجلس. إن كان «أكثر من مئة» من طريق آخر، يلزمه عزو مستقل. [أبو داود 1516](https://sunnah.com/abudawud:1516) · [الترمذي 3434](https://sunnah.com/tirmidhi:3434) · [البخاري 6307](https://sunnah.com/bukhari:6307)",
+      "status": "partial",
+      "decision": "العدد في المجلس في المصادر المسماة مئة. «أكثر» قُيدت في المتن ببعض الروايات دون تعيين؛ لا يُصحح المنطوق بالحدس، ويجب فصل مرجع عدد المجلس عن روايات اليوم.",
+      "evidence_lessons": [
+        "L462"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1516",
+        "https://sunnah.com/tirmidhi:3434",
+        "https://sunnah.com/bukhari:6307"
+      ]
+    },
+    {
+      "original_row": 3008,
+      "row_id": "batch-189.md:86120ef17801:15",
+      "lesson": "L462",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. خاتمة الدعاء مطبوعة «التواب الغفور» مع عزو مشترك. **«الغفور»** في الترمذي، و**«الرحيم»** في أبي داود. يُلحق كل لفظ بمصدره بدل تكرار «الغفور» على أنه وجهان.",
+      "status": "partial",
+      "decision": "العزو المشترك ما زال يتبع «التواب الغفور». اربط «الغفور» بالترمذي و«الرحيم» بأبي داود تحريريًا؛ تكرار الوجه في التفريغ لا يُستبدل بغيره إلا بالسماع.",
+      "evidence_lessons": [
+        "L462"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1516",
+        "https://sunnah.com/tirmidhi:3434"
+      ]
+    },
+    {
+      "original_row": 3009,
+      "row_id": "batch-189.md:86120ef17801:16",
+      "lesson": "L462",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. قصة قاتل المئة تطبع «أخرج إلى بلدك كذا وكذا»، بينما توجيه العالم كان إلى **أرض أخرى فيها قوم يعبدون الله**، مع النهي عن الرجوع إلى أرض السوء. «بلدك» قد توهم العكس. [مسلم 2766](https://sunnah.com/muslim:2766a)",
+      "status": "closed_no_new_edit",
+      "decision": "العبارة الحالية «أخرج من أرضك فإنَّها أرض سوء أخرج إلى أرض كذا وكذا» تزيل توهم الرجوع المذكور في التقرير. لا نستبدل تلخيص القصة بلفظ الحديث.",
+      "evidence_lessons": [
+        "L462"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2766a"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

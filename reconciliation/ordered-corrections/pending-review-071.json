@@ -1,0 +1,532 @@
+{
+  "round": "pending-review",
+  "batch": 71,
+  "base_review_head": "8566e3ec04f1e9587f39454d12ec0e9746692c91",
+  "observed_utc": "2026-12-16T14:42:48.172855+00:00",
+  "first_original_row": 2327,
+  "last_original_row": 2354,
+  "reviewed": 25,
+  "closed": 18,
+  "partial": 2,
+  "listening": 3,
+  "non_executable_context": 2,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 2355,
+  "evidence_by_lesson": {
+    "L303": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L303/",
+        "sha256": "fdb41897a0682e7c1494cd317d5033fd739d9cd336243c387bf0cbc1ba7135bd"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L303.json",
+        "sha256": "5ec200b91c5c77278952d393e36b831e7ef2f5b79660f4ee89a25d48d1f26027"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L303.json",
+        "sha256": "b2bddb3b54e97e142f8673bd0a3ff41c2aacfc3c857866baaf741898ebecec88"
+      }
+    },
+    "L304": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L304/",
+        "sha256": "b43a480c362040bc733a510c4c6272da69a0db14a6a444ccc9c63d4d5d2e7243"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L304.json",
+        "sha256": "4c8dceee1e119ef94ca41cc1f9f8e1612ccb03bdbf3f0a06089815e305b81796"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L304.json",
+        "sha256": "bca3db6be89c3ce782e7e749d1e3fe83564ca06eb5dcba5ae12ac16f7de33642"
+      }
+    },
+    "L305": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L305/",
+        "sha256": "6ab8823961e8660b0110468f9bcb4bd7a039dee396944a77b23674cf2ac3f49f"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L305.json",
+        "sha256": "b4571b7db957e6add301ef177d0799a292e7c4716bf32bdfb6bf325aa0143709"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L305.json",
+        "sha256": "b24d03cb3f26d04e6c138ddd8c1512add6b9ba07c4932498a390d6d1259ddccb"
+      }
+    },
+    "L306": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L306/",
+        "sha256": "56bc282d4327679d09fa339233add96f77bd0733a82be606930538892138f55d"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L306.json",
+        "sha256": "e45cb1adfb8453419f10263f917666673fda6a21553ea6d77bd25ab6bc0b81c6"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L306.json",
+        "sha256": "218a67bebc8902016533284d999395db0918481904dd01a795f958bc3d4eedc5"
+      }
+    },
+    "L307": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L307/",
+        "sha256": "5c6ca3455e40ba7cebd830e216541a516ad32dea0b91a2ab56681d55eab4e443"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L307.json",
+        "sha256": "4e39a2d2aae2a0090260a238f948891b09a4fd632895e45c4ca9f9cb26622d6d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L307.json",
+        "sha256": "876c9a3fb65ca05fa9578b41005c37c2c3ef27682f7d635d5ceabfe076edc626"
+      }
+    },
+    "L308": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L308/",
+        "sha256": "7b87a083b698252e6201c6d84fb11c70687b5a8fd8a0c0f8a7edf502593edff5"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L308.json",
+        "sha256": "5d2a310d14577c7cba9fe94e9eb20c1453b57bc66f8d47a078ecf9c0e6a2e16b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L308.json",
+        "sha256": "8572b4fc1c113e6c147a45fcdf1f0847f866e71996c4dcfd4643402fef8e8921"
+      }
+    },
+    "L310": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L310/",
+        "sha256": "e14143aa9f638c2b4384d396aa6ab454e7481bb4a12723bfa401e914bfd781ee"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L310.json",
+        "sha256": "13bc0bda95fed2709130f41a084e822ea0b0d5420e86ccf5ec8c73c3fef35609"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L310.json",
+        "sha256": "f1579ab29953270b185f897a1f800c3612603749b086b23bd98e6ef83b52cc97"
+      }
+    },
+    "L312": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L312/",
+        "sha256": "9b43decb770f6464aadc922ad798593ccb54753c45bf23955765dc22d9e7e061"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L312.json",
+        "sha256": "a1c65b86b80acea90b53f935e84d899bdbc903fbfe0f2c8e377f0b7eced4696e"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L312.json",
+        "sha256": "85e3f415675ac4c261ae99d8d694d7491177ea84048563f64ef7cf8150790545"
+      }
+    },
+    "L309": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L309/",
+        "http_status": 404
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L309.json",
+        "http_status": 404
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L309.json",
+        "http_status": 404
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2327,
+      "row_id": "batch-150.md:4c63da2bb162:26",
+      "lesson": "L303",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** بطاقة «الإنفاق ابتغاء وجه الله» تعرض البقرة: 272 بلا إقحام آية الحكمة، وشاهد «وليتق الله ربَّه» متصل في موضع الرهن. [البقرة: 283](https://quran.com/al-baqarah/283)",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة المقصودة لا تضم آية الحكمة، وشاهد الرهن متصل في المتن الحالي. لا تعديل.",
+      "evidence_lessons": [
+        "L303"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/272",
+        "https://quran.com/2/283"
+      ]
+    },
+    {
+      "original_row": 2328,
+      "row_id": "batch-150.md:4c63da2bb162:27",
+      "lesson": "L303",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. وصف «الهداية وصلة غير المسلم» يتوقف عند **«أنك لا ته»**، قبل اكتمال الشاهد الذي يقابل «وإنك لتهدي». لا يُترك القارئ مع نصف المقارنة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن يبلغ هداية البيان وهداية التوفيق ويستكمل المقارنة؛ لا زيادة اعتمادًا على حد المعاينة.",
+      "evidence_lessons": [
+        "L303"
+      ],
+      "comparison_refs": [
+        "https://quran.com/28/56",
+        "https://quran.com/42/52"
+      ]
+    },
+    {
+      "original_row": 2329,
+      "row_id": "batch-150.md:4c63da2bb162:28",
+      "lesson": "L303",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في شرح آية الدَّين، العرض الثاني يفصل «ولا يأبى» عن باقي الشاهد، وعرض سابق يطبع «ولا يأبى» بالألف خارج الوسم، بينما الآية **«ولا يأبَ كاتبٌ»**. الاقتباس الكامل بعدهما سليم ويصلح مرجعًا لضبط التكرارين. [البقرة: 282](https://quran.com/al-baqarah/282)",
+      "status": "structural",
+      "decision": "افتتاح «وَلَا يَأْبَ كَاتِبٌ» ثابت بلا ألف في البيانات. في HTML يُفصل صدر الشاهد عن الوسم في التكرار، مع بقاء النص. يوصل الوسم فقط.",
+      "evidence_lessons": [
+        "L303"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/282"
+      ]
+    },
+    {
+      "original_row": 2330,
+      "row_id": "batch-150.md:4c63da2bb162:29",
+      "lesson": "L303",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. عبارة سبب النزول «وبعضها أن ﷺ وقع منه ذلك» في المتن والبطاقة فيها **اسم ساقط ومرجع مبهم لـ«ذلك»**. يلزم تعيين الرواية وما وقع تحديدًا قبل نسبته للنبي ﷺ؛ مش مجرد إضافة «النبي» وإبقاء المعنى معلقًا.\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L304–L307.**",
+      "status": "listening",
+      "decision": "«وبعضها أن ﷺ وقع منه ذلك» باقية في كلام الدرس. يلزم سماع اللفظ وتحديد الرواية قبل إسناد واقعة بعينها؛ لا نملأ السقط بالظن.",
+      "evidence_lessons": [
+        "L303"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2331,
+      "row_id": "batch-151.md:2fece0bb32c8:1/P3-3",
+      "lesson": "L305 / L306",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح اليوم: إقحامان ما زالا في المتن.** في L305 دخلت آية الوصية عند الانتقال إلى الصيام، وفي L306 قطعت آية من الحاقة جملةً عن ميراث الأحفاد.",
+      "status": "non_executable_context",
+      "decision": "ملخص لإقحامين، لا قاعدة منفردة؛ القراران في ٢٣٣٦ و٢٣٤٠.",
+      "evidence_lessons": [
+        "L305",
+        "L306"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2332,
+      "row_id": "batch-151.md:2fece0bb32c8:6",
+      "lesson": "L304",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح حدّ الحديث:** الاقتباس ينتهي بـ«كفتاه»، ثم تأتي «أي: كفتاه من كل شر» كتفسير. بقي نقل التخريج إلى آخر لفظ الحديث أو إلى الحاشية، حتى لا يبدو أنه توثيق للزيادة التفسيرية. [البخاري 4008](https://sunnah.com/bukhari:4008)",
+      "status": "structural",
+      "decision": "التخريج أصبح مباشرةً بعد إغلاق الاقتباس في النص. HTML لا يزال يمد وسم الحديث إلى «أي: كفتاه من كل شر»؛ يوقف الوسم عند «كفتاه» دون حذف التفسير.",
+      "evidence_lessons": [
+        "L304"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4008"
+      ]
+    },
+    {
+      "original_row": 2333,
+      "row_id": "batch-151.md:2fece0bb32c8:7",
+      "lesson": "L304",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح أيضًا:** تفسير «البطلة» منسوب الآن إلى معاوية بن سلام، و«فإن فاءوا» متصلة في شاهد الإيلاء. [مسلم 804a](https://sunnah.com/muslim:804a) · [البقرة: 226](https://quran.com/al-baqarah/226)",
+      "status": "structural",
+      "decision": "نسبة تفسير البطلة صحيحة في المتن، و«فإن فاءوا» موجودة في البيانات. بَقِي انفصال صدر الشاهد عن وسم القرآن في HTML؛ لا تعديل في كلمات التفريغ.",
+      "evidence_lessons": [
+        "L304"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:804a",
+        "https://quran.com/2/226"
+      ]
+    },
+    {
+      "original_row": 2334,
+      "row_id": "batch-151.md:2fece0bb32c8:8",
+      "lesson": "L304",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في تمهيد الإيلاء عبارة «ألا يقربها إمام أربعة أشهر». «إمام» لا تستقيم هنا، وتحديد الكلمة مهم لأن الكلام عن المدة؛ يُراجع التسجيل بدل تخمينها.",
+      "status": "listening",
+      "decision": "«إمام أربعة أشهر» قائمة في البيانات والصفحة؛ لا يثبت السياق الكلمة الملفوظة. لا استبدال.",
+      "evidence_lessons": [
+        "L304"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2336,
+      "row_id": "batch-151.md:2fece0bb32c8:12",
+      "lesson": "L305",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد «ثم جاء بعد ذلك الحديث عن الصيام يا أيها الذين آمنوا» تدخل **آية الوصية 180** كاملة، ثم تظهر كلمة «الصيام» بعدها. آية الوصية لها موضعها الصحيح قبل ذلك؛ الإقحام في جملة الانتقال يُعزل، ويُقابل التسجيل على شاهد الصيام [البقرة: 183](https://quran.com/al-baqarah/183). [آية الوصية: 180](https://quran.com/al-baqarah/180)",
+      "status": "partial",
+      "decision": "الوصية ١٨٠ دخيلة في انتقال الصيام وترد صحيحة في موضعها السابق، وشاهد الصيام الكامل وارد في موضع لاحق. يثبت الإقحام لكن نص الانتقال وموضع القطع النهائي يحتاجان سماعًا.",
+      "evidence_lessons": [
+        "L305"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/180",
+        "https://quran.com/2/183"
+      ]
+    },
+    {
+      "original_row": 2337,
+      "row_id": "batch-151.md:2fece0bb32c8:13",
+      "lesson": "L305",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح الفرق في المتن والوصف:** «بلدًا آمنًا» في البقرة و«البلد آمنًا» في إبراهيم. لكن وصف «دعاء إبراهيم لمكة» ينتهي بعزو غير مغلق: «[إبراهيم: 35».",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهدان متمايزان في المتن والوصف، وعزو إبراهيم ٣٥ مغلق في الوصف المخزن.",
+      "evidence_lessons": [
+        "L305"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/126",
+        "https://quran.com/14/35"
+      ]
+    },
+    {
+      "original_row": 2338,
+      "row_id": "batch-151.md:2fece0bb32c8:14",
+      "lesson": "L305",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «معنى رفع الحرج في السعي» ينتهي عند بيان أن الصفا والمروة من شعائر الله. لا يصل إلى تفسير **لماذا ورد «فلا جناح عليه»**، وهو المطلوب في العنوان.",
+      "status": "structural",
+      "decision": "الوصف المحفوظ يقف عند شعائر الله، ولا يبلغ تفسير رفع الحرج. يستكمل الوصف من المقطع المناسب أو يُضيّق عنوانه، لا تبديل في المتن.",
+      "evidence_lessons": [
+        "L305"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/158"
+      ]
+    },
+    {
+      "original_row": 2339,
+      "row_id": "batch-151.md:2fece0bb32c8:15",
+      "lesson": "L305",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «الحلال الطيب وشكر النعمة» يعرض النداء العام فقط، ويقفل الوسم بعد «مما في الأرض»، ثم ينقطع عند «عدوٌّ م». النداء الخاص وشكر النعمة غائبان عن الوصف المحفوظ.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن يثبت النداءين ويبلغ شكر النعمة. لا إضافة بسبب الاختصار المرئي.",
+      "evidence_lessons": [
+        "L305"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/168",
+        "https://quran.com/2/172"
+      ]
+    },
+    {
+      "original_row": 2340,
+      "row_id": "batch-151.md:2fece0bb32c8:18",
+      "lesson": "L306",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في فقرة حجب ابن الابن: «وبناءً عليه ﴿فليس له اليوم هاهنا حميم﴾ من الميراث شيء». [الحاقة: 35](https://quran.com/al-haqqah/35) ليست شاهدًا للميراث؛ الإقحام كسر جملة نتيجة الحجب. تُستعاد جملة الفقه من التسجيل، من غير استنتاج حكم عام لكل حالات الأحفاد.",
+      "status": "partial",
+      "decision": "الحاقة ٣٥ واقعة في المتن داخل نتيجة بحث الحجب وتقطع الجملة. يُراجع التسجيل لاستعادة الفاعل واللفظ قبل أي بديل، دون تقرير حكم موروث من سياق ناقص.",
+      "evidence_lessons": [
+        "L306"
+      ],
+      "comparison_refs": [
+        "https://quran.com/69/35"
+      ]
+    },
+    {
+      "original_row": 2341,
+      "row_id": "batch-151.md:2fece0bb32c8:19",
+      "lesson": "L306",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. بطاقة «حقيقة التقوى نور وطاعة» تقف عند «لذلك ربنا قال وتزودوا»، قبل تمام الشاهد الذي يربط الزاد بالتقوى. الوصف المنشور «الزاد الحسي وزاد التقوى» يحفظ الشاهد كاملًا، فيمكن الرجوع إليه لضبط القطع.",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة الآن تبلغ «فَإِنَّ خَيْرَ ٱلزَّادِ ٱلتَّقْوَىٰ» كاملة، كما في الوصف.",
+      "evidence_lessons": [
+        "L306"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/197"
+      ]
+    },
+    {
+      "original_row": 2342,
+      "row_id": "batch-151.md:2fece0bb32c8:20",
+      "lesson": "L306",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. بطاقة «سبب نزول آية التهلكة» تكمل سبب النزول، ثم تدخل بلا فصل في انتقال لموضوع آخر وتنتهي عند «وشعيرة جل». الأنسب إغلاق البطاقة عند تمام سبب النزول بدل جرّ أول الجملة التالية.",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة التهلكة تنتهي بعد استشهاد «وأحسنوا إن الله يحب المحسنين»، ولا تجر بداية الشعيرة التالية.",
+      "evidence_lessons": [
+        "L306"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/195"
+      ]
+    },
+    {
+      "original_row": 2343,
+      "row_id": "batch-151.md:2fece0bb32c8:21",
+      "lesson": "L306",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «الجواب بأكثر من السؤال» يبدأ بـ«والأقربين واليتامى…» من منتصف الجواب، ثم يعود إلى السؤال. يبدأ بـ«يسألونك ماذا ينفقون» حتى تظهر العلاقة التي يقوم عليها العنوان. وفي المقابل، وصف «وجوه إجابة الدعاء» **يعرض الوجوه الثلاثة كاملة**.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الآن يبدأ بالسؤال ويبلغ المصارف، ووصف الدعاء يكمل الوجوه الثلاثة.",
+      "evidence_lessons": [
+        "L306"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/215"
+      ]
+    },
+    {
+      "original_row": 2344,
+      "row_id": "batch-151.md:2fece0bb32c8:24",
+      "lesson": "L307",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. خاتمة آية مخالطة اليتامى داخل الاقتباس مكتوبة مرتين «**أن** الله عزيز حكيم». الصواب **«إِنَّ اللَّهَ عَزِيزٌ حَكِيمٌ»**. وفي المرة الأولى يفصل عنوانُ مبحثٍ بين الشرط «وإن تخالطوهم» وجوابه «فإخوانكم». [البقرة: 220](https://quran.com/al-baqarah/220)",
+      "status": "closed_no_new_edit",
+      "decision": "اقتباسا خاتمة مخالطة اليتامى فيهما «إِنَّ ٱللَّهَ» والشرط وجوابه في نفس القسم في النص الحالي.",
+      "evidence_lessons": [
+        "L307"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/220"
+      ]
+    },
+    {
+      "original_row": 2345,
+      "row_id": "batch-151.md:2fece0bb32c8:25",
+      "lesson": "L307",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **شاهد «نساؤكم حرث لكم» متصل في المتن**، لكن بطاقة الطهارة تقفل الاقتباس عند «واتقوا»، ثم تكتب «الله واعلموا انكم، ولاقوه» خارجه. المطلوب نقل النص السليم من المتن للبطاقة، لا إعادة تصحيح المتن. [البقرة: 223](https://quran.com/2/223)",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة صارت تضم «واتقوا الله واعلموا أنكم ملاقوه» داخل الاقتباس؛ لا تغيير للتفريغ.",
+      "evidence_lessons": [
+        "L307"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/223"
+      ]
+    },
+    {
+      "original_row": 2346,
+      "row_id": "batch-151.md:2fece0bb32c8:26",
+      "lesson": "L307",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. شرح الحقوق الزوجية فيه «أي للاجواء… لاوا عليها ولكوا عليه» في المتن والبطاقة. الآية واضحة، لكن الشرح المنسوب للدرس غير مفهوم في الموضع ده؛ يُراجع التسجيل ويُضبط الموضعان معًا.",
+      "status": "listening",
+      "decision": "شرح الحقوق لا يزال مشوهًا في المتن. شاهد الآية ثابت لكنه لا يفيد لفظ الشرح المنطوق؛ لا يُستبدل بها كلام الشيخ.",
+      "evidence_lessons": [
+        "L307"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/228"
+      ]
+    },
+    {
+      "original_row": 2347,
+      "row_id": "batch-151.md:2fece0bb32c8:27",
+      "lesson": "L307",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «اليمين لا تمنع الخير» يكرر آخر الآية ثم ينقطع عند «الإيما»، قبل بيان مقتضى العنوان: ألا تُتخذ اليمين مانعًا من البر والإصلاح.\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L308–L311.**\n\n<!-- أرشيف التقرير السابق كما سُلّم وقت المراجعة. التقرير الأصلي لا يتضمن حصرًا تاريخيًا، ولا تُضاف هذه الدروس إلى الحصر الحالي مرة ثانية. -->",
+      "status": "closed_new_confirmed",
+      "decision": "الوصف الحالي يبلغ الكفارة والرجوع إلى الخير. وفي التفريغ ضمن شرح الشاهد نفسه تصحَّف جمع اليمين إلى «الإيمان»: أول الجملة التالية عن أيمان الناس، وآخر الشرح في الحلف والكفارة؛ تصحح هذه العبارة الواحدة خارج الاقتباس.",
+      "evidence_lessons": [
+        "L307"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/224"
+      ],
+      "proposals": [
+        {
+          "scope": "sec[4][1] (lesson transcript prose only)",
+          "before": "انتقلت السورة إلى أحكام أخرى تتعلق بالإيمان،",
+          "after": "انتقلت السورة إلى أحكام أخرى تتعلق بالأَيْمان،",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2348,
+      "row_id": "batch-152.md:e20c95742281:1/P3-3",
+      "lesson": "L309 / L312",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "رابط **L309** وملف بياناته رجّعا 404، فعدّيته وراجعت **L312** بدلًا منه لإكمال أربع صفحات. أهم النتائج: **بطاقة الرعد ترجّح عمليًا قولًا لم يرجّحه المتن، وبطاقة الذاريات تبدأ من منتصف كلمة قرآنية.**",
+      "status": "non_executable_context",
+      "decision": "صف ملخص؛ تحقق غياب صفحة L309 وبياناتها (٤٠٤)، فلا تحسب مراجعَة. نتيجة بطاقة الذاريات في ٢٣٥٣؛ بطاقة الرعد مستقلة عن هذا الملخص.",
+      "evidence_lessons": [
+        "L309",
+        "L312"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2350,
+      "row_id": "batch-152.md:e20c95742281:7",
+      "lesson": "L308",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **القراءتان متميزتان الآن في المتن:** «بضنين» بمعنى ببخيل و«بظنين» بمعنى بمتهم. لكن قائمة الشواهد تعرض «بضنين» فقط؛ الأفضل فهرسة القراءة الثانية بدل أن يبقى الفرق في الشرح وحده.",
+      "status": "structural",
+      "decision": "القراءتان ثابتتان في المتن، لكن حاشية ٦٣ على «بِظَنِينٍ» تعرض الضاد. يوثق وجه الظاء في الحاشية وحدها، ولا يمس النص.",
+      "evidence_lessons": [
+        "L308"
+      ],
+      "comparison_refs": [
+        "https://quran.com/81/24"
+      ]
+    },
+    {
+      "original_row": 2352,
+      "row_id": "batch-152.md:e20c95742281:9",
+      "lesson": "L308",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «أوصاف جبريل وأمانته» ينتهي عند «ذي قوة عند ذي العرش مكين» قبل «أمين»، ووصف «الخنس والجواري الكنّس» ينقطع عند «أن النجو» قبل اكتمال شرح النجوم. النصان محفوظان بهذه النهايات في البيانات.",
+      "status": "closed_no_new_edit",
+      "decision": "وصف جبريل يبلغ «مطاع ثم أمين»، ووصف الخنس يبلغ معنى الغياب والكنوس؛ لا نقص في الوصف المخزن.",
+      "evidence_lessons": [
+        "L308"
+      ],
+      "comparison_refs": [
+        "https://quran.com/81/15-21"
+      ]
+    },
+    {
+      "original_row": 2353,
+      "row_id": "batch-152.md:e20c95742281:12",
+      "lesson": "L310",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بطاقة «القسم بالحاملات وقرًا» تبدأ بـ«ْوَدْقَ يخرج من خلاله﴾» من منتصف كلمة **«الْوَدْقَ»** وبقوس إغلاق بلا افتتاح. تبدأ من أول الشاهد أو مباشرة من «فالحاملات وقرًا». [النور: 43](https://quran.com/an-nur/43)",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة الحاملات تبدأ الآن بـ«فالحاملات وقرًا»، لا بذيل كلمة الودق.",
+      "evidence_lessons": [
+        "L310"
+      ],
+      "comparison_refs": [
+        "https://quran.com/24/43",
+        "https://quran.com/51/2"
+      ]
+    },
+    {
+      "original_row": 2354,
+      "row_id": "batch-152.md:e20c95742281:13",
+      "lesson": "L310",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. المتن يقطع شاهد المتقين عند «قبل ذلك»، ثم يضع «يعني: كانوا في الدنيا» ويعود داخل الوسم إلى «قبل ذلك محسنين». نص الآية متاح كاملًا؛ الأفضل إبقاؤه متصلًا ثم شرحُه. [الذاريات: 16](https://quran.com/adh-dhariyat/16)",
+      "status": "structural",
+      "decision": "شاهد الذاريات ١٥–١٦ كامل الآن، لكن HTML يلوّن «قبل ذلك محسنين» من التفسير اللاحق مع شاهد الآية ١٧. يُرفع الوسم عن إعادة العبارة من الشرح دون حذفها.",
+      "evidence_lessons": [
+        "L310"
+      ],
+      "comparison_refs": [
+        "https://quran.com/51/15-17"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

@@ -1,0 +1,372 @@
+{
+  "round": "pending-review",
+  "batch": "021",
+  "scope": "20 صفًا متتابعًا من قائمة العمل النشطة",
+  "base_review_head": "21265a1149abe9ec08a92305af9bfec8e8f10226",
+  "observed_utc": "2026-12-15T13:46:30+00:00",
+  "first_original_row": 1208,
+  "last_original_row": 1235,
+  "reviewed": 20,
+  "closed": 14,
+  "partial": 1,
+  "still_open": 5,
+  "listening": 4,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1236,
+  "status_detail": {
+    "closed_no_new_edit": 5,
+    "structural": 6,
+    "listening": 4,
+    "closed_new_confirmed": 1,
+    "open": 1,
+    "disposition": 2,
+    "partial": 1
+  },
+  "evidence_by_lesson": {
+    "L33": {
+      "https://drmohamedhamed.com/lesson/L33/": "caac3d09b1fce4f0259ed2b111becbf1638c3e1adc292d00a5796d4c7aefbc7e",
+      "https://drmohamedhamed.com/data/l/L33.json": "3b9d1db3a91f0670cb97a7da436768d6ecb09f892dcad52a64329a2f5f4ca1a9",
+      "https://drmohamedhamed.com/data/ls/L33.json": "b243adc052a52a5fa49b0b938f79dbe7b9249a669d1049d74ebea9bd812a41e2"
+    },
+    "L34": {
+      "https://drmohamedhamed.com/lesson/L34/": "e1781f97bd1dac87ed3bd29de8d0c07f2070dce73ecea5a14e84648a0f31c3a1",
+      "https://drmohamedhamed.com/data/l/L34.json": "3f4570193cc098a0e35620a647e0dddd688ec942867dd2d8484ac496ae51bd33",
+      "https://drmohamedhamed.com/data/ls/L34.json": "9bed933a4b267d0c846d444009531bfd475294afe1fbb43f1568816184f7db9b"
+    },
+    "L35": {
+      "https://drmohamedhamed.com/lesson/L35/": "d9c3c3b875ce7db81a2e81c831fe3abb12aa19fcd44f955b4f94f5a913221ef4",
+      "https://drmohamedhamed.com/data/l/L35.json": "7a048c8b8a3688bce098eafd4fa0543bc669b7e33944101a208f51d073446c06",
+      "https://drmohamedhamed.com/data/ls/L35.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+    },
+    "L36": {
+      "https://drmohamedhamed.com/lesson/L36/": "e1a3b734ee518ac87bdaae841c19f273f9250e361f36d1ce4392d8d419a47972",
+      "https://drmohamedhamed.com/data/l/L36.json": "f492cc9b2bcfebbcae1658a435e3219694420d98de1e17885a38ff7c28b357db",
+      "https://drmohamedhamed.com/data/ls/L36.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+    },
+    "L37": {
+      "https://drmohamedhamed.com/lesson/L37/": "2df14cc51d3a0057d7d8701108be2dc6882da0d03f1b155f61a6c363dcc3553b",
+      "https://drmohamedhamed.com/data/l/L37.json": "0eaa33e00ebcaa237b5140e9fb35c844ced6ccbd8c6227d90cea306b878dd1c7",
+      "https://drmohamedhamed.com/data/ls/L37.json": "99d6cd642549d495d4dd1eea37961a98d5d1e54f2f8da148be478e37e394febe"
+    },
+    "L38": {
+      "https://drmohamedhamed.com/lesson/L38/": "0f3178bbe2adedf3d97101f020a5d3421801b643d1d32f374defcfe6bdd74746",
+      "https://drmohamedhamed.com/data/l/L38.json": "d81259101989a99690591a04cb4c64e22259af353b1c0639c43f33585494cfc2",
+      "https://drmohamedhamed.com/data/ls/L38.json": "bc1857f7be5e32295cedd66f94cf031ef8603c93f0147e2cf28024ab6711c221"
+    },
+    "L39": {
+      "https://drmohamedhamed.com/lesson/L39/": "87849fac09e1a0a3669cee5ebf414ec5cddbc524ded5e659e4f82f328b9fc355",
+      "https://drmohamedhamed.com/data/l/L39.json": "ab4ba848f0fa722dc5628f6f0f7ce89c52601d5c50b195a9a028285318e95a11",
+      "https://drmohamedhamed.com/data/ls/L39.json": "a0298e1692b25cb900f918800acaf67bbe8ab8077d38f3b0622f866af9a95641"
+    },
+    "L41": {
+      "https://drmohamedhamed.com/lesson/L41/": "34a558fddecc1d3e9b7d265b02d3dc8e63a57039eacbe587b2cd87e7ab29d6c0",
+      "https://drmohamedhamed.com/data/l/L41.json": "133f14abd9ab9fa03820bdd28bee3e814ad0ad905da765ebc68e038d62df8035",
+      "https://drmohamedhamed.com/data/ls/L41.json": "e4d8d5b1fd5fee2d1ed114e3e49c7c01965411fc88e1d76496dd49a518bcaf08"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1208,
+      "row_id": "batch-084.md:48d6dc5360c0:7",
+      "lesson": "L33",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 7–7",
+      "status": "closed_no_new_edit",
+      "decision": "sec[2] الآن يصرح «الحاسد يكره النعمة التي أنعم الله بها على فلان أو يتمنى زوالها» قبل العبارة التي ذكرها البلاغ. يسقط الإيهام المحدد هنا؛ لا استعادة تخمينية للبداية القديمة.",
+      "evidence_lessons": [
+        "L33"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1209,
+      "row_id": "batch-084.md:48d6dc5360c0:8",
+      "lesson": "L33",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 8–9",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة إفشاء السلام المعتمدة تُغلق قول الحديث عند «أفشوا السلام بينكم». هذه وحدة حديثية مفهومة دون توسعة؛ إن أضيف أثره في المحبة فيظل شرحًا مستقلًا كما في sec[4]، ولا تُدخل المصافحة في الحديث.",
+      "evidence_lessons": [
+        "L33"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1210,
+      "row_id": "batch-084.md:48d6dc5360c0:11",
+      "lesson": "L34",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 11–11",
+      "status": "closed_no_new_edit",
+      "decision": "«قالوا: بلى» في ختام sec[1]، و«بلى يا رسول الله، قال: ذكر الله» في افتتاح sec[2]. اجعل عرض الرواية وسؤالها وجوابها وحدة واحدة، مع إبقاء البدء والإعادة في التفريغ إذا لم يُسْمَع الموضع.",
+      "evidence_lessons": [
+        "L34"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3377"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1211,
+      "row_id": "batch-084.md:48d6dc5360c0:12",
+      "lesson": "L34",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 12–12",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[5] يقول الشيخ «ذلك قال عدد من السلف». أضف في حاشية الشاهد أن البخاري 4344–4345 روى المعنى عن معاذ؛ يبقى اللفظ أثرًا ويفصل عن الأحاديث، ولا يُستبدل كلام الشيخ باسم راوٍ لم ينطقه.",
+      "evidence_lessons": [
+        "L34"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4344"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1212,
+      "row_id": "batch-084.md:48d6dc5360c0:13",
+      "lesson": "L34",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 13–14",
+      "status": "listening",
+      "decision": "عنوان الصفحة لا يزال يجمع ٢٥ و٢٦ والمقدمة تعيّن ٢٥. وجود موضوعات تتداخل مع ٢٦ لا يثبت أن الدرسين جُمِعا؛ يتثبت من انتقال المجلس في التسجيل والفهرس قبل تغيير هوية الصفحة.",
+      "evidence_lessons": [
+        "L34"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1213,
+      "row_id": "batch-084.md:48d6dc5360c0:16",
+      "lesson": "L35",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 16–16",
+      "status": "closed_new_confirmed",
+      "decision": "في عنوان sec[5][0] وحده العبارة غير المفهومة «ودفع شهرها الحرية». عنوان تحريري بديل يلخص مضمون الفقرة، من غير ادعاء أنه كلام منطوق ولا مساس بالمتن.",
+      "evidence_lessons": [
+        "L35"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L35 sec[5][0] عنوان القسم فقط",
+          "before": "الردة مفارقة دين ودفع شهرها الحرية",
+          "after": "الردة ومفارقة الدين والفرق بينها وبين الإكراه على الدخول فيه",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1214,
+      "row_id": "batch-084.md:48d6dc5360c0:17",
+      "lesson": "L35",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 17–17",
+      "status": "listening",
+      "decision": "توجد انتقالات ختامية في المادة، لكن ترتيبها في التسجيل غير محقق. تحفظ الفقرات الموجودة كما هي؛ لا يُحذف أو ينقل ذيل على أنه تكرار قبل سماع الانتقال.",
+      "evidence_lessons": [
+        "L35"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1215,
+      "row_id": "batch-084.md:48d6dc5360c0:18",
+      "lesson": "L35",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 18–19",
+      "status": "closed_no_new_edit",
+      "decision": "يعاد استخدام قرار الصف 960 في استدراك 009: المرجع 1444 الهامشي ليس شاهد حديث هذا الموضع. يُفصل في سجل العزو ولا يعاد تصدير الإجراء.",
+      "evidence_lessons": [
+        "L35"
+      ],
+      "comparison_refs": [],
+      "cross_reference_rows": [
+        960
+      ]
+    },
+    {
+      "original_row": 1216,
+      "row_id": "batch-084.md:48d6dc5360c0:21",
+      "lesson": "L36",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 21–21",
+      "status": "closed_no_new_edit",
+      "decision": "في L36 sec[6] وفي الصفحة «قلب أبيض مثل الصفا» متصلة؛ لا توجد مذكرة داخل هذه العبارة في النسخة المفحوصة. لا تعديل لهذا البلاغ.",
+      "evidence_lessons": [
+        "L36"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:144a"
+      ]
+    },
+    {
+      "original_row": 1217,
+      "row_id": "batch-084.md:48d6dc5360c0:22",
+      "lesson": "L36",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 22–22",
+      "status": "closed_no_new_edit",
+      "decision": "عبارة «إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ» داخل شاهد التوبة: 71 في sec[0] قبل قفل الاقتباس؛ لا تستعاد مرة ثانية.",
+      "evidence_lessons": [
+        "L36"
+      ],
+      "comparison_refs": [
+        "https://quran.com/9/71"
+      ]
+    },
+    {
+      "original_row": 1218,
+      "row_id": "batch-084.md:48d6dc5360c0:23",
+      "lesson": "L36",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-084.md، أسطر 23–25",
+      "status": "closed_no_new_edit",
+      "decision": "عنوان «لا إنكار حيث قوي الخلاف» في sec[5] يتلو بداية الحجة، وهي في فقرة المسألة الاجتهادية من sec[4]. اربط عنوان الفهرس ببدء الحجة، وأفرد سؤال الآمر المقصِّر اللاحق بعنوان يناسبه. لا يُنقل الكلام بين فقرات التفريغ.",
+      "evidence_lessons": [
+        "L36"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1220,
+      "row_id": "batch-085.md:7367b203c04f:6",
+      "lesson": "L37",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 6–6",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] غابت جملة الاستغفار بعد المغفرة، ومقابل أتقى قلب، وآخر الحديث بعد «فليحمد الله». يُعرّف الاقتباس الحالي بأنه مختصر، ويوصل في الحاشية إلى كامل مسلم 2577. لا يُعاد بناء المنطوق من الرواية.",
+      "evidence_lessons": [
+        "L37"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2577a"
+      ],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1221,
+      "row_id": "batch-085.md:7367b203c04f:7",
+      "lesson": "L37",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 7–7",
+      "status": "listening",
+      "decision": "في sec[4] «ومن ذلك صفة الظلم» وبعدها مباشرة «فالله لا يظلم». السياق ينفي الظلم؛ لا يُنسب اعتقاد للشيخ ولا يقدَّر لفظ الانتقال دون سماعه.",
+      "evidence_lessons": [
+        "L37"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1222,
+      "row_id": "batch-085.md:7367b203c04f:8",
+      "lesson": "L37",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 8–9",
+      "status": "open",
+      "decision": "جملة «ألقيته في النار ولا أبالي» في sec[1] مسبوقة بـ«وفي لفظ». لا تقع في مسلم 2577؛ يبقى تعيين مصدرها مستقلًا، ولا يضاف عزو من رواية قريبة في المعنى.",
+      "evidence_lessons": [
+        "L37"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2577a"
+      ]
+    },
+    {
+      "original_row": 1224,
+      "row_id": "batch-085.md:7367b203c04f:12",
+      "lesson": "L38",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 12–12",
+      "status": "closed_no_new_edit",
+      "decision": "علامة الحاشية أصبحت بعد «جل وعلا» في الصفحة، لكن تطبيق الشارح «تأكل الأكلة تتذكر» لا يزال يلي «كما في مسلم». يثبت لفظ مسلم 2734a منفصلًا، وتُعرض الأسئلة كتطبيق؛ هذا تأكيد نطاق القرار السابق في 935، لا قاعدة جديدة.",
+      "evidence_lessons": [
+        "L38"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2734a"
+      ],
+      "review_disposition": "scoped_structural_recommendation",
+      "cross_reference_rows": [
+        935
+      ]
+    },
+    {
+      "original_row": 1225,
+      "row_id": "batch-085.md:7367b203c04f:13",
+      "lesson": "L38",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 13–14",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة «معنى اسم الله الوارث» مخفية ومتصلة بفقرة الطعام. لا تعتمد في موضعها الحالي ولا تُنقل إلى درس آخر دون إثبات.",
+      "evidence_lessons": [
+        "L38"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "keep_out_of_current_public_scope"
+    },
+    {
+      "original_row": 1227,
+      "row_id": "batch-085.md:7367b203c04f:17",
+      "lesson": "L39",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 17–17",
+      "status": "listening",
+      "decision": "«أن للمحسنين الكرامة في قال الله» باقية في sec[5]. ظهور «في الآخرة» بعد ذلك لا يثبتها قبل الانتقال؛ يُسمع بدء الجملة فقط.",
+      "evidence_lessons": [
+        "L39"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1228,
+      "row_id": "batch-085.md:7367b203c04f:18",
+      "lesson": "L39",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-085.md، أسطر 18–19",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة الصمد مخفية ومرساتها عند شرح خبر رحمة البهيمة؛ لا تعتمد في موضعها الحالي، ولا تمد مادة الاسم إلى متن خبر الرحمة.",
+      "evidence_lessons": [
+        "L39"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "keep_out_of_current_public_scope"
+    },
+    {
+      "original_row": 1233,
+      "row_id": "batch-086.md:21048e2edf0f:6",
+      "lesson": "L41",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "في sec[0] أول «وإن أفتاك الناس وأفتوك» متصل، لكن استدراك أبي يعلى والإعادة التالية باقيان. يفصل الاستدراك كما في 908، ولا تحذف الإعادة التي يحتمل أنها منطوقة. يظل حديث النوّاس والسياق الموثق له مستقلين.",
+      "evidence_lessons": [
+        "L41"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2553a"
+      ],
+      "cross_reference_rows": [
+        908
+      ]
+    },
+    {
+      "original_row": 1235,
+      "row_id": "batch-086.md:21048e2edf0f:8",
+      "lesson": "L41",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-086.md، أسطر 8–9",
+      "status": "closed_no_new_edit",
+      "decision": "وصف «طمأنينة البر وقلق الإثم» يأخذ جانب طمأنينة النفس ويقف قبل القيد. عند استعماله فائدة مستقلة يُضاف بعد المقتطف بيان أن مراد الشرح ليس الاحتكام لكل إحساس، استنادًا إلى sec[7]، ولا يُدعى تعديل قص الفيديو.",
+      "evidence_lessons": [
+        "L41"
+      ],
+      "comparison_refs": [],
+      "review_disposition": "scoped_structural_recommendation"
+    }
+  ]
+}

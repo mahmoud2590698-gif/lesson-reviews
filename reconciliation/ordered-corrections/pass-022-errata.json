@@ -1,0 +1,29 @@
+{
+  "pass_no": 22,
+  "supersedes_for_application": "54646c80235c634f94d3f7cd159bb19fb86f1be5",
+  "remaining_application_proposals": 47,
+  "next_row": 11461,
+  "applied": false,
+  "source": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-357.md#L15",
+  "rows": [
+    {
+      "row": 10053,
+      "lesson": "L1154",
+      "state": "audio_pending",
+      "instruction": "يُسحب الاستبدال؛ تقرير السماع يذكر «التماشيًا» صراحة."
+    },
+    {
+      "row": 10066,
+      "lesson": "L1155",
+      "state": "source_note_only",
+      "instruction": "أبو داود 4800 يثبت «وسط الجنة» في روايته؛ تنبيه تخريجي فقط، لا استبدال في التفريغ قبل السماع.",
+      "reference": "https://sunnah.com/abudawud:4800"
+    },
+    {
+      "row": 10102,
+      "lesson": "L1157",
+      "state": "audio_pending",
+      "instruction": "يُعلّق الاستبدال احتياطًا؛ التقرير يعلّق ألفاظ «الشر/الشرع» ولا يثبت استثناء هذا الموضع."
+    }
+  ]
+}

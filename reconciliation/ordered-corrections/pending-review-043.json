@@ -1,0 +1,430 @@
+{
+  "round": "pending-review",
+  "batch": 43,
+  "base_review_head": "9e55ec601b2f19ca60453c8ca0bfafd70e43c7f9",
+  "observed_utc": "2026-12-16T00:41:38.469090+00:00",
+  "first_original_row": 1666,
+  "last_original_row": 1687,
+  "reviewed": 19,
+  "closed": 13,
+  "partial": 2,
+  "listening": 2,
+  "non_executable_context": 2,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 1690,
+  "evidence_by_lesson": {
+    "L145": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L145/",
+        "sha256": "1c86da6e05ef60c637173f7d6cff0333fe1938db8fefa8f75148683b17757943"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L145.json",
+        "sha256": "dd01b3191b2602f157ff5de0980f24912482b96213b27bfdf87be570dfb20b18"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L145.json",
+        "sha256": "c6848d01ff9a5e4a04508a60e4cdb21dd1ab80e8f929efc8c777eb886ed030d6"
+      }
+    },
+    "L148": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L148/",
+        "sha256": "de1bec6e732cd8afd3a72cd8d580bf72db4120eefc431125a55fd134c3479d07"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L148.json",
+        "sha256": "46f51774459fe1fc79cf5a36c79853ac009daf53fc587e383e47abe9602d7144"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L148.json",
+        "sha256": "08d7d1da0e5ed48b9d5c7acf7d902d877af62e6441d9b3356ae97a93806ae6dd"
+      }
+    },
+    "L146": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L146/",
+        "sha256": "0c7686da0d15c7a2ed48bffe9408660b4308af314622a1d574bc38a6ace6d907"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L146.json",
+        "sha256": "0d444140e3e70ef2201044c50fc36bdad6b36d96451b5eca072e9536fce99dd5"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L146.json",
+        "sha256": "2d10e7a947a3c6b8f10d3b8cc74f47e086e84d7ca5cda9edcd883ff1c21c1774"
+      }
+    },
+    "L147": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L147/",
+        "sha256": "7717dfe8c4ac75d0e051c64355b7fca94f174d2d6b4734f6ceeae055e8435acb"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L147.json",
+        "sha256": "978c1168e78319073eb6f58d4bfce246022eacc3673c02c8a8fdc1665abee7ef"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L147.json",
+        "sha256": "859abd7c8fd9b16e10ae000abeac4358978b82f72fff8bcd6fab4c60aa652fdf"
+      }
+    },
+    "L130": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L130/",
+        "sha256": "d3e1e797b3baabe65a8b6d47570f5a20b9f2e154aa4a6af52c054bcf7d4641bc"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L130.json",
+        "sha256": "74f1a0ebe84898634236097d1ad49f396b3573b04bd649f033a4d61bede11f22"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L130.json",
+        "sha256": "71ea605b2f2616e647b268a31298e9c28da5ee05cbb44c1afc09f5c0d670af26"
+      }
+    },
+    "L149": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L149/",
+        "sha256": "da9a81eee57230592321e50b905ecb918f72d742efe2cc8dbebe2403c5881742"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L149.json",
+        "sha256": "2712190fa3adb09fac4cb715b83576ac7e2d8b10384452ad141da1979b07680d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L149.json",
+        "sha256": "6d1a836afbdfa40ac9291ffd96096ed91b6b1f8b25ed8f86707c29ab02eab02e"
+      }
+    },
+    "L151": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L151/",
+        "sha256": "8859eef228b5efa3a1a519bd178b9f3fb3627dd093507a6f876c7f4d52016424"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L151.json",
+        "sha256": "3af400b16087e14b16b240bf3e74cc7c1a4b4f9200e5f8f723a1d43a5571dbcd"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L151.json",
+        "sha256": "ea1abcc8ba3fa521eec4ed04e070f4d55a6dd2d2895f188e7510b34c0db08d4f"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1666,
+      "row_id": "batch-112.md:175c725f6715:1/P3-3",
+      "lesson": "L145 / L148",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر:** في **L148** السطر الواحد يذكر آخر المائدة، لكنه يعرض لفظًا من البقرة: 284، وحاشيته تشير إلى البقرة: 20. وفي **L145** لفظ الحديث المشوَّش «ويغلبنهن» يخفي مَن غلب مَن في المثل. الخللان موجودان في النسخة السابقة.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص لا يعدّ رقعة ثانية. المتن الحالي L145 على «ويغلبنه» ومتن L148 على المائدة 120؛ المرساة القديمة L145 notes[29][1] تحتفظ بلفظ «ويغلبنهن» فلا تستعمل للمطابقة الصامتة ولا تغير متن الحديث.",
+      "comparison_refs": [
+        "https://www.arabic-keyboard.info/books/ar/read-book/%D8%A7%D9%84%D9%86%D8%A8%D8%A3-%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85"
+      ],
+      "evidence_lessons": [
+        "L145",
+        "L148"
+      ]
+    },
+    {
+      "original_row": 1668,
+      "row_id": "batch-112.md:175c725f6715:7",
+      "lesson": "L145",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س85](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L145/index.html#L85) في كلام دراز التحمت أسئلة استدلالية بأجوبتها: «فما يكون مضرب المثل… إِلَّا يكون هو…». [النبأ العظيم](<https://khzanah.com/books/1470?pageIndex=101&amp;utm_source=chatgpt.com>) يفصل السؤال عن الجواب. ده مهم عشان يظل الاستدلال مفهومًا، لا مجرد جملة مضطربة.\n",
+      "status": "closed_new_confirmed",
+      "decision": "يفصل الاستفهامان عن جوابهما ويعاد لفظ النص المنقول من دراز، لا من إنشاء المراجع. التصحيحان داخل اقتباس المؤلف المميز وحده.",
+      "comparison_refs": [
+        "https://www.arabic-keyboard.info/books/ar/read-book/%D8%A7%D9%84%D9%86%D8%A8%D8%A3-%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85"
+      ],
+      "evidence_lessons": [
+        "L145"
+      ],
+      "proposals": [
+        {
+          "scope": "L145 sec[3][1]",
+          "before": "فما يكون مضرب المثل بهذا الضياء الذي بقي هو وذهب غيره إِلَّا يكون هو ضوء الهداية الحقيقية",
+          "after": "فما يكون مضرب المثل بهذا الضياء الذي بقي هو وذهب غيره؟ ألا يكون هو ضوء الهداية الحقيقية",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L145 sec[3][1]",
+          "before": "ثم من يكون مضرب المثل بمستوقد النار إِلَّا يكون هو الهاد الأعظم صلوات الله عليه",
+          "after": "ثم من يكون مضرب المثل بمستوقد النار؟ ألا يكون هو الهادي الأعظم صلوات الله عليه",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1669,
+      "row_id": "batch-112.md:175c725f6715:8",
+      "lesson": "L145",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س78](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L145/index.html#L78) «والنوم لم يدخلوا الإسلام حقيقة» لا تستقيم في سياق الكلام عن المنافقين. يظهر الخلل نفسه في [س90](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L145/index.html#L90)؛ تعيين اللفظ المنطوق يحتاج سماعًا.\n",
+      "status": "listening",
+      "decision": "«والنوم لم يدخلوا الإسلام حقيقة» لا تزال في متن sec[2][1]. البقرة 8 تثبت الموضوع لا الكلمة البديلة؛ يرجع للتسجيل دون تخمين.",
+      "comparison_refs": [
+        "https://quran.com/2/8"
+      ],
+      "evidence_lessons": [
+        "L145"
+      ]
+    },
+    {
+      "original_row": 1670,
+      "row_id": "batch-112.md:175c725f6715:9",
+      "lesson": "L145",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س66](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L145/index.html#L66) افتتاح المجلس يقف عند «توقفنا… عند قول الله جل ذكره» من غير ذكر القول. الشاهد يُفهم من أول الفقرة التالية [س67](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L145/index.html#L67)، لكن الفصل الحالي يخلي افتتاح النص ناقصًا.\n\n",
+      "status": "structural",
+      "decision": "يربط افتتاح المجلس في sec[0] بموضع الآية الذي يبدأ به sec[1] (البقرة 17)، أو يضاف عزو تحريري مستقل. لا تزاد آية على أنها منطوقة.",
+      "comparison_refs": [
+        "https://quran.com/2/17"
+      ],
+      "evidence_lessons": [
+        "L145"
+      ]
+    },
+    {
+      "original_row": 1671,
+      "row_id": "batch-112.md:175c725f6715:12",
+      "lesson": "L146",
+      "original_location": "الحاشية [5]",
+      "report": "1. [س79](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L146/index.html#L79) دعاء الاستخارة يضيف «دنياك» ويسقط «عاقبة أمري» من الوجه الأول. الحاشية [5] تحفظ لفظ [البخاري 1166](https://sunnah.com/bukhari:1166): «في ديني ومعاشي وعاقبة أمري»، ثم تذكر الوجه الآخر «عاجل أمري وآجله». المتن يصلح شرحًا بالمعنى، لا نصًا للنسخ.\n",
+      "status": "structural",
+      "decision": "في المتن خطاب المخاطَب و«دنياك» في وصف الاستخارة؛ الحاشية الظاهرة 5 فيها نص البخاري بوجهيه. يبقى التمثيل بالمعنى خارج الاقتباس الحرفي ولا ينسخ كصيغة الحديث.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1166"
+      ],
+      "evidence_lessons": [
+        "L146"
+      ]
+    },
+    {
+      "original_row": 1672,
+      "row_id": "batch-112.md:175c725f6715:13",
+      "lesson": "L146",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح في نفس السطر:** [س79](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L146/index.html#L79) صار المثال الافتراضي «فلم يقل… إياك نعبد ونستعين» خارج الأقواس. قبل كده [س86](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L146/index.html#L86) كان يضع نص الآية الفعلي بعد «فلم يقل»، فينفي ما ورد في الآية.\n",
+      "status": "closed_no_new_edit",
+      "decision": "المثال بعد «فلم يقل رب العزة» في sec[2] خارج وسم الآية، واللفظ القرآني السابق مستقل؛ لا تعديل جديد.",
+      "comparison_refs": [
+        "https://quran.com/1/5"
+      ],
+      "evidence_lessons": [
+        "L146"
+      ]
+    },
+    {
+      "original_row": 1673,
+      "row_id": "batch-112.md:175c725f6715:14",
+      "lesson": "L146",
+      "original_location": "الحاشية [11]",
+      "report": "3. [س91](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L146/index.html#L91) المثال المنقول عن ابن عاشور ينتهي عند «أنعمت عليهم»، بينما تمامه **«المستقيم»**. الكلمة هي اللي تبين الفرق بين التركيب الافتراضي وإجمال الآية ثم بيانها. الحاشية [11] تحفظ المثال كاملًا. [التحرير والتنوير](<https://quran.com/ar/1%3A7/tafsirs/arabic-tanweer-tafseer?utm_source=chatgpt.com>)\n",
+      "status": "partial",
+      "decision": "HTML حاشية 11 تحفظ المثال عند ابن عاشور كاملا. في sec[4] لا يوسم تركيب المثال الافتراضي آية مستقلة؛ يمكن إيضاح تمامه في الحاشية الموجودة، ولا تستدرك كلمة داخل كلام الشيخ بلا سماع.",
+      "comparison_refs": [
+        "https://quran.com/ar/1%3A7/tafsirs/arabic-tanweer-tafseer"
+      ],
+      "evidence_lessons": [
+        "L146"
+      ]
+    },
+    {
+      "original_row": 1674,
+      "row_id": "batch-112.md:175c725f6715:15",
+      "lesson": "L146",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. المقتطف **518** يقدّم جوابًا تامًا عن احتياج المؤمن للهداية، ثم ينتقل إلى إعراب البدل وينتهي بسؤال «أنعمت عليهم بماذا؟» قبل جوابه «بالهداية» في [س85](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L146/index.html#L85). إما يُختم قبل الانتقال أو يُضم له الجواب. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L146.json)\n\n",
+      "status": "structural",
+      "decision": "مقتطف 518 في ls ينتهي بالسؤال. يضبط حدّه قبل انتقال الشرح إلى البدل، عند اكتمال جملة عدم الاستغناء عن سؤال الهداية، دون إعادة صياغة المتن.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L146"
+      ]
+    },
+    {
+      "original_row": 1676,
+      "row_id": "batch-112.md:175c725f6715:19",
+      "lesson": "L147",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L147/index.html#L102) «يخشاها» خارج قوس ﴿إنما أنت منذر من﴾، مع أنها من [النازعات: 45](https://quran.com/79/45) وهي اللي يقوم عليها الاستدلال بتخصيص المنتفع بالإنذار.\n",
+      "status": "closed_new_confirmed",
+      "decision": "«يخشاه» جزء من الآية في سياق استشهاد الواحدي. يدخل في الاقتباس قبل العزو، والشرح اللاحق يظل خارجه.",
+      "comparison_refs": [
+        "https://quran.com/79/45"
+      ],
+      "evidence_lessons": [
+        "L147"
+      ],
+      "proposals": [
+        {
+          "scope": "L147 sec[4][1]",
+          "before": "﴿إِنَّمَآ أَنتَ مُنذِرُ مَن﴾ [النازعات: 45] يخشاه،",
+          "after": "﴿إِنَّمَآ أَنتَ مُنذِرُ مَن يَخْشَىٰهَا﴾ [النازعات: 45]،",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1677,
+      "row_id": "batch-112.md:175c725f6715:20",
+      "lesson": "L147",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س116](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L147/index.html#L116) اتصال «﴿هدى للمتقين﴾ سبيل المغضوب عليهم» يوهم عكس الشرح الآتي مباشرةً: «هم قد اتقوا سبيلهم». الخلل في وصل العبارتين واضح، أما تعيين الكلام الساقط فموقوف على التسجيل.\n",
+      "status": "listening",
+      "decision": "المقابلة التالية تثبت أن المتقين اتقوا سبيل المغضوب عليهم، لكنها لا تثبت أداة الربط الساقطة في أول sec[7]؛ لا رقعة للكلام المنطوق.",
+      "comparison_refs": [
+        "https://quran.com/2/2",
+        "https://quran.com/1/7"
+      ],
+      "evidence_lessons": [
+        "L147"
+      ]
+    },
+    {
+      "original_row": 1678,
+      "row_id": "batch-112.md:175c725f6715:21",
+      "lesson": "L147",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. المقتطف **524** ينقل نفس الانتقال المضطرب من أمثلة الغيب إلى الفاتحة، ويقف عند «فكأن». الفائدة عن الغيب تكتمل قبل الانتقال: البعث والجنة والنار **أمثلة** لا حصر. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L147.json)\n\n",
+      "status": "structural",
+      "decision": "مقتطف 524 في ls ينتهي «فكأن.»؛ يوقف عند تمام التمثيل لا الحصر، قبل الانتقال للفاتحة، ولا ينقل اللفظ المضطرب من المتن إلى المقتطف.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L147"
+      ]
+    },
+    {
+      "original_row": 1679,
+      "row_id": "batch-112.md:175c725f6715:24",
+      "lesson": "L148",
+      "original_location": "الحاشية [22]",
+      "report": "1. **عزو متعارض في ثلاثة مواضع:** [س92](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L148/index.html#L92) يقول «في آخر سورة المائدة» لكن المتن يضع «والله على كل شيء قدير» [البقرة: 284]، والحاشية [22] تعرض البقرة: 20. كلام الجلالين المذكور متعلق فعلًا بـ**المائدة: 120**، ولفظها **«وهو على كل شيء قدير»**. [الجلالين عند المائدة: 120](<https://quran.com/ar/al-maidah/120/tafsirs/ar-tafsir-jalalayn?utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "المتن والبيانات فيهما لفظ المائدة 120 الصحيح وعزوها، وربط HTML الحالي بحاشية 23 لا ترقيم 22 القديم. لا إعادة إصلاح.",
+      "comparison_refs": [
+        "https://quran.com/5/120"
+      ],
+      "evidence_lessons": [
+        "L148"
+      ]
+    },
+    {
+      "original_row": 1680,
+      "row_id": "batch-112.md:175c725f6715:25",
+      "lesson": "L148",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح:** [س74](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L148/index.html#L74) فصل «ولو شاء الله» عن الجواب «لذهب بسمعهم وأبصارهم»، بعد ما كانت النسخة السابقة تكرر الشرط مع جزء من الجواب على الناحيتين. الفصل هنا يخدم شرح حذف مفعول المشيئة. [البقرة: 20](https://quran.com/2/20)\n",
+      "status": "closed_no_new_edit",
+      "decision": "يعرض sec[2] الشرط والجواب في إيضاح مفعول المشيئة بلا مضاعفة طرف الجواب في الشاهد المقصود؛ يبقى التفكيك التعليمي.",
+      "comparison_refs": [
+        "https://quran.com/2/20"
+      ],
+      "evidence_lessons": [
+        "L148"
+      ]
+    },
+    {
+      "original_row": 1682,
+      "row_id": "batch-112.md:175c725f6715:27",
+      "lesson": "L148",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L148/index.html#L102) «شاءه» مطبوعة بين قوسين قرآنيين متجاورين في وسط الآية. هي **تفسير السيوطي** لا لفظ القرآن. الأفضل إثبات الآية متصلة ثم نقل تفسيره منفصلًا، لأن الفرق بينهما هو أصل النقاش في الفقرة.\n\n",
+      "status": "structural",
+      "decision": "«شاءه» خارج علامات القرآن فعلا؛ يبقى التقسيم البصري لشاهد واحد إلى جزأين. يجوز تمييز التفسير في عرضه أو الحاشية مع حفظ ترتيب نقل السيوطي؛ لا يستبدل لفظ الشيخ ولا يوصف التفسير بأنه قرآن.",
+      "comparison_refs": [
+        "https://quran.com/2/20"
+      ],
+      "evidence_lessons": [
+        "L148"
+      ]
+    },
+    {
+      "original_row": 1683,
+      "row_id": "batch-113.md:085fcf6f4f87:1/P3-3",
+      "lesson": "L130 / L149 / L151",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر:** في **L151** آية المنافقون: 8 كاملة تقطع جملة «مخادعتهم لله… غير متحققة»، وده نفس نمط الإقحام اللي ظهر في L130 وL133. وفي **L149** التوسيع الآلي للشواهد بيخفي موضع الفاصلة في درس موضوعه أصلًا عدّ الآيات. الخللان موجودان في النسخة السابقة.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص أولويات لا يحسب تصحيحًا ثانيًا. شوهد توسع شاهد العدّ في L149 وقطع الكلام بالمنافقون 8 في sec[1] وsec[3] من L151. توصية العرض فصل الآية عن سياق الشرح وعدم وصل النص المنطوق تخمينًا؛ يراجع بند L151 التفصيلي على حدة.",
+      "comparison_refs": [
+        "https://quran.com/63/8",
+        "https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22"
+      ],
+      "evidence_lessons": [
+        "L130",
+        "L149",
+        "L151"
+      ]
+    },
+    {
+      "original_row": 1684,
+      "row_id": "batch-113.md:085fcf6f4f87:6",
+      "lesson": "L149",
+      "original_location": "الحاشية [13]",
+      "report": "1. [س84](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L149/index.html#L84) موضوع الشرح هو الفاصلة عند **«عذاب أليم»** في العدّ الشامي. لكن الاقتباس بعدها يبدأ من «يخادعون الله» في الآية السابقة. الحاشية [13] تعزل شاهد البقرة: 10، و[14] تعيّن موضع العدّ. [بيان الداني](<https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22&amp;utm_source=chatgpt.com>)\n",
+      "status": "structural",
+      "decision": "تُعزل فاصلة «عذاب أليم» في الشاهد عن الآية 9 السابقة ويحتفظ بحاشية 13 لجزء الآية وحاشية 14 لتعليل العدّ؛ لا توسع الشاهد تلقائيا بما يطمر موضعه.",
+      "comparison_refs": [
+        "https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22",
+        "https://quran.com/2/10"
+      ],
+      "evidence_lessons": [
+        "L149"
+      ]
+    },
+    {
+      "original_row": 1685,
+      "row_id": "batch-113.md:085fcf6f4f87:7",
+      "lesson": "L149",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س85](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L149/index.html#L85) «لكن عند غير» تتبعها آية البقرة: 10 كاملة ثم «نهاية الآية»، فضاع طرف المقارنة. مراد المقارنة واضح بالمصدر: غير الشامي لا يعدّ «عذاب أليم» فاصلة هنا، ويصلها بما بعدها. واللفظ الذي لم يعدّه الشامي في الآية التالية هو **«مصلحون»**، لا «مصلح» كما في التفريغ. [الداني في توجيه الفاصلتين](<https://ablibrary.net/book_content/b/7732/97?lang=ar&amp;utm_source=chatgpt.com>)\n",
+      "status": "partial",
+      "decision": "المرجع يعيّن المقابلة: الشامي يعدّ «عذاب أليم» ولا يعد «مصلحون»، والآخرون عكسه هنا. يثبت ذلك تحريريًا مستقلا؛ «لكن عند غير» و«مصلح» في النقل يحتاجان سماعًا قبل ملء المحذوف أو تغيير لفظ الشيخ.",
+      "comparison_refs": [
+        "https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22"
+      ],
+      "evidence_lessons": [
+        "L149"
+      ]
+    },
+    {
+      "original_row": 1686,
+      "row_id": "batch-113.md:085fcf6f4f87:8",
+      "lesson": "L149",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **موضع سليم لا يتصحح:** [س74](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L149/index.html#L74)–[س75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L149/index.html#L75) أعداد 285 و286 و287 ثابتة بحسب مذاهب العدّ المذكورة؛ اختلافها مش زيادة أو نقص في ألفاظ القرآن. [جدول الداني لسورة البقرة](<https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "عدد الآي في العرض مطابق لجدول الداني: 285 للحجازيين والشامي، 286 للكوفي و287 للبصري. لا تغيير لنص القرآن ولا للأعداد.",
+      "comparison_refs": [
+        "https://www.islambook.com/en/library/heritage-0444abucamrdani-bayanficaddayyquran?section=22"
+      ],
+      "evidence_lessons": [
+        "L149"
+      ]
+    },
+    {
+      "original_row": 1687,
+      "row_id": "batch-113.md:085fcf6f4f87:9",
+      "lesson": "L149",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L149/index.html#L102) اسم كتاب أبي حيان «تحفة القريب» خطأ ثابت في التفريغ. اسمه [تحفة الأريب بما في القرآن من الغريب](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>).\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "الصفحة والبيانات تعرضان «تحفة الأريب» بالفعل؛ يحفظ الاسم ولا يستبدل مرة أخرى.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "evidence_lessons": [
+        "L149"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "round": "pending-review",
+  "batch": 49,
+  "base_review_head": "a6796c267700a0fba12d96362cc8ac9d1eb19bd8",
+  "observed_utc": "2026-12-16T03:41:17.386685+00:00",
+  "first_original_row": 1791,
+  "last_original_row": 1811,
+  "reviewed": 21,
+  "closed": 18,
+  "partial": 0,
+  "listening": 2,
+  "non_executable_context": 1,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1812,
+  "evidence_by_lesson": {
+    "L174": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L174/",
+        "sha256": "8658fcef7f51ce2f92ad894fd519ddbe22b5f573e2bc56a3b9e8646723413bb2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L174.json",
+        "sha256": "1379a6b4d3fbed87e2733563b8fe366d9eaa0e2b2ce13214039e9bab3fcd87f7"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L174.json",
+        "sha256": "35af5356d49b83fd16d26b506215491b2690c684147f222ef57e78cd1ee72c34"
+      }
+    },
+    "L175": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L175/",
+        "sha256": "2c4848d5d9cf0f7143a3093cefa4d51674a10bd48c9a3d81676dbc9420c36103"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L175.json",
+        "sha256": "8a2ea43b63613ffb21890ca4c9c7f620e57584421c1f9c791d411464332c2896"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L175.json",
+        "sha256": "62b0c5182b6e88cd8b66a8f476543659ed8c4237565b7ba19ae54045098aa02e"
+      }
+    },
+    "L176": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L176/",
+        "sha256": "1b863adec93bd34dbd227a1c3299fc1fd18d2a17d5b8f5dd3fd1c383f1b088a9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L176.json",
+        "sha256": "7f4d2a21e94a6e1df59b3c0ebaa4fa5bcbf7dac57544ff742f0f71b5a9244509"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L176.json",
+        "sha256": "d6499191a8e815b283223a5c1c74cafc14151b5ef275452167d63e31bdff625e"
+      }
+    },
+    "L178": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L178/",
+        "sha256": "21ee7f644973aa2f74756fb072e1d7f2f314df1d1a4081ec9a2d1ec9deab5882"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L178.json",
+        "sha256": "b5bc68c47f13fc3b0f7a430906b4b796fa305970bbae161bbda27584959e1c54"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L178.json",
+        "sha256": "57027f74deff7e45d1640e87767498dc16a0e28413bb9b383f5f50d1a721ad5e"
+      }
+    },
+    "L179": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L179/",
+        "sha256": "b36a95de3aacc7609c7c7519d6892099c4ebadb6a4312fcadb41fed3c9a4d15c"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L179.json",
+        "sha256": "71d13274362425cfd73879a1e81128f8216eab13f1a1fe33f2086c2ca9cfe030"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L179.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L177": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L177/",
+        "sha256": "b09dca36b239bb90bda35ca1022430eddbbd99002d894fe2dcbb6fbb0d9176e4"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L177.json",
+        "sha256": "0a0e80cb9ab90e478cdc9a4b2074cad98ebd073570b612b10dba094a86d757a4"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L177.json",
+        "sha256": "c4eec7ebcf5811cf3e70092eac7b6f51990df6c7a2f8a00c6d4005e3dbe6cda9"
+      }
+    },
+    "L352": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L352/",
+        "sha256": "9606ab5ad249384aff09cbffec36f1f4e2c3dab7e12d847abba5ff4314252cb0"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L352.json",
+        "sha256": "c39d766741ca87e5e612e385dea03aec93b76d9c6aa08bf04fbb7e449ee94241"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L352.json",
+        "sha256": "72323c8dc5cc5171fe767d326786343c72c326b2449cb40710ab0c0755a482f1"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1791,
+      "row_id": "batch-119.md:787b2cc8b27f:13",
+      "lesson": "L174",
+      "original_location": "الحاشية [7]",
+      "report": "1. [شواهد الطاعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L174/index.html#L67): شاهد «يا أيها الذين آمنوا أطيعوا الله وأطيعوا الرسول» بلا عزو ظاهر، رغم أن الحاشية [7] تعطي **النساء: 59**. وفي [الشاهد الأول](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L174/index.html#L64) رقما [2] و[8] يعيدان نفس نص النساء: 80. الأنسب مرجع واحد للفظ المكرر، وإظهار عزو النساء: 59 عند موضعه. [النساء: 59](https://quran.com/4/59)\n",
+      "status": "structural",
+      "decision": "العزو الصريح للنساء 59 ثابت الآن بجوار الشاهد وحاشيته 7. بقي أن علامة الشاهد الأول تحمل 2 ثم 8 مباشرة، وتعرض الحاشيتان النساء 80 نفسها. تجمع إحالتا هذا الشاهد في علامة واحدة مع سلامة الروابط، دون مساس بالآية.",
+      "evidence_lessons": [
+        "L174"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/59",
+        "https://quran.com/4/80"
+      ]
+    },
+    {
+      "original_row": 1792,
+      "row_id": "batch-119.md:787b2cc8b27f:14",
+      "lesson": "L174",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [عنوان المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L174/index.html#L66) يقول «الاتباع شرط القبول» من غير تحديد المقبول. الآية في هذا الموضع تجعل الاتباع دليل صدق المحبة وتذكر ثمرته: محبة الله والمغفرة. **«الاتباع دليل صدق المحبة»** أدق من عنوان قد يُفهم على أنه حكم عام. [آل عمران: 31](https://quran.com/3/31)\n",
+      "status": "closed_no_new_edit",
+      "decision": "العنوان المعروض والمخزن لقسم المحبة يتضمن «الاتباع دليل صدق المحبة». لم يبق الإطلاق محل البلاغ.",
+      "evidence_lessons": [
+        "L174"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/31"
+      ]
+    },
+    {
+      "original_row": 1793,
+      "row_id": "batch-119.md:787b2cc8b27f:15",
+      "lesson": "L174",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L174.json) فيه بطاقتان مخفيتان عن العمل بالعلم وسبق الداعية. موضوعهما وعباراتهما تقابل [بداية L175](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L62) و[وصية الداعية فيه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L63)، لا الموضعين المثبَّتين لهما في درس الطاعة. البطاقة الظاهرة عن وجوب الطاعة محلية وسليمة النسبة.\n",
+      "status": "disposition",
+      "decision": "بطاقتا اقتران العلم بالعمل وسبق الداعية مخفيتان في L174، ومضمون الأولى له شاهد في L175 sec[0] والثانية في sec[1]، لا موضعا L174 المثبتان. يُستبعد تفعيلهما أو نقلهما آليًا؛ الفائدتان المحليتان في L175 قائمتان بالفعل. البطاقة المحلية عن الطاعة لا تتأثر.",
+      "evidence_lessons": [
+        "L174",
+        "L175"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1794,
+      "row_id": "batch-119.md:787b2cc8b27f:16",
+      "lesson": "L174",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الخاتمة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L174/index.html#L71) تنقطع عند واو منفردة بعد الصلاة والسلام على الرسول ﷺ، والقطع موجود في ملف الدرس نفسه. تُسترد التتمة من التسجيل إن وُجدت، لا تكميلها بالتخمين.\n\n",
+      "status": "listening",
+      "decision": "الخاتمة المعروضة والمخزنة تنتهي بـ«وسلم و». لا يثبت هل تلت الواو تتمة منطوقة أو انقطع التسجيل؛ لا تكميل بالتخمين.",
+      "evidence_lessons": [
+        "L174"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1795,
+      "row_id": "batch-119.md:787b2cc8b27f:19",
+      "lesson": "L175",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [دعاء العلم النافع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L67) يفصل سؤال العلم عن الاستعاذة كأنهما نقلان مستقلان، مع أن **ابن حبان 82 والنسائي 7818 يجمعانهما في دعاء واحد** عن جابر. وخاتمة الفقرة تجمع أربع استعاذات لها شاهد مستقل عند مسلم؛ لو هتُعرض كدعاء مأثور، تُعزى له منفصلة. [رواية جابر](<https://dorar.net/h/mppIl3yS/osoul?utm_source=chatgpt.com>) · [مسلم 2722](https://sunnah.com/muslim:2722)\n",
+      "status": "structural",
+      "decision": "المتن يورد سؤال العلم والاستعاذة باستشهادين، وقد جمعتهما رواية جابر في النسائي الكبرى 7818. يُوضّح اجتماعهما في حاشية مستقلة من غير إعادة صياغة كلام الشيخ أو دمج طريق ابن ماجه 925 معها. إحالة الاستعاذات الأربع إلى مسلم 2722 موجودة بالفعل بلفظ «بنحوه».",
+      "evidence_lessons": [
+        "L175"
+      ],
+      "comparison_refs": [
+        "https://dorar.net/h/mppIl3yS/osoul",
+        "https://sunnah.com/ibnmajah:925",
+        "https://sunnah.com/muslim:2722"
+      ]
+    },
+    {
+      "original_row": 1796,
+      "row_id": "batch-119.md:787b2cc8b27f:20",
+      "lesson": "L175",
+      "original_location": "الحاشية [5]",
+      "report": "2. [شاهد الأعراف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L66) يقتبس الآية 175 وجزءًا من 176، بينما الحاشية [5] تعرض الآيتين كاملتين. الاختصار ليس تغييرًا للآية، لكن **«الأعراف: 175 ومن 176»** أدق في الطبعة لو هيفضل الوقف عند «يلهث».\n",
+      "status": "closed_no_new_edit",
+      "decision": "المتن والمقطع يعزوان فعلًا «الأعراف: 175 ومن 176»؛ تمام الآيتين في الحاشية 5 إحالة مستقلة مفيدة ولا يُقتطع منها.",
+      "evidence_lessons": [
+        "L175"
+      ],
+      "comparison_refs": [
+        "https://quran.com/7/175",
+        "https://quran.com/7/176"
+      ]
+    },
+    {
+      "original_row": 1797,
+      "row_id": "batch-119.md:787b2cc8b27f:21",
+      "lesson": "L175",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [مقطع «خطر الانسلاخ عن العلم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L53) ينتهي عند صورة الكلب، ولا يحمل [جملة المتن التي تشرح المقصود](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L175/index.html#L66): أن الشاهد في الإعراض عن الآيات بعد العلم بها. دي تتمة تفسيرية مختلفة عن تتمة الآية في البند السابق، وهي اللي تخلّي المقطع مفهومًا لو اتنشر مستقلًا.\n",
+      "status": "closed_no_new_edit",
+      "decision": "وصف «خطر الانسلاخ عن العلم» يعرض بعد المثل تفسير الشيخ حتى «أعرض واتبع هواه فنسأل الله السلامة والعافية» في HTML والبيانات.",
+      "evidence_lessons": [
+        "L175"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1798,
+      "row_id": "batch-119.md:787b2cc8b27f:22",
+      "lesson": "L175",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [ملف البطاقات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L175.json) لا يحتوي إلا بطاقة مخفية عن استقلال سورة قريش عن الفيل، ومتن L175 لا يناقش السورتين. في المقابل، [ملف الفوائد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L175.json) فيه مقتطفان محليان عن العمل بالعلم وسبق الداعية. ما أثبتّش مصدر بطاقة قريش حرفيًا، لكن نسبتها لهذا الدرس غير سليمة.\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "لم تعد بطاقة قريش موجودة في cards ولا العرض، والمقتطفان 626 و627 محليان في الدرس. لا تنسب البطاقة المحذوفة إلى درس آخر بلا دليل.",
+      "evidence_lessons": [
+        "L175"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1799,
+      "row_id": "batch-119.md:787b2cc8b27f:25",
+      "lesson": "L176",
+      "original_location": "المقتطف 4001",
+      "report": "1. [المقتطف 4001](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L176.json) يقف عند **«واشتد»**، قبل القيد في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L176/index.html#L68): «ولم يتمكنوا من الصلاة إلا وهم مترجلون أو وهم راكبون». المقطع المعروض عن الخوف يحفظ القيد؛ الخلل في المقتطف المستقل، فلا يُنشر منفردًا قبل استكماله.\n",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 4001 في ls يحتوي الآن قيد الشدة وعدم التمكن حتى «أو وهم راكبون»، والمقطع المعروض يحمل القيد أيضًا.",
+      "evidence_lessons": [
+        "L176"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/239"
+      ]
+    },
+    {
+      "original_row": 1800,
+      "row_id": "batch-119.md:787b2cc8b27f:26",
+      "lesson": "L176",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [فقرة صلاة الخوف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L176/index.html#L68) تذكر صورًا متعددة في السنة من غير إحالة إلى مثال واحد، بينما الحاشيتان [10] و[11] قرآنيتان. لإحكام التوثيق، يُذكر مثال من [باب صلاة الخوف في البخاري](https://sunnah.com/bukhari:942) مع [النساء: 102](<https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya102.html?utm_source=chatgpt.com>)، من غير إضافة لفظ حديث إلى كلام الشيخ.\n",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية 10 بعد ذكر أحاديث النبي في صلاة الخوف تحيل إلى البخاري 942 حاليًا؛ والحاشية 11 تحتفظ بالنساء 102. تم الفصل دون إدخال لفظ حديث في كلام الشيخ.",
+      "evidence_lessons": [
+        "L176"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:942",
+        "https://quran.com/4/102"
+      ]
+    },
+    {
+      "original_row": 1801,
+      "row_id": "batch-119.md:787b2cc8b27f:27",
+      "lesson": "L176",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [ملف البطاقات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L176.json) يحتوي بطاقة مخفية عن **«بيان السنة للقرآن الكريم»** تستشهد بالنحل: 44، ومرساتها أول كلام صلاة الخوف، الذي لا يورد هذا الشاهد. البطاقات الثلاث الظاهرة، في المقابل، تطابق المتن. الخلل في نسبة بطاقة واحدة، لا في الفوائد كلها.\n",
+      "status": "disposition",
+      "decision": "بطاقة «بيان السنة للقرآن الكريم» لا تظهر وتبقى غير صالحة للتفعيل بهذه المرساة؛ مربوطة بقسم أول لا يطابق نصها والعبارة المرساة في sec[1]. لا يُختار لها درس بديل بالتخمين أو تُوسم بطاقة معتمدة.",
+      "evidence_lessons": [
+        "L176"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/44"
+      ]
+    },
+    {
+      "original_row": 1802,
+      "row_id": "batch-119.md:787b2cc8b27f:28",
+      "lesson": "L176",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [الخاتمة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L176/index.html#L69) تقف عند «تقبل الله منا ومنكم صالح الأعمال **و**». نفس القطع في ملف الدرس وفي [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L176/index.html#L70). لا دليل إنه نتج عن التصحيح الأخير.\n\nالعزو الحديثي الدخيل في [L173](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L173/index.html#L101) والقطع في [L174](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L174/index.html#L73) موجودان أيضًا في نسخة 7 ديسمبر. مراجعة GitHub فقط، من غير تعديل أو اختبار أو دمج. التالي **L177–L180**.",
+      "status": "listening",
+      "decision": "بقي الانقطاع عند الواو بعد الدعاء، في sec[2][1] وHTML. يلزم الرجوع إلى نهاية التسجيل، فلا يُستكمل لفظ الدعاء تحريرياً.",
+      "evidence_lessons": [
+        "L176"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1803,
+      "row_id": "batch-120.md:ebe737b75e44:1/P3-3",
+      "lesson": "L178",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر: L178 ينشر بطاقة تقحم الشعراء: 57 وسط السجدة: 17، وL179 يعرض خمس فوائد لا تطابق متن درس الذكر.** المشكلة في البطاقات المعروضة، مش في متن الدرسين. تتبّعت النصوص إلى مواضعها عشان ما يكفيش نقل البطاقة للدرس الصحيح وهي لسه معطوبة.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص جامع لا رقعة مستقلة. بند L178 مفصل في 1808، وبنود L179 لم تُحسم في هذا الصف؛ العرض الحالي يظهر فائدتين محليتين بدل الصورة القديمة الموصوفة.",
+      "evidence_lessons": [
+        "L178",
+        "L179"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1804,
+      "row_id": "batch-120.md:ebe737b75e44:6",
+      "lesson": "L177",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **ثلاث فوائد من ثلاث تطابق المتن حاليًا:** [منازل المقربين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L54) من [فقرة الواقعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L67)، و[السابقون بالخيرات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L55) من [فقرة فاطر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L68)، و[الاستكثار](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L53) من [الخاتمة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L70). وهي موجودة كذلك في [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L177/index.html#L52)، فلا أحسبها إصلاحًا جديدًا.\n",
+      "status": "closed_no_new_edit",
+      "decision": "تظهر الفوائد الثلاث في HTML، ومضامينها موجودة في أقسام الواقعة وفاطر والحث الختامي. سلامة نصوص العرض لا تحسم دقة المرساة، المسجلة مستقلة في 1807.",
+      "evidence_lessons": [
+        "L177"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1805,
+      "row_id": "batch-120.md:ebe737b75e44:7",
+      "lesson": "L177",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [وصف المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L57) يقول «عينًا يشرب **به**»؛ لفظ الآية **«بها عباد الله»**. الخطأ موجود في [ملف المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L177.json)، والمتن سليم. والوصف يعزو صدر الاقتباس إلى 5–6، مع أنه يقفل الأقواس عند آخر الآية 5. [الإنسان: 5](https://quran.com/76/5) · [الإنسان: 6](https://quran.com/76/6)\n",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المعروض والمخزن يطبع «بِهَا عِبَادُ ٱللَّهِ» في الشاهد الموصول 5–6 والشاهد المستقل 6. لا قاعدة جديدة، ولا إعادة لزوج سبق تسليمه.",
+      "evidence_lessons": [
+        "L177"
+      ],
+      "comparison_refs": [
+        "https://quran.com/76/5",
+        "https://quran.com/76/6"
+      ]
+    },
+    {
+      "original_row": 1806,
+      "row_id": "batch-120.md:ebe737b75e44:8",
+      "lesson": "L177",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. عنوان [«شراب المقربين خالص»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L69) يجزم بما يورده المتن بصيغة «قال بعض العلماء». الآية تقول **«عباد الله»**؛ تعيينهم بالمقرّبين وكون الشراب خالصًا لهم تفسيرٌ في السياق، وليس لفظ الآية. الأفضل إبقاء النسبة في العنوان أو الملخص.\n",
+      "status": "closed_new_confirmed",
+      "decision": "يُصرّح في عنوان القسم لا في متن التلاوة بأن تفسير شراب المقربين قولٌ مذكور. عبارة «وقد قال بعض العلماء» في أول القسم تسند التقييد؛ ويبقى موضوع الاستكثار من الخير في العنوان.",
+      "evidence_lessons": [
+        "L177"
+      ],
+      "comparison_refs": [
+        "https://quran.com/76/5-6"
+      ],
+      "proposals": [
+        {
+          "scope": "L177 sec[2][0]",
+          "before": "شراب المقربين خالص والاستكثار",
+          "after": "قولٌ في شراب المقرَّبين، والحث على الاستكثار من الخير",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1807,
+      "row_id": "batch-120.md:ebe737b75e44:9",
+      "lesson": "L177",
+      "original_location": "الفقرة الثالث",
+      "report": "4. بطاقة «منازل المقرّبين» في [ملف L177](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L177.json) تشير إلى أول فقرة من القسم، وهي المقدمة، بينما عبارتها في الفقرة الثالثة [بعد شواهد الواقعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L177/index.html#L67). النص صحيح؛ مكان الإحالة هو اللي يحتاج ضبطًا.\n\n",
+      "status": "structural",
+      "decision": "بطاقة «منازل المقربين وأصحاب اليمين» في cards[1] تضع sec=0,p=0، لكن عبارتها «فهناك المقربون» تقع في الفقرة الثالثة من sec[0] بعد شاهد الواقعة. إعادة ربط الموضع فقط، مع إبقاء البطاقة والنص.",
+      "evidence_lessons": [
+        "L177"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1808,
+      "row_id": "batch-120.md:ebe737b75e44:12",
+      "lesson": "L178",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [البطاقة المعروضة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L178/index.html#L57) تضع **«فأخرجناهم من جنات وعيون»** بين «ما أخفي لهم» و«قرة أعين». الدخيل من [الشعراء: 57](https://quran.com/26/57)، ونص [السجدة: 17](https://quran.com/32/17) سليم في [متن L352](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L352/index.html#L97) وكذلك في [بطاقته هناك](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L352/index.html#L62). إذًا لا ننقل نسخة L178 كما هي.\n",
+      "status": "closed_no_new_edit",
+      "decision": "دخيل الشعراء لا يظهر في موارد وبيانات L178 حاليًا؛ البطاقة غير موجودة فيه. وفي L352 بطاقة «تجافي الجنوب والجزاء» تعرض السجدة 17 صحيحة في التكرارين. لا استبدال ولا نقل.",
+      "evidence_lessons": [
+        "L178",
+        "L352"
+      ],
+      "comparison_refs": [
+        "https://quran.com/26/57",
+        "https://quran.com/32/17"
+      ]
+    },
+    {
+      "original_row": 1809,
+      "row_id": "batch-120.md:ebe737b75e44:13",
+      "lesson": "L178",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بطاقتا الذكر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L178/index.html#L54) تطابقان [متن L179](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L179/index.html#L69) و[شرحه للحديث](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L179/index.html#L73). وفي المقابل، من الثلاث المعتمدة في [ملف L178](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L178.json)، تظهر «الشكر قيد النعم» فقط؛ «استعمال النعم في الطاعة» و«شكر نعم الله المتتابعة» لا تظهران.\n",
+      "status": "closed_no_new_edit",
+      "decision": "يظهر في L178 الآن نص فوائده المحلية الثلاث (قيد النعم، استعمالها، شكر النعم المتتابعة)، وتظهر فائدتا الذكر في L179 وتطابقان بدايتي القسمين. لا حاجة لنقل مزيد من النسخ.",
+      "evidence_lessons": [
+        "L178",
+        "L179"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1810,
+      "row_id": "batch-120.md:ebe737b75e44:14",
+      "lesson": "L178",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [بطاقة مناسبة هود ويوسف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L178/index.html#L56) ليست من متن الشكر، وفيها **«هود: 120» ثم «هود: 021»** للآية نفسها، وتكرار للعزو في شاهدي يوسف. فصل البطاقة عن درس الشكر لا يغني عن ضبط أرقامها. [هود: 120](https://quran.com/11/120)\n",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة مناسبة هود ويوسف والأرقام التابعة لها لا تظهر في L178 ولا في cards أو ls. لا يُنقل النص ولا تُسوّى أرقامه في موضع غير موجود.",
+      "evidence_lessons": [
+        "L178"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/120"
+      ]
+    },
+    {
+      "original_row": 1811,
+      "row_id": "batch-120.md:ebe737b75e44:15",
+      "lesson": "L178",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف مقطع «قواعد شكر النعم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L178.json) يقف عند شرح الخضوع، وهي أول قاعدة فقط؛ [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L178/index.html#L72) يورد الخمس. إما تسمية الوصف «أول قواعد الشكر»، أو إتمامه بما يطابق عنوانه. و**اتصلح** في الصفحة الحالية ظهور اسمي المائدة وفاطر في الحاشيتين [2] و[3] بدل الأرقام المبتورة.\n\n",
+      "status": "closed_no_new_edit",
+      "decision": "وصف المقطع المعروض والمخزن يبلغ القواعد الخمس حتى «ألّا يستعملها فيما يكره الله»، كما تشير الحاشيتان 2 و3 إلى المائدة 11 وفاطر 3. لا تعديل جديد.",
+      "evidence_lessons": [
+        "L178"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

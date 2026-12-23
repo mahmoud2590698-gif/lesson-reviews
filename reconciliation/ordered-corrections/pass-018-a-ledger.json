@@ -1,0 +1,1276 @@
+{
+  "pass_no": 18,
+  "status": "partial_not_delivered",
+  "first_row": 6621,
+  "last_screened_row": 6739,
+  "next_row": 6740,
+  "pair_count": 5,
+  "delivery_ready": false,
+  "applied": false,
+  "previous_ledger": "pass-017-ledger.json",
+  "rows": [
+    {
+      "row": 6621,
+      "id": "batch-318.md:734ba89c87e1:661",
+      "report": "batch-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-318.md#L661-L669",
+      "lesson": "L995",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6622,
+      "id": "batch-318.md:734ba89c87e1:670",
+      "report": "batch-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-318.md#L670-L678",
+      "lesson": "L995",
+      "topic": "",
+      "state": "مقترح موثق للعنوان فقط؛ اكتمال الأقوال معلّق",
+      "proposals": [
+        {
+          "row": 6622,
+          "lesson": "L995",
+          "old": "بقاء وجه الله تعالى",
+          "new": "الحاء للتحويل بين الأسانيد",
+          "layer": "عنوان بطاقة في البيانات",
+          "location": "cards[1].h",
+          "live": "https://drmohamedhamed.com/lesson/L995/",
+          "data": "https://drmohamedhamed.com/data/l/L995.json",
+          "refs": [],
+          "why": "عنوان البطاقة فقط"
+        }
+      ]
+    },
+    {
+      "row": 6623,
+      "id": "pending-318.md:decccd930854:1/P3-3",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L3-L3",
+      "lesson": "L996",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6624,
+      "id": "pending-318.md:decccd930854:1/P5-5",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6625,
+      "id": "pending-318.md:decccd930854:9",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L9-L9",
+      "lesson": "L993",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6626,
+      "id": "pending-318.md:decccd930854:10",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L10-L10",
+      "lesson": "L994",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6627,
+      "id": "pending-318.md:decccd930854:11",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L11-L12",
+      "lesson": "L995",
+      "topic": "fw[0]",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6628,
+      "id": "pending-318.md:decccd930854:13",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L13-L14",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6629,
+      "id": "pending-318.md:decccd930854:15",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L15-L15",
+      "lesson": "L992",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6630,
+      "id": "pending-318.md:decccd930854:16",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L16-L18",
+      "lesson": "L993 / L994",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6631,
+      "id": "pending-318.md:decccd930854:19",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L19-L23",
+      "lesson": "L992 / L993 / L994 / L995",
+      "topic": "sec[3] | sec[5] | sec[4]",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6632,
+      "id": "pending-318.md:decccd930854:24",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L24-L25",
+      "lesson": "L993",
+      "topic": "sec[3]",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6633,
+      "id": "pending-318.md:decccd930854:26/P28-28",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L28-L28",
+      "lesson": "L992 / L993 / L994 / L995",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6634,
+      "id": "pending-318.md:decccd930854:29",
+      "report": "pending-318.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-318.md#L29-L29",
+      "lesson": "L993",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6635,
+      "id": "batch-319.md:388e222bdd3e:1/P3-3",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6636,
+      "id": "batch-319.md:388e222bdd3e:1/P5-5",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6637,
+      "id": "batch-319.md:388e222bdd3e:11",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L11-L17",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "صدر النداء صُحح في المتن الحي؛ فحص المرساة في بند منفصل",
+      "proposals": []
+    },
+    {
+      "row": 6638,
+      "id": "batch-319.md:388e222bdd3e:18",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L18-L24",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6639,
+      "id": "batch-319.md:388e222bdd3e:25",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L25-L31",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6639,
+          "lesson": "L996",
+          "old": "وقال جل وعلا. وقال ﴿",
+          "new": "وقال جل وعلا: ﴿",
+          "layer": "متن",
+          "location": "سؤال الرضوان والجنات، الفقرة 1 (sec[1])",
+          "live": "https://drmohamedhamed.com/lesson/L996/",
+          "data": "https://drmohamedhamed.com/data/l/L996.json",
+          "refs": [
+            "https://quran.com/35/34"
+          ],
+          "why": "تحرير أداة تقديم الآية المكررة قبل الاستشهاد"
+        }
+      ]
+    },
+    {
+      "row": 6640,
+      "id": "batch-319.md:388e222bdd3e:32",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L32-L38",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6641,
+      "id": "batch-319.md:388e222bdd3e:39",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L39-L45",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6642,
+      "id": "batch-319.md:388e222bdd3e:46",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L46-L52",
+      "lesson": "L996",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6643,
+      "id": "batch-319.md:388e222bdd3e:53",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L53-L59",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6644,
+      "id": "batch-319.md:388e222bdd3e:60",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L60-L66",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "صُحح الجزء اللفظي المحدد في النسخة الحية؛ بقي قرار مستقل في حدود الشاهد أو بقية التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6645,
+      "id": "batch-319.md:388e222bdd3e:67",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L67-L73",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6646,
+      "id": "batch-319.md:388e222bdd3e:74",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L74-L80",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6647,
+      "id": "batch-319.md:388e222bdd3e:81",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L81-L87",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6647,
+          "lesson": "L996",
+          "old": "وقال والعاقبة للتقوى كذلك أخي الكريم",
+          "new": "وقال: ﴿وَٱلْعَٰقِبَةُ لِلتَّقْوَىٰ﴾ [طه: 132]. كذلك أخي الكريم",
+          "layer": "متن",
+          "location": "الهموم تزول بفضل الله، الفقرة 3 (sec[2])",
+          "live": "https://drmohamedhamed.com/lesson/L996/",
+          "data": "https://drmohamedhamed.com/data/l/L996.json",
+          "refs": [
+            "https://quran.com/20/132"
+          ],
+          "why": "تمييز الشاهد عن النداء اللاحق"
+        }
+      ]
+    },
+    {
+      "row": 6648,
+      "id": "batch-319.md:388e222bdd3e:88",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L88-L94",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6649,
+      "id": "batch-319.md:388e222bdd3e:95",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L95-L101",
+      "lesson": "L996",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6650,
+      "id": "batch-319.md:388e222bdd3e:102",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L102-L108",
+      "lesson": "L996",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6651,
+      "id": "batch-319.md:388e222bdd3e:109",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L109-L115",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6652,
+      "id": "batch-319.md:388e222bdd3e:116",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L116-L122",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص الكامل القديم لم يطابق العرض الحالي؛ يلزم تعيين موضعه أو التحقق من تغيره",
+      "proposals": []
+    },
+    {
+      "row": 6653,
+      "id": "batch-319.md:388e222bdd3e:123",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L123-L129",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6653,
+          "lesson": "L996",
+          "old": "ومن هذه الأدعية اللهم رحمتك أرجو فلا تكلني إلى نفسي طرفة عين وأصلح لي شأني كله «لاَ إِلَهَ إِلاَّ أَنْتَ»",
+          "new": "ومن هذه الأدعية: «اللهم رحمتك أرجو فلا تكلني إلى نفسي طرفة عين وأصلح لي شأني كله لاَ إِلَهَ إِلاَّ أَنْتَ»",
+          "layer": "متن",
+          "location": "الله لا يتركك وقت الشدة، الفقرة 1 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L996/",
+          "data": "https://drmohamedhamed.com/data/l/L996.json",
+          "refs": [
+            "https://sunnah.com/abudawud:5090"
+          ],
+          "why": "إظهار حد الدعاء دون تعديل ألفاظه"
+        }
+      ]
+    },
+    {
+      "row": 6654,
+      "id": "batch-319.md:388e222bdd3e:130",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L130-L136",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6655,
+      "id": "batch-319.md:388e222bdd3e:137",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L137-L143",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6656,
+      "id": "batch-319.md:388e222bdd3e:144",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L144-L150",
+      "lesson": "L996",
+      "topic": "الفقرة 1",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6657,
+      "id": "batch-319.md:388e222bdd3e:151",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L151-L157",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6658,
+      "id": "batch-319.md:388e222bdd3e:158",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L158-L164",
+      "lesson": "L996",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6659,
+      "id": "batch-319.md:388e222bdd3e:165",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L165-L171",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6660,
+      "id": "batch-319.md:388e222bdd3e:172",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L172-L180",
+      "lesson": "L996",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6661,
+      "id": "batch-319.md:388e222bdd3e:181",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L181-L189",
+      "lesson": "L996",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6662,
+      "id": "batch-319.md:388e222bdd3e:190",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L190-L197",
+      "lesson": "L996",
+      "topic": "",
+      "state": "معلّق: يحتاج إثبات مرساة العرض وتفاعل الانتقال والرجوع، لا استبدال نصي",
+      "proposals": []
+    },
+    {
+      "row": 6663,
+      "id": "batch-319.md:388e222bdd3e:198",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L198-L204",
+      "lesson": "L996",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6664,
+      "id": "batch-319.md:388e222bdd3e:209",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L209-L215",
+      "lesson": "L997",
+      "topic": "الفقرة 2 | الحاشية [2]",
+      "state": "صدر النداء صُحح في المتن الحي؛ فحص المرساة في بند منفصل",
+      "proposals": []
+    },
+    {
+      "row": 6665,
+      "id": "batch-319.md:388e222bdd3e:216",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L216-L222",
+      "lesson": "L997",
+      "topic": "الفقرة 1",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6666,
+      "id": "batch-319.md:388e222bdd3e:223",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L223-L229",
+      "lesson": "L997",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص الكامل القديم لم يطابق العرض الحالي؛ يلزم تعيين موضعه أو التحقق من تغيره",
+      "proposals": []
+    },
+    {
+      "row": 6667,
+      "id": "batch-319.md:388e222bdd3e:230",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L230-L236",
+      "lesson": "L997",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6668,
+      "id": "batch-319.md:388e222bdd3e:237",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L237-L243",
+      "lesson": "L997",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6669,
+      "id": "batch-319.md:388e222bdd3e:244",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L244-L250",
+      "lesson": "L997",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6670,
+      "id": "batch-319.md:388e222bdd3e:251",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L251-L257",
+      "lesson": "L997",
+      "topic": "الفقرة 5",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6671,
+      "id": "batch-319.md:388e222bdd3e:258",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L258-L264",
+      "lesson": "L997",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6672,
+      "id": "batch-319.md:388e222bdd3e:265",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L265-L271",
+      "lesson": "L997",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6673,
+      "id": "batch-319.md:388e222bdd3e:272",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L272-L278",
+      "lesson": "L997",
+      "topic": "الفقرة 3",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6674,
+      "id": "batch-319.md:388e222bdd3e:279",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L279-L285",
+      "lesson": "L997",
+      "topic": "الفقرة 3",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6675,
+      "id": "batch-319.md:388e222bdd3e:286",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L286-L292",
+      "lesson": "L997",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6676,
+      "id": "batch-319.md:388e222bdd3e:293",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L293-L299",
+      "lesson": "L997",
+      "topic": "الفقرة 6",
+      "state": "مقترح موثق في المتن",
+      "proposals": [
+        {
+          "row": 6676,
+          "lesson": "L997",
+          "old": "كذلك ثم بعثناهم كل ذلك موجود في قصص القرآن",
+          "new": "كذلك ﴿ثُمَّ بَعَثْنَٰهُمْ﴾ [الكهف: 19]. كل ذلك موجود في قصص القرآن",
+          "layer": "متن",
+          "location": "تكرار القصص بصيغ وإذ، الفقرة 6 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L997/",
+          "data": "https://drmohamedhamed.com/data/l/L997.json",
+          "refs": [
+            "https://quran.com/18/19"
+          ],
+          "why": "حصر الاقتباس في لفظ الآية"
+        }
+      ]
+    },
+    {
+      "row": 6677,
+      "id": "batch-319.md:388e222bdd3e:300",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L300-L306",
+      "lesson": "L997",
+      "topic": "الفقرة 6",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6678,
+      "id": "batch-319.md:388e222bdd3e:307",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L307-L313",
+      "lesson": "L997",
+      "topic": "الفقرة 1",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6679,
+      "id": "batch-319.md:388e222bdd3e:314",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L314-L320",
+      "lesson": "L997",
+      "topic": "الفقرة 3",
+      "state": "صُحح الجزء اللفظي المحدد في النسخة الحية؛ بقي قرار مستقل في حدود الشاهد أو بقية التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6680,
+      "id": "batch-319.md:388e222bdd3e:321",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L321-L327",
+      "lesson": "L997",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6681,
+      "id": "batch-319.md:388e222bdd3e:328",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L328-L336",
+      "lesson": "L997",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6682,
+      "id": "batch-319.md:388e222bdd3e:337",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L337-L345",
+      "lesson": "L997",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6683,
+      "id": "batch-319.md:388e222bdd3e:346",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L346-L355",
+      "lesson": "L997",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6684,
+      "id": "batch-319.md:388e222bdd3e:356",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L356-L363",
+      "lesson": "L997",
+      "topic": "",
+      "state": "معلّق: يحتاج إثبات مرساة العرض وتفاعل الانتقال والرجوع، لا استبدال نصي",
+      "proposals": []
+    },
+    {
+      "row": 6685,
+      "id": "batch-319.md:388e222bdd3e:368",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L368-L374",
+      "lesson": "L998",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6686,
+      "id": "batch-319.md:388e222bdd3e:375",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L375-L381",
+      "lesson": "L998",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6687,
+      "id": "batch-319.md:388e222bdd3e:382",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L382-L388",
+      "lesson": "L998",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص الكامل القديم لم يطابق العرض الحالي؛ يلزم تعيين موضعه أو التحقق من تغيره",
+      "proposals": []
+    },
+    {
+      "row": 6688,
+      "id": "batch-319.md:388e222bdd3e:389",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L389-L395",
+      "lesson": "L998",
+      "topic": "الفقرة 3",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6689,
+      "id": "batch-319.md:388e222bdd3e:396",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L396-L405",
+      "lesson": "L998",
+      "topic": "",
+      "state": "معلّق: يحتاج إثبات مرساة العرض وتفاعل الانتقال والرجوع، لا استبدال نصي",
+      "proposals": []
+    },
+    {
+      "row": 6690,
+      "id": "batch-319.md:388e222bdd3e:406",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L406-L414",
+      "lesson": "L998",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6691,
+      "id": "batch-319.md:388e222bdd3e:415",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L415-L423",
+      "lesson": "L998",
+      "topic": "",
+      "state": "معلّق: النص الكامل القديم لم يطابق العرض الحالي؛ يلزم تعيين موضعه أو التحقق من تغيره",
+      "proposals": []
+    },
+    {
+      "row": 6692,
+      "id": "batch-319.md:388e222bdd3e:428",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L428-L434",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "صدر النداء صُحح في المتن الحي؛ فحص المرساة في بند منفصل",
+      "proposals": []
+    },
+    {
+      "row": 6693,
+      "id": "batch-319.md:388e222bdd3e:435",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L435-L441",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6694,
+      "id": "batch-319.md:388e222bdd3e:442",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L442-L448",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6695,
+      "id": "batch-319.md:388e222bdd3e:449",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L449-L455",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6696,
+      "id": "batch-319.md:388e222bdd3e:456",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L456-L462",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6697,
+      "id": "batch-319.md:388e222bdd3e:463",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L463-L469",
+      "lesson": "L999",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6698,
+      "id": "batch-319.md:388e222bdd3e:470",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L470-L476",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6699,
+      "id": "batch-319.md:388e222bdd3e:477",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L477-L483",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "صُحح الجزء اللفظي المحدد في النسخة الحية؛ بقي قرار مستقل في حدود الشاهد أو بقية التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6700,
+      "id": "batch-319.md:388e222bdd3e:484",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L484-L490",
+      "lesson": "L999",
+      "topic": "الفقرة 6",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6701,
+      "id": "batch-319.md:388e222bdd3e:491",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L491-L497",
+      "lesson": "L999",
+      "topic": "الفقرة 6",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6702,
+      "id": "batch-319.md:388e222bdd3e:498",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L498-L504",
+      "lesson": "L999",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6703,
+      "id": "batch-319.md:388e222bdd3e:505",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L505-L511",
+      "lesson": "L999",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6704,
+      "id": "batch-319.md:388e222bdd3e:512",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L512-L518",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6705,
+      "id": "batch-319.md:388e222bdd3e:519",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L519-L525",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6706,
+      "id": "batch-319.md:388e222bdd3e:526",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L526-L532",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6707,
+      "id": "batch-319.md:388e222bdd3e:533",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L533-L539",
+      "lesson": "L999",
+      "topic": "الفقرة 6",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6708,
+      "id": "batch-319.md:388e222bdd3e:540",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L540-L546",
+      "lesson": "L999",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6709,
+      "id": "batch-319.md:388e222bdd3e:547",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L547-L553",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "صُحح الجزء اللفظي المحدد في النسخة الحية؛ بقي قرار مستقل في حدود الشاهد أو بقية التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6710,
+      "id": "batch-319.md:388e222bdd3e:554",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L554-L560",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6711,
+      "id": "batch-319.md:388e222bdd3e:561",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L561-L567",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6712,
+      "id": "batch-319.md:388e222bdd3e:568",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L568-L574",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "صُحح الجزء اللفظي المحدد في النسخة الحية؛ بقي قرار مستقل في حدود الشاهد أو بقية التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6713,
+      "id": "batch-319.md:388e222bdd3e:575",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L575-L581",
+      "lesson": "L999",
+      "topic": "الفقرة 6",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6714,
+      "id": "batch-319.md:388e222bdd3e:582",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L582-L588",
+      "lesson": "L999",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6715,
+      "id": "batch-319.md:388e222bdd3e:589",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L589-L595",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6716,
+      "id": "batch-319.md:388e222bdd3e:596",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L596-L602",
+      "lesson": "L999",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6717,
+      "id": "batch-319.md:388e222bdd3e:603",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L603-L609",
+      "lesson": "L999",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6718,
+      "id": "batch-319.md:388e222bdd3e:610",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L610-L616",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6719,
+      "id": "batch-319.md:388e222bdd3e:617",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L617-L623",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6720,
+      "id": "batch-319.md:388e222bdd3e:624",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L624-L630",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6721,
+      "id": "batch-319.md:388e222bdd3e:631",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L631-L637",
+      "lesson": "L999",
+      "topic": "الفقرة 5",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6722,
+      "id": "batch-319.md:388e222bdd3e:638",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L638-L644",
+      "lesson": "L999",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد في التقرير موجود بالفعل في النص الحي؛ لا استبدال للنص التاريخي",
+      "proposals": []
+    },
+    {
+      "row": 6723,
+      "id": "batch-319.md:388e222bdd3e:645",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L645-L651",
+      "lesson": "L999",
+      "topic": "الفقرة 1",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6724,
+      "id": "batch-319.md:388e222bdd3e:652",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L652-L658",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6725,
+      "id": "batch-319.md:388e222bdd3e:659",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L659-L665",
+      "lesson": "L999",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ التغيير يحتاج تحققًا إضافيًا من الحدود أو العزو أو سياق الكلام",
+      "proposals": []
+    },
+    {
+      "row": 6726,
+      "id": "batch-319.md:388e222bdd3e:666",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L666-L672",
+      "lesson": "L999",
+      "topic": "الفقرة 3",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6727,
+      "id": "batch-319.md:388e222bdd3e:673",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L673-L679",
+      "lesson": "L999",
+      "topic": "الفقرة 4",
+      "state": "معلّق: سماع أو تعيين حد الاقتباس أو لفظه بحسب التقرير",
+      "proposals": []
+    },
+    {
+      "row": 6728,
+      "id": "batch-319.md:388e222bdd3e:680",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L680-L688",
+      "lesson": "L999",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6729,
+      "id": "batch-319.md:388e222bdd3e:689",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L689-L697",
+      "lesson": "L999",
+      "topic": "",
+      "state": "معلّق: البطاقة في البيانات؛ لا استبدال قبل إثبات الدرس الأصلي وحدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6730,
+      "id": "batch-319.md:388e222bdd3e:698",
+      "report": "batch-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-319.md#L698-L707",
+      "lesson": "L999",
+      "topic": "",
+      "state": "معلّق: يحتاج إثبات مرساة العرض وتفاعل الانتقال والرجوع، لا استبدال نصي",
+      "proposals": []
+    },
+    {
+      "row": 6731,
+      "id": "pending-319.md:182f7c67da21:1/P3-3",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L3-L3",
+      "lesson": "L1000",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6732,
+      "id": "pending-319.md:182f7c67da21:1/P5-5",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6733,
+      "id": "pending-319.md:182f7c67da21:7",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L7-L8",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6734,
+      "id": "pending-319.md:182f7c67da21:9",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L9-L10",
+      "lesson": "L996",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6735,
+      "id": "pending-319.md:182f7c67da21:11",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L11-L12",
+      "lesson": "L997 / L998",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6736,
+      "id": "pending-319.md:182f7c67da21:13",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L13-L14",
+      "lesson": "L999",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6737,
+      "id": "pending-319.md:182f7c67da21:15",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L15-L18",
+      "lesson": "L996 / L998 / L999",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6738,
+      "id": "pending-319.md:182f7c67da21:19",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L19-L19",
+      "lesson": "L996",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6739,
+      "id": "pending-319.md:182f7c67da21:20",
+      "report": "pending-319.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-319.md#L20-L20",
+      "lesson": "L997 / L998",
+      "topic": "",
+      "state": "سياق أو ملخص/شاهد توثيقي في التقرير؛ لا قاعدة استبدال مستقلة",
+      "proposals": []
+    }
+  ]
+}

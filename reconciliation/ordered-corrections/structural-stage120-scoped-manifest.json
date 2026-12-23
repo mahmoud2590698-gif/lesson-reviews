@@ -1,0 +1,62 @@
+{
+  "stage": 120,
+  "base": "f175aac66add42bbef563dec605f06aa7133c625",
+  "codec": "per-row base64 gzip JSON with sha256 of uncompressed bytes; for shardRows concatenate in listed order first",
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/structural-stage120-scoped-part-1.json",
+      "rows": [
+        15142,
+        14348,
+        22423
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-stage120-scoped-part-2.json",
+      "rows": [
+        19740,
+        20060,
+        18939
+      ]
+    }
+  ],
+  "shardRows": [
+    {
+      "row": 18938,
+      "sha256": "a27d2c19212e3e22a140d9f7f904fcfa714102dbd199200ecbc30ddae17bf503",
+      "chunks": [
+        "reconciliation/ordered-corrections/structural-stage120-row-18938-piece-1.b64",
+        "reconciliation/ordered-corrections/structural-stage120-row-18938-piece-2.b64",
+        "reconciliation/ordered-corrections/structural-stage120-row-18938-piece-3.b64",
+        "reconciliation/ordered-corrections/structural-stage120-row-18938-piece-4.b64"
+      ]
+    }
+  ],
+  "rows": [
+    15142,
+    14348,
+    22423,
+    19740,
+    20060,
+    18938,
+    18939
+  ],
+  "validation": {
+    "rows": 7,
+    "operations": 34,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "stage56_rebased_rows": [
+      22423
+    ]
+  },
+  "shared_operations": {
+    "18939": 18938
+  },
+  "queue_delta": {
+    "closed": 7,
+    "open": 5101
+  },
+  "site_applied": false
+}

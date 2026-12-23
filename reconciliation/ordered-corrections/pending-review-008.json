@@ -1,0 +1,702 @@
+{
+  "round": "pending-review",
+  "batch": "008",
+  "continuation_of_triage": "007",
+  "reviewed": 50,
+  "closed": 20,
+  "partial": 14,
+  "next_live_review_row": 392,
+  "new_occurrences": 2,
+  "evidence_by_lesson": {
+    "L174": {
+      "page": "https://drmohamedhamed.com/lesson/L174/",
+      "data": "https://drmohamedhamed.com/data/l/L174.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L174.json",
+      "sha256": [
+        "deec1fd05781eed0665b051b425e7718cb541d41531e4fab030efb0033055c86",
+        "1379a6b4d3fbed87e2733563b8fe366d9eaa0e2b2ce13214039e9bab3fcd87f7",
+        "35af5356d49b83fd16d26b506215491b2690c684147f222ef57e78cd1ee72c34"
+      ]
+    },
+    "L175": {
+      "page": "https://drmohamedhamed.com/lesson/L175/",
+      "data": "https://drmohamedhamed.com/data/l/L175.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L175.json",
+      "sha256": [
+        "66557451b550cea73327b65677ee09dd33cf8442b094cf417e5e1733a139a0f8",
+        "8a2ea43b63613ffb21890ca4c9c7f620e57584421c1f9c791d411464332c2896",
+        "62b0c5182b6e88cd8b66a8f476543659ed8c4237565b7ba19ae54045098aa02e"
+      ]
+    },
+    "L176": {
+      "page": "https://drmohamedhamed.com/lesson/L176/",
+      "data": "https://drmohamedhamed.com/data/l/L176.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L176.json",
+      "sha256": [
+        "348cfd93bd7b0f3a211de56803389aff58fd2ebe90911914a87a8b8bf1ad4f7e",
+        "7f4d2a21e94a6e1df59b3c0ebaa4fa5bcbf7dac57544ff742f0f71b5a9244509",
+        "d6499191a8e815b283223a5c1c74cafc14151b5ef275452167d63e31bdff625e"
+      ]
+    },
+    "L171": {
+      "page": "https://drmohamedhamed.com/lesson/L171/",
+      "data": "https://drmohamedhamed.com/data/l/L171.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L171.json",
+      "sha256": [
+        "4ad6573182e2a826c64d801ff76e75b5698be1bff5db042e6537a29a83088d89",
+        "5b1c51790908126d1bf37153409ac49657c7b542356ca4356589c1b9858ec722",
+        "90c4ac95bdd7f489e843874c5d0f265df1c20851a29dea7ce9deb42f4de625dc"
+      ]
+    },
+    "L169": {
+      "page": "https://drmohamedhamed.com/lesson/L169/",
+      "data": "https://drmohamedhamed.com/data/l/L169.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L169.json",
+      "sha256": [
+        "00c0fd9413c8493e2491825da54daa56f881eeefccd58e11c2b2f333a849fb9e",
+        "24273539cacd3580e3cd5299dd3a667855a8801e7f518a03ed87b51b38f74c58",
+        "4803210364814a46d9a7e7a84200e513875881c9c590d568ad25a59d39ff0143"
+      ]
+    },
+    "L170": {
+      "page": "https://drmohamedhamed.com/lesson/L170/",
+      "data": "https://drmohamedhamed.com/data/l/L170.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L170.json",
+      "sha256": [
+        "86fa0fa1a775f80fd666756222239ac90a57f0324907d6ae5ed3ce68b94e670f",
+        "7c9d459cad55733c4c88a7205a6e5b12c26a59a4fb01967f3eaadc2654a3f6bd",
+        "52e2723e9380dd1875fd49b16797a1c9d45657838f45656b15aa3c6207984d3b"
+      ]
+    },
+    "L172": {
+      "page": "https://drmohamedhamed.com/lesson/L172/",
+      "data": "https://drmohamedhamed.com/data/l/L172.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L172.json",
+      "sha256": [
+        "3673a142b691eb4612f26f528b0b27981a1ef113a70ea967cf7b488a680ee613",
+        "12a100f9df4909f4641fdd6767d1338bacf69b8959e0e74e1de0dec258e450e0",
+        "4ba09f7fcaed3cf42a2ab0da35b59359a404223adca329a006544725b0d61f64"
+      ]
+    },
+    "L167": {
+      "page": "https://drmohamedhamed.com/lesson/L167/",
+      "data": "https://drmohamedhamed.com/data/l/L167.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L167.json",
+      "sha256": [
+        "a02085312d7ca0d0bed29baceba62efdea7bbc0f465526bf0c7f892972286236",
+        "699531640e48af0b81db673da2cb09d8c2c25f4b2eea2283a72217b62c66043f",
+        "78c954b104c1264790bfc0d369dba791c80497cba0098eb881cae4020e34d49d"
+      ]
+    },
+    "L168": {
+      "page": "https://drmohamedhamed.com/lesson/L168/",
+      "data": "https://drmohamedhamed.com/data/l/L168.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L168.json",
+      "sha256": [
+        "3aef252ad8f59e5384942f1105f696926c547881c221dd7a8b2e3c274660f6c0",
+        "1d8690a6709490c828f15ec0ad43524bed14e4646707ab76eb9bf63df62cd7da",
+        "d4a6032d475dee62d4c0b878ece37b03ba3b208e9531d9321f4b24550a334e53"
+      ]
+    },
+    "L165": {
+      "page": "https://drmohamedhamed.com/lesson/L165/",
+      "data": "https://drmohamedhamed.com/data/l/L165.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L165.json",
+      "sha256": [
+        "73abc45a541458bbafaa1622d6da9fbdb7f20a884e2c9c0b55b35c6c5fa9b02b",
+        "c9aa66bf789775b1053299255e9a89a732a03ac59ccbb0333b180edff28eaed2",
+        "2fd18a3411e802f4f49391e1e53b0dc48cd8627e4acfe4d8a19ecfe2a7ed0420"
+      ]
+    },
+    "L166": {
+      "page": "https://drmohamedhamed.com/lesson/L166/",
+      "data": "https://drmohamedhamed.com/data/l/L166.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L166.json",
+      "sha256": [
+        "2c85d78408422a084eb7858262722b32726fb51e05e558cd067f62e44bb25e22",
+        "557c846cc2bae795cc5906c4b1f0093604291d7574c19f858681c222651bd60f",
+        "4a6d09fff16517cfffb607762acafec252a1be4b6e91a5c0e12ad7a7140ea378"
+      ]
+    },
+    "L163": {
+      "page": "https://drmohamedhamed.com/lesson/L163/",
+      "data": "https://drmohamedhamed.com/data/l/L163.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L163.json",
+      "sha256": [
+        "f81bd5846a3ef5ef0c03da15fa4e90f37d9ac5fcba64dc7be5e37ed562743a1e",
+        "fc798568181484ae4897737aad8d48a52aa0eaa472e25eff6ca07f31345d4f17",
+        "8d2fbb46ae2e65607d28c7c74d838c290f00813ecc5ec31db61bd6cc3c0edcc1"
+      ]
+    },
+    "L162": {
+      "page": "https://drmohamedhamed.com/lesson/L162/",
+      "data": "https://drmohamedhamed.com/data/l/L162.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L162.json",
+      "sha256": [
+        "3d88260f0db797af89c0519c4f480b7be1de66f923b84882eb7f856d72ba1916",
+        "5dfed16b1c97d8e76dea94249dbaf54d41774318d207f0a4849839fd04b21a18",
+        "d2ba307b374b2f0767b41a56d53d3b8b856f3d6bad0d1383524a6bc48c133e54"
+      ]
+    },
+    "L164": {
+      "page": "https://drmohamedhamed.com/lesson/L164/",
+      "data": "https://drmohamedhamed.com/data/l/L164.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L164.json",
+      "sha256": [
+        "57f05bd444b2e54837f368b48c741fdf08dad38640e06aca361c11165194f6dc",
+        "73e9734e4007d12f744e35894bd8245d4961acd2090eca2f0e2e6c87982dfa9f",
+        "62134e281f116bcd6cd32fb0829d40d964079a9d18a53cbf0da39b06dbef7202"
+      ]
+    },
+    "L161": {
+      "page": "https://drmohamedhamed.com/lesson/L161/",
+      "data": "https://drmohamedhamed.com/data/l/L161.json",
+      "excerpts": "https://drmohamedhamed.com/data/ls/L161.json",
+      "sha256": [
+        "b7f501c39b63cb9b41a878b1103f16909cf7692f75ee6d7cd839b08e8060e492",
+        "233653726e12f45eb18eee8a09f9cebd824ada3fd5c6e9d91378bbd2ba3dcc02",
+        "73ae08b8cd83256cce435101a0f996a12f5f0d3f68a905252cb7d9002b6ee4cc"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "row": 329,
+      "row_id": "batch-030.md:aaedca07303e:12",
+      "lesson": "L174",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الأولى والثانية مخفيتان؛ فائدة «وجوب طاعة الرسول» هي المعتمدة وتطابق المتن. لا يُحذف محتوى مخفي استنادًا إلى مراجعة العرض.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 330,
+      "row_id": "batch-030.md:aaedca07303e:13",
+      "lesson": "L174",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "HTML الحالي يربط النساء 80 في الموضع الأول بالحاشيتين 2 و8 على التوالي، مع إعادة الشاهد لاحقًا. العلاج في ربط الحاشية لا في الآية.",
+      "references": [
+        "https://quran.com/4/80"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 331,
+      "row_id": "batch-030.md:aaedca07303e:14",
+      "lesson": "L174",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "الوصف ينتهي بتمام البيت «إن المحب لمن يحب مطيع». استدلال آل عمران 31 يأتي في المتن بعده؛ المقتطف لا يعرضه.",
+      "references": [
+        "https://quran.com/3/31"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 332,
+      "row_id": "batch-030.md:aaedca07303e:15",
+      "lesson": "L174",
+      "status": "سماع",
+      "decision": "آخر sec[2] لا يزال «صلى الله عليه وآله وسلم و». لا تُستكمل النهاية قبل الرجوع إلى التسجيل.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 333,
+      "row_id": "batch-030.md:aaedca07303e:18",
+      "lesson": "L175",
+      "status": "اتحسم • لا تعديل",
+      "decision": "لا تظهر بطاقة قريش في قائمة الفوائد الحالية؛ بيانات الدرس لا تضم هذه البطاقة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 334,
+      "row_id": "batch-030.md:aaedca07303e:19",
+      "lesson": "L175",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "بطاقة قريش غير ظاهرة، وهذا لا يكفي لإغلاق شواهد الصلاة في البيانات. يُعيّن كل شاهد من الحفظ والخشوع من المعرف والمقطع قبل نقل الربط.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 335,
+      "row_id": "batch-030.md:aaedca07303e:20",
+      "lesson": "L175",
+      "status": "اتحسم • لا تعديل",
+      "decision": "عزو المتن الحالي يقول صراحة «الأعراف: 175 ومن 176»؛ ختام الحاشية أطول لأن المتن اقتبس بعض الآية، ولا يُعامل ذلك كسقط.",
+      "references": [
+        "https://quran.com/7/176"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 336,
+      "row_id": "batch-030.md:aaedca07303e:21",
+      "lesson": "L175",
+      "status": "اتحسم • لا تعديل",
+      "decision": "شاهد فاطر 28 وعزوه صحيحان في المتن والحاشية، وتأتي الخشية نتيجة للعلم النافع في الكلام المجاور.",
+      "references": [
+        "https://quran.com/35/28"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 337,
+      "row_id": "batch-030.md:aaedca07303e:24",
+      "lesson": "L176",
+      "status": "اتحسم • لا تعديل",
+      "decision": "المتن المنشور الآن يسند شاهد بدء صلاة الخوف للنساء 102 و«فإذا اطمأننتم» للنساء 103؛ الحواشي توافقهما.",
+      "references": [
+        "https://quran.com/4/102-103"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 338,
+      "row_id": "batch-030.md:aaedca07303e:25",
+      "lesson": "L176",
+      "status": "اتحسم جزئيًا",
+      "decision": "«بيان السنة للقرآن الكريم» مخفية، وربطها بنص الصلاة لا يثبت صحة نسبة متن البطاقة للدرس. يبقى تعيين موضع مصدرها قبل إظهارها.",
+      "references": [
+        "https://quran.com/16/44"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 339,
+      "row_id": "batch-030.md:aaedca07303e:26",
+      "lesson": "L176",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "المواد عن المقربين لا تظهر في بطاقات الصلاة المعتمدة؛ يلزم تعيين سجل الشاهد في المساندة قبل تغيير ارتباطه.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 340,
+      "row_id": "batch-030.md:aaedca07303e:27",
+      "lesson": "L176",
+      "status": "سماع",
+      "decision": "دعاء إبراهيم 40 كامل، لكن خاتمة sec[2] بعده ما زالت «تقبل الله منا ومنكم صالح الأعمال و». لا زيادة بلا تسجيل.",
+      "references": [
+        "https://quran.com/14/40"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 341,
+      "row_id": "batch-031.md:ad38e58dd04a:1/P3-3",
+      "lesson": "L171",
+      "status": "اتحسم جزئيًا",
+      "decision": "الملخص يجمع بندين؛ المد مثبت في القراءة الأخرى في L171، ولا يظهر نص الجن 23 في الفقرة المعنية، لكن «ورسوله» الزائدة باقية. القرارات التفصيلية في 350 و351.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya279.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 342,
+      "row_id": "batch-031.md:ad38e58dd04a:6",
+      "lesson": "L169",
+      "status": "اتحسم • لا تعديل",
+      "decision": "المتن يسوق من حديث جبريل اليوم الآخر والقدر، ويعزو النص لمسلم 8 وحده؛ لم يبق العزو العام للشيخين على اللفظ المختصر.",
+      "references": [
+        "https://sunnah.com/muslim:8a",
+        "https://sunnah.com/bukhari:50"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 343,
+      "row_id": "batch-031.md:ad38e58dd04a:7",
+      "lesson": "L169",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "«ولذلك رأوا» ما زالت بعد حد الفقرة، مع تسمية المعتزلة والخوارج قبلها مباشرة. يمكن توضيح المرجع عند الاقتطاع، دون إدخال تسمية في كلام الشيخ.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 344,
+      "row_id": "batch-031.md:ad38e58dd04a:8",
+      "lesson": "L169",
+      "status": "سماع",
+      "decision": "«آسفون أحزنون» لا تزال قبل استثناء موضع الزخرف من معنى الحزن. المقابلة تحدد السياق، ولا تثبت اللفظ الذي نطق به الشيخ.",
+      "references": [
+        "https://quran.com/43/55"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 345,
+      "row_id": "batch-031.md:ad38e58dd04a:9",
+      "lesson": "L169",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة الأثر لا تظهر ضمن المعتمد؛ بطاقة الأجر والجزاء ما زالت مخفية. لا يُقرّ إظهارها تحت مادة أخرى قبل مراجعة النسبة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 347,
+      "row_id": "batch-031.md:ad38e58dd04a:13",
+      "lesson": "L170",
+      "status": "سماع",
+      "decision": "جميع أمثلة «أجرت يده» في sec[3] بلا ضبط يميز الصيغتين، ولا يُختار ضبط بعينه دون تثبيت مرجع النص المنقول أو سماعه.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 348,
+      "row_id": "batch-031.md:ad38e58dd04a:14",
+      "lesson": "L170",
+      "status": "اتحسم جزئيًا",
+      "decision": "«وأذنت لربها» لم تعد في بيانات بطاقات L170؛ «فقه يوسف في السؤال» باقية مخفية. فصل نسبتها عن موضوع مادة أمر ما زال مطلوبًا.",
+      "references": [
+        "https://quran.com/12/50"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 349,
+      "row_id": "batch-031.md:ad38e58dd04a:15",
+      "lesson": "L170",
+      "status": "اتحسم • لا تعديل",
+      "decision": "آخر sec[7] ينتهي بالحديث عن معنى «أمرنا» ثم التسليم. لا يظهر هامش الخاتمة الذي يجمع رقمي البخاري ومسلم بلا متن في الصفحة الحالية.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 350,
+      "row_id": "batch-031.md:ad38e58dd04a:18",
+      "lesson": "L171",
+      "status": "اتحسم • لا تعديل",
+      "decision": "sec[0] يطبع الأولى «فَأْذَنُوا۟»، والثانية «فَآذِنُوا۟»، ثم يشرح العلم والإعلام. لا تغيير في الوجه الأول.",
+      "references": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya279.html"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 351,
+      "row_id": "batch-031.md:ad38e58dd04a:19",
+      "lesson": "L171",
+      "status": "اتحسم جزئيًا",
+      "decision": "لا تظهر الجن 23 في نطاق تكرار شاهد البقرة، لكن «وَرَسُولِهِۦ» ما زالت منفردة بعد العزو وقبل «وعرفنا». يُراجع اللفظ قبل حذف تكرارٍ قد يكون منطوقًا.",
+      "references": [
+        "https://quran.com/2/279",
+        "https://quran.com/72/23"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 354,
+      "row_id": "batch-031.md:ad38e58dd04a:24",
+      "lesson": "L172",
+      "status": "اتحسم جزئيًا",
+      "decision": "دعاء رمضان لا يظهر في البطاقات المعتمدة، وبطاقة تقديم الأنعام في السقيا باقية مخفية. لا تغيير في ربطها دون مقابلة المصدر.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 355,
+      "row_id": "batch-031.md:ad38e58dd04a:25",
+      "lesson": "L172",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "تحتاج حدود نقل السمعاني تعيين النص المنقول وتفريقه عن تعداد الصلوات من الشيخ؛ لا يُحكم من مجرد شكل قوس التلاوة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 356,
+      "row_id": "batch-031.md:ad38e58dd04a:26",
+      "lesson": "L172",
+      "status": "سماع",
+      "decision": "المثال الحالي «آمنة أصلها آمن ثم صارت آمنة» لا يبيّن الهمزتين. يراجع التسجيل أو النص الذي ينقل عنه قبل ضبط أصل الكلمة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 357,
+      "row_id": "batch-031.md:ad38e58dd04a:27",
+      "lesson": "L172",
+      "status": "سماع",
+      "decision": "النهاية المنشورة لا تزال «وعلى آل وسلّم تسليمًا كثيرًا و». لا استدراك لصيغة التسليم دون التسجيل.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 358,
+      "row_id": "batch-032.md:a16d6c06bcfe:1/P3-3",
+      "lesson": "L167",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة ترتيب السور المبلغ عنها ليست ضمن بطاقات L167 الحالية. أما L168 فلا يزال النحل 103 يتكرر بعد لفظ «اسم» في مادة آزر في sec[6]؛ لا ينسب ذلك إلى الشيخ قبل السماع.",
+      "references": [
+        "https://quran.com/16/103"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 359,
+      "row_id": "batch-032.md:a16d6c06bcfe:6",
+      "lesson": "L165",
+      "status": "اتحسم • لا تعديل",
+      "decision": "نقل ابن فارس في sec[5] صار «آدني الشيء يؤودني»، مطابقًا للنص المحقق في مقاييس اللغة.",
+      "references": [
+        "https://ablibrary.net/book_content/b/8056/157?lang=ar"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 360,
+      "row_id": "batch-032.md:a16d6c06bcfe:7",
+      "lesson": "L165",
+      "status": "اتحسم • لا تعديل",
+      "decision": "شاهد الأحقاف 4 الحالي ينتهي داخل القوس بـ«إِن كُنتُمْ صَٰدِقِينَ». لا يُعاد اقتطاع آخره.",
+      "references": [
+        "https://quran.com/46/4"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 361,
+      "row_id": "batch-032.md:a16d6c06bcfe:8",
+      "lesson": "L165",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "عزو الأحقاف 4 والحشر 9 مطبوع صحيح. المطلوب تأكيد الربط بالهدف الصحيح في العرض، لا استبدال نص الشاهد اعتمادًا على رقم ظاهر.",
+      "references": [
+        "https://quran.com/46/4",
+        "https://quran.com/59/9"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 362,
+      "row_id": "batch-032.md:a16d6c06bcfe:9",
+      "lesson": "L165",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة الاستكبار مخفية، فلا تُحسب فائدة ظاهرة. نسبة المحتوى والفائدة 8531 وحدود الشاهد في المادة المخفية تحتاج مراجعة مستقلة.",
+      "references": [
+        "https://quran.com/23/63"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 363,
+      "row_id": "batch-032.md:a16d6c06bcfe:12",
+      "lesson": "L166",
+      "status": "اتحسم • لا تعديل",
+      "decision": "لا توجد بطاقة «التذكير لمن يخاف الوعيد» في بيانات هذه الصفحة الحالية. لا يُستبدل شاهد ثابت في المتن لمشكلة بطاقة لم تعد معروضة هنا.",
+      "references": [
+        "https://quran.com/50/36-37"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 364,
+      "row_id": "batch-032.md:a16d6c06bcfe:13",
+      "lesson": "L166",
+      "status": "اتحسم • لا تعديل",
+      "decision": "المتن يطبع الرفع في شاهد سبأ ثم يثبت صورة الجر «مِن رِّجْزٍ أَلِيمٍ» عند شرح نعت الرجز، ويفرّق الوجهين صراحة.",
+      "references": [
+        "https://quran.com/34/5",
+        "https://quran.com/45/11"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 366,
+      "row_id": "batch-032.md:a16d6c06bcfe:15",
+      "lesson": "L166",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة «بلاغة المصدر الميمي» مخفية في بيانات L166، وشرح «منتهى رجوعي» ظاهر في وصف L167. يبقى قرار إعادة نسبة المادة المخفية.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 367,
+      "row_id": "batch-032.md:a16d6c06bcfe:18",
+      "lesson": "L167",
+      "status": "اتحسم • لا تعديل",
+      "decision": "بطاقة «ترتيب السور وأثر عثمان» ذات العبارة المبلغ عنها لا تظهر في قائمة البطاقات الحالية أو بيانات الدرس. لا تُنسب العبارة للشيخ من نسخة بطاقة قديمة.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 369,
+      "row_id": "batch-032.md:a16d6c06bcfe:20",
+      "lesson": "L167",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«وما أَلِتْنَاهُم» بالكسر ظاهرة قبل تفسيره، وشاهد حفص بالفَتح بعدها، فلا تُوحّد القراءتان.",
+      "references": [
+        "https://quran.com/52/21"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 370,
+      "row_id": "batch-032.md:a16d6c06bcfe:21",
+      "lesson": "L167",
+      "status": "اتحسم جزئيًا",
+      "decision": "البطاقة مخفية، لكنها لا تزال تنتهي عند فرض «أمرته بالإساءة»؛ لا تُظهر قبل وصل الجواب الصريح من شرح L168.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 373,
+      "row_id": "batch-032.md:a16d6c06bcfe:26",
+      "lesson": "L168",
+      "status": "اتحسم • لا تعديل",
+      "decision": "sec[1] يميز «آمرنا» المتواترة، ويطبع «أَمَّرْنا» و«أَمِرْنا» مضبوطتين في حكاية القراءات غير المتواترة.",
+      "references": [
+        "https://quran.com/17/16"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 374,
+      "row_id": "batch-032.md:a16d6c06bcfe:27",
+      "lesson": "L168",
+      "status": "اتحسم • لا تعديل",
+      "decision": "التمهيد والخلاصة يطبعان «وائتمروا»، وشاهد الطلاق 6 في موضعه صحيح بلا عين زائدة.",
+      "references": [
+        "https://quran.com/65/6"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 375,
+      "row_id": "batch-032.md:a16d6c06bcfe:28",
+      "lesson": "L168",
+      "status": "اتحسم • لا تعديل",
+      "decision": "القاعدة في sec[2] تُطبع «دلالة النقيض على النقيض كدلالة النظير على النظير»، ولا تظهر صيغة «النذير» محل التقرير في المتن. لا يشمل ذلك استكمال بطاقة L167.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 376,
+      "row_id": "batch-033.md:2673eb5252dc:1/P3-3",
+      "lesson": "L163",
+      "status": "اتحسم جزئيًا",
+      "decision": "العزو الأول في شرح القصص إلى 29 مثبت، والمد في «فَآذِنُوا» داخل موضع القراءة الأخرى في L164. رقم حديث عائشة في L162 بند مستقل؛ لا يُغلق الملخص كله قبل تحديده.",
+      "references": [
+        "https://quran.com/28/29",
+        "https://quran.com/2/279"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 377,
+      "row_id": "batch-033.md:2673eb5252dc:6",
+      "lesson": "L161",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "صدر الفقرة يميّز بالفعل الأَجَل والأَجْل، ثم يفقد الضبط في إعادة عبارة الجناية. المقترح يضبط التكرار في سياق الجناية فقط، وفق نص الراغب.",
+      "references": [
+        "https://khzanah.com/books/23636?pageIndex=36"
+      ],
+      "corrections": [
+        {
+          "lesson": "L161",
+          "scope": "data/l:sec[0][1]",
+          "before": "فيقال لها: أجل فكل أجل جناية وليس كل جناية أجلا",
+          "after": "فيقال لها: أَجْل، فكل أَجْلٍ جناية وليس كل جناية أَجْلًا",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 378,
+      "row_id": "batch-033.md:2673eb5252dc:7",
+      "lesson": "L161",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«شماطيط» بالطاء و«إِبِّيل» ظاهرتان في sec[2]، وشرح «إِبَّالة» يصرح بتشديد الباء وكسر الهمزة؛ لا يحسم ذلك الخلاف في المفرد.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 380,
+      "row_id": "batch-033.md:2673eb5252dc:9",
+      "lesson": "L161",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا التأويل لا تظهران في بيانات L161 الحالي. لكن وقفة «بما كان. المعنى معهودًا» ما زالت فعلًا في متن L162؛ اقتُرح وصلها هناك دون تبديل كلام الشيخ.",
+      "references": [],
+      "corrections": [
+        {
+          "lesson": "L162",
+          "scope": "data/l:sec[2][1]",
+          "before": "تفسر بما كان. المعنى معهودًا في لسان العرب",
+          "after": "تفسر بما كان المعنى معهودًا في لسان العرب",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 382,
+      "row_id": "batch-033.md:2673eb5252dc:13",
+      "lesson": "L162",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "النص ما زال يحصر «إلًّا» في موضع واحد مع وجودها في التوبة 8 و10. التصويب العلمي يوضع تنبيهًا مستقلاً حتى لا ينسب لفظ لم يُسمع للشيخ.",
+      "references": [
+        "https://quran.com/9/8",
+        "https://quran.com/9/10"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 383,
+      "row_id": "batch-033.md:2673eb5252dc:14",
+      "lesson": "L162",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "بيانات notes[6] وnotes[7] تحيلان إلى التوبة 10 بنصين مختلفي الطول؛ لا يُستبدل التكرار بآية 8 تخمينًا. يُراجع المقصود ثم مرساة الحاشية.",
+      "references": [
+        "https://quran.com/9/10"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 384,
+      "row_id": "batch-033.md:2673eb5252dc:15",
+      "lesson": "L162",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا الإيتاء والإتيان لا تظهران ضمن L162؛ بطاقة ماء السماء باقية مخفية. يبقى عزو الأنفال في نص البطاقة مطلوبًا قبل استعمالها.",
+      "references": [
+        "https://quran.com/8/11"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 387,
+      "row_id": "batch-033.md:2673eb5252dc:20",
+      "lesson": "L163",
+      "status": "اتحسم • لا تعديل",
+      "decision": "وصف «الشك واليقين في أتى وجاء» يفرق صراحة بين «سآتيكم — جاءها» و«لعل آتيكم — أتاها»، بدل وصل الجملتين على وجه مضطرب.",
+      "references": [
+        "https://quran.com/20/10-11",
+        "https://quran.com/28/29-30"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 389,
+      "row_id": "batch-033.md:2673eb5252dc:22",
+      "lesson": "L163",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة الإذن الكوني مخفية في L163. تبقى مطابقة قيد الرضا والأمر في المادة الأساسية بدرس L164، لا تغيير كلام الشيخ في الفرع الحالي.",
+      "references": [],
+      "corrections": []
+    },
+    {
+      "row": 391,
+      "row_id": "batch-033.md:2673eb5252dc:26",
+      "lesson": "L164",
+      "status": "معلّق • تحرير أو عرض",
+      "decision": "في sec[0] النص الحالي «يأذن، وفي بعض النسخ آذن يأذن قال أعلم» ولم يفصل تصويب النسخة بوضوح. لا يُزال أحد اللفظين إلا بعد مطابقة حاشية الطبعة التي قرأ منها الشيخ.",
+      "references": [
+        "https://www.islamarchive.cc/ketab_content/1736/p-55"
+      ],
+      "corrections": []
+    }
+  ],
+  "site_modified": false
+}

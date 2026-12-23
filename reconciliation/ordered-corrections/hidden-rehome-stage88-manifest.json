@@ -1,0 +1,303 @@
+{
+  "stage": 88,
+  "parts": [
+    {
+      "file": "hidden-rehome-stage88-part01.json",
+      "cards": 15,
+      "commit": "71696acb0690e0b616b1af333f8f516a8e91f177",
+      "blob_sha": "15460ccb0a038693031a5d594ca4f14113ab99ac"
+    },
+    {
+      "file": "hidden-rehome-stage88-part02.json",
+      "cards": 3,
+      "commit": "8be8d9bd7d08c08ea44b3f9a675891a0bdeca3dc",
+      "blob_sha": "eb9d520aecb8297b272cf11c620472afc12ea9a8"
+    }
+  ],
+  "validation": {
+    "rows": 16,
+    "plans": 18,
+    "verified_against_main": true,
+    "main_semantic_comparison_for_byte_differences": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "site_applied": false
+  },
+  "rows": [
+    {
+      "original_row": 21431,
+      "row_id": "batch-516.md:d00af2d95c59:272",
+      "lesson": "L1796",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1796:0"
+      ],
+      "source_report": "batch-516.md",
+      "source_lines": [
+        272,
+        278
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "8a4fe98ae7181950198d3d871ed5413506631f0d"
+    },
+    {
+      "original_row": 23455,
+      "row_id": "batch-548.md:16f78e2a8595:878",
+      "lesson": "L1936",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1936:5"
+      ],
+      "source_report": "batch-548.md",
+      "source_lines": [
+        878,
+        894
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "60cccb82835cf6ee5bc2e536d860fc165da8250c"
+    },
+    {
+      "original_row": 25641,
+      "row_id": "batch-570.md:0a7e67d2ce2e:1477",
+      "lesson": "L2028",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2028:4"
+      ],
+      "source_report": "batch-570.md",
+      "source_lines": [
+        1477,
+        1496
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "4236cc32af82f0b431d76a172d00a4ab2751c57a"
+    },
+    {
+      "original_row": 25495,
+      "row_id": "batch-569.md:de094663e1a9:317",
+      "lesson": "L2021",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2021:4",
+        "L2021:5"
+      ],
+      "source_report": "batch-569.md",
+      "source_lines": [
+        317,
+        348
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6"
+    },
+    {
+      "original_row": 12180,
+      "row_id": "batch-410.md:579133fbe2ae:122",
+      "lesson": "L1366",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1366:5"
+      ],
+      "source_report": "batch-410.md",
+      "source_lines": [
+        122,
+        129
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "dcaade9961ecb63821a645fbfd52653744651af1"
+    },
+    {
+      "original_row": 14370,
+      "row_id": "batch-436-live.md:3fe32043801d:475",
+      "lesson": "L1472",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1472:1"
+      ],
+      "source_report": "batch-436-live.md",
+      "source_lines": [
+        475,
+        481
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "2ab527eb935d3c48191702191cfad953cfb2a3e5"
+    },
+    {
+      "original_row": 14470,
+      "row_id": "batch-437-live.md:80554704ba6a:209",
+      "lesson": "L1475",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1475:2"
+      ],
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        209,
+        215
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14655,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:654",
+      "lesson": "L1481",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1481:2"
+      ],
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        654,
+        660
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14702,
+      "row_id": "batch-439-live.md:705d6c8fe2bf:126",
+      "lesson": "L1483",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1483:1"
+      ],
+      "source_report": "batch-439-live.md",
+      "source_lines": [
+        126,
+        132
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "085df93b4a44c3b1a924edff5c0fbfd00da197a2"
+    },
+    {
+      "original_row": 17190,
+      "row_id": "batch-463-live.md:681b6d269af0:340",
+      "lesson": "L1579",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1579:4"
+      ],
+      "source_report": "batch-463-live.md",
+      "source_lines": [
+        340,
+        353
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "099827cde7997fcadd1239b6e7b7e3d5b81a685b"
+    },
+    {
+      "original_row": 29553,
+      "row_id": "batch-627.md:60a2795d1564:1053",
+      "lesson": "L2498",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2498:2",
+        "L2498:3"
+      ],
+      "source_report": "batch-627.md",
+      "source_lines": [
+        1053,
+        1074
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "d11b085f3372aae8dc3ca0405c74daf3b35e5449"
+    },
+    {
+      "original_row": 5392,
+      "row_id": "batch-305.md:8a45b02b7f43:338",
+      "lesson": "L941",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L941:4"
+      ],
+      "source_report": "batch-305.md",
+      "source_lines": [
+        338,
+        346
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "2bd441d2bd93968295f58d7cb01aa25cc3d55262"
+    },
+    {
+      "original_row": 8347,
+      "row_id": "batch-335.md:1e244a7aca33:633",
+      "lesson": "L1063",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1063:3"
+      ],
+      "source_report": "batch-335.md",
+      "source_lines": [
+        633,
+        641
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b"
+    },
+    {
+      "original_row": 8720,
+      "row_id": "batch-341.md:3cbfa8fd0f90:131",
+      "lesson": "L1085",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1085:0"
+      ],
+      "source_report": "batch-341.md",
+      "source_lines": [
+        131,
+        139
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "177c1b6debc254d342e3ecc954382d46bc18538a"
+    },
+    {
+      "original_row": 9885,
+      "row_id": "batch-354.md:4b4dc80df680:694",
+      "lesson": "L1145",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1145:0"
+      ],
+      "source_report": "batch-354.md",
+      "source_lines": [
+        694,
+        702
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "196c9239fe8cd3398d8c7d97be55676dc60151d3"
+    },
+    {
+      "original_row": 10412,
+      "row_id": "batch-362.md:7ae0de99d985:206",
+      "lesson": "L1175",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1175:1"
+      ],
+      "source_report": "batch-362.md",
+      "source_lines": [
+        206,
+        214
+      ],
+      "evidence": "Report concerns source identity and navigation. Unique contiguous source match across corpus; recut from actual complete local paragraph span, guarded literal anchor, preserve hidden status, no known intrusion copied.",
+      "site_applied": false,
+      "source_blob_sha": "efa3dd19f3efd9aba44633d2683804e1ccec76cd"
+    }
+  ],
+  "site_applied": false
+}

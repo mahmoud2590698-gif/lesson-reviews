@@ -1,0 +1,429 @@
+{
+  "round": "pending-review",
+  "batch": 52,
+  "base_review_head": "51503907785afe9bf635ebf77c7afd3b8fbbfe17",
+  "observed_utc": "2026-12-16T05:10:00Z",
+  "first_original_row": 1854,
+  "last_original_row": 1873,
+  "reviewed": 20,
+  "closed": 15,
+  "partial": 2,
+  "listening": 2,
+  "non_executable_context": 1,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 1874,
+  "evidence_by_lesson": {
+    "L193": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L193/",
+        "sha256": "fa554abfdbf3d191ac6cd48006004523b21bb8c93994eb500d76e81c4b39330b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L193.json",
+        "sha256": "69132180338b477b958104bce138aab4d5066043faa422d944f3134557e9b5a2"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L193.json",
+        "sha256": "3229ec965b114ddda6882cc71da8f905078f9967c3702174101dfa90a75988b6"
+      }
+    },
+    "L190": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L190/",
+        "sha256": "db4923b6415d9b113cc60f1571a457540418e689b40028938541a4c61df878f5"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L190.json",
+        "sha256": "06b106a2ac7c9c8c8e15285a6a68296e3eff7266bf7fc383f3b33e79829e9842"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L190.json",
+        "sha256": "1f8d3ec77ae04a20abcc49f42c88a23ea2eb1068bd7eae02abc517fc8faf8a76"
+      }
+    },
+    "L191": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L191/",
+        "sha256": "5d45d394231ff38aa80e8bee61b12e7bd3669ca194be1161c8a13a0f29bc54bf"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L191.json",
+        "sha256": "c57d30a4fd7885ebc124eb82f61b080ee98601b76c133a83b6c20a5beda0b1d3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L191.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L192": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L192/",
+        "sha256": "afca15322cd6da5b67ad0e2390fea1387f04f18d359feadf990f6de8998059d2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L192.json",
+        "sha256": "d28699b9e382f9bb7b4aa17ffaafd31621c0ca7a15484c9895137692ffc50723"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L192.json",
+        "sha256": "6c3c92a8ff016a47652bb71566f7bea20ffa741c2595fd3e62ee5973bea71b68"
+      }
+    },
+    "L194": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L194/",
+        "sha256": "95889c958732651ccd3d758b07fe0ba3df373852a0805fc3f70621c59d076bb4"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L194.json",
+        "sha256": "ebde015b173ec44962f6a71d15b5bd1f67ac59e2e58714cfe9d9d4120aec2c5b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L194.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L195": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L195/",
+        "sha256": "c4f3bb1498d904a41bc8194a921466ac78c123322ed92cf9c3fb8a1948c8e7a3"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L195.json",
+        "sha256": "74a7f56fc3d54d39ed2cb5dfbb4bce5f699f4843ef234444365ecb3af93ebe22"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L195.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L196": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L196/",
+        "sha256": "37b7b0805f1567b302b7050b7eea7c52e064b4b383ee3a0c1ec993195cfd97a2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L196.json",
+        "sha256": "9d9f49416e5bed55678ffe9b3c3f8431647b0cf1cde14597e00e8fb4dc6895e3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L196.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1854,
+      "row_id": "batch-123.md:f79118ecf257:1/P3-3",
+      "lesson": "L189 / L193",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "تصحيح سريع لرسالة البداية: الدروس دي من **«كتاب ربي علّمني»**، مش «لا ريب فيه». **L189 لم أجد له صفحة أو ملف درس أو قيدًا في [فهرس المكتبة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/assets/js/library.js) على GitHub**؛ تخطّيته من غير احتسابه وراجعت L193 بدلًا منه.",
+      "status": "non_executable_context",
+      "decision": "تنبيه فهرسي لا رقعة له: L193 من «كتاب ربي علمني» بحسب الصفحة، وL189 مستبعد من الحصر أصلًا وفق قائمة الدروس الغائبة.",
+      "evidence_lessons": [
+        "L193"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1855,
+      "row_id": "batch-123.md:f79118ecf257:1/P5-5",
+      "lesson": "L190 / L191 / L193",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية:** L193 فيه مقتطف يقول إن النفاق نوعان ثم يذكر الاعتقادي فقط. وفي L190 درس بركة القرآن يعرض فائدتين من درس العدل. في المقابل، **اتشال إقحام آية العنكبوت من الحديث القدسي في بطاقة L191**.",
+      "status": "closed_no_new_edit",
+      "decision": "اكتمل نوعا النفاق في 665؛ صارت فائدتا L190 محليتين؛ «يا عبادي» متصلة في بطاقة L191 وفي المتن.",
+      "evidence_lessons": [
+        "L190",
+        "L191",
+        "L193"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1856,
+      "row_id": "batch-123.md:f79118ecf257:8",
+      "lesson": "L190",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [فائدتا العدل والقصد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L190/index.html#L52) تطابقان [L191](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L66) و[خاتمته](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L67). واحدة فقط من الثلاث الظاهرة تخص درس القرآن، مع أن [ملف L190](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L190.json) فيه بطاقتان محليتان معتمدتان.",
+      "status": "closed_no_new_edit",
+      "decision": "HTML وcards يعرضان فائدتين محليتين عن القرآن؛ لا تظهر فائدتا العدل والقصد في L190.",
+      "evidence_lessons": [
+        "L190",
+        "L191"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1857,
+      "row_id": "batch-123.md:f79118ecf257:9",
+      "lesson": "L190",
+      "original_location": "المقتطف 659",
+      "report": "2. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L190/index.html#L64) يطبع «إلى هذا الكتاب العزيز **إلى ألّا** نحرم خيره»، و[المقتطف 659](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L190.json) يحمل نفس الوصلة المكسورة. فصل الجملتين يحل الإشكال، لكن لا أعيّن لفظًا بدلها من غير سماع.",
+      "status": "listening",
+      "decision": "sec[0][1] ما زال «إلى هذا الكتاب العزيز إلى أَلَّا نحرم»، وcards[1].q يعرض «إلى إِلَّا نحرم»؛ مقتطف 659 غير موجود في ls الحالية. لا توحّد الطبقات بتخمين الوصلة.",
+      "evidence_lessons": [
+        "L190"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1858,
+      "row_id": "batch-123.md:f79118ecf257:10",
+      "lesson": "L190",
+      "original_location": "المقتطف 7590",
+      "report": "3. في [شاهد «والقرآن الحكيم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L190/index.html#L64) المرجع صحيح في السطر، **يس: 2**، لكنه غائب من قائمة الشواهد؛ [المقتطف 7590](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L190.json) يحفظ الآية بلا اسم السورة أو الرقم. العزو يحتاج ينتقل مع الآية عند نشر المقتطف. [يس: 2](https://quran.com/36/2)",
+      "status": "structural",
+      "decision": "يس:2 مثبتة في المتن وفي قائمة الشواهد في HTML الحالي. مقتطف 7590 يحمل الآية بلا عزو؛ أرفق حقل عزو يس:2 عند العرض المستقل دون تغيير حقل نص الآية.",
+      "evidence_lessons": [
+        "L190"
+      ],
+      "comparison_refs": [
+        "https://quran.com/36/2"
+      ]
+    },
+    {
+      "original_row": 1859,
+      "row_id": "batch-123.md:f79118ecf257:11",
+      "lesson": "L190",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [القسم المعنون «الإقبال يورث الهداية والعزة»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L190/index.html#L65) لا يحتوي إلا على الدعاء المقطوع عند واو. الكلام المطابق للعنوان في آخر القسم السابق؛ موضع العنوان والخاتمة يحتاجان مراجعة منفصلة.",
+      "status": "partial",
+      "decision": "موضوع الإقبال وعزته في خاتمة sec[0][1] لا في sec[1] الذي لا يضم إلا دعاءً ينتهي بواو. انقل العنوان إلى موضع الكلام، والسماع لازم لتتمة الدعاء.",
+      "evidence_lessons": [
+        "L190"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1860,
+      "row_id": "batch-123.md:f79118ecf257:14",
+      "lesson": "L191",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلحت بطاقة الحديث القدسي:** [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L191/index.html#L56) كانت تُدخل آية من العنكبوت بعد «يا» داخل الحديث؛ الآن [البطاقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L52) تعرض «يا عبادي» متصلة، وتطابق [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L67). [مسلم، حديث تحريم الظلم](https://sunnah.com/muslim:2577a)",
+      "status": "closed_no_new_edit",
+      "decision": "متن الحديث القدسي والبطاقة المحلية يعرضان «يا عبادي» دون دخيل من العنكبوت.",
+      "evidence_lessons": [
+        "L191"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2577a"
+      ]
+    },
+    {
+      "original_row": 1861,
+      "row_id": "batch-123.md:f79118ecf257:15",
+      "lesson": "L191",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلحت قائمة الفوائد،** من خمس فيها مواد خارجية إلى ثلاث محلية. لكن [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L191.json) يحتفظ ببطاقتين مخفيتين عن المسارعة والأوبة، تقابلان [موضوع L192](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L63) و[عبارته](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L65). التصحيح في العرض لا يعني أن النسبة القديمة اختفت من الملف.",
+      "status": "disposition",
+      "decision": "الفوائد الظاهرة ثلاث محلية. بطاقتا المسارعة والأوبة مخفيتان في L191 ولهما سياق مختلف في L192؛ إبقاؤهما خارج إعادة التنشيط، ولا يُعدّ تشابه السياق إذنًا بنقلهما.",
+      "evidence_lessons": [
+        "L191",
+        "L192"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1862,
+      "row_id": "batch-123.md:f79118ecf257:16",
+      "lesson": "L191",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [بداية الشرح](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L65) فيها «قال الله سبحانه وتعالى، المؤمن عدل حتى على نفسه». دي عبارة الشرح، لا لفظ آية. [موضع الاستشهاد نفسه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L65) يورد المائدة: 8 لاحقًا؛ والنساء: 135 شاهد مستقل إن أُريد توثيق العدل على النفس والقريب. لا يُضاف إلى التفريغ على أنه مما تلاه الشيخ. [النساء: 135](https://quran.com/4/135) · [المائدة: 8](https://quran.com/5/8)",
+      "status": "structural",
+      "decision": "لا تُعرض «المؤمن عدل حتى على نفسه» كاقتباس قرآني؛ اجعل الانتقال تحريرياً واضحًا قبل آية المائدة:8. النساء:135 شاهد مستقل للحاشية إن أضيف لا للمنطوق. لا يُخمن ما بعد «قال الله».",
+      "evidence_lessons": [
+        "L191"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/135",
+        "https://quran.com/5/8"
+      ]
+    },
+    {
+      "original_row": 1863,
+      "row_id": "batch-123.md:f79118ecf257:17",
+      "lesson": "L191",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [«وإذا خاصم فجر»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L191/index.html#L66) معزوّ للبيهقي وحده، وهو موجود أيضًا في البخاري. وأما «مسلم 6572» عند الحديث القدسي، فلا أعدّ اختلاف الرقم وحده خطأً؛ إدراج مرجع مسلم **2577** مع تحديد الترقيم يسهّل التحقق. [البخاري 34](https://sunnah.com/bukhari:34) · [مسلم 2577](https://sunnah.com/muslim:2577a)",
+      "status": "structural",
+      "decision": "أضف مقابلة البخاري 34 وترقيم مسلم 2577 في حاشية مراجعة، ولا تعد رقم 6572 خطأً لمجرد اختلاف نظام الترقيم أو تحذف عزو البيهقي.",
+      "evidence_lessons": [
+        "L191"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:34",
+        "https://sunnah.com/muslim:2577a"
+      ]
+    },
+    {
+      "original_row": 1864,
+      "row_id": "batch-123.md:f79118ecf257:20",
+      "lesson": "L192",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتشالت الفوائد الخارجية الأربع** اللي كانت ظاهرة في [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L192/index.html#L51)، والصفحة الآن بلا فوائد معروضة. فيه [مقتطف محلي 663](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L192.json) عن الرجوع بعد التقصير، يصلح للمراجعة قبل اعتماده بدل إعادة البطاقات الخارجية.",
+      "status": "disposition",
+      "decision": "لا فوائد ظاهرة؛ البطاقتان الدخيلتان في البيانات مخفيتان، فلا تُستعادان. المقتطف المحلي 663 موجود؛ ينتهي بجملة تمهيدية للآية ويحتاج استكمال السياق قبل اعتماد مستقل.",
+      "evidence_lessons": [
+        "L192"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1865,
+      "row_id": "batch-123.md:f79118ecf257:21",
+      "lesson": "L192",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [مقطع «يوم كله لله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L53) ينتهي في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L192.json) وسط كلمة **«أن يز»**. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L67) يكمل «أن يزيد شيئًا» ثم يشرح معنى الاحتساب. الخلل في مادة المقطع، مش مجرد علامة الحذف في المعاينة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف في الصفحة وreels[0] يتجاوز «أن يزيد شيئًا» إلى الاحتساب في العمل والنوم والأكل والمشرب.",
+      "evidence_lessons": [
+        "L192"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1866,
+      "row_id": "batch-123.md:f79118ecf257:22",
+      "lesson": "L192",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [تخريج «وفي بضع أحدكم صدقة»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L67) يكرر «أحمد» ويضع رقمين متجاورين بلا تمييز. اللفظ ثابت في **مسلم 1006** و**أحمد 21473**؛ يُكتفى بالمراجع المحققة أو يُبيَّن أي رواية يقصدها كل رقم. [مسلم](https://sunnah.com/muslim:1006) · [أصل رواية أحمد](<https://dorar.net/h/CzvVq8W3?osoul=1&amp;utm_source=chatgpt.com>)",
+      "status": "closed_new_confirmed",
+      "decision": "المتن الحالي يذكر أحمد مرة لكن الرقمين متجاوران بلا فاصل. كلا الرقمين ثابت في مسند أبي ذر بطريقين، ويشتملان على اللفظ، فلا يُحذف أي منهما.",
+      "evidence_lessons": [
+        "L192"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1006",
+        "https://dorar.net/h/OBQkOtbu/osoul",
+        "https://dorar.net/h/akhf2hus/osoul"
+      ],
+      "proposals": [
+        {
+          "scope": "L192 sec[2][1] · العزو التحريري فقط",
+          "before": "(رواه مسلم 1006 وأحمد 21482 21473)",
+          "after": "(رواه مسلم 1006، وأحمد 21482 و21473)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1867,
+      "row_id": "batch-123.md:f79118ecf257:23",
+      "lesson": "L192",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [آخر فقرة الافتتاح](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L62) يقف عند «وفيها.»، و[التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L192/index.html#L63) تبدأ «وإلى العمل الجاد». الوصلة مكسورة في المتن، وفي الفقرة نفسها «فاستبقوا الخيرات» مكررة مرة بعزو ومرة بلا عزو. الأول يحتاج سماعًا، والتكرار يُحفظ إن كان مقصودًا في الإلقاء. [البقرة: 148](https://quran.com/2/148)",
+      "status": "listening",
+      "decision": "«وفيها. وإلى العمل الجاد» ما زالت بلا وصل واضح. تكرار شاهد البقرة 148 باقٍ مع عزو كل مرة؛ لا تُزال إعادة قد تكون من الكلام قبل السماع.",
+      "evidence_lessons": [
+        "L192"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/148"
+      ]
+    },
+    {
+      "original_row": 1868,
+      "row_id": "batch-123.md:f79118ecf257:26",
+      "lesson": "L193",
+      "original_location": "المقتطف 665",
+      "report": "1. [المقتطف 665](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L193.json) يقول **«النفاق نوعان»** ويذكر الاعتقادي ثم ينتهي. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L193/index.html#L71) يكمل بالنفاق العملي الأصغر. لازم يفضل الفرق ظاهرًا في أي اقتطاع مستقل؛ وإلا القارئ ممكن يحمل الوعيد المذكور للأول على الثاني.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 665 يذكر الاعتقادي ووعيده ثم يصرح بالنفاق العملي الأصغر، كما يفصله المتن.",
+      "evidence_lessons": [
+        "L193"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/145"
+      ]
+    },
+    {
+      "original_row": 1869,
+      "row_id": "batch-123.md:f79118ecf257:27",
+      "lesson": "L193",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **الأربع فوائد الظاهرة ليست من المتن.** ثبت أن أول فقرة عن الصبر تقابل [L194](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L194/index.html#L72)، وأن بطاقة نزول سورة الصف تقابل [L2016](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L2016/index.html#L72). وبطاقة شرح «أولي الأيدي والأبصار» أيضًا لا توجد في متن درس النفاق، حتى لو أمكن الانتفاع بها في بابها.",
+      "status": "closed_no_new_edit",
+      "decision": "لا فوائد معروضة ولا بطاقات مخزنة في L193. فوائد الصبر المحلية ظاهرة في L194؛ لا تعاد البطاقات الخارجية.",
+      "evidence_lessons": [
+        "L193",
+        "L194"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1870,
+      "row_id": "batch-123.md:f79118ecf257:28",
+      "lesson": "L193",
+      "original_location": "الحاشية [11] | الحاشية [12]",
+      "report": "3. [القراءة في الجمعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L193/index.html#L69): الحاشية [11] تميّز رواية الجمعة والمنافقون عن رواية الأعلى والغاشية، والحاشية [12] تبيّن أن التعليل للتحذير من النفاق من شرح الشيخ. لكن وصل «ليذكّرنا» مباشرة بعد ذكر السورتين الأخيرتين يوهم أن التعليل لهما أو من الحديث. يُفصل الشرح عن الخبر. [مسلم 879](https://sunnah.com/muslim:879) · [مسلم 878](<https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=2&amp;mainId=13937&amp;utm_source=chatgpt.com>)",
+      "status": "structural",
+      "decision": "الحاشيتان 11 و12 تميزان أصل الخبر وشرح الشيخ. في sec[1][1] بعد «الأعلى والغاشية» افصل شرح «ليذكرنا» بصريًا، واربط التعليل في التعليق بقراءة المنافقون دون تغيير لفظ الشيخ.",
+      "evidence_lessons": [
+        "L193"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:879",
+        "https://sunnah.com/muslim:878a"
+      ]
+    },
+    {
+      "original_row": 1871,
+      "row_id": "batch-123.md:f79118ecf257:29",
+      "lesson": "L193",
+      "original_location": "الحاشية [14]",
+      "report": "4. [«آية المنافق ثلاث»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L193/index.html#L71): لفظ الخصال الثلاث موافق لرواية البخاري، لكن الحاشية [14] تقطع الحديث بعد «ثلاث» وقبل الخصال، والتخريج مكرر بعدها. تكفي علامة واحدة بعد اكتمال الحديث، مع بيان ترقيم مسلم. [البخاري 33](https://sunnah.com/bukhari:33) · [مسلم 59](https://sunnah.com/muslim:59a)\n\nمراجعة GitHub فقط، من غير تعديل أو اختبار أو دمج. التالي **L194–L197**.",
+      "status": "structural",
+      "decision": "HTML يحشر data-fn=14 بعد «ثلاث» قبل الخصال، مع العزو بعد النص. انقل العلامة إلى بعد قفل الاقتباس واترك بيان ترقيم مسلم في تعليق واحد.",
+      "evidence_lessons": [
+        "L193"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:33",
+        "https://sunnah.com/muslim:59a"
+      ]
+    },
+    {
+      "original_row": 1872,
+      "row_id": "batch-124.md:634f0a2a1f9e:1/P3-3",
+      "lesson": "L195 / L196",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر: L196 فيه حاشية توسّع معنى الكلام إلى «الله لم ينهَ عن عقوق الوالدين»، بينما الشيخ بيتكلم عن صياغة آية معيّنة: أمرت بالإحسان ولم تكتفِ بالنهي عن العقوق.** وفي L195 المتن يقطع جملة «فإذا صبر وكبح جماح هواه» قبل جوابها، والعنوان ينسب كبح الهوى لليقين بدل الصبر.",
+      "status": "partial",
+      "decision": "حاشية L196 الظاهرة قيدت الحكم بالآية والإحسان كما هو المطلوب. في L195 العنوان يربط كبح الهوى باليقين خلاف متن الفقرة؛ صحّح العنوان فقط. جواب «فإذا صبر وكبح» ما زال غير ظاهر في المتن؛ سماع مستقل.",
+      "evidence_lessons": [
+        "L195",
+        "L196"
+      ],
+      "comparison_refs": [
+        "https://quran.com/6/151"
+      ],
+      "proposals": [
+        {
+          "scope": "L195 sec[1][0] · العنوان فقط؛ التتمة سماع",
+          "before": "أئمة بالصبر وكبح الهوى باليقين",
+          "after": "بالصبر تُكبح الشهوات، وباليقين تُدفع الشبهات",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1873,
+      "row_id": "batch-124.md:634f0a2a1f9e:6",
+      "lesson": "L194",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **الأربع فوائد المعروضة من خارج المتن:** [أول اثنتين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L194/index.html#L53) من [L195](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L195/index.html#L65)، و[مقاصد الأنفال](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L194/index.html#L55) لها نظير حرفي في [L1986](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L1986/index.html#L77)، و[خبر المستنصر بموسى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L194/index.html#L57) يطابق [L1815](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L1815/index.html#L126). في المقابل، [ملف L194](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L194.json) يحفظ فائدتين محليتين معتمدتين؛ وتظهر عبارتهما تحت [L193](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L193/index.html#L53).",
+      "status": "closed_no_new_edit",
+      "decision": "في L194 فائدتان محليتان من المتن؛ لا تظهر الفوائد الأربع الخارجية. ولا تظهر فائدتا L194 في موارد L193 الحالية.",
+      "evidence_lessons": [
+        "L194",
+        "L193"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

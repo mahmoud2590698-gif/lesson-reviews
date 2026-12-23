@@ -1,0 +1,482 @@
+{
+  "round": "pending-review",
+  "batch": 80,
+  "base_review_head": "d9b419cb3bf7f5d51b789f41a777aab88f35fe90",
+  "observed_utc": "2026-12-16T19:12:34.740569+00:00",
+  "first_original_row": 2566,
+  "last_original_row": 2592,
+  "reviewed": 25,
+  "closed": 18,
+  "partial": 7,
+  "listening": 0,
+  "non_executable_context": 0,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 2593,
+  "evidence_by_lesson": {
+    "L359": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L359/",
+        "sha256": "f08ed9580f455afde6914e85a3bca2b7c7097b9b4e8770c0b6a42c4243a00798"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L359.json",
+        "sha256": "9dd8cc368d5846ab839810224a362c27aaf01f5cd13d2cf5351d428f08fa29f0"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L359.json",
+        "sha256": "f57896b6567e89fdf02a7035f2d97c9cf4a69e44df3ba6f13d95d0fa4735c3f8"
+      }
+    },
+    "L360": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L360/",
+        "sha256": "58b9fa6987f10b4dd1f1a9745b0fcb0973168485aee22fb70d3576d3f77cb7fd"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L360.json",
+        "sha256": "ce80e75cde4f32828ffaa4b002682e850b2588c8b2cfa478fe463fb3d60c5594"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L360.json",
+        "sha256": "a76b908688dfc37592879e765c7c55be96fc212cd8b8d6fae5c3a8c256cd9e28"
+      }
+    },
+    "L361": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L361/",
+        "sha256": "7b969e5e870669bb5d1b25ea9b6e57dc24c7529eb4d9d9f896fde74b7b55ec59"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L361.json",
+        "sha256": "a782dfda1a7e692511d8c5cac071479a70636cc8b9575a5053343fe6ed335a10"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L361.json",
+        "sha256": "bf69ac023131de19d127608f649bf8292fd1b07ad924e9035dd61c1300dfe248"
+      }
+    },
+    "L362": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L362/",
+        "sha256": "a2462feeb9ece5c44f380d10b2af8ea10d80922664f17b7709f68896520ef94f"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L362.json",
+        "sha256": "d08a07db05eeda1d10f374b13f20eb1a3b38715b319f9965e408152a6fc4ed77"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L362.json",
+        "sha256": "1e5ec9d8b52893c947e857121a4b1c335489e13d6f45d4806a99e6c1a918e0e2"
+      }
+    },
+    "L363": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L363/",
+        "sha256": "7a35ca6900436f6431adc39e8faecaf7f080b0b0046a6da850253a665faa719f"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L363.json",
+        "sha256": "6ef4f26d5e3ab84220e7be88b127c6fc321d5e1e33319c3b51a5fb07f8ec5a16"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L363.json",
+        "sha256": "20c8662a0c2dc6d392ed560e91ad7295c7524a036c8bb1be5f612cb49896b255"
+      }
+    },
+    "L364": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L364/",
+        "sha256": "2545ad59e37fd58e3e263eb624be8a20ddc28000c0f5c54a311a38b233156365"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L364.json",
+        "sha256": "02a498dc4d0ecccef91d776cf6520b0b619c299ab84e9ea9220496fb343b7ad6"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L364.json",
+        "sha256": "473aed2ebe5e63c753c692c1f2bde27b413b623552fabaa8ead83ac4b18ab8e7"
+      }
+    },
+    "L365": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L365/",
+        "sha256": "8a9dac4edb47573a100683a2a2b2723ae1ef77356aae9935b0b9cef3f9dfef99"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L365.json",
+        "sha256": "446119ecfeb3bd6f3b97ebed2821e0d33016a30b148f523445aa576ab0895cc3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L365.json",
+        "sha256": "42dc6c8d0f48b33065e9e758f95300accbf4eb1c918cd0b24fd7c43e431d4bfb"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2566,
+      "row_id": "batch-164.md:dffcdc531700:22",
+      "lesson": "L359",
+      "original_location": "https://drmohamedhamed.com/lesson/L359/#sec-4",
+      "report": "3. **علامة [9] وسط لفظ الحديث:** تظهر بين «الدين» و«النصيحة» في المرة الثالثة. تُنقل بعد إغلاق الاقتباس. [موضع الحديث](https://drmohamedhamed.com/lesson/L359/#sec-4) · [مسلم 55a](https://sunnah.com/muslim:55a)",
+      "status": "structural",
+      "decision": "المتن الخام يصل «الدين النصيحة»؛ العرض يحقن علامة 9 بين الكلمتين في التكرار الثالث. تُنقل المرساة بعد غلق الاقتباس؛ لا استبدال تفريغ.",
+      "evidence_lessons": [
+        "L359"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:55a"
+      ]
+    },
+    {
+      "original_row": 2567,
+      "row_id": "batch-164.md:dffcdc531700:23",
+      "lesson": "L359",
+      "original_location": "الوصف الثاني",
+      "report": "4. **وصفان بعنوانين مختلفين ونص واحد حرفيًا:** «أنواع الصبر الثلاثة» و«الصبر أمام الشبهات والشهوات» لهما نفس الوصف، وينتهيان عند «الصبر عن الم». الوصف الثاني لا يصل أصلًا إلى الفرق بين الشبهات والشهوات الذي يشرحه المتن. [النصان المنشوران](https://drmohamedhamed.com/data/l/L359.json)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصفان مختلفان في البيانات، أحدهما يبلغ الأنواع الثلاثة والآخر يصرّح بالفرق بين الشبهات والشهوات.",
+      "evidence_lessons": [
+        "L359"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2568,
+      "row_id": "batch-164.md:dffcdc531700:26",
+      "lesson": "L360",
+      "original_location": "https://drmohamedhamed.com/lesson/L360/#sec-4",
+      "report": "1. **«واقترب» تحولت إلى «وقتا» في الخاتمة:** أول إعادة تطبع «كلا لا تطعه واسجد وقتا»، ثم تتكرر «وقتًا» في الشرح. الشاهد الكامل في الصفحة سليم؛ المطلوب تصحيح الإعادات، مش تعديل الشاهد السليم. [موضع الخاتمة](https://drmohamedhamed.com/lesson/L360/#sec-4) · [العلق: 19](https://quran.com/96/19)",
+      "status": "partial",
+      "decision": "الإعادة الأولى صارت «واسجد واقترب»، والآية سليمة. بقي «أقبل على ربك وقتًا اسجد» في الشرح، وإحالة دخيلة قرب «لا تطيحه» في موضع آخر من الفقرة؛ يحتاج اللفظ سماعًا ولا تعمَّم رقعة الآية.",
+      "evidence_lessons": [
+        "L360"
+      ],
+      "comparison_refs": [
+        "https://quran.com/96/19"
+      ]
+    },
+    {
+      "original_row": 2569,
+      "row_id": "batch-164.md:dffcdc531700:27",
+      "lesson": "L360",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **تخريج بدء الوحي متكرر وغير واضح:** يظهر «البخاري 6982» ثلاث مرات، ثم «والبخاري والبخاري». وعند «ثم يرجع إلى خديجة» تُذكر إحالة «مسلم 403» بلا نظام ترقيم؛ اللفظ نفسه موجود مباشرةً في **مسلم 160a**. [مسلم 160a](https://sunnah.com/muslim:160a) · [البخاري 3](https://sunnah.com/bukhari:3)",
+      "status": "closed_no_new_edit",
+      "decision": "البخاري 6982 يظهر مرة في تخريج «الليالي ذوات العدد»، وإحالة خديجة تُبيّن مسلم 160a و403 ترقيمًا آخر.",
+      "evidence_lessons": [
+        "L360"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:160a",
+        "https://sunnah.com/bukhari:3"
+      ]
+    },
+    {
+      "original_row": 2570,
+      "row_id": "batch-164.md:dffcdc531700:28",
+      "lesson": "L360",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **«أقرأ» تغيّر صيغة الأمر في حديث بدء الوحي:** أول قول للملك مطبوع «أقرأ» بدل «اقرأ»، ثم تتكرر «ما أنا بقارئ» في الحوار الأول. الخلل نفسه انتقل إلى المقتطف **3279**. [البخاري 3](https://sunnah.com/bukhari:3) · [المقتطف](https://drmohamedhamed.com/data/ls/L360.json)",
+      "status": "partial",
+      "decision": "الأمر «اقرأ» استقام في المتن والفائدة 3279. بقي تكرار جواب «ما أنا بقارئ» في الموضع الأول فيهما؛ يُفصل النص المنقول عن الإعادة ولا تحذف من التفريغ دون سماع.",
+      "evidence_lessons": [
+        "L360"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3"
+      ]
+    },
+    {
+      "original_row": 2571,
+      "row_id": "batch-164.md:dffcdc531700:29",
+      "lesson": "L360",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **في قصة أبي جهل:** اللفظ المحقق في مسلم هو «لخندقًا من نار وهولًا وأجنحةً»؛ الصفحة تعرض قبله صيغة بلا «من نار» وبجمع «أهوالًا»، ثم تعرض صيغة ثانية من غير عزو مستقل. وفي المقابل، الخطأ القديم «فليدعو» **غير موجود** في الشاهد الحي؛ الظاهر الآن «فليدعُ ناديه». [مسلم 2797](https://sunnah.com/muslim:2797) · [العلق: 17](https://quran.com/96/17)\n\nدي إعادة فحص لأربع صفحات من النسخة الحية، مش زيادة في عدد الصفحات المختلفة. ما نسبتّش الأخطاء لتصحيح جديد من غير مقارنة تاريخية، ولا حكمت على التسجيل من النص. **لا تعديل ولا اختبار ولا دمج. التالي L361–L364.**",
+      "status": "partial",
+      "decision": "الشاهد القرآني سليم؛ سياق أبي جهل ما زال يعرض صيغتين مع «أهوالًا». يُوثق لفظ مسلم وحده في التخريج، ولا تبدّل الرواية الأولى أو كلام الشيخ آليًا.",
+      "evidence_lessons": [
+        "L360"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2797",
+        "https://quran.com/96/17"
+      ]
+    },
+    {
+      "original_row": 2572,
+      "row_id": "batch-165.md:d96173d0690b:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف لإعادة المقابلة، لا يضيف دروسًا إلى حصر الجولة الحالية. كان العدّ المبلّغ عنه آنذاك 291 صفحة مختلفة، وكان الفهرس في تلك الرسالة يذكر 2409؛ يُستخدم المقام 2408 في التذييل وفق قالب سجل المراجعات.",
+      "status": "disposition",
+      "decision": "قيد أرشيفي للحصر التاريخي، لا رقعة.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2573,
+      "row_id": "batch-165.md:d96173d0690b:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأولوية: **الفجر تطبع ٧٬٠٠٠ زمام بدل ٧٠٬٠٠٠ في حديث مسلم، والفاتحة تدمج آية من الزمر داخل دعاء افتتاح قيام الليل.** الاتنين أخطاء في النص المنشور، مش مجرد تنسيق.",
+      "status": "disposition",
+      "decision": "ملخص أولويات، لا يعد موضعًا مستقلًا ولا يغلق صف عدد الأزمّة غير الوارد في هذه الشريحة.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2574,
+      "row_id": "batch-165.md:d96173d0690b:8",
+      "lesson": "L361",
+      "original_location": "https://drmohamedhamed.com/lesson/L361/#sec-6",
+      "report": "1. **دعاء قيام الليل اتخلط بآية الزمر.** بعد «اللهم رب جبرائيل وميكائيل وإسرافيل» يطبع المتن الآية ابتداءً من «قل اللهم»، ثم يكرر «فيما كانوا فيه يختلفون». في مسلم الدعاء متصل: بعد أسماء الملائكة يأتي «فاطر السماوات والأرض» من غير «قل اللهم» ومن غير تكرار الخاتمة. [المتن](https://drmohamedhamed.com/lesson/L361/#sec-6) · [مسلم 771a](https://sunnah.com/muslim:771a) · [الزمر: 46](https://quran.com/39/46)",
+      "status": "closed_no_new_edit",
+      "decision": "دعاء الافتتاح متصل بعد أسماء الملائكة بـ«فاطر السماوات والأرض» وبخاتمة واحدة، ولا إقحام لـ«قل اللهم».",
+      "evidence_lessons": [
+        "L361"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:771a",
+        "https://quran.com/39/46"
+      ]
+    },
+    {
+      "original_row": 2575,
+      "row_id": "batch-165.md:d96173d0690b:9",
+      "lesson": "L361",
+      "original_location": "https://drmohamedhamed.com/lesson/L361/#sec-1",
+      "report": "2. **شرح الشيخ دخل بين علامتي الحديث القدسي.** الاقتباس حول «حمدني عبدي» يشمل «وتأمل هذه الكلمة» و«نسأل الله أن يجعلنا من الخاشعين». تُفصل إجابات الحديث عن الشرح والدعاء؛ القارئ الحالي لا يقدر يميز الحدود من الاقتباس وحده. [المتن](https://drmohamedhamed.com/lesson/L361/#sec-1) · [مسلم 395a](https://sunnah.com/muslim:395a)",
+      "status": "closed_new_confirmed",
+      "decision": "اغلق اقتباس قول العبد عند «العالمين» ثم فُصل عنه جواب الحديث والشرح بعلامات الترقيم، دون تغيير كلام الشيخ أو زيادة لفظ الحديث. هذا اقتراح لتفريغ موضع واحد.",
+      "evidence_lessons": [
+        "L361"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:395a"
+      ],
+      "proposals": [
+        {
+          "scope": "L361 sec[1][1] (quotation boundary only)",
+          "before": "تقول «الحمد لله رب العالمين يجيبك الله «حمدني عبدي».",
+          "after": "تقول: «الحمد لله رب العالمين»، يجيبك الله: «حمدني عبدي».",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2576,
+      "row_id": "batch-165.md:d96173d0690b:10",
+      "lesson": "L361",
+      "original_location": "الحاشية [3]",
+      "report": "3. **شاهد العلق ناقص في الحاشية [3].** المتن يورد الآيات ١–٥ كاملة، لكن قائمة الشواهد تعرض الآية الأولى فقط مع بقاء العزو إلى ١–٥. يُستكمل نص الشاهد بدل تغيير عزو المتن الصحيح. [العلق: ١–٥](https://quran.com/96/1-5)",
+      "status": "partial",
+      "decision": "لقائمة الشواهد وصف ظاهر مختصر بآية 1 مع مدى 1–5، وفي الحقل الثاني الآيات الخمس. المطلوب مطابقة الوصف المعروض وضبط تكرار فتحة «خلقََ» في حقل الشاهد، لا تغيير التفريغ.",
+      "evidence_lessons": [
+        "L361"
+      ],
+      "comparison_refs": [
+        "https://quran.com/96/1-5"
+      ]
+    },
+    {
+      "original_row": 2577,
+      "row_id": "batch-165.md:d96173d0690b:11",
+      "lesson": "L361",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«مقاصد الفاتحة الثلاثة» لا تسرد الثلاثة في الوصف.** النص المحفوظ يتوقف عند بداية الأول، وسط كلمة، بينما الدرس يكمل الطريق والجزاء. [الوصف المنشور](https://drmohamedhamed.com/data/l/L361.json)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف المقطع يسرد المقاصد الثلاثة صراحة: التعريف بالله ثم الطريق ثم الجزاء.",
+      "evidence_lessons": [
+        "L361"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2579,
+      "row_id": "batch-165.md:d96173d0690b:15",
+      "lesson": "L362",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **وصف «العطاء ليس دائمًا كرامة» ينتهي قبل الرد.** النص المحفوظ يورد قول الإنسان «ربي أهانن»، ثم يقف عند «لم يحص…» قبل «كلا» والشرح الذي يردّ على هذا المقياس. لازم الرد يفضل ملازمًا للقول المنقوض لو الوصف هيتقرأ وحده. [الوصف](https://drmohamedhamed.com/data/l/L362.json) · [الفجر: ١٥–١٧](https://quran.com/89/15-17)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف العطاء يبلغ «كلا» ويصرح بفساد المقياس، فلا ينتهي عند القول المنقوض.",
+      "evidence_lessons": [
+        "L362"
+      ],
+      "comparison_refs": [
+        "https://quran.com/89/15-17"
+      ]
+    },
+    {
+      "original_row": 2580,
+      "row_id": "batch-165.md:d96173d0690b:16",
+      "lesson": "L362",
+      "original_location": "https://drmohamedhamed.com/lesson/L362/#sec-7",
+      "report": "3. **بطاقة «حقيقة النفس المطمئنة» عنوانها لا يطابق متنها.** المعروض يتكلم عن العطاء الدنيوي وما عند الله للمتقين. تعريف النفس المطمئنة ووصفها موجودان فعلًا في أول القسم الأخير؛ إمّا يؤخذ النص من هناك أو يُعاد تسمية البطاقة. [موضع التعريف](https://drmohamedhamed.com/lesson/L362/#sec-7)",
+      "status": "structural",
+      "decision": "عنوان البطاقة لا يطابق نص العطاء. يُنقل انتقاء البطاقة فقط إلى القسم الأخير حيث تعريف النفس الراضية المطيعة المستجيبة أو يطابق العنوان النص الحالي.",
+      "evidence_lessons": [
+        "L362"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2581,
+      "row_id": "batch-165.md:d96173d0690b:17",
+      "lesson": "L362",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«معنى قدمت لحياتي» يعد باحتمالين ويقف قبل الثاني.** الوصف يعرض أول معنى ثم ينقطع وسط الشرح. يا إما يكمل الوجهين من المتن، يا إما يكتفي بواحد من غير أن يعد القارئ باثنين. [الوصف المحفوظ](https://drmohamedhamed.com/data/l/L362.json)",
+      "status": "partial",
+      "decision": "زالت نهاية الكلمة المبتورة لكن الوصف ما زال يعد باحتمالين ويشرح الأول فقط؛ يُستكمل من المتن في حقل الوصف، لا تُنشأ رقعة للمتن.",
+      "evidence_lessons": [
+        "L362"
+      ],
+      "comparison_refs": [
+        "https://quran.com/89/24"
+      ]
+    },
+    {
+      "original_row": 2582,
+      "row_id": "batch-165.md:d96173d0690b:20",
+      "lesson": "L363",
+      "original_location": "https://drmohamedhamed.com/lesson/L363/#sec-6",
+      "report": "1. **آية المجادلة انكسرت عند الكلمة اللي عليها المثال.** المطبوع ﴿قد سمع الله قول التي﴾ ثم «تج أدلك في زوجها» خارج الاقتباس. الصواب إبقاء **«تجادلك في زوجها»** متصلة داخل الشاهد؛ دي العبارة اللي يقوم عليها شرح نزول القرآن بحسب الوقائع. [المتن](https://drmohamedhamed.com/lesson/L363/#sec-6) · [المجادلة: ١](https://quran.com/58/1)",
+      "status": "closed_no_new_edit",
+      "decision": "«تجادلك في زوجها» متصلة داخل القوس في المتن والبيانات.",
+      "evidence_lessons": [
+        "L363"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/1"
+      ]
+    },
+    {
+      "original_row": 2583,
+      "row_id": "batch-165.md:d96173d0690b:21",
+      "lesson": "L363",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **شاهد الفرقان [6] لا يطابق المدى.** المتن يعزو إلى ١١–١٤ ويغلق القوس عند «لا تدعوا اليوم ثبورًا»، تاركًا تتمة الآية خارجه. وفي قائمة الشواهد يُنقل نص الآية ١١ فقط تحت مدى ١١–١٢. يُصحَّح كل موضع بحسب ما يعرضه. [الفرقان: ١١–١٤](https://quran.com/al-furqan/11-14)",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد المتن يتصل إلى ختام 14 تحت 11–14، وخانة الشاهد المنفرد تعزو نصها إلى 11 فقط. أرقام المرساة ليست فهرس البيانات الخام.",
+      "evidence_lessons": [
+        "L363"
+      ],
+      "comparison_refs": [
+        "https://quran.com/25/11-14"
+      ]
+    },
+    {
+      "original_row": 2584,
+      "row_id": "batch-165.md:d96173d0690b:22",
+      "lesson": "L363",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **البطاقة صحّحت اللفظ والمقتطف لم يتبعها.** في بطاقة «تبارك الذي نزل الفرقان» تظهر «ولا نفعًا» صحيحة، لكن المقتطف الموضوعي **10513** ما زال يعرض «ولا نفعُه». التصحيح المطلوب في المقتطف، مش في البطاقة السليمة. [المقتطف المنشور](https://drmohamedhamed.com/data/ls/L363.json) · [الفرقان: ٣](https://quran.com/25/3)",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 10513 يوافق البطاقة في «ولا نفعًا»؛ لا يُعاد التصحيح.",
+      "evidence_lessons": [
+        "L363"
+      ],
+      "comparison_refs": [
+        "https://quran.com/25/3"
+      ]
+    },
+    {
+      "original_row": 2585,
+      "row_id": "batch-165.md:d96173d0690b:23",
+      "lesson": "L363",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«الرد على دعوى اختلاق القرآن» يعرض الدعوى فقط.** آخر الوصف «أساطير أكاذيب تلقفها محمد»، بينما الجواب موجود في المتن: «قل أنزله الذي يعلم السر…». دي أهم إضافة للمقطع لو هيتشارك بعنوانه الحالي. [الوصف](https://drmohamedhamed.com/data/l/L363.json) · [الفرقان: ٤–٦](https://quran.com/25/4-6)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يكمل الرد بشاهد «قل أنزله الذي يعلم السر» ولا ينتهي عند حكاية الدعوى.",
+      "evidence_lessons": [
+        "L363"
+      ],
+      "comparison_refs": [
+        "https://quran.com/25/4-6"
+      ]
+    },
+    {
+      "original_row": 2587,
+      "row_id": "batch-165.md:d96173d0690b:27",
+      "lesson": "L364",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **ورد النوم نُقل بصورة ناقصة.** المتن والمقتطف **4** يقتصران على المعوذتين في النقل المعزو للبخاري، بينما الرواية تضم **الإخلاص والفلق والناس**. الحاشية تذكر الثلاث بالفعل؛ المطلوب أن يطابقها النقل في المتن والمقتطف أو يُصرَّح بأنه تلخيص. [البخاري 5017](https://sunnah.com/bukhari:5017) · [المقتطف](https://drmohamedhamed.com/data/ls/L364.json)",
+      "status": "partial",
+      "decision": "اللفظ المختصر باقٍ في المتن والفائدة 4، ومصدر البخاري يسرد السور الثلاث. يُفصل تلخيص الشيخ عن الاقتباس الحرفي؛ لا زيادة الإخلاص في التفريغ من غير سماع.",
+      "evidence_lessons": [
+        "L364"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:5017"
+      ]
+    },
+    {
+      "original_row": 2588,
+      "row_id": "batch-165.md:d96173d0690b:28",
+      "lesson": "L364",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **ورد الصباح والمساء فيه تكرار للفلق.** سياق حديث عبد الله بن خبيب يذكر الفلق قبل الإخلاص، ثم يعيد الفلق ويتبعها بالناس. المصدر يجمع **الإخلاص والمعوذتين** من غير إعادة الفلق داخل سرد الورد، والحاشية نفسها تذكره على هذا الوجه. [أبو داود 5082](https://sunnah.com/abudawud:5082)",
+      "status": "closed_no_new_edit",
+      "decision": "السور الثلاث قائمة مرةً واحدة في سرد الورد؛ تكرار «قل» السابق حوار لا تكرار لسورة الفلق.",
+      "evidence_lessons": [
+        "L364"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:5082"
+      ]
+    },
+    {
+      "original_row": 2589,
+      "row_id": "batch-165.md:d96173d0690b:29",
+      "lesson": "L364",
+      "original_location": "https://drmohamedhamed.com/lesson/L364/#sec-5",
+      "report": "4. **«أسباب الوقاية من الحسد» لا يصل لأسباب الوقاية.** الوصف المحفوظ يقف عند نصيحة الحاسد بالرضا، بينما بقية القسم تتوجه لمن يخشى الحسد وتذكر الاستعاذة والصبر والتقوى. الأول علاج للحاسد، والثاني هو اللي يعد به العنوان. [الوصف](https://drmohamedhamed.com/data/l/L364.json) · [موضع الأسباب](https://drmohamedhamed.com/lesson/L364/#sec-5)\n\nما زوّدتش عدّاد الدروس المختلفة لمجرد إعادة الفحص، وما نسبتّش الأخطاء لتصحيح جديد من غير مقارنة تاريخية. **مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L365–L368.**",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف صار يصل إلى الاستعاذة والصبر والتقوى ولا يقتصر على موعظة الحاسد.",
+      "evidence_lessons": [
+        "L364"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2590,
+      "row_id": "batch-166.md:afecd468a69d:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف التقرير التحريري وقت المقابلة الأولى. الحصر في آخر الملف تاريخي، لا يغيّر عداد الجولة الحالية. المواضع غير المحسومة لا تُصحّح دون سماع.",
+      "status": "disposition",
+      "decision": "أرشيف المقابلة الأولى، لا موضع تصحيح مستقل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2591,
+      "row_id": "batch-166.md:afecd468a69d:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أهم نتيجتين: **الفيل** ما زالت تنفي ثبوت الحديث بصيغة أوسع من اللازم. و**القدر** منشورة في صفحتين بمتنين شبه متطابقين وفيديوهين مختلفين؛ مقارنة الصفحتين كشفت حاجات سليمة في واحدة وناقصة في التانية.",
+      "status": "disposition",
+      "decision": "ملخص أولوية؛ لا حكم مستقل على نسختي القدر قبل بنودهما التفصيلية.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2592,
+      "row_id": "batch-166.md:afecd468a69d:8",
+      "lesson": "L365",
+      "original_location": "https://drmohamedhamed.com/lesson/L365/#sec-4",
+      "report": "1. **«ولا ثبت حديث صحيح» تحتاج تقييدًا.** مسلم يثبت أصل الحادثة في خطبة فتح مكة: «إن الله حبس عن مكة الفيل». ده لا يثبت كل تفاصيل قصة أبرهة؛ فالمطلوب التفريق بين ثبوت أصل الحادثة وبين ثبوت تفاصيلها. [المتن](https://drmohamedhamed.com/lesson/L365/#sec-4) · [مسلم 1355a](https://sunnah.com/muslim:1355a)",
+      "status": "partial",
+      "decision": "النفي المطلق باقٍ في الشرح؛ مسلم 1355a يثبت حبس الفيل لا تفاصيل قصة أبرهة. يُوضَّح هذا الفرق في حاشية تحريرية دون تغيير كلام الشيخ أو نسبة تفصيل للمصدر.",
+      "evidence_lessons": [
+        "L365"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1355a"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

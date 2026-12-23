@@ -1,0 +1,493 @@
+{
+  "round": "pending-review",
+  "batch": 87,
+  "base_review_head": "fab7e3aead5a76a0c03e1ed2097a01dece19089f",
+  "observed_utc": "2026-12-16T22:40:40.586985+00:00",
+  "first_original_row": 2748,
+  "last_original_row": 2775,
+  "reviewed": 25,
+  "closed": 18,
+  "partial": 4,
+  "listening": 0,
+  "non_executable_context": 3,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 2777,
+  "evidence_by_lesson": {
+    "L400": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L400/",
+        "sha256": "9489b22139ec01868dfb6c90afbe1a1f965a6efff87f9143cacfa90d6a814b2d"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L400.json",
+        "sha256": "86fa4bc8f13eccc50a71ae1c0a354aef3c593ddf358f37f8435048a195cfb9f7"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L400.json",
+        "sha256": "ac2973dc101e907e31c2222516c41c50c8b791e1ab166d479fcafc4cd5930592"
+      }
+    },
+    "L401": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L401/",
+        "sha256": "f0739c0dee71da05d78ee43a8c369a6b1eda865797880b4ccbc2c4e7b30b72f0"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L401.json",
+        "sha256": "0a22f80665ac4315117e3840e08bbe796f63676e901445fdf30e1a556d3f3daa"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L401.json",
+        "sha256": "f0dcfaf10c2fbdcec61db31dd2d07490de6ae97fb1ae1327a5180d07936d61b2"
+      }
+    },
+    "L402": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L402/",
+        "sha256": "b4e1039fcc02c30f188439a86260bc2ceae4074cfeba5adb3b59ce3a24d38e5b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L402.json",
+        "sha256": "45dd9bf1c878f9e75ba6a6a5e2ebec99f75e06893fd919e4897ce6c2558f1616"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L402.json",
+        "sha256": "b1687b297f436179e1694fcb2c67b174a3919a3ace09cd2aeb2d7a058f19acb9"
+      }
+    },
+    "L403": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L403/",
+        "sha256": "c899f292bf424b4bb4b53a6c9731656951574ce965221634c58cc82f94d6af84"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L403.json",
+        "sha256": "a9e9bfa59f83e300fac512fc53e85389cb0a2ad1985ed2cb94b487c140d53560"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L403.json",
+        "sha256": "f1980548a92cd5d58da808faddf9c1304ff9ed2c6038e19e39c14ed1efd76145"
+      }
+    },
+    "L404": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L404/",
+        "sha256": "08df7864de2de2437f92f0fcb9504f28fe5e6a976d9eb2389dca759b237cb8cb"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L404.json",
+        "sha256": "261c5d3ebabaa2f527a9f1c3f2a5ed8a07a9798de6c7b419468c94f8bae8463f"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L404.json",
+        "sha256": "d1c2061bfd0af9a9a742b8c628644ec78a5a16ad174fa84b51338195b29b7c52"
+      }
+    },
+    "L405": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L405/",
+        "sha256": "02514f7ffab2ee59ad203d9f2e6145237502c256a0422f6d80b17a2e14a1d782"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L405.json",
+        "sha256": "0e3228a3ad98f79192fcea3f85a62bd785fc549913d3d2498edda34e5d5e4f5b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L405.json",
+        "sha256": "884ac8798248b0e5c6d7082748ed99c28ac23ed8bac467678826a83afcc35004"
+      }
+    },
+    "L407": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L407/",
+        "sha256": "687cea2d2a0e03b8c2429ab5e73af960f30d3978b9dcbc5bdbcc32fd1078913b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L407.json",
+        "sha256": "57c7f3e4dc1800d04d7803bbe95d62acf0600d68f3a02c80879951602bc8ce46"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L407.json",
+        "sha256": "032d1ef5ee7c9149bb2e4ea4469ba88113557f58b3eba0b06dbd1540dd31a889"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2748,
+      "row_id": "batch-174.md:19c8289352eb:26",
+      "lesson": "L400",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **تخريج داخل الآية:** «يرثني ويرث من **(رواه الحاكم 4191)** آل يعقوب». تُعاد الآية متصلة، ويُنقل التخريج بعد الأثر الذي يخصّه إذا ثبت موضعه؛ ما يتحطّش وسط ألفاظ الآية. [المتن](https://drmohamedhamed.com/lesson/L400/) · [مريم: ٦](https://quran.com/19/6)",
+      "status": "partial",
+      "decision": "شاهد مريم 5–6 متصل، والحاكم 4191 خارج القوس، لكنه ملتصق بعزو الآية دون بيان أثره. وفي الفقرة نفسها «لأنَّ الأنبياء تورث» يناقض الحديث التالي وتصريح الشرح بميراث العلم؛ يُراجع النفي في التسجيل ولا يضاف من التخمين.",
+      "evidence_lessons": [
+        "L400"
+      ],
+      "comparison_refs": [
+        "https://quran.com/19/5-6",
+        "https://sunnah.com/bukhari:3092"
+      ]
+    },
+    {
+      "original_row": 2749,
+      "row_id": "batch-174.md:19c8289352eb:27",
+      "lesson": "L400",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **حديث أصحاب الشجرة ناقص ومضطرب المتكلّم.** النقل يحذف «إن شاء الله»، ثم يقول «فقالت يا رسول الله قالت حفصة…». في مسلم **أم مبشّر** تنقل الخبر، و**حفصة** هي التي تستشهد بآية الورود، والنبي ﷺ يجيب بآية نجاة المتقين. الأفضل فصل الأدوار ونقل جواب الحديث صراحة بدل إبقائه ضمن إعادة الآيتين. [مسلم 2496](https://sunnah.com/muslim:2496) · [مريم: ٧١–٧٢](https://quran.com/19/71-72)",
+      "status": "closed_no_new_edit",
+      "decision": "في المتن القيد إن شاء الله موجود، وأم مبشر راوية، وحفصة سائلة، وجواب النبي بآية 72 مستقل. اللفظ المعروض نقل مختصر وليس نص مسلم الحرفي؛ لا يعاد تحرير المنطوق بحجة إكماله.",
+      "evidence_lessons": [
+        "L400"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2496",
+        "https://quran.com/19/71-72"
+      ]
+    },
+    {
+      "original_row": 2751,
+      "row_id": "batch-174.md:19c8289352eb:29",
+      "lesson": "L400",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «كل الخلق عبيد للرحمن» لا يصل إلى شاهده.** ينتهي وسط «لقد جئ…» عند إنكار نسبة الولد، قبل ﴿إن كل من في السماوات والأرض إلا آتي الرحمن عبدًا﴾، وهي الآية التي تفي بالعنوان. [الوصف](https://drmohamedhamed.com/data/l/L400.json) · [مريم: ٩٣](https://quran.com/19/93)\n\n**مراجعة للنسخة الحية فقط، بلا تعديل أو اختبار أو دمج. التالي L401–L404.**\n\nتنبيه تحريري: ملاحظة L397 (3) تبقى «سماع»؛ لا يُحذف شيء من التفريغ المنطوق قبل تحقق اللفظ واتخاذ قرار تحريري منفصل.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف الكامل في البيانات يبلغ مريم 93–95. لا تغيير في المتن أو محتوى الفيديو.",
+      "evidence_lessons": [
+        "L400"
+      ],
+      "comparison_refs": [
+        "https://quran.com/19/93-95"
+      ]
+    },
+    {
+      "original_row": 2752,
+      "row_id": "batch-175.md:c53be1a49512:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف تقرير المراجعة المكتمل في 9 ديسمبر 2026، وليس إعادة فحص للنسخة الحالية. الحصر في الختام تاريخي: 404 بعد الدفعة 176، ناقص دروسها الأربعة التالية لهذه الدفعة، ولا يُضاف إلى عداد الجولة الحالية.",
+      "status": "non_executable_context",
+      "decision": "حصر تاريخي، ليس له نص مستهدف.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2753,
+      "row_id": "batch-175.md:c53be1a49512:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر:** في صفحتي سورة نوح، دخلت آيتان من مريم في دعاء الاستعاذة. وفي جزأي هود، حلّت آية خطاب قوم صالح محل كلمة «صالح» في آية ابن نوح. دي أخطاء في النص المعروض، مش مجرد عناوين أو علامات ترقيم.",
+      "status": "non_executable_context",
+      "decision": "خلاصة لدفعة من أربعة دروس؛ أحكام المواضع في صفوفها المستقلة.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2754,
+      "row_id": "batch-175.md:c53be1a49512:8",
+      "lesson": "L401",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في «عذاب القبر»، يبدأ الدعاء بآيتي [مريم 18–19](https://quran.com/19/18-19) ثم يرجع إلى «بك من عذاب جهنم». يُستعاد نص الدعاء من [مسلم 588](https://sunnah.com/muslim:588a) بدل تركيب الآيتين مع بقيته.",
+      "status": "partial",
+      "decision": "الدعاء متصل بلا إقحام مريم. صياغة الفقرة المختصرة وتعدد أرقامها يتطلبان تقييد العزو؛ رقم مسلم 588a هو شاهد الدعاء المطول، وليس مبررًا لاستبدال الجملة التي قالها الشيخ.",
+      "evidence_lessons": [
+        "L401"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:588a"
+      ]
+    },
+    {
+      "original_row": 2755,
+      "row_id": "batch-175.md:c53be1a49512:9",
+      "lesson": "L401",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. بعد «أَنِ اعبدوا الله واتقوه وأطيعون» تأتي عبارة «ثم بشرهم فقال» ويتبعها كلام الجن في [الأحقاف: 31](https://quran.com/46/31)، فيُقرأ كأنه من كلام نوح. بشارة نوح في هذا الموضع هي [نوح: 4](https://quran.com/71/4). لو الأحقاف مقصودة للمقارنة، يلزم فصلها وتسميتها كشاهد مستقل.",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد بشارة نوح يبدأ بيغفر لكم من ذنوبكم، وعزوه نوح 4. لا يبدل شاهد الأحقاف في المقارنة المستقلة.",
+      "evidence_lessons": [
+        "L401"
+      ],
+      "comparison_refs": [
+        "https://quran.com/71/4",
+        "https://quran.com/46/31"
+      ]
+    },
+    {
+      "original_row": 2756,
+      "row_id": "batch-175.md:c53be1a49512:10",
+      "lesson": "L401",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. بعد «قد أخبره بأن» أُقحمت [البقرة: 253](https://quran.com/2/253)، ثم عاد النص إلى «فقد آمن». السياق نفسه بيستشهد قبلها بـ[هود: 36](https://quran.com/11/36)، وهو الذي يفسر لماذا دعا نوح على قومه.",
+      "status": "closed_no_new_edit",
+      "decision": "استعيد هود 36 في موضعه؛ «فقد آمن» بعد قوسه جزء من الشرح، فلا يحذف كتكرار آلي.",
+      "evidence_lessons": [
+        "L401"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/36"
+      ]
+    },
+    {
+      "original_row": 2757,
+      "row_id": "batch-175.md:c53be1a49512:11",
+      "lesson": "L401",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «الاستدلال على عذاب القبر» في [بيانات العرض](https://drmohamedhamed.com/data/l/L401.json) ينتهي عند ذكر الغرق. وجه الاستدلال، التعقيب بالفاء في «فأُدخلوا نارًا»، موجود في المتن لكنه غائب عن الوصف. ده حكم على النص المصاحب، لا على الفيديو.",
+      "status": "closed_no_new_edit",
+      "decision": "وصف الاستدلال يضم الشاهد والتعقيب بالفاء ووجه الاستدلال بعذاب القبر قبل الآخرة.",
+      "evidence_lessons": [
+        "L401"
+      ],
+      "comparison_refs": [
+        "https://quran.com/71/25"
+      ]
+    },
+    {
+      "original_row": 2758,
+      "row_id": "batch-175.md:c53be1a49512:14",
+      "lesson": "L402",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. نفس إقحام مريم داخل الدعاء موجود هنا. الصفحتان لهما تسجيلان مرتبطان مختلفان، لكن العيب المكتوب مشترك؛ تصحيح صفحة واحدة لا يكفي.",
+      "status": "partial",
+      "decision": "إقحام مريم زال في L402 كذلك. الدعاء يدعو بالعذابين؛ مصدر مسلم 588a يضم أربعة، ورقم 1333 في العزو المعروض لا يُعتمد بلا مطابقة نظام الترقيم. لا تغيير في لفظ الشيخ.",
+      "evidence_lessons": [
+        "L402"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:588a"
+      ]
+    },
+    {
+      "original_row": 2759,
+      "row_id": "batch-175.md:c53be1a49512:15",
+      "lesson": "L402",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. العزو الخاطئ مثبت صراحة في الحاشية **[10]**: تسمي النص الكامل من الأحقاف «نوح: 4». أما **[9]** فتورد العبارة المشتركة فقط، «يغفر لكم من ذنوبكم». صحة العبارة المشتركة لا تصحح عزو الاقتباس الكامل.",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية المخزنة التي نصها يغفر لكم من ذنوبكم موسومة نوح 4، والشاهد الكامل للأحقاف في المقارنة موسوم الأحقاف 31، لا نوح 4؛ رقم الحاشية القديم لا يطابق عرض النسخة الحالية.",
+      "evidence_lessons": [
+        "L402"
+      ],
+      "comparison_refs": [
+        "https://quran.com/71/4",
+        "https://quran.com/46/31"
+      ]
+    },
+    {
+      "original_row": 2760,
+      "row_id": "batch-175.md:c53be1a49512:16",
+      "lesson": "L402",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [نوح: 19–20](https://quran.com/71/19-20) ممزقة في موضع الشاهد؛ القوس يقفل عند «الأرض» وبعده «بساطه لتسلكوا منها سبلافجا». الصواب إظهار «بساطًا» ثم «لِتَسْلُكُوا مِنْهَا سُبُلًا فِجَاجًا». الموضع نفسه ظاهر سليمًا في L401.",
+      "status": "closed_no_new_edit",
+      "decision": "نوح 19–20 متصلتان كاملتان في آخر شاهد 17–20.",
+      "evidence_lessons": [
+        "L402"
+      ],
+      "comparison_refs": [
+        "https://quran.com/71/19-20"
+      ]
+    },
+    {
+      "original_row": 2761,
+      "row_id": "batch-175.md:c53be1a49512:17",
+      "lesson": "L402",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في دعاء نوح المكرر، أحد الموضعين يطبع «على الأمر» و«فأجرًا» بدل «على الأرض» و«فاجرًا». الاستشهاد اللاحق في الصفحة صحيح، فالتصحيح مطلوب في التكرار الأول أيضًا. [نوح: 26–27](https://quran.com/71/26-27)",
+      "status": "closed_no_new_edit",
+      "decision": "الأرض وفاجرًا مثبتتان في الموضعين، سواء في الشاهد المفرد أو سياق الآيتين.",
+      "evidence_lessons": [
+        "L402"
+      ],
+      "comparison_refs": [
+        "https://quran.com/71/26-27"
+      ]
+    },
+    {
+      "original_row": 2762,
+      "row_id": "batch-175.md:c53be1a49512:20",
+      "lesson": "L403",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في شرح ابن نوح، تظهر [هود: 62](https://quran.com/11/62) بعد «عمل غير» في عرض القراءتين. الآية المقصودة هنا [هود: 46](https://quran.com/11/46). يُستعاد الفرق بين «عَمَلٌ غَيْرُ صَالِحٍ» و«عَمِلَ غَيْرَ صَالِحٍ» بدل طمس اللفظين بنفس الإقحام.",
+      "status": "partial",
+      "decision": "إقحام الآية 62 زال. القراءتان في كلام التفريغ متعاقبتان ومتماثلتان لغياب الضبط؛ فُصلتا ضبطًا في العبارة التي تصرّح بالقراءة الأخرى، تؤيده المقابلة بلفظ L404 وبيان البغوي. يبقى فصل لفظ تسألني عن شطر الآية مسألة مستقلة ولا يعالج باستبدال شامل.",
+      "evidence_lessons": [
+        "L403"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/46",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura11-aya46.html",
+        "https://drmohamedhamed.com/lesson/L404/#sec-4"
+      ],
+      "proposals": [
+        {
+          "scope": "L403 sec[5][1], distinguish two readings; checked against al-Baghawi and L404",
+          "before": "أنه عمل غير صالح والقراءة الأخرى عمل غير صالح",
+          "after": "أنه عَمَلٌ غَيْرُ صَالِحٍ، والقراءة الأخرى عَمِلَ غَيْرَ صَالِحٍ",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2763,
+      "row_id": "batch-175.md:c53be1a49512:21",
+      "lesson": "L403",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في قصة الفلك، تدخل «فأخرجناهم من جنات وعيون» بين «ملأٌ» و«قومه». تُرفع [الدخان: 25](https://quran.com/44/25) من هذا الموضع وتُوصل عبارة [هود: 38](https://quran.com/11/38): «ملأٌ من قومه».",
+      "status": "closed_no_new_edit",
+      "decision": "موضع ملأ من قومه متصل في العزو 38 وإعادته، دون لفظ الدخان.",
+      "evidence_lessons": [
+        "L403"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/38",
+        "https://quran.com/44/25"
+      ]
+    },
+    {
+      "original_row": 2764,
+      "row_id": "batch-175.md:c53be1a49512:22",
+      "lesson": "L403",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في شرح الاستثناء من الخلود، دخل كلام العفريت من [النمل: 39](https://quran.com/27/39) قبل «يدخلوا الجنة»، فقطع القول الذي يتناول المدة **قبل الدخول**. وفوق ده، [وصف المقطع](https://drmohamedhamed.com/data/l/L403.json) ينتهي عند طرح الاستثناء ولا ينقل الجواب ولا خاتمة «عطاء غير مجذوذ». [هود: 108](https://quran.com/11/108)",
+      "status": "closed_no_new_edit",
+      "decision": "النمل 39 غير موجود في شرح الاستثناء؛ المتن والوصف يكملان التوجيه قبل الدخول وخاتمة عطاء غير مجذوذ.",
+      "evidence_lessons": [
+        "L403"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/108"
+      ]
+    },
+    {
+      "original_row": 2765,
+      "row_id": "batch-175.md:c53be1a49512:23",
+      "lesson": "L403",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [المقطع المعنون «لماذا دعا نوح على قومه»](https://drmohamedhamed.com/data/l/L403.json) نصه عن زعم الافتراء وينتهي عند «فَعَلَيَّ إِجْرَامِي»، لا عند جواب عنوانه. المطلوب مطابقة العنوان بالنص أو اختيار الوصف المناسب له. [هود: 35](https://quran.com/11/35)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف اسمه جواب اتهام الافتراء، ويكمل شاهد هود 35 إلى مما تجرمون؛ ليس معنونًا بدعاء نوح الآن.",
+      "evidence_lessons": [
+        "L403"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/35"
+      ]
+    },
+    {
+      "original_row": 2766,
+      "row_id": "batch-175.md:c53be1a49512:26",
+      "lesson": "L404",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. عنوان الفصل «افتتاح الم»، والمتن يخلط كتابة افتتاح هود بافتتاح الرعد. هود تبدأ بـ**الر**، والرعد بـ**المر**. الفرق هو موضوع الفقرة نفسها، مش مجرد ضبط. [هود: 1](https://quran.com/11/1) · [الرعد: 1](https://quran.com/13/1)",
+      "status": "closed_no_new_edit",
+      "decision": "العنوان افتتاح الر، والنص يثبت الر لهود والمر للرعد، دون تسوية.",
+      "evidence_lessons": [
+        "L404"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/1",
+        "https://quran.com/13/1"
+      ]
+    },
+    {
+      "original_row": 2767,
+      "row_id": "batch-175.md:c53be1a49512:27",
+      "lesson": "L404",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في قصة ابن نوح، إقحام [هود: 62](https://quran.com/11/62) يتكرر **أربع مرات** بعد «عمل غير». تصحيح أول شاهد وحده هيسيب بقية الشرح والقراءة الأخرى مشوهين. [هود: 46](https://quran.com/11/46)",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهد الأول والإعادة مضبوطتان بالاسم، والقراءة الأخرى بالفعل؛ لا إقحام لهود 62 في هذا السياق.",
+      "evidence_lessons": [
+        "L404"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/46"
+      ]
+    },
+    {
+      "original_row": 2768,
+      "row_id": "batch-175.md:c53be1a49512:28",
+      "lesson": "L404",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في شرح توكل هود، تدخل [آل عمران: 18](https://quran.com/3/18) مرتين بين «ما من دابة» و«آخذ بناصيتها». يُستعاد الوصل بـ«إلا هو» في الشاهد وتكراره؛ الجملة دي هي أساس المقارنة مع آية الرزق في أول السورة. [هود: 56](https://quran.com/11/56)",
+      "status": "closed_no_new_edit",
+      "decision": "إلا هو آخذ بناصيتها متصلة في الشاهد والتكرار؛ لا اقتباس لآل عمران 18 وسط العبارة.",
+      "evidence_lessons": [
+        "L404"
+      ],
+      "comparison_refs": [
+        "https://quran.com/11/56"
+      ]
+    },
+    {
+      "original_row": 2770,
+      "row_id": "batch-176.md:539d9a331a66:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف تقرير المراجعة المكتمل في 9 ديسمبر 2026، وليس إعادة فحص للنسخة الحالية. الحصر في الختام تاريخي، مستعاد من الحصر المثبت في الدفعة 177 بعد استبعاد دروسها الأربعة، ولا يُضاف إلى عداد الجولة الحالية.",
+      "status": "non_executable_context",
+      "decision": "سياق أرشيفي بلا موضع تعديل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2771,
+      "row_id": "batch-176.md:539d9a331a66:1/P5-5",
+      "lesson": "L407",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أهم موضعين قبل النشر: **كلام العفريت دخل في تفسير نجاة قوم يونس، وسقوط «لم» في L407 قلب شرح موقف يوسف من امرأة العزيز.** الاتنين ثابتين في المتن المعروض، مش مجرد أخطاء في عناوين المقاطع.",
+      "status": "closed_no_new_edit",
+      "decision": "في L407 «ولعل يوسف لم يفعل هذا أصلًا» في المتن والوصف؛ النفي قائم. الشطر المتعلق بقوم يونس موجز للتقرير وليس قرارًا مستقلًا على L407.",
+      "evidence_lessons": [
+        "L407"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2772,
+      "row_id": "batch-176.md:539d9a331a66:8",
+      "lesson": "L405",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. في شرح حكم المسابقات، دخلت آية «ويقولون متى هذا الوعد…» قبل «يسوغ أخذ العوض في المسابقات». السياق يقتضي وصل السؤال: **متى يسوغ أخذ العوض ومتى لا يسوغ؟** والآية تقطع هذا السؤال ولا تتعلق به.",
+      "status": "closed_no_new_edit",
+      "decision": "متى يسوغ أخذ العوض في المسابقات ومتى لا يسوغ؟ سؤال متصل دون إدخال آية الوعد.",
+      "evidence_lessons": [
+        "L405"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2774,
+      "row_id": "batch-176.md:539d9a331a66:10",
+      "lesson": "L405",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في مثال تلقين الحجة، قُطع الكلام بعد «وهو الذي لقنه» بآية **خلق زكريا** من [مريم: 9](https://quran.com/19/9). تُفصل الآية عن المثال؛ لا يصح أن تبقى جزءًا من جملته.",
+      "status": "closed_no_new_edit",
+      "decision": "وهو الذي لقنه هذا والعلم عند الله متصلة دون إقحام مريم 9.",
+      "evidence_lessons": [
+        "L405"
+      ],
+      "comparison_refs": [
+        "https://quran.com/19/9"
+      ]
+    },
+    {
+      "original_row": 2775,
+      "row_id": "batch-176.md:539d9a331a66:11",
+      "lesson": "L405",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في [بيانات البطاقات المنشورة](https://drmohamedhamed.com/data/l/L405.json)، بطاقة «خطر نسيان لقاء الله» معتمدة هنا مع أن نصها يقابل فصل الغفلة في **L408**. وبطاقتا «أمانة نقل الكلام» و«طلب الولاية لنفع الناس» تتناولان مشاهد في **L407**، لا نطاق متن L405.",
+      "status": "disposition",
+      "decision": "بطاقتا نسيان اللقاء وطلب الولاية موجودتان لكنهما مخفيتان، وأمانة نقل الكلام ليست في قائمة النسخة الحالية. تُبقيان مخفيتين هنا؛ لا نقل بلا تحقق مرساة الدرس المقصود، ولا تعديل في التفريغ.",
+      "evidence_lessons": [
+        "L405"
+      ],
+      "comparison_refs": []
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

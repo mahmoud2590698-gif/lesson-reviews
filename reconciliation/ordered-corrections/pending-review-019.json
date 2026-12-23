@@ -1,0 +1,140 @@
+{
+  "round": "pending-review",
+  "batch": "019",
+  "scope": "صفوف متتالية من قائمة المعلقات",
+  "first_original_row": 1066,
+  "last_original_row": 1077,
+  "base_review_head": "48dd1f8c349644d195c7274fee3edf7fdc650600",
+  "observed_utc": "2026-12-15T13:14:14+00:00",
+  "reviewed": 9,
+  "closed": 7,
+  "partial": 2,
+  "still_open": 0,
+  "listening": 0,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1079,
+  "evidence_by_lesson": {
+    "L9": {
+      "https://drmohamedhamed.com/lesson/L9/": "c05f5bcccfbbb7e6772e8cf60fb860cf3db77fe62571e02eccdb28fd52abd0f0",
+      "https://drmohamedhamed.com/data/l/L9.json": "6e1e61af35801db26805b4f630df616eaaef80297749cd5f2e6e14e37e93ec4e",
+      "https://drmohamedhamed.com/data/ls/L9.json": "b9ea764f9e8bd2baba767c8b1e64294bdeff2cd729975105cdd26bc095fda9ad"
+    },
+    "L10": {
+      "https://drmohamedhamed.com/lesson/L10/": "443b2844575e80478b93ffbab7f6e09e89a706ba8ba96b77bbd7923c5f7170c9",
+      "https://drmohamedhamed.com/data/l/L10.json": "7d0f1dca9cc3428c8723f1b4c3ad6242dfc4be96a414854f5189e204b3b102b5",
+      "https://drmohamedhamed.com/data/ls/L10.json": "ca316d26edf80d54e00aa996f47e9bd3a5d84696253fc68d30a1eef39f72e6b0",
+      "https://drmohamedhamed.com/assets/js/library.js": "aa1364becbb921264603a37719dfa334e49612cb7ca8d8cffd986bc70c573c10"
+    },
+    "L11": {
+      "https://drmohamedhamed.com/lesson/L11/": "6518a84903f164539e045256c9c2c0e4547380439ae44e14b9aa59667c2c2a69",
+      "https://drmohamedhamed.com/data/l/L11.json": "e23325288c56b19871fff4051fa83b37f5b9e02331d686e12ec7064bf3f466fe",
+      "https://drmohamedhamed.com/data/ls/L11.json": "7f03c4efcf95e24bf5916939b7246f84d9df6a697f6053a0ca4e5dda5f1aad4f"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1066,
+      "row_id": "batch-071.md:503edbe5eb3e:6",
+      "lesson": "L9",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 6–6",
+      "status": "closed_no_new_edit",
+      "decision": "L9 sec[3] وفي الشاهد المستقل المعروض تبدأ المائدة: 91 بـ«إِنَّمَا يُرِيدُ ٱلشَّيْطَٰنُ» متصلة؛ لا يُعمَّم هذا على «أَنَّمَا» الأخرى في كلام الشيخ عن الدواء، فهي موضع مستقل.",
+      "comparison_refs": [
+        "https://quran.com/5/91"
+      ]
+    },
+    {
+      "original_row": 1068,
+      "row_id": "batch-071.md:503edbe5eb3e:8",
+      "lesson": "L9",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 8–8",
+      "status": "partial",
+      "decision": "خرجت مقارنة البخاري 5590 إلى الحاشية 8، لكن sec[2] يلحق «ويسمون الخمر بغير اسمها» عقب المعازف بلا فصل دال على اختلاف الطريق. يوثق شاهد التسمية وحده في حاشية مستقلة؛ لا يُجعل جزءًا من البخاري ولا يُنسب لفظ الشيخ حرفيًا إلى رواية أبي داود 3688، فلفظها مختلف.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:5590",
+        "https://sunnah.com/abudawud:3688"
+      ]
+    },
+    {
+      "original_row": 1069,
+      "row_id": "batch-071.md:503edbe5eb3e:9",
+      "lesson": "L9",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 9–10",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة «دلالة اسم الله القدير» لا تزال مخفية ومرساتها في جملة «وهذا الحديث أخرجه الشيخان البخاري ومسلم في». قرار العرض: لا تُعتمد البطاقة في هذا الموضع. لا تغيير للمتن ولا مرساة بديلة بالحدس.",
+      "comparison_refs": [],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1070,
+      "row_id": "batch-071.md:503edbe5eb3e:12",
+      "lesson": "L10",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 12–12",
+      "status": "closed_no_new_edit",
+      "decision": "مدخل L10 في library.js المنشور عنوانه «الحديث التاسع»، مطابقًا لعنوان الصفحة؛ لا تصحيح الآن.",
+      "comparison_refs": [
+        "https://drmohamedhamed.com/assets/js/library.js"
+      ]
+    },
+    {
+      "original_row": 1071,
+      "row_id": "batch-071.md:503edbe5eb3e:13",
+      "lesson": "L10",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 13–13",
+      "status": "partial",
+      "decision": "ما زالت علامتا 35 و45 تقطعان «فإنما» و«الحديث» في HTML. يُنقل موضع العلامة إلى نهاية الكلمة في طبقة العرض دون تغيير الحاشية أو الحروف. لم يثبت بقاء المواضع التاريخية الثمانية كلها بالعدد نفسه في هذه النسخة.",
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1073,
+      "row_id": "batch-071.md:503edbe5eb3e:15",
+      "lesson": "L10",
+      "original_location": "الحاشية 5",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "حاشية 5 في L10 تبدأ «فَبَسَطْتُ نَمِرَةً» كاملة، ونصها يختم كلام أبي هريرة بـ«مَا حَدَّثْتُكُمْ شَيْئًا أَبَدًا» قبل بيان لفظ الدرس؛ تحقق الطرفان في بيانات الحاشية، والفقرة المعروضة لم تعد مبتورة بالطريقة المبلغ عنها.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2350"
+      ]
+    },
+    {
+      "original_row": 1075,
+      "row_id": "batch-071.md:503edbe5eb3e:19",
+      "lesson": "L11",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 19–19",
+      "status": "closed_no_new_edit",
+      "decision": "أصبحت المقابلة في حاشية 18 في L11، لا في sec، وتبدأ بالفعل كاملًا؛ وحافظت التسمية «لفظ الرواية في الدرس» على فصل كلام أبي هريرة عن القول النبوي. لا يُنقل رقم البخاري 2350 إلى القول النبوي لأنه شاهد المقارنة لا لفظ الدرس.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2350"
+      ]
+    },
+    {
+      "original_row": 1076,
+      "row_id": "batch-071.md:503edbe5eb3e:20",
+      "lesson": "L11",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "خلل حدود التقسيم قائم: HTML ينهي sec-6 بـ«؛ ف»، ويبدأ الفقرة التالية بعد عنوان sec-7 بـ«إِنَّمَا أهلك». يُنقل حرف الفاء إلى أول الكلمة في sec-7 وتثبت «فَإِنَّمَا» متصلة؛ يراجع امتداد الاقتباس في العرض. هذا قرار موضع عناوين وحدود، لا قاعدة استبدال عامة ولا تغيير للمنطوق.",
+      "comparison_refs": [],
+      "review_disposition": "scoped_structural_recommendation"
+    },
+    {
+      "original_row": 1077,
+      "row_id": "batch-071.md:503edbe5eb3e:21",
+      "lesson": "L11",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-071.md، أسطر 21–22",
+      "status": "closed_no_new_edit",
+      "decision": "عنوان ووصف reels[0] في L11 كلاهما يبدأ «وأبو هريرة قد اشتهر بكنيته»، والجملة ظاهرة في الصفحة؛ زال قطع الاسم، لا تغيير.",
+      "comparison_refs": []
+    }
+  ]
+}

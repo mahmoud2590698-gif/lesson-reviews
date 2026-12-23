@@ -1,0 +1,329 @@
+{
+  "round": "pending-review",
+  "batch": "024",
+  "base_review_head": "08568e88e7a25d339760d1ae8be96f5aada78158",
+  "observed_utc": "2026-12-15T15:13:27.014Z",
+  "first_original_row": 1267,
+  "last_original_row": 1287,
+  "reviewed": 19,
+  "closed": 15,
+  "non_executable_context": 1,
+  "partial": 1,
+  "listening": 2,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1288,
+  "evidence_by_lesson": {
+    "L50": {
+      "https://drmohamedhamed.com/lesson/L50/": "2be75809580c64862626e649361fa824f556b167c64e3b9c23b10efc17e425f7",
+      "https://drmohamedhamed.com/data/l/L50.json": "f89af90e517adf007c05db0d8e04e38f65dae54ac8f69ba0f0c93617a9748b5f"
+    },
+    "L51": {
+      "https://drmohamedhamed.com/lesson/L51/": "c02074a5c2c09615541c1e2da3a6fa7a8ead268c8f54342613806c4e452b5d5d",
+      "https://drmohamedhamed.com/data/l/L51.json": "f9134ce254e7fd63ec841e753083c18d5e513d6c848e1890653b0680a600a4c4"
+    },
+    "L52": {
+      "https://drmohamedhamed.com/lesson/L52/": "b946a9f6381f0da5583aab2398e8160d8ca4c26c1c20dd11d9d99a73227e3c20",
+      "https://drmohamedhamed.com/data/l/L52.json": "1122b343d84a7c801a84406725cc2bec87aa1094aede16c82441ba0ea25de12c"
+    },
+    "L53": {
+      "https://drmohamedhamed.com/lesson/L53/": "6e9728c9cadc1ce54e3fc703350411abbd3086310ee3e475d346dd85800b14ae",
+      "https://drmohamedhamed.com/data/l/L53.json": "e98be7dfb169de4a60e632b245073a910ebd0cb8d27f149c03a9eeba93f96b94"
+    },
+    "L54": {
+      "https://drmohamedhamed.com/lesson/L54/": "b453a640454c05d5d2a1445a3f30a5eb0728521b752de68589767c5bd649058a",
+      "https://drmohamedhamed.com/data/l/L54.json": "2f3a4dcacde3c59d63338af7409cb2e5afcc3678bcbe81c34ef1969fb66a5233"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1267,
+      "row_id": "batch-088.md:a73da6a21b93:12",
+      "lesson": "L50",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 12–12",
+      "status": "structural",
+      "decision": "عزو «والشر ليس إليك» إلى أبي داود 760 ثابت. الحاشية notes[2] لا تزال تفتتح في منتصف الدعاء عند «سَيِّئَهَا إِلاَّ أَنْتَ». يبدأ شاهد الحاشية من «لَبَّيْكَ وَسَعْدَيْكَ» إلى العبارة المستشهد بها، أو يُشار للاختصار صراحة، دون تحرير المتن.",
+      "evidence_lessons": [
+        "L50"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:760",
+        "https://sunnah.com/muslim:771a"
+      ]
+    },
+    {
+      "original_row": 1268,
+      "row_id": "batch-088.md:a73da6a21b93:13",
+      "lesson": "L50",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 13–13",
+      "status": "closed_no_new_edit",
+      "decision": "في L50 وL52 عزو تعداد الأركان في sec[0] إلى مسلم 8 من حديث عمر بالفعل، وليس «متفق عليه» بهذا اللفظ.",
+      "evidence_lessons": [
+        "L50",
+        "L52"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:50",
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1270,
+      "row_id": "batch-088.md:a73da6a21b93:15",
+      "lesson": "L50",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "sec[3] والصفحة يبدآن باللفظ المتصل؛ ثم يصرح الشرح بأن الوقف عند «فإن لم تكن» قول بعضهم، ويصف المعنى المترتب عليه بأنه غير صحيح. لا تبديل ولا تكرار للتنبيه.",
+      "evidence_lessons": [
+        "L50"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1271,
+      "row_id": "batch-088.md:a73da6a21b93:18",
+      "lesson": "L51",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 18–18",
+      "status": "structural",
+      "decision": "في sec[2] ينقل الشيخ وجه الدلالة بصيغة «ما يفيد»، لا بصفته نص النسائي. تذكر الحاشية أن لفظ النسائي 4991 عن اليد على الركبتين، شاهد على جهة الوضع لا على تطابق اللفظ مع طريق عمر. لا تغيير للشرح.",
+      "evidence_lessons": [
+        "L51"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/nasai:4991",
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1272,
+      "row_id": "batch-088.md:a73da6a21b93:19",
+      "lesson": "L51",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 19–19",
+      "status": "closed_no_new_edit",
+      "decision": "المتن والصفحة يثبتان «شديد سواد الشعر»؛ صيغة «سواد اللحية» لا تظهر في الموضع الحالي.",
+      "evidence_lessons": [
+        "L51"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://sunnah.com/abudawud:4695"
+      ]
+    },
+    {
+      "original_row": 1273,
+      "row_id": "batch-088.md:a73da6a21b93:20",
+      "lesson": "L51",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهد في sec[2] والحاشية notes[3] يتضمن الآية الخامسة صراحةً، والصفحة تعرضها قبل علامة الحاشية.",
+      "evidence_lessons": [
+        "L51"
+      ],
+      "comparison_refs": [
+        "https://quran.com/53/5"
+      ]
+    },
+    {
+      "original_row": 1274,
+      "row_id": "batch-088.md:a73da6a21b93:21",
+      "lesson": "L51",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 21–22",
+      "status": "closed_no_new_edit",
+      "decision": "الشهادتان داخل الاقتباس في sec[5] وفي عرض المتن، ونص الجواب الكامل موجود هناك وفي notes[8].",
+      "evidence_lessons": [
+        "L51"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1275,
+      "row_id": "batch-088.md:a73da6a21b93:24",
+      "lesson": "L52",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 24–24",
+      "status": "structural",
+      "decision": "يبقى حكم الشيخ في sec[4] كما هو؛ تضاف للحاشية notes[11] إفادة الترمذي عن غرابة الطريق ونقد راويه عبد الله بن ميمون، دون تعميم الحكم على الشواهد أو الجزم بوجه تقوية الشيخ.",
+      "evidence_lessons": [
+        "L52"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2144"
+      ]
+    },
+    {
+      "original_row": 1276,
+      "row_id": "batch-088.md:a73da6a21b93:25",
+      "lesson": "L52",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 25–25",
+      "status": "structural",
+      "decision": "مقارنة البزار منفصلة في notes[18] وتصرح بالنقل بالمعنى، لكن العبارة المنقولة في sec[6] ما زالت بين علامتي اقتباس. يشير العرض بجوار الاقتباس إلى النقل بالمعنى؛ لا يعدّل لفظ الشيخ.",
+      "evidence_lessons": [
+        "L52"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1278,
+      "row_id": "batch-088.md:a73da6a21b93:27",
+      "lesson": "L52",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-088.md، أسطر 27–29",
+      "status": "disposition",
+      "decision": "لا يُعتمد اقتطاع «فكان الذنب خيرًا له» وحده؛ يشمل المقتطف سبب التقييد بالانكسار والتوبة، أو لا يُنشر مستقلًا. لا حذف من المتن.",
+      "evidence_lessons": [
+        "L52"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1279,
+      "row_id": "batch-089.md:df60a932af5c:1/P3-3",
+      "lesson": "L54",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 3–3",
+      "status": "non_executable_context",
+      "decision": "افتتاح التقرير يلخّص بندي L54 وL55 ولا يضيف موضعًا مستقلًا. التفصيل محفوظ في 1284 و1288؛ لا يحتسب حسمًا لبند L55 قبل مراجعته.",
+      "evidence_lessons": [
+        "L54"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1280,
+      "row_id": "batch-089.md:df60a932af5c:6",
+      "lesson": "L53",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 6–6",
+      "status": "closed_no_new_edit",
+      "decision": "sec[0] في L53 يعرض فعلاً جواب ابن عمر. نقص العرض في L49 سبق تسجيله في الصف 1263؛ لا يكرر القرار ولا يعدّ الجواب غائبًا من السلسلة.",
+      "evidence_lessons": [
+        "L53"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1281,
+      "row_id": "batch-089.md:df60a932af5c:7",
+      "lesson": "L53",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 7–7",
+      "status": "listening",
+      "decision": "في sec[0] بين عبيد الله و«حدثنا أبي» عبارة «وهذا الحديث، يعني…». أصل مسلم يثبت «وهذا حديثه»، لكن فصل تعليق الشيخ وتحديد المنطوق عند هذا الموضع يحتاج سماعًا. لا تحويله إلى استبدال في المتن.",
+      "evidence_lessons": [
+        "L53"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1282,
+      "row_id": "batch-089.md:df60a932af5c:8",
+      "lesson": "L53",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 8–8",
+      "status": "structural",
+      "decision": "sec[0] يقفل التنصيص بعد «بينما نحن» بالفعل، ثم يتصل كلام الشارح بصريًا به. يبدأ «طيب، حسبك» في فقرة منفصلة، مع بقاء اللفظين بلا تغيير.",
+      "evidence_lessons": [
+        "L53"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1283,
+      "row_id": "batch-089.md:df60a932af5c:9",
+      "lesson": "L53",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 9–10",
+      "status": "closed_no_new_edit",
+      "decision": "sec[3] ينسب المعتقد إلى أصحابه بلفظ «يزعمون» ويعرض الرد بعده مباشرة؛ والمقدمة تقول صراحة «هذه الفرقة تزعم». لا تعديل.",
+      "evidence_lessons": [
+        "L53"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1284,
+      "row_id": "batch-089.md:df60a932af5c:12",
+      "lesson": "L54",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 12–12",
+      "status": "closed_new_confirmed",
+      "decision": "زال تصحيف «يسقونه»، لكن الشاهد في sec[3] والصفحة ما زال يسقط «بالقول» من العبارة المطابقة لباقي الأنبياء: 27. يصلح تصحيح الشاهد المكتوب وحده، لا استبدال عام ولا دعوى عن المنطوق.",
+      "evidence_lessons": [
+        "L54"
+      ],
+      "comparison_refs": [
+        "https://quran.com/21/27"
+      ],
+      "proposals": [
+        {
+          "scope": "L54 sec[3] الشاهد وحده",
+          "before": "لا يسبقونه وهم بأمره يعملون",
+          "after": "﴿لَا يَسْبِقُونَهُ بِالْقَوْلِ وَهُم بِأَمْرِهِ يَعْمَلُونَ﴾",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1285,
+      "row_id": "batch-089.md:df60a932af5c:13",
+      "lesson": "L54",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 13–13",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[1] وحاشية الآية يدخل ذكر الملائكة والكتاب والنبيين داخل نفس الشاهد، فلا حاجة لإعادة ضبط الحد القديم.",
+      "evidence_lessons": [
+        "L54"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/177"
+      ]
+    },
+    {
+      "original_row": 1286,
+      "row_id": "batch-089.md:df60a932af5c:14",
+      "lesson": "L54",
+      "original_location": "الحاشية [3]",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 14–14",
+      "status": "partial",
+      "decision": "الحاشية notes[2] وبطاقة «أركان الإيمان الستة» تثبتان القدر داخل الاقتباس؛ لا سقط في البطاقة الحالية. في sec[1] توجد إعادة تفسيرية للأركان مع اقتباس القدر وحده؛ يُفصل عرض الحديث الكامل عن العدّ التفسيري ولا تُمدّ علامات الاقتباس إلى الشرح.",
+      "evidence_lessons": [
+        "L54"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1287,
+      "row_id": "batch-089.md:df60a932af5c:15",
+      "lesson": "L54",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 15–16",
+      "status": "listening",
+      "decision": "حد فاطر: 1 ثبت صحيحًا في sec[3] والصفحة من «الحمد لله فاطر السماوات والأرض». ألفاظ الشرح التالية «ولاجحه» و«بتقديم وتكفير» لا تُصحح بالسياق وحده؛ سماع.",
+      "evidence_lessons": [
+        "L54"
+      ],
+      "comparison_refs": [
+        "https://quran.com/35/1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format": "scoped-row-edits-gzip-base64",
+  "stage": 124,
+  "parent": "9261a3e6e6936aba554d18b4a14925c6f2ae17d2",
+  "site_applied": false,
+  "validation": {
+    "rows": 10,
+    "operations": 56,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "stage56_field_overlap_check": true
+  },
+  "part_files": [
+    "structural-stage124-scoped-part-1.json",
+    "structural-stage124-scoped-part-2.json"
+  ],
+  "original_rows": [
+    17261,
+    13151,
+    24797,
+    19712,
+    18240,
+    27721,
+    18876,
+    26451,
+    24901,
+    17262
+  ],
+  "note": "17262 is independent anchor finding addressed by the same bundle as 17261. Source rows explicitly guarded and tested. No live update."
+}

@@ -1,0 +1,458 @@
+{
+  "round": "pending-review",
+  "batch": 54,
+  "base_review_head": "ecea3060834d0b2aef13021108af8d29f7762f27",
+  "observed_utc": "2026-12-16T06:12:15.556686+00:00",
+  "first_original_row": 1896,
+  "last_original_row": 1919,
+  "reviewed": 22,
+  "closed": 16,
+  "partial": 2,
+  "listening": 3,
+  "non_executable_context": 1,
+  "new_occurrences": 4,
+  "site_applied": 0,
+  "next_original_row": 1920,
+  "evidence_by_lesson": {
+    "L199": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L199/",
+        "sha256": "ad2c620b464b72c28074819b3f7fdb1b50c9c3ddf7aa6b5f77faf4fdfdd74f59"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L199.json",
+        "sha256": "074d2075a2a2135c0ef7f7a4fa5d9f447dc33e67aec0f7f8c9e70ddd83b64831"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L199.json",
+        "sha256": "7a877367f76f530d11357a788d513430ab6a1572a5dc5103031c9d704124385a"
+      }
+    },
+    "L200": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L200/",
+        "sha256": "fd0f8cda3c93ffc2f17d48725d36f40901b5d805c73f20cacce37f5d5366b5e2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L200.json",
+        "sha256": "0832e3c87e83e517c5362c3c962b942b7a0be0f6890b9030a7385b7ba91ec622"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L200.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L201": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L201/",
+        "sha256": "0188ba2e2157c57079a014189dab2e5d3bb930bf3473f5c6a642549a552e3878"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L201.json",
+        "sha256": "be00849e4a21e1aa922e87ec8ada030da2da84543fca3192444dea251eda0857"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L201.json",
+        "sha256": "2595bb55609ca1c4a03bdc7ffac1a9b1733cfc85169ba4471fbb9c97240a13d7"
+      }
+    },
+    "L202": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L202/",
+        "sha256": "110dc68d8a4cbfe58b642250e9fca4c2c9d1a8f69e5e3dbe023b062de5722c4e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L202.json",
+        "sha256": "f8cce5982b4c1706bdecdb2041640108e053e43154b78f1ef0f28d946f18ce1e"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L202.json",
+        "sha256": "8973f5b947fb0bb7e8f20ca359a8072d3620cbe14f3d3238060acd31fdd6ee75"
+      }
+    },
+    "L203": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L203/",
+        "sha256": "35a1eb4b4d364bf2feb2f800bee770e5e733aaf38e1b1f7b84bf8930cd8a3282"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L203.json",
+        "sha256": "b7c8e42d9eb86f848709b9ddeb9dd13cf447ac435fb69aa1fcd1d1e1b14ad64d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L203.json",
+        "sha256": "bc5bf71a185a028431952ec2cb4220a21b32fa140ca92cf6aa8bad5884e41a6f"
+      }
+    },
+    "L204": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L204/",
+        "sha256": "d8cc384d9ee2f7a522c6a3464c9d9f32f5e29fe3c8b9bbb6583d5cb06a6eeb31"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L204.json",
+        "sha256": "1c3cc5273d19e9de3b3934dea51d1130b989b86bc275e03a8a8f10997fe421af"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L204.json",
+        "sha256": "a419811a4e24fb705772c6261a9bd44b8fc3eb97b09a951c139e8141ea901a5c"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1896,
+      "row_id": "batch-125.md:b7bb377ef732:14",
+      "lesson": "L199",
+      "original_location": "الحاشية [3]",
+      "report": "3. [شاهد فضل التلاوة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L199/index.html#L66) يقف عند «سرًّا وعلانية»، والحاشية [3] تقف عند الحد نفسه. ده اقتباس جزئي، مش آية محرّفة؛ لكن لو هيتعرض شاهدًا مستقلًا **على ثواب التلاوة**، تتمته هي موضع الدليل: «يرجون تجارة لن تبور». [فاطر: 29](https://quran.com/35/29)",
+      "status": "structural",
+      "decision": "شاهد فاطر إلى «وعلانية» صحيح. تُذكر تتمة موضع الثواب في الحاشية [3] لا في المتن.",
+      "evidence_lessons": [
+        "L199"
+      ],
+      "comparison_refs": [
+        "https://quran.com/35/29"
+      ]
+    },
+    {
+      "original_row": 1897,
+      "row_id": "batch-125.md:b7bb377ef732:15",
+      "lesson": "L199",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [حديث أجر الحرف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L199/index.html#L67): لفظ الحديث وعزو الترمذي صحيحان، لكن [6] تفصل شرط «من قرأ حرفًا من كتاب الله» عن جوابه، ثم يُعاد التخريج في [سطر آخر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L199/index.html#L69). يُربط التخريج باقتباس كامل مرة واحدة. [الترمذي 2910](https://sunnah.com/tirmidhi:2910)",
+      "status": "structural",
+      "decision": "علامة [6] تقطع الشرط عن الجواب والتخريج مكرر. تُربط بآخر الحديث ويُكتفى بتخريج تحريري واحد.",
+      "evidence_lessons": [
+        "L199"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2910"
+      ]
+    },
+    {
+      "original_row": 1899,
+      "row_id": "batch-125.md:b7bb377ef732:19",
+      "lesson": "L200",
+      "original_location": "الحاشية [8]",
+      "report": "2. [قول الحواريين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L200/index.html#L64): بعد «وفي الآية الأخرى» يكرر المتن **«بأنّا مسلمون»** من آل عمران، بينما الشاهد المقابل في المائدة **«بأنّنا مسلمون»**. الحاشية [8] تذكر الاحتمال لكنها لا تصلح المتن. يُراجع التسجيل لتحديد هل قُصد الشاهد الآخر أم تكرار الأول. [آل عمران: 52](https://quran.com/3/52) · [المائدة: 111](https://quran.com/5/111)",
+      "status": "listening",
+      "decision": "تكرر آل عمران 52 بعد «وفي الآية الأخرى». المائدة 111 احتمال في الحاشية؛ لا استبدال قبل السماع.",
+      "evidence_lessons": [
+        "L200"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/52",
+        "https://quran.com/5/111"
+      ]
+    },
+    {
+      "original_row": 1901,
+      "row_id": "batch-125.md:b7bb377ef732:21",
+      "lesson": "L200",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بداية [بطاقة وحدة الدين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L200/index.html#L52) بـ«فيخطئ من يظن خلاف ذلك» تعتمد على كلام سابق غير موجود في البطاقة. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L200/index.html#L63) يميّز أصل التوحيد المشترك من معنى الإسلام الخاص في آخر الدرس؛ البدء بهذا المعنى أوضح لو هتُنشر البطاقة مستقلة.",
+      "status": "closed_new_confirmed",
+      "decision": "يُبدأ مقتطف بطاقة وحدة الدين من كلام الشيخ عن عيسى بدل إحالة تعتمد على كلام سابق؛ لا تغيير للمتن.",
+      "evidence_lessons": [
+        "L200"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "cards[0].q",
+          "before": "فيخطئ من يظن خلاف ذلك عيسى عليه السلام جاء بالإسلام وموسى عليه السلام جاء بالإسلام الأنبياء والرسل جاءوا بالإسلام وبتوحيد الله رب العالمين.",
+          "after": "عيسى عليه السلام جاء بالإسلام وموسى عليه السلام جاء بالإسلام الأنبياء والرسل جاءوا بالإسلام وبتوحيد الله رب العالمين.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1902,
+      "row_id": "batch-125.md:b7bb377ef732:24",
+      "lesson": "L201",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح العرض:** بطاقة «عظم حق الأقارب والأرحام» كانت ظاهرة في [نسخة 7 ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L201/index.html#L56)، وهي الآن مخفية في [الملف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L201.json)، وتظهر الفائدتان المحليتان فقط. لا تُعاد البطاقة المخفية إلى العرض بالجملة.",
+      "status": "disposition",
+      "decision": "بطاقة الأقارب مخفية، والفائدتان المنشورتان محليتان. لا تُعاد البطاقة للعرض.",
+      "evidence_lessons": [
+        "L201"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1903,
+      "row_id": "batch-125.md:b7bb377ef732:25",
+      "lesson": "L201",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [شاهد «وأن الله بكل شيء عليم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L201/index.html#L68) معزوّ في السطر إلى **المائدة: 97**، لكنه بلا علامة حاشية وغير مدرج ضمن الشواهد الخمسة. العزو نفسه سليم؛ الناقص تضمينه في قائمة شواهد الطبعة. [المائدة: 97](https://quran.com/5/97)",
+      "status": "closed_no_new_edit",
+      "decision": "أضيفت الحاشية [6] لشاهد المائدة 97 في التخزين والعرض.",
+      "evidence_lessons": [
+        "L201"
+      ],
+      "comparison_refs": [
+        "https://quran.com/5/97"
+      ]
+    },
+    {
+      "original_row": 1904,
+      "row_id": "batch-125.md:b7bb377ef732:26",
+      "lesson": "L201",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [فقرة الخلوة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L201/index.html#L68) تصل عبارة «إذا خلوا بمحارم الله انتهكوها» بالبيت الشعري مباشرة. الأولى توافق لفظًا من حديث ثوبان، ثم يبدأ الشعر بـ«إذا ما خلوت الدهر». يُعرَّف الانتقال بينهما في المتن؛ البطاقة الظاهرة تفصل الشعر بالفعل بـ«كما قال الشاعر». [ابن ماجه 4245](https://sunnah.com/ibnmajah:4245)",
+      "status": "structural",
+      "decision": "يُفصل انتهاء الكلام الموافق لحديث ثوبان عن بدء البيت بتنسيق مستقل، دون اقتباس عبارات البطاقة في التفريغ.",
+      "evidence_lessons": [
+        "L201"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/ibnmajah:4245"
+      ]
+    },
+    {
+      "original_row": 1905,
+      "row_id": "batch-125.md:b7bb377ef732:27",
+      "lesson": "L201",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [عجز البيت](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L201/index.html#L68) في المتن «ما **تخفي** عليه»، وفي [البطاقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L201/index.html#L54) «ما **يخفى** عليه»، وهو المكتوب أيضًا في [نص الديوان](<https://www.aldiwan.net/poem10328.html?utm_source=chatgpt.com>). دي مفارقة نصية، مش اختلاف معنى في العقيدة؛ يُفصل لفظ الإنشاد إن ثبت بالسماع عن نص الشاهد المحرّر.\n\nمراجعة GitHub فقط، من غير تعديل أو اختبار أو دمج. التالي **L202–L205**.",
+      "status": "listening",
+      "decision": "المتن «ما تخفي عليه» والبطاقة «ما يخفى عليه». لا تسوية بينهما دون سماع لفظ الإنشاد.",
+      "evidence_lessons": [
+        "L201"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1906,
+      "row_id": "batch-126.md:4eca8c973fb0:1/P3-3",
+      "lesson": "L203",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر: L203 وL204.** في الأول، اقتطاع من سورة الطور غيّر دلالة الشاهد وانتقل إلى بطاقة معتمدة. وفي الثاني، شاهد من سورة طه داخل جملة عن «أولي الألباب» فكسر تركيبها. الموضعان موجودان في نسخة 7 ديسمبر أيضًا؛ مش أخطاء ظهرت بعد التصحيح الأخير.",
+      "status": "non_executable_context",
+      "decision": "رأس تقرير يصف الأولويات؛ القرارات في البنود المستقلة.",
+      "evidence_lessons": [
+        "L203"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1907,
+      "row_id": "batch-126.md:4eca8c973fb0:6",
+      "lesson": "L202",
+      "original_location": "الحاشية [7]",
+      "report": "1. [حديث زينب في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L202/index.html#L70) يقف عند «كما قال الرسول ﷺ لزينب» من غير ما يورد قول النبي ﷺ، وينتقل فورًا لحديث النفقة. الحاشية [7] فيها الجواب: «لهما أجران: أجر القرابة وأجر الصدقة». يُثبت الجواب أو تُصاغ العبارة كإحالة واضحة. [مسلم 1000](https://sunnah.com/muslim:1000).",
+      "status": "structural",
+      "decision": "جواب زينب في الحاشية المخزنة [7]، لكن زر [7] عند حديث ميمونة. تُربط [7] بزينب دون زيادة في المتن.",
+      "evidence_lessons": [
+        "L202"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1000"
+      ]
+    },
+    {
+      "original_row": 1908,
+      "row_id": "batch-126.md:4eca8c973fb0:7",
+      "lesson": "L202",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [قصة ميمونة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L202/index.html#L69) فيها اقتباس مطابق لرواية [البخاري 2592](https://sunnah.com/bukhari:2592)، لكن بلا عزو في المتن أو قائمة الشواهد. و«لتخدمهم» شرح بعد الاقتباس، مش جزء من الحديث.",
+      "status": "structural",
+      "decision": "عزو ميمونة موجود في [9] لكنه يظهر عند مطلع حديث الدينار. تُربط الحاشية بخاتمة اقتباس ميمونة وتظل «لتخدمهم» من الشرح.",
+      "evidence_lessons": [
+        "L202"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2592",
+        "https://sunnah.com/muslim:999"
+      ]
+    },
+    {
+      "original_row": 1909,
+      "row_id": "batch-126.md:4eca8c973fb0:8",
+      "lesson": "L202",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حاشية مسلم في آخر الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L202/index.html#L71) تكرر تخريج حديث «تسفهم الملّ» برقم 6525، بينما [5] تعزوه إلى 2558. **نفس الحديث بترقيمين**، لكن الهامش الأخير يبدو تابعًا لحديث النفقة الذي يسبقه مباشرة، وهو [مسلم 995](https://sunnah.com/muslim:995). [مقابلة الترقيمين](<https://roman.islamicurdubooks.com/hadith/hadith-.php?bookid=2&amp;hadith_number=6525&amp;utm_source=chatgpt.com>).",
+      "status": "structural",
+      "decision": "عزو مسلم 6525 آخر المتن يخص حديث المَلّ لا النفقة. تُربط حاشية [8] (مسلم 995) التي تظهر عند زينب بنهاية حديث الدينار، ويُستغنى عن التخريج التحريري المكرر للمَلّ.",
+      "evidence_lessons": [
+        "L202"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:995",
+        "https://sunnah.com/muslim:2558"
+      ]
+    },
+    {
+      "original_row": 1910,
+      "row_id": "batch-126.md:4eca8c973fb0:9",
+      "lesson": "L202",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [شاهد لعن القاطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L202/index.html#L67) يورد محمد: 23 من «أولئك» فقط. العزو صحيح، لكن «وتقطعوا أرحامكم» في [الآية السابقة](https://quran.com/47/22). ضمّها في الحاشية يبيّن وجه الاستدلال بدل ترك اسم الإشارة بلا مرجع داخل الشاهد.",
+      "status": "closed_no_new_edit",
+      "decision": "العزو صحيح ومرجع اسم الإشارة واضح من الشرح السابق في المتن. لا تغيير.",
+      "evidence_lessons": [
+        "L202"
+      ],
+      "comparison_refs": [
+        "https://quran.com/47/22-23"
+      ]
+    },
+    {
+      "original_row": 1911,
+      "row_id": "batch-126.md:4eca8c973fb0:10",
+      "lesson": "L202",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "5. **اتصلح العرض:** [الفوائد الظاهرة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L202/index.html#L52) نزلت من خمس لثلاث مرتبطة بالدرس. بطاقة «الاستدلال بالبدء على الإعادة» ما زالت مخفية في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L202.json)، ومادتها تقابل [شرح يس: 78 في درس البعث](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L69).",
+      "status": "disposition",
+      "decision": "ثلاث بطاقات محلية معتمدة. تبقى بطاقة الاستدلال بالبدء على الإعادة مخفية عن هذا الدرس.",
+      "evidence_lessons": [
+        "L202"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1912,
+      "row_id": "batch-126.md:4eca8c973fb0:13",
+      "lesson": "L203",
+      "original_location": "البطاقة الثالث",
+      "report": "1. [أول برهان في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L68) يضع ﴿خلقوا السماوات والأرض﴾ بعد «فمن براهين البعث». في [الطور: 36](https://quran.com/52/36) الجملة استفهام يبدأ بـ«أم»، مش تقريرًا بأنهم خلقوا. ونفس الاقتطاع موجود في [البطاقة الثالثة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L55).",
+      "status": "partial",
+      "decision": "الطور 36 استفهام كما في الحاشية [4]. تُستعاد «أم» في الشاهد التحريري للبطاقة الثالثة؛ يبقى المتن للسماع.",
+      "evidence_lessons": [
+        "L203"
+      ],
+      "comparison_refs": [
+        "https://quran.com/52/36"
+      ],
+      "proposals": [
+        {
+          "scope": "cards[2].q",
+          "before": "﴿خَلَقُوا۟ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ﴾",
+          "after": "﴿أَمْ خَلَقُوا۟ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ﴾",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1913,
+      "row_id": "batch-126.md:4eca8c973fb0:14",
+      "lesson": "L203",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. الموضع نفسه يغلق [الإسراء: 99](https://quran.com/17/99) عند «قادر على»، ثم يلحق به «إحياء الموتى» خارج القوس. لفظ الآية بعد «على» هو «أن يخلق مثلهم»؛ يُستكمل الشاهد ويُفصل عنه شرح الدرس.",
+      "status": "structural",
+      "decision": "الحاشية [5] تفصل التتمة عن الشرح. في البطاقة المستقلة يُعرض شاهد الإسراء تامًا منفصلًا عن «إحياء الموتى» دون تغيير المتن.",
+      "evidence_lessons": [
+        "L203"
+      ],
+      "comparison_refs": [
+        "https://quran.com/17/99"
+      ]
+    },
+    {
+      "original_row": 1914,
+      "row_id": "batch-126.md:4eca8c973fb0:15",
+      "lesson": "L203",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [الشاهد الخامس من البقرة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L71) ينتهي عند «ليطمئن قلبي». اللفظ صحيح، لكن الاقتطاع يسقط ما يبيّن وجه الاستدلال هنا: أمر إبراهيم بشأن الطير وإتيانهن إليه. [البقرة: 260](https://quran.com/2/260).",
+      "status": "structural",
+      "decision": "اللفظ إلى «ليطمئن قلبي» صحيح. تُستكمل قصة الطير في شاهد الحاشية [21] لا في تفريغ الشيخ.",
+      "evidence_lessons": [
+        "L203"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/260"
+      ]
+    },
+    {
+      "original_row": 1915,
+      "row_id": "batch-126.md:4eca8c973fb0:16",
+      "lesson": "L203",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «البعث في القرآن»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L58) يقف عند «والله قال في سورة»، و[ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L203.json) ينتهي عند نفس الموضع؛ مش اختصارًا بسبب العرض. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L203/index.html#L67) فيه اسم السورة والشاهد، فيمكن استكمال الوصف منه.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن والمنشور يستكمل اسم النبأ والشاهد 1–3.",
+      "evidence_lessons": [
+        "L203"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1916,
+      "row_id": "batch-126.md:4eca8c973fb0:19",
+      "lesson": "L204",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [فقرة أولي الألباب](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L204/index.html#L69) مطبوعة «إنَّ ﴿كلوا وارعوا أنعامكم … لأولي النهى﴾ لآيات لأولي الألباب». [طه: 54](https://quran.com/20/54) آية صحيحة، لكنها تكسر الجملة هنا؛ والعبارة التي بعدها توافق خاتمة [آل عمران: 190](<https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya190.html?utm_source=chatgpt.com>). الإقحام موجود في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L204.json) أيضًا. يتراجع التسجيل قبل اختيار الصيغة البديلة.",
+      "status": "listening",
+      "decision": "آية طه تقطع جملة أولي الألباب. لا تُستبدل بآل عمران بالتخمين.",
+      "evidence_lessons": [
+        "L204"
+      ],
+      "comparison_refs": [
+        "https://quran.com/20/54",
+        "https://quran.com/3/190"
+      ]
+    },
+    {
+      "original_row": 1917,
+      "row_id": "batch-126.md:4eca8c973fb0:20",
+      "lesson": "L204",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [عنوان القسم الأخير](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L204/index.html#L72) «لا يستوي العالمون إلا بالعمل» يوحي بمقارنة بين العلماء، بينما المتن يقارن **الذين يعلمون والذين لا يعلمون**، ثم يشرح أثر العلم النافع في العمل. عنوان «العلم النافع يورث العمل» يعكس الفقرة بدقة.",
+      "status": "closed_new_confirmed",
+      "decision": "يُسمى القسم بعبارة من معنى كلام الشيخ عن ثمرة العلم، لا بمقارنة بين العلماء.",
+      "evidence_lessons": [
+        "L204"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/9"
+      ],
+      "proposals": [
+        {
+          "scope": "sec[2][0]",
+          "before": "لا يستوي العالمون إلا بالعمل",
+          "after": "العلم النافع يورث العمل",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1918,
+      "row_id": "batch-126.md:4eca8c973fb0:21",
+      "lesson": "L204",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [عبارة «هتف العلم بالعمل»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L204/index.html#L72) فيها «فإنَّ أجابه» بتشديد النون؛ هنا أداة شرط: «فإنْ أجابه». ويُعرّف القول بوصفه أثرًا مرويًا، لا حديثًا نبويًا؛ [الخطيب البغدادي أورده عن علي وابن المنكدر](<https://www.islambook.com/en/library/heritage-0463khatibbaghdadi-iqtidacilmcamal?section=2&amp;utm_source=chatgpt.com>).",
+      "status": "partial",
+      "decision": "«وإلا» تثبت الشرط. حاشية الأثر [17] موجودة في البيانات، ولم يظهر زرها عند العبارة في HTML.",
+      "evidence_lessons": [
+        "L204"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "sec[2][1]",
+          "before": "هتف العلم بالعمل، فإنَّ أجابه وإلا ارتحل",
+          "after": "هتف العلم بالعمل، فإنْ أجابه وإلا ارتحل",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1919,
+      "row_id": "batch-126.md:4eca8c973fb0:22",
+      "lesson": "L204",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «العلم الذي يورث العمل»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L204/index.html#L56) ينتهي عند آيتي فضل العلم قبل الجملة اللي تشرح أثره في العمل. النقص موجود في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L204.json) أيضًا، والجملة متاحة في القسم التالي من الصفحة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يصل إلى القيد المطلوب: العلم النافع هو ما يُتبع بالعمل.",
+      "evidence_lessons": [
+        "L204"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

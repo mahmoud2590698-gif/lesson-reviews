@@ -1,0 +1,490 @@
+{
+  "round": "pending-review",
+  "batch": 56,
+  "base_review_head": "57cecc2e1e639c6df3833bfb8c548e84fac3220f",
+  "observed_utc": "2026-12-16T07:11:02.676126+00:00",
+  "first_original_row": 1941,
+  "last_original_row": 1966,
+  "reviewed": 24,
+  "closed": 20,
+  "partial": 1,
+  "listening": 1,
+  "non_executable_context": 2,
+  "new_occurrences": 4,
+  "site_applied": 0,
+  "next_original_row": 1967,
+  "evidence_by_lesson": {
+    "L210": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L210/",
+        "sha256": "ca7a9567bb24c49d2d2f6681b8c2f6b336a8bf28133c188d6ff68a1ea75cff4e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L210.json",
+        "sha256": "a76204d170bbefa07fb49acdd84492393523c8b76f9fe696b58d7fef80572f43"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L210.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L211": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L211/",
+        "sha256": "bf060769220106d31d07f1a4642542f5c343aecb2df88abb574feac8e9ac372b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L211.json",
+        "sha256": "fdce3673463ca113a22efa47730ac33cd11cd095387501e644f62eb22b316e7d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L211.json",
+        "sha256": "8af3e73bf4a0e5eb6ba56bf0fec21f6e4720a4e594df035320be053ce247309f"
+      }
+    },
+    "L212": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L212/",
+        "sha256": "5574faeee51b5e891b8728be7c9a9e61367ad484d768e7203573489e04a3bd3b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L212.json",
+        "sha256": "48ec6de19d83a86f4f3f7d47d8e57df77f593cdf2cb8cfe6dd7f3cbf4c45d785"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L212.json",
+        "sha256": "fa2c1ad1c8d387e458067f7707b1f9d0bfc6f1089fa93efe1a02b1f15657e5ee"
+      }
+    },
+    "L213": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L213/",
+        "sha256": "f193df08c08d4fe3771674cf62e30460bccab3af32a9555829bfde57a8174b31"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L213.json",
+        "sha256": "90ab4600bb812bf8fe5a5ed92765236fba69000b114b8413e4ddd755cb0e8026"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L213.json",
+        "sha256": "ddf9d70c79f1416cf5a0e235be6f0c2a829428791cb7f61dc59f6a14730a99fb"
+      }
+    },
+    "L214": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L214/",
+        "sha256": "bf44c8aa35e85a33a6d7e96ffa058e5d415f1ce23701f039278a3116eb89c466"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L214.json",
+        "sha256": "848a52a5c258a365223e09ed9b77a4ae1a822d637c4ad4af131a24cd707c7979"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L214.json",
+        "sha256": "de2bb390e6362833c8d90caa0742f6f502a045dfa225368764cc219848f4fea6"
+      }
+    },
+    "L215": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L215/",
+        "sha256": "d14e8445224b7a08c3e2a8e7be9ed449e6dc683ea32559d5a09ea598df88d30c"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L215.json",
+        "sha256": "53428dab36572c1f0bd6e9bb39fa34b748fefb589ed4333493d4115cad391533"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L215.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1941,
+      "row_id": "batch-128.md:14a4b061b106:1/P3-3",
+      "lesson": "L212",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أهم ما يتصلح قبل النشر: L212.** نقطة في المتن وفي بطاقة معتمدة تفصل اعتقادًا يردّه الدرس عن الجملة التي تبيّن أنه خطأ. القارئ ممكن يقرأ «فإن ذلك دليل على محبة الله له» على أنها تقرير، مع أن المقصود عكس ذلك. الموضع موجود كما هو في نسخة 7 ديسمبر.",
+      "status": "non_executable_context",
+      "decision": "ملخص أولوية التقرير؛ القرار في الصف 1950.",
+      "evidence_lessons": [
+        "L212"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1942,
+      "row_id": "batch-128.md:14a4b061b106:6",
+      "lesson": "L210",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [عنوان «فتّش لعلكم تفلحون وترشدون»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L210/index.html#L47) يركّب عبارتين كأنهما شاهد واحد. المتن نفسه يستشهد بـ«لعلكم تفلحون» وبـ«لعلهم يرشدون»، لا «ترشدون». العنوان لا يقدمهما صراحةً كآية، لكن «فتّش عن غايات التشريع» أوضح، وهو اسم المقطع بالفعل. [البقرة: 189](https://quran.com/2/189) · [البقرة: 186](https://quran.com/2/186).",
+      "status": "closed_new_confirmed",
+      "decision": "العنوان التحريري يخلط لفظي الشاهدين. يُوحّد مع عنوان المقطع الموجود دون مساس بالمتن.",
+      "evidence_lessons": [
+        "L210"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/189",
+        "https://quran.com/2/186"
+      ],
+      "proposals": [
+        {
+          "scope": "sec[1][0]",
+          "before": "فتّش لعلكم تفلحون وترشدون",
+          "after": "فتّش عن غايات التشريع",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1943,
+      "row_id": "batch-128.md:14a4b061b106:7",
+      "lesson": "L210",
+      "original_location": "الحاشية [6]",
+      "report": "2. [خاتمة «واتقوا الله لعلكم تفلحون»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L210/index.html#L67) بلا اسم سورة في السطر، مع أن الحاشية [6] تعيّن البقرة: 189. اللفظ نفسه يختم [آل عمران: 200](https://quran.com/3/200) أيضًا؛ نقل العزو للمتن يمنع الالتباس عند الاقتباس. العزو المثبت في الحاشية صحيح.",
+      "status": "closed_no_new_edit",
+      "decision": "اسم السورة ورقمها ظاهران في المتن عند الشاهد، ومطابقان للحاشية [6].",
+      "evidence_lessons": [
+        "L210"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/189"
+      ]
+    },
+    {
+      "original_row": 1944,
+      "row_id": "batch-128.md:14a4b061b106:8",
+      "lesson": "L210",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف «فتّش عن غايات التشريع»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L210/index.html#L56) يوصل الشواهد الثلاثة بأسئلة الشرح من غير فواصل تميّزها، مثل «… لتحققه لعلكم تفلحون يا ربي». [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L210.json) فيه الوصل نفسه؛ المطلوب فصل الاقتباس عن الدعاء، لا تغيير ألفاظ الآيات.",
+      "status": "structural",
+      "decision": "الوصف يصل شواهد الرشد والفلاح والتقوى بأسئلة الشرح. تُميّز أطراف الاقتباس بعلامات وترقيم دون إعادة صياغة.",
+      "evidence_lessons": [
+        "L210"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/186",
+        "https://quran.com/2/189"
+      ]
+    },
+    {
+      "original_row": 1945,
+      "row_id": "batch-128.md:14a4b061b106:9",
+      "lesson": "L210",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [بطاقة «حكمة التشريع الإلهي»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L210/index.html#L52) تبدأ من الخاتمة: «المصالح التي تعود عليهم بسببها»، من غير ذكر التشريعات التي يعود إليها الضمير. [البطاقة التالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L210/index.html#L53) تعطي المعنى مستقلًا. الأولى تحتاج صدر الجملة من المتن لو هتُعرض وحدها.",
+      "status": "disposition",
+      "decision": "مرجع «بسببها» غير قائم في البطاقة الأولى وحدها. يُستخدم المقتطف المحلي التالي المكتفي بذاته بدل إعادة نشر الأول بحده الحالي.",
+      "evidence_lessons": [
+        "L210"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1946,
+      "row_id": "batch-128.md:14a4b061b106:12",
+      "lesson": "L211",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [التكوير: 28](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L69) عليها [4] و[6] لنفس اللفظ والآية. وفي [الموضع الجامع للآيتين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L71) الرقم [7] يوثّق الآية 29 وحدها بينما السطر يقتبس 28–29. أجدى من تكرار الحاشية: توثيق 28 عند إفرادها، و28–29 عند جمعهما. [التكوير: 28–29](https://quran.com/81/28-29).",
+      "status": "structural",
+      "decision": "[4] و[6] يوثقان التكوير 28، و[7] عند الشاهد المجموع يحفظ 29 وحدها. يُستكمل توثيق الآيتين في [7] وتُراعى كل مرساة مستقلة.",
+      "evidence_lessons": [
+        "L211"
+      ],
+      "comparison_refs": [
+        "https://quran.com/81/28-29"
+      ]
+    },
+    {
+      "original_row": 1947,
+      "row_id": "batch-128.md:14a4b061b106:13",
+      "lesson": "L211",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [وصف «إثبات استطاعة العبد ومشيئته»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L56) يثبت الاختيار ويقف عند «فلك مشيئة». الوصف سليم لهدف المقطع، لكن لو نُشر وحده كجواب لسؤال «مخيّر أم مسيّر؟»، فهو يفتقد النصف الآخر الذي يصرّح به المتن. بطاقة [«مشيئة العبد تابعة لمشيئة الله»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L54) تحفظ الجانبين، فالأفضل استخدامها لهذا الغرض.",
+      "status": "closed_no_new_edit",
+      "decision": "وصف إثبات الاستطاعة يفي بعنوانه، والبطاقة الثانية تحفظ تبعية المشيئة لعرض الجواب الكامل. لا تغيير.",
+      "evidence_lessons": [
+        "L211"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1948,
+      "row_id": "batch-128.md:14a4b061b106:14",
+      "lesson": "L211",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [شاهد الصافات في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L72) صحيح لفظًا وعزوًا، لكن [وصف المقطع المستقل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L211/index.html#L57) يبدأ بالآية دون سياق قول إبراهيم لقومه. [الطبري في تفسير الصافات: 96](https://quran.ksu.edu.sa/tafseer/tabary/sura37-aya96.html) يذكر وجهين لـ«ما تعملون». إضافة السياق في الحاشية أدق من ترك المقتطف يوحي بأن وجه الاستدلال هو التفسير الوحيد.",
+      "status": "structural",
+      "decision": "شاهد الصافات صحيح. عند استقلال المقطع يبيّن السياق أنه من محاجة إبراهيم لقومه وتُذكر أوجه التفسير في الحاشية دون نسبة وجه وحيد للآية.",
+      "evidence_lessons": [
+        "L211"
+      ],
+      "comparison_refs": [
+        "https://quran.com/37/96",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura37-aya96.html"
+      ]
+    },
+    {
+      "original_row": 1950,
+      "row_id": "batch-128.md:14a4b061b106:18",
+      "lesson": "L212",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الجملة بين السطرين 66–67](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L66) تقف بعد «فيخطئ من يظن أن الله وسّع عليه في الدنيا.» وتبدأ بعدها «فإن ذلك دليل على محبة الله له…». [البطاقة المعتمدة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L54) تكررها. صياغة مقترحة للنسخة التحريرية: «ويخطئ من يظن أن توسعة الدنيا عليه دليلٌ على محبة الله له ولو أقام على معصيته».",
+      "status": "partial",
+      "decision": "السطر القديم لم يعد مفصولًا بنقطة، لكن تركيب «يظن إن ... فإن» ما زال يلتبس مع مقصود الرد. تصلح البطاقة التحريرية بصياغة تربط الاعتقاد بالرد الصريح؛ يظل تغيير لفظ المتن إلى السماع.",
+      "evidence_lessons": [
+        "L212"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "cards[1].q",
+          "before": "فيخطئ من يظن إن الله وسَّع عليه في الدنيا فإنَّ ذلك دليل على محبة الله له حتى وهو مقيم على معصيته. الأمر ليس كذلك",
+          "after": "فيخطئ من يظن أن توسعة الله عليه في الدنيا دليل على محبة الله له حتى وهو مقيم على معصيته. الأمر ليس كذلك",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1952,
+      "row_id": "batch-128.md:14a4b061b106:20",
+      "lesson": "L212",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [الزخرف في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L70) و[وصف المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L57) يكرران جزءًا من الآية ويقفان عند «ومعارج»، بينما الخلاصة التي يقصدها الدرس منصوص عليها في الآية 35: «والآخرة عند ربك للمتقين». إضافتها للشاهد أو الحاشية تقوّي الاستدلال. الألفاظ المقتبسة من الآية 33 صحيحة في حدودها. [الزخرف: 33–35](https://quran.com/43/33-35).",
+      "status": "structural",
+      "decision": "ذكر الآية 33 في المتن والوصف اقتباس جزئي، ويشرح الدرس معنى كون الآخرة للمتقين. تُضاف الآية 35 إلى الشاهد التحريري في الحاشية دون إضافة إلى المنطوق.",
+      "evidence_lessons": [
+        "L212"
+      ],
+      "comparison_refs": [
+        "https://quran.com/43/33-35"
+      ]
+    },
+    {
+      "original_row": 1953,
+      "row_id": "batch-128.md:14a4b061b106:21",
+      "lesson": "L212",
+      "original_location": "البطاقة الثالث",
+      "report": "4. [جملة «قد يمنع المؤمن أو الكافر»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L68) بلا فاصل عما قبلها، ونفس الوصل في [البطاقة الثالثة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L212/index.html#L55). وشاهد [الأنعام: 17](https://quran.com/6/17) مثبت داخل السطر ولا يظهر في قائمة الشواهد. فصل الجملة وإدراج العزو في الفهرس يعالجان مشكلتين مختلفتين، من غير تبديل المعنى.",
+      "status": "structural",
+      "decision": "يفصل «قد يمنع» عن نهاية الجملة السابقة بعلامة وقف في المتن والبطاقة. يُربط عزو الأنعام 17 المثبت داخل السطر بقائمة الشواهد.",
+      "evidence_lessons": [
+        "L212"
+      ],
+      "comparison_refs": [
+        "https://quran.com/6/17"
+      ]
+    },
+    {
+      "original_row": 1954,
+      "row_id": "batch-128.md:14a4b061b106:24",
+      "lesson": "L213",
+      "original_location": "الحاشية [2]",
+      "report": "1. [الحاشية [2] في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L64) تقول «الإمام مسلم» بلا رقم، والرقم 6853 ظاهر في [هامش منفصل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L69) ثم مرة أخرى في قائمة الشواهد الحالية. **الحديث ثابت والعزو إلى مسلم صحيح**؛ يُجمع التوثيق عند أول اقتباس ويُذكر [رقم عبد الباقي: 2699](https://sunnah.com/muslim:2699a) حتى لا يبدو اختلاف الترقيم اختلافًا في الحديث.",
+      "status": "structural",
+      "decision": "الحاشية [2] تعرض أبا هريرة ورقم 2699 بالفعل. يبقى تكرار التخريج في هامش المتن؛ تُجمع الإحالتان مع تمييز 6853 بوصفه ترقيمًا آخر لا حديثًا آخر.",
+      "evidence_lessons": [
+        "L213"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2699a",
+        "https://dorar.net/h/EjG5sUSS/osoul",
+        "https://www.islamicurdubooks.com/hadith/hadith-.php?bookid=2&hadith_number=6853"
+      ]
+    },
+    {
+      "original_row": 1955,
+      "row_id": "batch-128.md:14a4b061b106:25",
+      "lesson": "L213",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [المقتطف الحديثي رقم 3](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L213.json) يحفظ القول بنوع حديث، لكن من غير راوٍ أو مرجع في السجل، و[بطاقة امرأة فرعون](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L53) تقتبسه كذلك بلا عزو ظاهر. إذا خرج أيٌّ منهما منفردًا، يثبت معه «عن أبي هريرة، رواه مسلم».",
+      "status": "structural",
+      "decision": "مقتطف 3 موسوم حديثًا، وبطاقة امرأة فرعون تقتبسه من غير عزو مستقل. تُستخدم إحالة أبي هريرة ومسلم 2699 عند تصديرهما.",
+      "evidence_lessons": [
+        "L213"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2699a",
+        "https://dorar.net/h/EjG5sUSS/osoul"
+      ]
+    },
+    {
+      "original_row": 1956,
+      "row_id": "batch-128.md:14a4b061b106:26",
+      "lesson": "L213",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [عنوان «امرأتا نوح ولوط: النسب لا يعصم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L47) يصف المثال بالنسب، مع أنه هنا عن **الزوجية**. عنوان «القرابة أو المصاهرة لا تغني بلا إيمان» أدق، أو «الزوجية لا تعصم» لهذا القسم وحده. [التحريم: 10–11](https://quran.com/66/10-11).",
+      "status": "closed_new_confirmed",
+      "decision": "التمثيل في القسم بزوجتي نوح ولوط لا بالنسب؛ يُخصّص عنوان القسم للزوجية.",
+      "evidence_lessons": [
+        "L213"
+      ],
+      "comparison_refs": [
+        "https://quran.com/66/10-11"
+      ],
+      "proposals": [
+        {
+          "scope": "sec[1][0]",
+          "before": "امرأتا نوح ولوط: النسب لا يعصم",
+          "after": "امرأتا نوح ولوط: الزوجية لا تعصم",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1957,
+      "row_id": "batch-128.md:14a4b061b106:27",
+      "lesson": "L213",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [تفسير «فخانتاهما»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L66) سليم: خيانة في الدين لا فاحشة، كما في [تفسير ابن كثير](https://quran.ksu.edu.sa/tafseer/katheer/sura66-aya10.html). [وصف المقطع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L213/index.html#L55) يحفظ هذا القيد بالفعل؛ لا يُقصّ الشاهد عند «فخانتاهما» إذا أُعيد اختصاره.\n\n**التالي L214–L217.** العدد ثابت عند 291 صفحة مختلفة؛ دي إعادة مقابلة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يصرح بأن الخيانة خيانة العقيدة، فلا يحتاج زيادة. لا يُحذف هذا القيد عند الاختصار.",
+      "evidence_lessons": [
+        "L213"
+      ],
+      "comparison_refs": [
+        "https://quran.com/66/10"
+      ]
+    },
+    {
+      "original_row": 1958,
+      "row_id": "batch-129.md:bce3c2d2b822:1/P3-3",
+      "lesson": "L216",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر: L216.** المتن يقول إن العبارة وردت في موضعين من النساء، لكن الصفحة وملفها يعرضان الآية 48 سبع مرات ولا يعرضان الآية 116. وفي الفقرة نفسها تعميمٌ في أول الجملة ينقضه التفصيل بعدها: «الذي لم يتب لا يغفر الله له ذنبه». الموضعان موجودان قبل التصحيح الأخير؛ لا أنسبهما إلى كلام الشيخ من غير سماع.",
+      "status": "non_executable_context",
+      "decision": "رأس تقرير عن L216؛ أحكام المواضع في الصفوف المستقلة اللاحقة.",
+      "evidence_lessons": [
+        "L216"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1959,
+      "row_id": "batch-129.md:bce3c2d2b822:6",
+      "lesson": "L214",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الجواب في خاتمة الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L214/index.html#L64) ينتهي عند «ثم طينًا لازبًا»، رغم أن [السؤال](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L214/index.html#L63) يذكر أيضًا الحمأ المسنون والصلصال. [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L214.json) ينتهي عند الموضع نفسه؛ النقص مش من عرض الصفحة وحده. يتراجع التسجيل لاسترجاع بقية الجواب، لا لإضافة تتمة من عندنا.",
+      "status": "listening",
+      "decision": "المتن المنشور والمخزن يقفان عند الطين اللازب رغم ورود بقية الأوصاف في السؤال؛ تُراجع خاتمة التسجيل لإثبات المنطوق.",
+      "evidence_lessons": [
+        "L214"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1960,
+      "row_id": "batch-129.md:bce3c2d2b822:7",
+      "lesson": "L214",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بطاقة «الجمع بين أوصاف خلق آدم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L214/index.html#L52) تكرر الجواب الناقص وتبدأ بـ«لا تعارض بين هذه الآيات» من غير ذكر الآيات. للاستعمال المستقل، يلزم ذكر الأوصاف محل السؤال ثم إيراد الجواب الذي يغطيها.",
+      "status": "disposition",
+      "decision": "البطاقة المعتمدة باتت تذكر الأوصاف في السؤال، لكن جوابها يقف عند الطين اللازب. لا تُقدم بوصفها جوابًا كاملًا مستقلًا؛ تتمته مرهونة بسماع المتن.",
+      "evidence_lessons": [
+        "L214"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1961,
+      "row_id": "batch-129.md:bce3c2d2b822:8",
+      "lesson": "L214",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف «مراحل خلق آدم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L214/index.html#L54) لا يتجاوز شاهدي التراب، وهو نفس الحد في ملف الدرس. الوصف لا يعرض تعدد الأوصاف الذي يعد به العنوان؛ إمّا أن يمتد، أو يتسمى «شواهد الخلق من تراب».",
+      "status": "closed_new_confirmed",
+      "decision": "الوصف يورد شاهدي التراب فقط. يُسمّى بما يعرض فعلًا دون زيادة كلام لم يُثبت.",
+      "evidence_lessons": [
+        "L214"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "reels[0][0]",
+          "before": "مراحل خلق آدم",
+          "after": "شواهد خلق آدم من تراب",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1962,
+      "row_id": "batch-129.md:bce3c2d2b822:9",
+      "lesson": "L214",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [تعداد الأوصاف في السؤال](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L214/index.html#L63) يسرد الصلصال والحمأ منفصلين، مع أن شاهد [الحجر: 28](https://quran.com/15/28) يربطهما: «من صلصالٍ من حمإٍ مسنون»، و[الرحمن: 14](https://quran.com/55/14) يصف الصلصال «كالفخار». إظهار العلاقة في الشرح أفضل من ترك القائمة توحي بأنها موادّ متعارضة. **العزو في الموضعين صحيح.**",
+      "status": "structural",
+      "decision": "عزو الحجر والرحمن صحيح. يوضح الشاهد المستقل علاقة الصلصال بالحمأ ويُميّز وصفه كالفخار، دون تغيير ألفاظ السؤال.",
+      "evidence_lessons": [
+        "L214"
+      ],
+      "comparison_refs": [
+        "https://quran.com/15/28",
+        "https://quran.com/55/14"
+      ]
+    },
+    {
+      "original_row": 1963,
+      "row_id": "batch-129.md:bce3c2d2b822:12",
+      "lesson": "L215",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [أول فائدة ظاهرة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L52) عن عدم خلود المؤمن العاصي، ولا تقابل متن درس الهداية. وهي **غير موجودة أصلًا** في [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L215.json)، الذي يحفظ بطاقة محلية واحدة؛ الخلل في قائمة الصفحة المولّدة، لا مجرد بطاقة مخفية في المصدر.",
+      "status": "closed_no_new_edit",
+      "decision": "HTML الحالي يعرض بطاقة الهداية المحلية، ولا يظهر فيه مورد عدم خلود المؤمن العاصي؛ التخزين يحفظ بطاقة محلية واحدة.",
+      "evidence_lessons": [
+        "L215"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1964,
+      "row_id": "batch-129.md:bce3c2d2b822:13",
+      "lesson": "L215",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بطاقة الهداية المحلية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L55) تتوقف عند «فهو الذي يوفق»، قبل تطبيق الشرح على «وإنك لتهدي إلى صراط مستقيم». [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L70) يحسم الطرفين: المنفي هداية التوفيق، والمثبت الدلالة والبيان. البطاقة تحتاج التطبيق الثاني لو هتُعرض كجواب مستقل. [القصص: 56](https://quran.com/28/56) · [الشورى: 52](https://quran.com/42/52).",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة تستكمل التطبيق على الشورى 52 وتفسرها بالدلالة والبيان، فلا نقصان.",
+      "evidence_lessons": [
+        "L215"
+      ],
+      "comparison_refs": [
+        "https://quran.com/28/56",
+        "https://quran.com/42/52"
+      ]
+    },
+    {
+      "original_row": 1965,
+      "row_id": "batch-129.md:bce3c2d2b822:14",
+      "lesson": "L215",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف «الفرق بين الدعوة والهداية»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L57) يحفظ نصَّ شطري [يونس: 25](https://quran.com/10/25)، لكنه يقف قبل جملة التفسير التي تشرح الفرق: الدعوة عامة والتوفيق لمن يشاء الله. الشرح متاح في [الفقرة الأصلية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L69).",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يُتم الفرق: دعوة عامة وهداية مخصوصة، فلا يحتاج زيادة.",
+      "evidence_lessons": [
+        "L215"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/25"
+      ]
+    },
+    {
+      "original_row": 1966,
+      "row_id": "batch-129.md:bce3c2d2b822:15",
+      "lesson": "L215",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **تحسّن في الحواشي:** [إعادة الشورى: 52 في الختام](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L215/index.html#L70) لم تعد تحمل المؤشر [10] الموجود في نسخة 7 ديسمبر. العزو الصريح ما زال ظاهرًا، والتخريج موجود في [4] عند أول ورود للآية؛ إزالة المؤشر المكرر لم تُسقط الشاهد.",
+      "status": "closed_no_new_edit",
+      "decision": "إعادة الشورى 52 معزوة في المتن؛ الحاشية [4] عند ورودها الأول، ولا حاجة لمؤشر مكرر.",
+      "evidence_lessons": [
+        "L215"
+      ],
+      "comparison_refs": [
+        "https://quran.com/42/52"
+      ]
+    }
+  ]
+}

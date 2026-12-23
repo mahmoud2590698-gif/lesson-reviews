@@ -1,0 +1,46 @@
+{
+  "stage": 99,
+  "previous_stage": 98,
+  "original_rows": [
+    24875,
+    25612,
+    26374,
+    26009,
+    15239,
+    16159,
+    16611,
+    19287,
+    10008,
+    30098,
+    30444,
+    30379,
+    17056
+  ],
+  "files": [
+    {
+      "file": "structural-rows-stage99-part-1.json",
+      "commit": "d9ed75b7a7f028232a28d92219b1335024901df3",
+      "blob_sha": "8557aed938ad2a1c496199c6718d00c16ebb2a41"
+    },
+    {
+      "file": "structural-rows-stage99-part-2.json",
+      "commit": "2b8fa993485a8f0d71e5a8e72d2121ff9425aea5",
+      "blob_sha": "9ab6f9602bd26c59fba714002f98c854ae07ad2d"
+    },
+    {
+      "file": "structural-rows-stage99-part-3.json",
+      "commit": "da36282acf6c2d4a897b1862614f90d9d5430c47",
+      "blob_sha": "c7ac0e2ff511c7e36b2f31d243543748e119a72b"
+    }
+  ],
+  "validation": {
+    "rows": 13,
+    "operations": 33,
+    "exact_main_guards": true,
+    "body_notes_unchanged": false,
+    "simulation_passed": true,
+    "site_applied": false,
+    "body_only_explicit_vowel_correction": "L2573 one fatha in ما أحوجَك; all other sec values and notes unchanged"
+  },
+  "site_applied": false
+}

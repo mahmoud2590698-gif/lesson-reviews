@@ -1,0 +1,590 @@
+{
+  "pass_no": 15,
+  "part": "a",
+  "status": "partial",
+  "first_row": 5414,
+  "last_screened_row": 5450,
+  "next_row": 5451,
+  "pair_count": 11,
+  "cumulative_pair_count": 11,
+  "applied": false,
+  "delivery_ready": false,
+  "previous_ledger": "pass-014-e-ledger.json",
+  "rows": [
+    {
+      "row": 5414,
+      "id": "batch-305.md:8a45b02b7f43:499",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L499-L505",
+      "lesson": "L942",
+      "topic": "20. **الموضع:** درجات الوحي ومراتب التكليم، الفقرة 7",
+      "state": "مقترح موثق في الجزء المحسوم؛ المتبقي معلق",
+      "evidence": "ضبط القراءة المذكورة دون تغيير ورود قراءة حفص في بقية الفقرة.",
+      "proposals": [
+        {
+          "row": 5414,
+          "lesson": "L942",
+          "old": "قراءة حمزة والكسائي: ﴿فَٱنظُرْ مَاذَا تَرَىٰ﴾",
+          "new": "قراءة حمزة والكسائي: ﴿فَانْظُرْ مَاذَا تُرِي﴾",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L942/",
+          "data": "https://drmohamedhamed.com/data/l/L942.json",
+          "refs": [
+            "https://quranpedia.app/uloom/nashr/sura37-aya102.html"
+          ],
+          "why": "ضبط القراءة المذكورة دون تغيير ورود قراءة حفص في بقية الفقرة."
+        }
+      ]
+    },
+    {
+      "row": 5415,
+      "id": "batch-305.md:8a45b02b7f43:506",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L506-L512",
+      "lesson": "L942",
+      "topic": "21. **الموضع:** درجات الوحي ومراتب التكليم، الفقرة 8",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5416,
+      "id": "batch-305.md:8a45b02b7f43:513",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L513-L519",
+      "lesson": "L942",
+      "topic": "22. **الموضع:** درجات الوحي ومراتب التكليم، الفقرة 9",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5417,
+      "id": "batch-305.md:8a45b02b7f43:520",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L520-L526",
+      "lesson": "L942",
+      "topic": "23. **الموضع:** بلوغ السعي وحوار الابن، الفقرة 1",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5418,
+      "id": "batch-305.md:8a45b02b7f43:527",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L527-L533",
+      "lesson": "L942",
+      "topic": "24. **الموضع:** بلوغ السعي وحوار الابن، الفقرة 2",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5419,
+      "id": "batch-305.md:8a45b02b7f43:534",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L534-L540",
+      "lesson": "L942",
+      "topic": "25. **الموضع:** بلوغ السعي وحوار الابن، الفقرة 4",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5420,
+      "id": "batch-305.md:8a45b02b7f43:541",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L541-L547",
+      "lesson": "L942",
+      "topic": "26. **الموضع:** بلوغ السعي وحوار الابن، الفقرة 5",
+      "state": "مصحح بالفعل",
+      "evidence": "العزو (الصافات: 103) ظاهر في الموضع نفسه.",
+      "proposals": []
+    },
+    {
+      "row": 5421,
+      "id": "batch-305.md:8a45b02b7f43:548",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L548-L554",
+      "lesson": "L942",
+      "topic": "27. **الموضع:** الاستسلام لله مقصود القصة، الفقرة 5",
+      "state": "مقترح موثق",
+      "evidence": "وصل الشاهد الأول دون زيادة في الدعاء. وصل الورود الثاني دون إسقاط تكرار الدعاء.",
+      "proposals": [
+        {
+          "row": 5421,
+          "lesson": "L942",
+          "old": "اللهم ﴿ءَاتِنَا﴾ [البقرة: 201] ﴿فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ﴾ [البقرة: 201]",
+          "new": "اللهم ﴿ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ﴾ [البقرة: 201]",
+          "layer": "المتن",
+          "location": "sec[6][1]",
+          "live": "https://drmohamedhamed.com/lesson/L942/",
+          "data": "https://drmohamedhamed.com/data/l/L942.json",
+          "refs": [
+            "https://quran.com/2/201"
+          ],
+          "why": "وصل الشاهد الأول دون زيادة في الدعاء."
+        },
+        {
+          "row": 5421,
+          "lesson": "L942",
+          "old": "اللهم ﴿اتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى﴾ [البقرة: 201] الآخرة ﴿حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ﴾ [البقرة: 201]",
+          "new": "اللهم ﴿ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ حَسَنَةًۭ وَقِنَا عَذَابَ ٱلنَّارِ﴾ [البقرة: 201]",
+          "layer": "المتن",
+          "location": "sec[6][1]",
+          "live": "https://drmohamedhamed.com/lesson/L942/",
+          "data": "https://drmohamedhamed.com/data/l/L942.json",
+          "refs": [
+            "https://quran.com/2/201"
+          ],
+          "why": "وصل الورود الثاني دون إسقاط تكرار الدعاء."
+        }
+      ]
+    },
+    {
+      "row": 5422,
+      "id": "batch-305.md:8a45b02b7f43:555",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L555-L562",
+      "lesson": "L942",
+      "topic": "28. **الموضع:** بطاقة approved",
+      "state": "مقترح موثق في الجزء المحسوم؛ المتبقي معلق",
+      "evidence": "تصحيح المرساة وحدها، ولا حكم على إعادة صياغة البطاقة.",
+      "proposals": [
+        {
+          "row": 5422,
+          "lesson": "L942",
+          "old": "على يونس عليه السلام ﴿فَسَاهَمَ فَكَانَ مِنَ",
+          "new": "فقالت له هاجر آلله أمرك بهذا؟",
+          "layer": "مرساة البطاقة",
+          "location": "cards[0].a",
+          "live": "https://drmohamedhamed.com/lesson/L942/",
+          "data": "https://drmohamedhamed.com/data/l/L942.json",
+          "refs": [],
+          "why": "تصحيح المرساة وحدها، ولا حكم على إعادة صياغة البطاقة.",
+          "related_fields": [
+            {
+              "field": "cards[0].sec",
+              "old": 0,
+              "new": 2
+            },
+            {
+              "field": "cards[0].p",
+              "old": 0,
+              "new": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": 5423,
+      "id": "batch-305.md:8a45b02b7f43:563",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L563-L570",
+      "lesson": "L942",
+      "topic": "29. **الموضع:** بطاقة hidden",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5424,
+      "id": "batch-305.md:8a45b02b7f43:571",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L571-L578",
+      "lesson": "L942",
+      "topic": "30. **الموضع:** بطاقة hidden",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5425,
+      "id": "batch-305.md:8a45b02b7f43:579",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L579-L585",
+      "lesson": "L942",
+      "topic": "31. **الموضع:** الاستسلام لله مقصود القصة، الفقرة 1",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5426,
+      "id": "batch-305.md:8a45b02b7f43:586",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L586-L592",
+      "lesson": "L942",
+      "topic": "32. **الموضع:** الاستسلام لله مقصود القصة، الفقرة 2",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5427,
+      "id": "batch-305.md:8a45b02b7f43:597",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L597-L603",
+      "lesson": "L943",
+      "topic": "1. **الموضع:** مقدمة وبداية قصة الصحابي، الفقرة 4",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5428,
+      "id": "batch-305.md:8a45b02b7f43:604",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L604-L610",
+      "lesson": "L943",
+      "topic": "2. **الموضع:** مقدمة وبداية قصة الصحابي، الفقرة 4",
+      "state": "مقترح موثق",
+      "evidence": "قبل أن يهلكوا من نص الرواية؛ تحريك علامة الاقتباس فقط في هذا الموضع.",
+      "proposals": [
+        {
+          "row": 5428,
+          "lesson": "L943",
+          "old": "من الأنصار» قبل أن يهلكوا فكان أول مَنْ لقينا",
+          "new": "من الأنصار قبل أن يهلكوا». فكان أول مَنْ لقينا",
+          "layer": "المتن",
+          "location": "sec[0][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [
+            "https://dorar.net/h/u01aL0dg/osoul"
+          ],
+          "why": "قبل أن يهلكوا من نص الرواية؛ تحريك علامة الاقتباس فقط في هذا الموضع."
+        }
+      ]
+    },
+    {
+      "row": 5429,
+      "id": "batch-305.md:8a45b02b7f43:611",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L611-L617",
+      "lesson": "L943",
+      "topic": "3. **الموضع:** مقدمة وبداية قصة الصحابي، الفقرة 4",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5430,
+      "id": "batch-305.md:8a45b02b7f43:618",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L618-L624",
+      "lesson": "L943",
+      "topic": "4. **الموضع:** خروج الابن الجفر وحوار الأب، الفقرة 1",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5431,
+      "id": "batch-305.md:8a45b02b7f43:625",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L625-L631",
+      "lesson": "L943",
+      "topic": "5. **الموضع:** خروج الابن الجفر وحوار الأب، الفقرة 2",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5432,
+      "id": "batch-305.md:8a45b02b7f43:632",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L632-L638",
+      "lesson": "L943",
+      "topic": "6. **الموضع:** خروج الابن الجفر وحوار الأب، الفقرة 3",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5433,
+      "id": "batch-305.md:8a45b02b7f43:639",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L639-L645",
+      "lesson": "L943",
+      "topic": "7. **الموضع:** خروج الابن الجفر وحوار الأب، الفقرة 4",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5434,
+      "id": "batch-305.md:8a45b02b7f43:646",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L646-L652",
+      "lesson": "L943",
+      "topic": "8. **الموضع:** خروج الابن الجفر وحوار الأب، الفقرة 5",
+      "state": "مقترح موثق",
+      "evidence": "المقصود الأب والابن المذكوران قبل العبارة وبعدها.",
+      "proposals": [
+        {
+          "row": 5434,
+          "lesson": "L943",
+          "old": "من أجل أن يطلبوا العلم قبل أن يفتقد العلم في أهله",
+          "new": "من أجل أن يطلبا العلم قبل أن يُفتقد العلم في أهله",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [],
+          "why": "المقصود الأب والابن المذكوران قبل العبارة وبعدها."
+        }
+      ]
+    },
+    {
+      "row": 5435,
+      "id": "batch-305.md:8a45b02b7f43:653",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L653-L659",
+      "lesson": "L943",
+      "topic": "9. **الموضع:** إهمال الأمر وندم القوم، الفقرة 1",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5436,
+      "id": "batch-305.md:8a45b02b7f43:660",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L660-L666",
+      "lesson": "L943",
+      "topic": "10. **الموضع:** إهمال الأمر وندم القوم، الفقرة 2",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5437,
+      "id": "batch-305.md:8a45b02b7f43:667",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L667-L673",
+      "lesson": "L943",
+      "topic": "11. **الموضع:** إهمال الأمر وندم القوم، الفقرة 4",
+      "state": "مقترح موثق",
+      "evidence": "الفصل بين القول المروي والشرح دون تغيير أي كلمة فيهما.",
+      "proposals": [
+        {
+          "row": 5437,
+          "lesson": "L943",
+          "old": "قال له: يا عم إني أرى في وجهك سفعة من غضب يبدأ يكلمه",
+          "new": "قال له: «يا عم إني أرى في وجهك سفعة من غضب». يبدأ يكلمه",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [
+            "https://dorar.net/h/u01aL0dg/osoul"
+          ],
+          "why": "الفصل بين القول المروي والشرح دون تغيير أي كلمة فيهما."
+        }
+      ]
+    },
+    {
+      "row": 5438,
+      "id": "batch-305.md:8a45b02b7f43:674",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L674-L680",
+      "lesson": "L943",
+      "topic": "12. **الموضع:** إهمال الأمر وندم القوم، الفقرة 5",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5439,
+      "id": "batch-305.md:8a45b02b7f43:681",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L681-L687",
+      "lesson": "L943",
+      "topic": "13. **الموضع:** إهمال الأمر وندم القوم، الفقرة 6",
+      "state": "مقترح موثق",
+      "evidence": "حفظ شرح الشيخ، وفصل «لا» المروية عنه بعلامة واضحة.",
+      "proposals": [
+        {
+          "row": 5439,
+          "lesson": "L943",
+          "old": "فلان موجود؟. فقالوا لا ليس موجود يحتمل",
+          "new": "فلان موجود؟ فقالوا: لا. ليس موجودًا، يحتمل",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [
+            "https://dorar.net/h/u01aL0dg/osoul"
+          ],
+          "why": "حفظ شرح الشيخ، وفصل «لا» المروية عنه بعلامة واضحة."
+        }
+      ]
+    },
+    {
+      "row": 5440,
+      "id": "batch-305.md:8a45b02b7f43:688",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L688-L694",
+      "lesson": "L943",
+      "topic": "14. **الموضع:** فطنة الولد ودهاؤه، الفقرة 2",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5441,
+      "id": "batch-305.md:8a45b02b7f43:695",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L695-L701",
+      "lesson": "L943",
+      "topic": "15. **الموضع:** فطنة الولد ودهاؤه، الفقرة 6",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5442,
+      "id": "batch-305.md:8a45b02b7f43:702",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L702-L708",
+      "lesson": "L943",
+      "topic": "16. **الموضع:** استحلاف المعسر بالله، الفقرة 1",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5443,
+      "id": "batch-305.md:8a45b02b7f43:709",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L709-L715",
+      "lesson": "L943",
+      "topic": "17. **الموضع:** استحلاف المعسر بالله، الفقرة 2",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5444,
+      "id": "batch-305.md:8a45b02b7f43:716",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L716-L722",
+      "lesson": "L943",
+      "topic": "18. **الموضع:** استحلاف المعسر بالله، الفقرة 2",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5445,
+      "id": "batch-305.md:8a45b02b7f43:723",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L723-L729",
+      "lesson": "L943",
+      "topic": "19. **الموضع:** استحلاف المعسر بالله، الفقرة 4",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5446,
+      "id": "batch-305.md:8a45b02b7f43:730",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L730-L736",
+      "lesson": "L943",
+      "topic": "20. **الموضع:** استحلاف المعسر بالله، الفقرة 4",
+      "state": "معلّق للتحقق",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    },
+    {
+      "row": 5447,
+      "id": "batch-305.md:8a45b02b7f43:737",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L737-L743",
+      "lesson": "L943",
+      "topic": "21. **الموضع:** استحلاف المعسر بالله، الفقرة 6",
+      "state": "مقترح موثق في الجزء المحسوم؛ المتبقي معلق",
+      "evidence": "جر المضاف إليه؛ تفصيل الصك لا يتغير بلا تحقق.",
+      "proposals": [
+        {
+          "row": 5447,
+          "lesson": "L943",
+          "old": "وليس هذا صنع أب اليسر فقط",
+          "new": "وليس هذا صنع أبي اليسر فقط",
+          "layer": "المتن",
+          "location": "sec[4][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [],
+          "why": "جر المضاف إليه؛ تفصيل الصك لا يتغير بلا تحقق."
+        }
+      ]
+    },
+    {
+      "row": 5448,
+      "id": "batch-305.md:8a45b02b7f43:744",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L744-L750",
+      "lesson": "L943",
+      "topic": "22. **الموضع:** حديث من سره أن ينجيه الله، الفقرة 1",
+      "state": "مقترح موثق",
+      "evidence": "إضافة رقم الحديث إلى العزو القائم؛ 1563a هو معرّف الوصلة في المصدر.",
+      "proposals": [
+        {
+          "row": 5448,
+          "lesson": "L943",
+          "old": "فلينفِّس عن معسر أو يضع عنه» (رواه مسلم)",
+          "new": "فلينفِّس عن معسر أو يضع عنه» (رواه مسلم: 1563a)",
+          "layer": "المتن",
+          "location": "sec[5][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [
+            "https://sunnah.com/muslim:1563a"
+          ],
+          "why": "إضافة رقم الحديث إلى العزو القائم؛ 1563a هو معرّف الوصلة في المصدر."
+        }
+      ]
+    },
+    {
+      "row": 5449,
+      "id": "batch-305.md:8a45b02b7f43:751",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L751-L757",
+      "lesson": "L943",
+      "topic": "23. **الموضع:** حديث من سره أن ينجيه الله، الفقرة 1",
+      "state": "مقترح موثق في الجزء المحسوم؛ المتبقي معلق",
+      "evidence": "تصحيح الترقيم فقط، وتظل الفقرة التالية دون تعديل.",
+      "proposals": [
+        {
+          "row": 5449,
+          "lesson": "L943",
+          "old": "في الأمر الثاني:. فقال له",
+          "new": "في الأمر الثاني. فقال له",
+          "layer": "المتن",
+          "location": "sec[5][1]",
+          "live": "https://drmohamedhamed.com/lesson/L943/",
+          "data": "https://drmohamedhamed.com/data/l/L943.json",
+          "refs": [],
+          "why": "تصحيح الترقيم فقط، وتظل الفقرة التالية دون تعديل."
+        }
+      ]
+    },
+    {
+      "row": 5450,
+      "id": "batch-305.md:8a45b02b7f43:758",
+      "report": "batch-305.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-305.md#L758-L764",
+      "lesson": "L943",
+      "topic": "24. **الموضع:** حديث من سره أن ينجيه الله، الفقرة 2",
+      "state": "سماع",
+      "evidence": "حُفظ قيد التقرير؛ لا بديل معتمد في هذا المرور.",
+      "proposals": []
+    }
+  ]
+}

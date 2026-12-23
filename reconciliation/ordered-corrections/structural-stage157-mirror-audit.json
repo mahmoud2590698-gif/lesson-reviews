@@ -1,0 +1,17 @@
+{
+  "move": "current LP overlay b1d653b25517a274f803ae10aba0bbdcac33a1b2 prior historical incompatible 14 latest exact assets 14\nhistorical checked 1596 flags 0 []\ncurrent checked 2042 flags 0 []\n",
+  "local_MF": "current LP overlay b1d653b25517a274f803ae10aba0bbdcac33a1b2 prior historical incompatible 14 latest exact assets 14\nhistorical flags 0\ncurrent flags 0\n",
+  "local_FW_LP": "current LP overlay b1d653b25517a274f803ae10aba0bbdcac33a1b2 prior historical incompatible 14 latest exact assets 14\n",
+  "preserved_independent_variants": [
+    {
+      "row": 4598,
+      "id": 4348,
+      "reason": "shorter independently indexed excerpt keeps its own scope, bracket correction only"
+    },
+    {
+      "row": 32274,
+      "id": 11753,
+      "reason": "explicit report-approved independent summary; labelled editorial, spoken body unchanged"
+    }
+  ]
+}

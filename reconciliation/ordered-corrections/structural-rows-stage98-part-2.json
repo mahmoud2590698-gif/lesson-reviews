@@ -1,0 +1,276 @@
+{
+  "stage": 98,
+  "rows": [
+    {
+      "original_row": 29834,
+      "row_id": "batch-633.md:f5ab22f301f1:594",
+      "lesson": "L2523",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2523",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "2a7f472551932c73d89652ccb768f622bb51259c",
+          "old": "افتتاحية قيام الليل",
+          "new": "صلة ابن عباس ببيت ميمونة وروايته قيام الليل",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-633.md",
+      "source_lines": [
+        594,
+        611
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 30435,
+      "row_id": "batch-648.md:2dd1ac2edf09:283",
+      "lesson": "L2582",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2582",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "39e1294d826b9db66d2f38008ff17ebb7d3c127e",
+          "old": "ويذكرنا هذا بالقصة الشهيرة الت",
+          "new": "ويذكرنا هذا بالقصة الشهيرة التي ذكرها بعضهم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2582",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "39e1294d826b9db66d2f38008ff17ebb7d3c127e",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2582",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "39e1294d826b9db66d2f38008ff17ebb7d3c127e",
+          "old": "رد الشبهات عن الصحيحين",
+          "new": "تمهيد لحكاية في الرد على شبهات الصحيحين",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-648.md",
+      "source_lines": [
+        283,
+        306
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 5682,
+      "row_id": "batch-309.md:1f06363b8695:149",
+      "lesson": "L956",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": "كتاب ربنا وفي سنة نبينا محمد صلوات",
+          "new": "انظروا إلى أخلاقهم، ماذا يقولون؟ وماذا يفعلون؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "h"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": "منزلة الرضا بقضاء الله",
+          "new": "تربية الأبناء والدعاء بحسن الخلق",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-309.md",
+      "source_lines": [
+        149,
+        156
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 11008,
+      "row_id": "batch-371.md:64fa21057e5f:60",
+      "lesson": "L1210",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1210",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "bcb84d982a5c209a14b774007a1c2dbde9e9dd28",
+          "old": "إذا أردت أن تخاف من الله فاستحضر حالك",
+          "new": "إذا أردت أن تخاف من الله فاستحضر حالك وانظر إلى أمرك وشأنك",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1210",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "bcb84d982a5c209a14b774007a1c2dbde9e9dd28",
+          "old": "استحضار الحال والمصير",
+          "new": "استحضار الماضي والحاضر للخوف من الله",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-371.md",
+      "source_lines": [
+        60,
+        68
+      ],
+      "evidence": "Report explicitly permits this title to delimit the card's actual content. Current card and corresponding source text inspected; no unwarranted addition to speech.",
+      "site_applied": false
+    },
+    {
+      "original_row": 23239,
+      "row_id": "batch-545.md:2e1fb427d307:150",
+      "lesson": "L1921",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1921",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "80a1a723f8c85a68379c027c813e1c037cc752fa",
+          "old": "سال الله جل وعلا ان ينجيه من القوم الظالمين هكذا خرج موسي عليه الصلاه والسلام من ارض مصر الي غيرها وها هو عليه الصلاه والسلام يخرج من مصر ليتوجه الي بلد اخر",
+          "new": "﴿قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ﴾ [القصص: 21] — سأل ربه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1921",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "80a1a723f8c85a68379c027c813e1c037cc752fa",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1921",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "80a1a723f8c85a68379c027c813e1c037cc752fa",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1921",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "80a1a723f8c85a68379c027c813e1c037cc752fa",
+          "old": "سأل الله جل وعلا أن ينجّيه من القوم الظالمين. هكذا خرج موسى عليه الصلاة والسلام من أرض مصر إلى غيرها، وها هو عليه الصلاة والسلام يخرج من مصر ليتوجّه إلى بلد آخر.",
+          "new": "﴿قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ﴾ [القصص: 21]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1921",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "06e391aed571589f0b3572193fc647c6f27388bd",
+          "old": "سأل الله جل وعلا أن ينجّيه من القوم الظالمين. هكذا خرج موسى عليه الصلاة والسلام من أرض مصر إلى غيرها، وها هو عليه الصلاة والسلام يخرج من مصر ليتوجّه إلى بلد آخر.",
+          "new": "﴿قَالَ رَبِّ نَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ﴾ [القصص: 21]",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-545.md",
+      "source_lines": [
+        150,
+        168
+      ],
+      "evidence": "Exact report-specified excerpt in main, complete thought and actual anchor; exact matching fw updated.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

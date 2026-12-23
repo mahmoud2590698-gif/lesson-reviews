@@ -1,0 +1,726 @@
+{
+  "round": "partial-closeout",
+  "batch": "006",
+  "base_review_head": "a156d9b14c906fc78948db4c0c46f31f3ef2e6f7",
+  "observed_utc": "2026-12-15T12:19:24+00:00",
+  "source_partial_count": 241,
+  "rechecked": 36,
+  "resolved_ready": 32,
+  "site_applied": 0,
+  "remaining_partial": 103,
+  "not_yet_rechecked": 77,
+  "status_counts": {
+    "resolved_disposition": 25,
+    "blocked_attribution": 2,
+    "resolved_ready_structural": 6,
+    "blocked_audio": 2,
+    "resolved_reused": 1
+  },
+  "new_occurrences": 0,
+  "new_scoped_rules": 0,
+  "sequential_checkpoint_unchanged": 1048,
+  "rows": [
+    {
+      "original_row": 586,
+      "row_id": "batch-045.md:9b64899fce6b:9",
+      "lesson": "L113",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الجمع بين التقوى والإحسان مخفية في L113 ومرساتها ليست موضع الشرح في L114. لا تُنشر تحت L113؛ ولا تُحتسب بطاقة تفاوت السعي المخفية إصلاحًا للربط العكسي.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L113/": "6ac07305544585b721bb14c7228cf6b19715d54988eb6de262adb72ad94c13f8",
+        "https://drmohamedhamed.com/data/l/L113.json": "f8eac4cf9acb06a589fb385098340186e8aedb3d93877782eb52c882269c5044",
+        "https://drmohamedhamed.com/data/ls/L113.json": "cd850c52b2bebb9e166c9e6966c76f073ac9962b52b50114fcf4702600509720"
+      },
+      "hidden_cards_protected": [
+        "الجمع بين التقوى والإحسان"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 589,
+      "row_id": "batch-045.md:9b64899fce6b:14",
+      "lesson": "L114",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة أول السورة وآخرها مخفية. شاهدها من النحل لا شاهد سورة الليل في L114؛ قرار المقابلة عدم اعتمادها في قائمة هذا المجلس، مع حفظ المادة خارج العرض.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L114/": "0f156c3b600ad8b6fe3ace349aac15ca77a6c72d053dac6457085b9b436ee7ec",
+        "https://drmohamedhamed.com/data/l/L114.json": "08118549a76f621952d6ebefbc9e367ad25a4e7beaf36973b758c94e4bd71d44",
+        "https://drmohamedhamed.com/data/ls/L114.json": "dc134fd695f3aa0d0ff9fdf491ecffd8a9bee99e6013f9f08ea37052399d3282"
+      },
+      "hidden_cards_protected": [
+        "بين أول السورة وآخرها"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 590,
+      "row_id": "batch-045.md:9b64899fce6b:15",
+      "lesson": "L114",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الختم مخفية، ومعاينتها المقطوعة في شاهد هود لا توثق دعاء الختم. لا تُعرض في L114 أو يُكمّل المقتطف من آية لم يثبت موقعها لهذه البطاقة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L114/": "0f156c3b600ad8b6fe3ace349aac15ca77a6c72d053dac6457085b9b436ee7ec",
+        "https://drmohamedhamed.com/data/l/L114.json": "08118549a76f621952d6ebefbc9e367ad25a4e7beaf36973b758c94e4bd71d44",
+        "https://drmohamedhamed.com/data/ls/L114.json": "dc134fd695f3aa0d0ff9fdf491ecffd8a9bee99e6013f9f08ea37052399d3282"
+      },
+      "hidden_cards_protected": [
+        "ختم القرآن في رمضان"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 594,
+      "row_id": "batch-045.md:9b64899fce6b:21",
+      "lesson": "L115",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا حتمية الموت مخفيتان تحت مجلس امتناع تبديل القرآن، ومرساتاهما من محيطه لا من موضع شهادتي الموت. لا إعادة اعتماد في هذا المجلس.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L115/": "bf0c2339eecfc32444d7151149a03f7ac2cadb125bd12418193fba883e979f48",
+        "https://drmohamedhamed.com/data/l/L115.json": "55399db9f40130052a14b824bafa7077adebc2e2a4532b8bbde17db6a9fc6263",
+        "https://drmohamedhamed.com/data/ls/L115.json": "42e3eba45e4b57d8fd93558747ff55ebb801d18fec7c6c1f85f35b050814713a"
+      },
+      "hidden_cards_protected": [
+        "حتمية الموت لجميع الخلائق",
+        "حتمية الموت والحذر منه"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 598,
+      "row_id": "batch-045.md:9b64899fce6b:27",
+      "lesson": "L116",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الصدق والدلالة مخفيتان، ومعاينتاهما من كلام آخر في المجلس. لا تُعتمدان في L116 دون إحالة صحيحة، ولا تغيير للنص المحلي.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L116/": "c090189cdd7c8a77b76470ed5e98a34f3ecdd59dad93e5839aa00d6295ca9176",
+        "https://drmohamedhamed.com/data/l/L116.json": "0c1f352984a84755f786cc62408dfa3a0ff1ab2536cca9700f7782b90cff8cb6",
+        "https://drmohamedhamed.com/data/ls/L116.json": "254292ca6a762c7185a9e35b04ae73c768420ff9d38c74acbbea6b9d765eb549"
+      },
+      "hidden_cards_protected": [
+        "لزوم الصدق سرا وعلانية",
+        "الدلالة على الصدقة والخير"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 601,
+      "row_id": "batch-046.md:92b3b88e8b78:7",
+      "lesson": "L109",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "blocked_attribution",
+      "decision": "المذكرة خرجت من موقعها داخل الاقتباس. عبارة إكمال الترمذي لما وراء «الخيرات» تحتاج فصل نص الطريق المقصود عن استرجاع الشيخ. لا نضيف تتمة لم تثبت في الطريق المعزو.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L109/": "0731d470e9c4d6afb7bec1c5117ab9ab0e1ff62641e7a484d094bc2be85f5b0b",
+        "https://drmohamedhamed.com/data/l/L109.json": "a28ee027b2dd4d28c77b8a08e1e57b95902027289a2099a1cbe13a1c8d882003",
+        "https://drmohamedhamed.com/data/ls/L109.json": "2fbdc5ff9b173efbbfe960ead004a346b1e23a1bbb86cf65bdfd00639a86db79"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3175"
+      ]
+    },
+    {
+      "original_row": 603,
+      "row_id": "batch-046.md:92b3b88e8b78:9",
+      "lesson": "L109",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا المستقبل والمحاسبة مخفيتان، ومرساتاهما في سياق آخر غير متن الوجل. قرار العرض إبقاؤهما خارج فوائد L109؛ لا تغيير الشرح المحلي.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L109/": "0731d470e9c4d6afb7bec1c5117ab9ab0e1ff62641e7a484d094bc2be85f5b0b",
+        "https://drmohamedhamed.com/data/l/L109.json": "a28ee027b2dd4d28c77b8a08e1e57b95902027289a2099a1cbe13a1c8d882003",
+        "https://drmohamedhamed.com/data/ls/L109.json": "2fbdc5ff9b173efbbfe960ead004a346b1e23a1bbb86cf65bdfd00639a86db79"
+      },
+      "hidden_cards_protected": [
+        "المستقبل الحقيقي بالعمل الصالح",
+        "مراقبة النفس ومحاسبتها بدقة"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 611,
+      "row_id": "batch-046.md:92b3b88e8b78:21",
+      "lesson": "L111",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الحسنات والطاعات مخفيتان في L111 وموضوعهما في فوائد L112. لا نشر تحت L111 بربطهما الراهن.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L111/": "ae0bc24e17a58f45f99e972ebe673540415a9e6106c5b0f2820f2cf947ec34c4",
+        "https://drmohamedhamed.com/data/l/L111.json": "b9b92468d37ef9e3f9a07e3a291b4ef0415d04ee20e0055a32a8b781ab03f637",
+        "https://drmohamedhamed.com/data/ls/L111.json": "c5f19f7084dd7ba3c1a1cba9d83008625e75212a3d6c35d633308000a154d291"
+      },
+      "hidden_cards_protected": [
+        "الحسنات حصن من المعاصي",
+        "الطاعات تحجز وتكفر الذنوب"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 615,
+      "row_id": "batch-046.md:92b3b88e8b78:27",
+      "lesson": "L112",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا عموم اللفظ وعمارة البيوت مخفيتان، والمعاينات لا توثّق موضوعهما من هذا المجلس. لا إعادة اعتماد تحت L112.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L112/": "cf81f5c16cfa13af23172c5eb1ba2031897d04dcd39bf3699af3e44edd7676ca",
+        "https://drmohamedhamed.com/data/l/L112.json": "bdd9873c491228cf75332342332d1cc024f59501f016887b71d7eed22ef620fd",
+        "https://drmohamedhamed.com/data/ls/L112.json": "f6bb72fe6f1bf18059a9030baf5be038ab1fccfdf44eb58544ab195f2dcb9df7"
+      },
+      "hidden_cards_protected": [
+        "قاعدة عموم ألفاظ النصوص",
+        "فضل عمارة البيوت بالوحي"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 624,
+      "row_id": "batch-047.md:3c05957ff9a5:15",
+      "lesson": "L106",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا مجاهدة الشيطان والدعاء مخفيتان، والمرساة لا توثق المضمون تحت شرح يوسف. تستبعدان من فوائد L106 المعتمدة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L106/": "bc6e47a72ef5e2e08605a39d1c82083f25b40987577422b49171db9f5fcf73b3",
+        "https://drmohamedhamed.com/data/l/L106.json": "cc2b04d8ffe178aac08a66ed0c11f6d47eae8d1f078e48506cbbe2eb676db011",
+        "https://drmohamedhamed.com/data/ls/L106.json": "f68bfd21ba72d660257ae7348e6b1aa8d3eec328ef8261d222aa1ac135a2391e"
+      },
+      "hidden_cards_protected": [
+        "الاستعانة لمجاهدة النفس والشيطان",
+        "أمر الله بالدعاء كرم"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 628,
+      "row_id": "batch-047.md:3c05957ff9a5:21",
+      "lesson": "L107",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "النسب والقسم بالبلد غائبتان من قائمة البطاقات والفوائد الحالية؛ بقيت بطاقة الدعاء سرًا مخفية. لا تعتمد تحت مرساة لا تدل على المادة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L107/": "e4dfcf17785251a23258f5e6380e3f12f2896bd274a168fce8da6dea467ace6a",
+        "https://drmohamedhamed.com/data/l/L107.json": "8482454277d1bce7bdf9b376494cd9a4ff4b94aee02571638c077e9b55a4fb05",
+        "https://drmohamedhamed.com/data/ls/L107.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      },
+      "hidden_cards_protected": [
+        "الدعاء سرا أدعى للإخلاص"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 632,
+      "row_id": "batch-047.md:3c05957ff9a5:27",
+      "lesson": "L108",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا وجل القلب والمحاسبة مخفيتان في L108. الإحالة إن استعملتا تُراجع في درس الوجل L109، لا تُعادان تحت مرساة الموضع القديم.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L108/": "955586bcb384cba62e57c5cf5f2ed2db79304bc9a5e58dad2e2956b718abda45",
+        "https://drmohamedhamed.com/data/l/L108.json": "b3226f1ae7651be0e312ffd61aafad9d05cefce58e08de61a6bbb7f9b704853d",
+        "https://drmohamedhamed.com/data/ls/L108.json": "bd92b86a4885a2850010c64af43001f332c5b31fd3eac1ac2e2b92cf82f74447"
+      },
+      "hidden_cards_protected": [
+        "وجل المؤمن عند العمل",
+        "محاسبة النفس على القصور"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 637,
+      "row_id": "batch-048.md:93eedc407035:9",
+      "lesson": "L101",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا حياة القلوب و«رجالًا وضامر» مخفيتان في L101. لا يُنقل شاهد الحج إلى المتن، ولا تعتمد البطاقتان تحته بمرساتيهما الحاليتين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L101/": "154f2a43c2d5de8e33cd0f3849b462035e9fa7488ee7b6752b759402eea2f960",
+        "https://drmohamedhamed.com/data/l/L101.json": "b491406797bf60a23db5db0fbb8347d4917a9bad3f286d9a5d347ed463933726",
+        "https://drmohamedhamed.com/data/ls/L101.json": "af36ff26c859a27658eb3dc2864c537b4faa9248dc6fc4e75ff96d40d3edc7e7"
+      },
+      "hidden_cards_protected": [
+        "الحياة الحقيقية حياة القلوب",
+        "معنى رجالا وضامر"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 641,
+      "row_id": "batch-048.md:93eedc407035:15",
+      "lesson": "L102",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقتان مخفيتان في L102؛ موضوعهما قيام الليل والنوم في L103. عدم إعادة اعتمادهما تحت L102 قرار العرض، لا تعديل كلام الشيخ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L102/": "243576bfe74bbe9e1ecc1b8fa243beef9d5bb3f18a286e6f48c91683484ea8a7",
+        "https://drmohamedhamed.com/data/l/L102.json": "80f50c6511d3d9ff07e0354d3812f38c10399704ec38ef2988c57956e7b501de",
+        "https://drmohamedhamed.com/data/ls/L102.json": "068f2b800255a86e9fe750a7fbad20191aaa1515b9e5fb393390a77fee8f750c"
+      },
+      "hidden_cards_protected": [
+        "الإخلاص في قيام الليل",
+        "احتساب النوم عبادة لله"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 645,
+      "row_id": "batch-048.md:93eedc407035:21",
+      "lesson": "L103",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الجزع مخفية تحت L103، والمعاينة لا تثبت نصها في هذا الدرس. تُترك خارج فوائد L103؛ إعادة توثيق موضعها في L104 عمل مستقل.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L103/": "61ac37434e1f9f9cb4cdbc29ddd84a73b2b12055f3748625498fdc0527a30253",
+        "https://drmohamedhamed.com/data/l/L103.json": "345b0913d3f6d68ad59126b21b62d8c401da0593eda0ccce3aeda00c396de1a4",
+        "https://drmohamedhamed.com/data/ls/L103.json": "6571950379a07a32c9c7b64b068bffd88e061c2eeff07759c885cdd74369a873"
+      },
+      "hidden_cards_protected": [
+        "الصبر والتقوى يدفعان الجزع"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 649,
+      "row_id": "batch-048.md:93eedc407035:27",
+      "lesson": "L104",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الهداية مخفية في L104، وبطاقة ضيق الصدر غير ظاهرة في قائمة البطاقات الحالية. لا تُعاد بطاقة الهداية على أنها فائدة محلية لدرس المعارج.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L104/": "aa3d0bfed4403865037ee347c94699e23d49835ee133d1481d671eeac7bd4cd5",
+        "https://drmohamedhamed.com/data/l/L104.json": "6b1727b232d71184afb0bdd52e97e439c0c8b875a43be1d7a6ea029138246885",
+        "https://drmohamedhamed.com/data/ls/L104.json": "7293e58e9798cbb2aadd7c29944c8947eda91583d7097d82d9caf82c39607e2b"
+      },
+      "hidden_cards_protected": [
+        "الهداية والصرف عنها"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 654,
+      "row_id": "batch-049.md:a692c28dd035:9",
+      "lesson": "L97",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا تشويه الحق والقدرية مخفيتان في L97، وملف الفوائد المحلي سياق نكاح. تبقيان خارج قائمته ولا يُبدل كلام الشيخ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L97/": "c27b51a294f2a6a2eb84d831f05cc1a2e7d14175c48e9d9284012128fd006284",
+        "https://drmohamedhamed.com/data/l/L97.json": "2a9c3d4e1ef78d1e95cd4ab4f6fb01b84501290e7abcb06ff36b61cb9e6b490a",
+        "https://drmohamedhamed.com/data/ls/L97.json": "af454c2026183b5bc4ce7ca32fa6f69e000850991f85a08f07b372b7dbf9fd2d"
+      },
+      "hidden_cards_protected": [
+        "أسباب الضلال وتشويه الحق",
+        "موقف الصحابة من القدرية"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 658,
+      "row_id": "batch-049.md:a692c28dd035:15",
+      "lesson": "L98",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "البطاقتان مخفيتان في L98 ومادة المعاينة لا تسند نصيهما لهذا المجلس؛ تطابق الموضوع مع L99 لا يبرر تغيير المتن أو اعتماد الربط القديم.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L98/": "ee60feebefcbbcbeba1ad37378d375fa6882592ae3dcf1392d50161bd13dd201",
+        "https://drmohamedhamed.com/data/l/L98.json": "5bb0f9356842c2c06e0931b26b108e8650e532aca15d83fff3115b4d36b0d3ba",
+        "https://drmohamedhamed.com/data/ls/L98.json": "a27665ea745ce1b42d6a2c3b3fd46a2860a21b72bd06f3a17049234c840e271b"
+      },
+      "hidden_cards_protected": [
+        "تقديم مرضاة الله بالتقوى",
+        "حقيقة التقوى بأداء الفرائض"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 659,
+      "row_id": "batch-049.md:a692c28dd035:18",
+      "lesson": "L99",
+      "previous_batch": "012",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "تكرار البقرة: 194 في HTML أثناء تعداد المواضع الثلاثة ليس له النظير في sec. لا تُطبّق رقعة على متن JSON. يضبط فهرس هذه الفقرة في طبقة HTML بحسب الآيات الثلاث المقصودة، ويُبقى شاهد 194 مرة واحدة في التعداد مع توثيق أن التكرار الآخر إن كان شرحًا فلا يُحذف من التفريغ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L99/": "7fc8921ec2f2729adf9fecff15a4c642cf0a21392afe3c628d60cb16da16e38b",
+        "https://drmohamedhamed.com/data/l/L99.json": "3613e10ff1d2830b317be21cdeff16d83b0b247a937ee7812b3bef76f14b8f5a",
+        "https://drmohamedhamed.com/data/ls/L99.json": "f747135ca3a1bf9f699b030385dfdb460c41ffcff278f4c5bf0057f86a90e60d"
+      },
+      "comparison_refs": [
+        "https://quran.com/2/194",
+        "https://quran.com/9/36",
+        "https://quran.com/9/123"
+      ],
+      "structured_proposal": {
+        "field": "HTML عرض فقرة فضل التقوى في L99 فقط",
+        "before": "تعداد ثلاثة مواضع مع تكرار عزو البقرة: 194 في نفس الفقرة",
+        "after": "أضف بيانًا تحريريًا: جملة «واعلموا أن الله مع المتقين» ترد في البقرة: 194 والتوبة: 36 و123. لا تُنسب نسخة الشاهد المكررة إلى سورة مختلفة بتبديل الرقم، ولا تُستخدم المعاينة المكررة لإثبات لفظ لم يوجد في بيانات المتن."
+      }
+    },
+    {
+      "original_row": 666,
+      "row_id": "batch-049.md:a692c28dd035:27",
+      "lesson": "L100",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الشدائد وسعة نعم الله مخفيتان ومرساتاهما من التقوى والإنفاق. القرار عدم اعتمادهما كفوائد لمحلهما الحالي، لا إخفاء شواهد المتن أو تعديل عناوينه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L100/": "6251892884a7b7c35884d731276807b751a50a5e3641960e7507369af3774559",
+        "https://drmohamedhamed.com/data/l/L100.json": "afea37798177244ea282a5c9b6a1bf0d902c69cce03f5474721accaa2ef65e91",
+        "https://drmohamedhamed.com/data/ls/L100.json": "4ddf984a8aba29865f8de5b1758d0688b9c405c3ca8534fe997077b4756b3d2d"
+      },
+      "hidden_cards_protected": [
+        "رحمة الله المبطنة بالشدائد",
+        "سعة نعم الله الجزيلة"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 671,
+      "row_id": "batch-050.md:ea5739f97d5d:9",
+      "lesson": "L93",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "فائدة الجن غائبة، وبطاقة العزة مخفية في L93. شاهد العزة من L94 وفائدته 328 حسب المقابلة السابقة؛ لا يُعاد نشرها كفائدة عن القلب الطيب في L93.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L93/": "320ae755b8fdb52e893c0a8aa991c3d23345a81f2da8e8c6c868286b08397827",
+        "https://drmohamedhamed.com/data/l/L93.json": "90116157518c0a5bc21d7b5e5ca78fe60cc46ca3b7be6b5ddb334d31b9a7ff16",
+        "https://drmohamedhamed.com/data/ls/L93.json": "352332fb0efb19fb19fadcd72dbfa69367c975169f43fd0886c1a8511b940980"
+      },
+      "hidden_cards_protected": [
+        "العزة الحقيقية بطاعة الله"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 675,
+      "row_id": "batch-050.md:ea5739f97d5d:15",
+      "lesson": "L94",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة «من كل فج عميق» مخفية في L94 ومثبتة على آية السجود. لا تعتمد هنا بهذا الربط، ولا يُعيّن لها مصدر آخر بالتخمين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L94/": "74c013240ceb69262c109e3ff58165633f04234d8d010d663b6c574d055c2593",
+        "https://drmohamedhamed.com/data/l/L94.json": "60170f0a86cc9da4a914d8906ca2c4689b3c1373a2274d3258f74a163068bfe6",
+        "https://drmohamedhamed.com/data/ls/L94.json": "f7d3fd967f3ecaf64d9a8e7f7deb51cfb30fc41eeda1bebc6e77f9bfcb6b9970"
+      },
+      "hidden_cards_protected": [
+        "من كل فج عميق"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 679,
+      "row_id": "batch-050.md:ea5739f97d5d:21",
+      "lesson": "L95",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا المحافظة على الصلاة وبركة الخشوع مخفيتان، ومرساتاهما من السفاهة والرضا. لا تُعادان إلى فوائد L95 حتى تثبت صلة المصدر.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L95/": "703ac468dcf54b002a7df286d3cc397629d9a56c35435326e4b98ccba44755e4",
+        "https://drmohamedhamed.com/data/l/L95.json": "257d5bc49145a7b9f0744ab0a6cf7e67d5a936ecdd1fdd9a45db2f60be65a276",
+        "https://drmohamedhamed.com/data/ls/L95.json": "c29ee47e1841109fb88f025d6790b819b8fda66b6c3204c885526e82c842a8a2"
+      },
+      "hidden_cards_protected": [
+        "وجوب المحافظة على الصلاة",
+        "بركة الخشوع في الصلاة"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 683,
+      "row_id": "batch-050.md:ea5739f97d5d:27",
+      "lesson": "L96",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا عزة المرأة ورضا الثيب مخفيتان في L96، والنصان غير موثقين بمرساتين من الخشوع وسياق الآيات. قرار العرض إبقاؤهما خارجه.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L96/": "c5454ba14b45f0fd9bee08e9591ff48c42ff3de84a610de728368bf0576274cf",
+        "https://drmohamedhamed.com/data/l/L96.json": "4d19343ffd6c86a30db8816986e2bb9dfc9f3bc524e85f83ab5738faa20aaed0",
+        "https://drmohamedhamed.com/data/ls/L96.json": "b3de0874b80e7c7092665c453efe26f6b02c1a13129b0e13a831a956b735f18e"
+      },
+      "hidden_cards_protected": [
+        "عزة المرأة المسلمة بإيمانها",
+        "اشتراط رضا الثيب بالنكاح"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 696,
+      "row_id": "batch-051.md:f6c3d889fb5d:21",
+      "lesson": "L91",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "عنوانا طريق الصراط ومراتب المرور لا يظهران في القائمة المنشورة بهذا الاسم. البطاقة القريبة «صراط الله طريق الوصول» مخفية ومثبتة على عبارة أخرى؛ لا تعاد إلى عرض L91 بهذه المرساة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L91/": "9b42a9cd252772dafd682691808848a02ba0d6f1a9fa61ced08051ee0e2b4edc",
+        "https://drmohamedhamed.com/data/l/L91.json": "257e00957dee20667f74ab5800e9c624fb0a1a054373f7d2e57393ec0e7498a0",
+        "https://drmohamedhamed.com/data/ls/L91.json": "4af7c174ab57cf41f5bc07cbaa5622fdfc84e9c2eef05639dda0925bfaaf682a"
+      },
+      "hidden_cards_protected": [
+        "صراط الله طريق الوصول"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 701,
+      "row_id": "batch-051.md:f6c3d889fb5d:28",
+      "lesson": "L92",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا النفاق وأمراض القلوب مخفيتان ومرساتاهما من دعاء الهداية وأدب إسناد الشر. لا إعادة نشر تحت L92 بصفتها مادة محلية.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L92/": "1ba6688b3a5616a0e9f47926d9b9647012399fc6736d583bca1558a266aa9b35",
+        "https://drmohamedhamed.com/data/l/L92.json": "db6453e56863ce9afc9d759cacc6b9a163a410320f8aa279752b7b0839469d5c",
+        "https://drmohamedhamed.com/data/ls/L92.json": "70b8ca328d64d6e390a86903c81175087768c2ce2232b743d19ff3f044911803"
+      },
+      "hidden_cards_protected": [
+        "الحذر من أمراض النفاق",
+        "أدوية علاج أمراض القلوب"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 707,
+      "row_id": "batch-052.md:55bb3d223e0b:12",
+      "lesson": "L86",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "يونس: 71 يعرّف نوحًا متكلمًا في شاهد يونس: 72، والمزمل: 4 خطاب للنبي ﷺ. فاصل عرض قصير يبين نسبة القولين بجوار كل شاهد دون تغيير كلام الشيخ أو \"وقد أمر الله النبي ﷺ\".",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L86/": "2f99a0bb8069220ee81863a6047536f683d8e5ff621eaae4baac8915df0b459e",
+        "https://drmohamedhamed.com/data/l/L86.json": "d5ced0027f746c40a2034fda79ab0bfc58199b00a182fab9b0b57ca066cbb6a9",
+        "https://drmohamedhamed.com/data/ls/L86.json": "62f3796d4f3090e04e9ebba479f9fe7d27fdbff6241a94288be9b25d665fe718"
+      },
+      "comparison_refs": [
+        "https://quran.com/10/71-72",
+        "https://quran.com/73/4"
+      ],
+      "structured_proposal": {
+        "field": "L86: عرض الاقتباس داخل sec[2]",
+        "before": "﴿فَإِن تَوَلَّيْتُمْ فَمَا سَأَلْتُكُم…﴾ [يونس: 72] عقب «وقد أمر الله النبي ﷺ» بلا تعيين متكلم الشاهد",
+        "after": "إحالة تحريرية على شاهد يونس: 72: «من كلام نوح لقومه كما يظهر من يونس: 71». ويظل خطاب النبي ﷺ في المزمل: 4 شاهدًا مستقلاً. لا تغيير لنص الشيخ."
+      }
+    },
+    {
+      "original_row": 710,
+      "row_id": "batch-052.md:55bb3d223e0b:15",
+      "lesson": "L86",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "موضع المذكرة بعد «ويقول القرآن يا رب» يقطع اللفظ. انقل المقابلة المحررة لأحمد 6626 إلى حاشية عقب حديث الشفاعة، واترك رواية التاج وتعليق الشيخ والتكرار دون تعديل ألفاظ. لا يدمج طريق أحمد بلفظ شاهد التاج.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L86/": "2f99a0bb8069220ee81863a6047536f683d8e5ff621eaae4baac8915df0b459e",
+        "https://drmohamedhamed.com/data/l/L86.json": "d5ced0027f746c40a2034fda79ab0bfc58199b00a182fab9b0b57ca066cbb6a9",
+        "https://drmohamedhamed.com/data/ls/L86.json": "62f3796d4f3090e04e9ebba479f9fe7d27fdbff6241a94288be9b25d665fe718"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2915"
+      ],
+      "structured_proposal": {
+        "field": "L86 sec[5] → حاشية حديث شفاعة الصيام والقرآن",
+        "exact_start": "في الأصل — أحمد 6626:",
+        "exact_end": "فشفِّعني فيه، فيُشفَّعان فيه»",
+        "action": "انقل كتلة المقابلة واضبط القوس قبل تعليق الشيخ. لا تحذف إعادة لفظ الشيخ التي تأتي بعد هذه الكتلة. اجعل الحديث التالي عن التاج ذا إحالة مستقلة عن حديث الشفاعة."
+      }
+    },
+    {
+      "original_row": 715,
+      "row_id": "batch-052.md:55bb3d223e0b:22",
+      "lesson": "L87",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "ذيل النور: 63 في المتن يأتي بعد الآية نفسها. يمكن منع الوصف المنتج من البدء عند الذيل، بجعل معاينته تبدأ عند «بعد وفاة النبي ﷺ»؛ لا يُحذف التكرار من التفريغ لمجرد إصلاح المعاينة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L87/": "d42464d4bd6729a3394a686fe1aa15f36d64a5b0ff5a5f6461500738d31c4e30",
+        "https://drmohamedhamed.com/data/l/L87.json": "17b719c70dcccee0f9211328b2110954ded6223a8acac65e917ba8209bdc096d",
+        "https://drmohamedhamed.com/data/ls/L87.json": "ea2ac90c8f8a822ab76deb9a5df74d390fbd910e83edd4284fa6766a84dc383c"
+      },
+      "comparison_refs": [
+        "https://quran.com/24/63"
+      ],
+      "structured_proposal": {
+        "field": "L87 reels[2] حد المعاينة فقط",
+        "before_prefix": "أن تصيبهم فتنة أو يصيبهم عذاب أليم ",
+        "after_start": "بعد وفاة ﷺ ارتد من ارتد من العرب",
+        "action": "ابدأ المعاينة عند الحد القصصي ولا تحذف كلمات من تفريغ sec[7] أو تغير المقطع المرئي."
+      }
+    },
+    {
+      "original_row": 717,
+      "row_id": "batch-052.md:55bb3d223e0b:26",
+      "lesson": "L88",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "blocked_attribution",
+      "decision": "لفظ الترمذي 2414 مفصول بعلامات، لكن الطريق الآخر وعزو الشق الثاني ما زالا متجاورين. لا ننسب صيغة «رضي الله عنه وأرضى عنه الناس» إلى رقم بعينه قبل تحديد مصدر تلك الرواية؛ يُحفظ الفرق بين الطريقين.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L88/": "dd46055120f53816cd0d2d2bcfff6ff5f6d7902bae6e14f243077ebfab83fd4b",
+        "https://drmohamedhamed.com/data/l/L88.json": "8942f598c9587225ef141251e8839ff08aaa0aaf3d64bb8710589ee5f0cd81b3",
+        "https://drmohamedhamed.com/data/ls/L88.json": "b4092ab2758d9685385bc871532f92c4fb5c3293a14916bea591575179895dea"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2414"
+      ]
+    },
+    {
+      "original_row": 720,
+      "row_id": "batch-053.md:bd021b8b4585:1/P3-3",
+      "lesson": "L84",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "النفي في «رب أعني ولا تعن علي» عاد، والنحل: 35 تحكي مقول المشركين وليست إقحامًا أجنبيًا. الباقي مستقل: «ولا تجعلهم اللهم هب» في دعاء الختام؛ لا يعيّن السياق وحده الكلمة قبل الانتقال للدعاء التالي.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L84/": "6be09ca7865fbd32f5ef07ce52bcf3f82ad2f5d716fb69d54f67e6f98e759cc0",
+        "https://drmohamedhamed.com/data/l/L84.json": "1bc524fd3c26def046fd7e2ee83b00a5dba921e53e5fddbd221a9844379b4efc",
+        "https://drmohamedhamed.com/data/ls/L84.json": "bfe30029118227e8a9277e9a95b29cbce76f87fffb38fa7b3ad1f3bd53bb59cf"
+      },
+      "comparison_refs": [
+        "https://quran.com/16/35"
+      ]
+    },
+    {
+      "original_row": 726,
+      "row_id": "batch-053.md:bd021b8b4585:13",
+      "lesson": "L82",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "عبارة «وهذان الشرطان قيد على العمل بعد أصل الإيمان» موجودة بالفعل في q المخفية، فلا تصحيح جديد للتعداد. المرساة الحالية من مطلع «ولم لا نحب الله»؛ مرساة العبارة المطابقة مثبتة في sec[3] عند «وقد جمع الله جل وعلا هذه الشروط الثلاثة». يُصلح الربط ويُحفظ الإخفاء إلى اعتمادها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L82/": "047fa6d2e8328076529f9268c78332bdf449fcedabfd5a1b732fb536024a7747",
+        "https://drmohamedhamed.com/data/l/L82.json": "0f4d93b20639f1120b22096b38a465072cf44b440bd2c267f4a64383d81d2498",
+        "https://drmohamedhamed.com/data/ls/L82.json": "fd1511d692f4ccdbb612b0d0e3cbb317db3352e66e32d12653f5ebf42f652cd6"
+      },
+      "hidden_cards_protected": [
+        "شروط قبول العبادة الشرعية"
+      ],
+      "structured_proposal": {
+        "field": "L82 cards[0] مرساة دون تغيير q أو status",
+        "before": {
+          "sec": 0,
+          "p": 0,
+          "a": "ولم لا نحب الله وهو الذي خلقنا،"
+        },
+        "after": {
+          "sec": 3,
+          "a": "وقد جمع الله جل وعلا هذه الشروط الثلاثة: الإيمان والإخلاص والمتابعة"
+        },
+        "action": "عيّن فهرس الفقرة من النسخة التي تُطبق فيها المرساة بالمطابقة الحرفية بدل حمل p القديم؛ أبق البطاقة hidden."
+      }
+    },
+    {
+      "original_row": 731,
+      "row_id": "batch-053.md:bd021b8b4585:20",
+      "lesson": "L83",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "النص المخزن «كما لو كان قائمًا» كامل. علامة 11 تفصل الفعل عن الخبر في HTML. انقل موضع عرض العلامة إلى بعد «قائمًا من الليل» مع بقاء رقمها ونص الحاشية، دون تغيير التفريغ.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L83/": "a8f9daea980544652af1e5f355691c619156073e75121e4278cc237be31978f1",
+        "https://drmohamedhamed.com/data/l/L83.json": "8ab942464d35d82b3928d40ab0997c8b9e74103903b2cfc67a7c6824c7ad6123",
+        "https://drmohamedhamed.com/data/ls/L83.json": "300cdb395063ee8d93f5b968063df3b9efa004abc904e990a3f5fd6618cbc4b6"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/nasai:1784"
+      ],
+      "structured_proposal": {
+        "field": "L83 موضع إخراج علامة الحاشية في HTML",
+        "marker": 11,
+        "before_anchor": "كما لو كان[11] قائمًا من الليل",
+        "after_anchor": "كما لو كان قائمًا من الليل[11]",
+        "action": "لا تغيير لنص sec[4] أو لمحتوى الحاشية."
+      }
+    },
+    {
+      "original_row": 732,
+      "row_id": "batch-053.md:bd021b8b4585:21",
+      "lesson": "L83",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة معية الله بالغار مخفية ومرساتها عن شمول العبادة. لا تظهر الفائدة 3484 في ملف العرض الحالي؛ لا تُعاد البطاقة تحت هذا الموضع حتى يُتحقق من مرجعها.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L83/": "a8f9daea980544652af1e5f355691c619156073e75121e4278cc237be31978f1",
+        "https://drmohamedhamed.com/data/l/L83.json": "8ab942464d35d82b3928d40ab0997c8b9e74103903b2cfc67a7c6824c7ad6123",
+        "https://drmohamedhamed.com/data/ls/L83.json": "300cdb395063ee8d93f5b968063df3b9efa004abc904e990a3f5fd6618cbc4b6"
+      },
+      "hidden_cards_protected": [
+        "معية الله بنبيه بالغار"
+      ],
+      "disposition": "لا يُعتمد هذا المحتوى ضمن فوائد المجلس الحالي؛ لا حذف للمادة ولا نقل بلا مصدر"
+    },
+    {
+      "original_row": 737,
+      "row_id": "batch-054.md:c258bd27cded:1/P3-3",
+      "lesson": "L78 / L79",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "ملخص 742 و747: زالت شظية هود من الفائدة الحالية، لكن «عليكم حدي» باقية عند دخول مشهد حديث L79. ينتقل مانع السماع نفسه إلى 747 دون تكرار عدّ تصحيح من الملخص.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L78/": "785f6dff6657736491d5f11784eb01f50e17a1095c4014322786714ba067ff45",
+        "https://drmohamedhamed.com/data/l/L78.json": "1e6072e6dd9bec3c4851f738826716cfa63f5ce9c9391bccda7a056e58b07a27",
+        "https://drmohamedhamed.com/data/ls/L78.json": "1f71a0d003d4bc974f5921ca12bea2e74df9b53f3ce4efd9beea2020bdf77a5c"
+      },
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3267"
+      ],
+      "cross_reference_rows": [
+        742,
+        747
+      ]
+    },
+    {
+      "original_row": 738,
+      "row_id": "batch-054.md:c258bd27cded:6",
+      "lesson": "L77",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_reused",
+      "decision": "تخريج 1779 ما زال في وسط «مكفرات لما ... بينهن». اقترحت الدفعة 014 وصل جملة الحديث ووضع عزو مسلم 233 بمعناه في آخرها، وحاشية قيام رمضان مستقلة. يُستعمل الموضع نفسه بلا إعادة تصدير.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L77/": "f52e0c6551e65de04009734879c5bca161339cff4ad6f349df4c6ff43cc69507",
+        "https://drmohamedhamed.com/data/l/L77.json": "deada0d230461ed200d67a52c358dcd828a3558fb7ec41237e00b8c60c30e167",
+        "https://drmohamedhamed.com/data/ls/L77.json": "6a99bf311a44d353fa240cb8c8a573145cbe702e7f3475a086006abc6acc8495"
+      },
+      "retains_earlier_rules": true,
+      "comparison_refs": [
+        "https://sunnah.com/muslim:233c"
+      ]
+    }
+  ]
+}
