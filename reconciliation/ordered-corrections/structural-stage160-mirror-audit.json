@@ -1,0 +1,27 @@
+{
+  "current": {
+    "rows": 100,
+    "groups": 438,
+    "group_checks_passed": 438,
+    "global_mf_distinct_ids": 60,
+    "global_mf_occurrences": 144,
+    "global_mf_passed": 144,
+    "local_fw_lp_checks": 48,
+    "local_fw_lp_passed": 48,
+    "holds": []
+  },
+  "historical": {
+    "rows": 100,
+    "groups": 426,
+    "group_checks_passed": 426,
+    "mf_distinct_ids": 60,
+    "global_mf_whole_occurrences": 144,
+    "global_mf_passed": 144,
+    "fw_local_lp_consistency": 48,
+    "fw_local_lp_passed": 48,
+    "holds": [],
+    "warning": "Whole historical target record mirror scan across exact projected global MF and known historical LP link identities. Additional ED same-title historical distinct excerpts not conflated."
+  },
+  "hidden_activation": false,
+  "source_proven_recut": true
+}
