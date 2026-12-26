@@ -1,0 +1,273 @@
+{
+  "stage": 107,
+  "rows": [
+    {
+      "original_row": 11445,
+      "row_id": "batch-386.md:22a4b48828df:45",
+      "lesson": "L1270",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1270",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "ty"
+          ],
+          "base_blob_sha": "13f87ccb7cfcee1e3d010326802e2a3f1e5ee5c9",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-386.md",
+      "source_lines": [
+        45,
+        54
+      ],
+      "evidence": "Exact mixed prose/quotation record matches report; convert to f; preserve distinct Quran-only entry and text.",
+      "site_applied": false
+    },
+    {
+      "original_row": 11336,
+      "row_id": "batch-382.md:5d1f83a3071a:33",
+      "lesson": "L1254",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1254",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "fdfefd22aff0caf11a206bc3ae52296ae8d6cb6c",
+          "old": "إن الرسول ﷺ يحب أصحابه ويحب كذلك المؤمنين الذين لم يروه، ولم يرهم ﷺ لذلك جاء عند أحمد من حديث أنس رضي الله عنه، أنَّ النبي ﷺ قال «وددت وددت لو أني قيت اخواني» وددت أريد أحب أن ألقى إخواني.",
+          "new": "إن الرسول ﷺ يحب أصحابه ويحب كذلك المؤمنين الذين لم يروه، ولم يرهم ﷺ لذلك جاء عند أحمد من حديث أنس رضي الله عنه، أنَّ النبي ﷺ قال «وددتُ، وددتُ لو أنِّي لقيتُ إخواني» وددت أريد أحب أن ألقى إخواني.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1254",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "fdfefd22aff0caf11a206bc3ae52296ae8d6cb6c",
+          "old": "ان الرسول ﷺ يحب اصحابه ويحب كذلك المؤمنين الذين لم يروه ولم يرهم ﷺ لذلك جاء عند احمد من حديث انس رضي الله عنه ان النبي ﷺ قال وددت وددت لو اني قيت اخواني وددت اريد احب ان القي اخواني",
+          "new": "إن الرسول ﷺ يحب أصحابه ويحب كذلك المؤمنين الذين لم يروه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1254",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "fdfefd22aff0caf11a206bc3ae52296ae8d6cb6c",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1254",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "8aa18a88047a7587906a0a3d0a4783fbfec8eb9a",
+          "old": "إن الرسول ﷺ يحب أصحابه ويحب كذلك المؤمنين الذين لم يروه، ولم يرهم ﷺ لذلك جاء عند أحمد من حديث أنس رضي الله عنه، أنَّ النبي ﷺ قال «وددت وددت لو أني قيت اخواني» وددت أريد أحب أن ألقى إخواني.",
+          "new": "إن الرسول ﷺ يحب أصحابه ويحب كذلك المؤمنين الذين لم يروه، ولم يرهم ﷺ لذلك جاء عند أحمد من حديث أنس رضي الله عنه، أنَّ النبي ﷺ قال «وددتُ، وددتُ لو أنِّي لقيتُ إخواني» وددت أريد أحب أن ألقى إخواني.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1254",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "ty"
+          ],
+          "base_blob_sha": "8aa18a88047a7587906a0a3d0a4783fbfec8eb9a",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-382.md",
+      "source_lines": [
+        33,
+        40
+      ],
+      "evidence": "Exact source verified correction of obvious missing ل from لقيت; both identical benefit records reclassified as non-hadith where appropriate; no reconstruction.",
+      "site_applied": false
+    },
+    {
+      "original_row": 12413,
+      "row_id": "batch-414.md:40d9f38468bd:480",
+      "lesson": "L1385",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1385",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "fb0b72ac7b742bdc1f6d467104f75752f5ac12b9",
+          "old": "التقوى أن تذكر الله وألا تغفل عنه تذكر الله في كل أوقاتك لذلك عامة العبادات لها أوقات الصلاة لها وقت الصيام له وقته الزكاة لها وقتها ذكر الله عز وجل لا يُحدُّ بحدٍّ لذلك ربنا قال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا﴾",
+          "new": "التقوى أن تذكر الله وأَلَّا تغفل عنه تذكر الله في كل أوقاتك لذلك عامة العبادات لها أوقات الصلاة لها وقت الصيام له وقته الزكاة لها وقتها ذكر الله عز وجل لا يُحدُّ بحدٍّ لذلك ربنا قال: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًۭا كَثِيرًۭا﴾ [الأحزاب: 41].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1385",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "fb0b72ac7b742bdc1f6d467104f75752f5ac12b9",
+          "old": "التقوي ان تذكر الله والا تغفل عنه تذكر ا",
+          "new": "التقوى أن تذكر الله وأَلَّا تغفل عنه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1385",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "fb0b72ac7b742bdc1f6d467104f75752f5ac12b9",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1385",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "t"
+          ],
+          "base_blob_sha": "e7be2b0cc257e95c243d4410fad6340d33bdb603",
+          "old": "التقوى أن تذكر الله وألا تغفل عنه تذكر الله في كل أوقاتك لذلك عامة العبادات لها أوقات الصلاة لها وقت الصيام له وقته الزكاة لها وقتها ذكر الله عز وجل لا يُحدُّ بحدٍّ لذلك ربنا قال: ﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا﴾",
+          "new": "التقوى أن تذكر الله وأَلَّا تغفل عنه تذكر الله في كل أوقاتك لذلك عامة العبادات لها أوقات الصلاة لها وقت الصيام له وقته الزكاة لها وقتها ذكر الله عز وجل لا يُحدُّ بحدٍّ لذلك ربنا قال: ﴿يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًۭا كَثِيرًۭا﴾ [الأحزاب: 41].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1385",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "ty"
+          ],
+          "base_blob_sha": "e7be2b0cc257e95c243d4410fad6340d33bdb603",
+          "old": "q",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-414.md",
+      "source_lines": [
+        480,
+        488
+      ],
+      "evidence": "Exact source quote with requested 41 citation appended; commentary is benefit, not all Quran.",
+      "site_applied": false
+    },
+    {
+      "original_row": 11217,
+      "row_id": "batch-377.md:9ba5227aab14:84",
+      "lesson": "L1235",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1235",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "a0f316a44926580911d3b120f5c3b3d289394bb5",
+          "old": "إذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالًا عليك فاستعن بالله يعطك الله القوة في علمك في عملك في صحتك في جسدك لأنك استعنت بالله لذا علمنا الله ونحن نقرأ الفاتحة في كل ركعة من صلواتنا ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾",
+          "new": "إذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالًا عليك فاستعن بالله يعطك الله القوة في علمك في عملك في صحتك في جسدك لأنك استعنت بالله لذا علمنا الله ونحن نقرأ الفاتحة في كل ركعة من صلواتنا ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾ [الفاتحة: 5].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1235",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "a0f316a44926580911d3b120f5c3b3d289394bb5",
+          "old": "اذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالا عليك فاستعن بالله يعطك الله القوه في علمك في عملك في صحتك في جسدك لانك استعنت بالله لذا علمنا الله ونحن نقرا الفاتحه في كل ركعه من صلواتنا اياك نعبد واياك نستعين",
+          "new": "إذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالًا عليك",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1235",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "a0f316a44926580911d3b120f5c3b3d289394bb5",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1235",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "28f6bd97bbb3493bb336a8614b59188697a349f5",
+          "old": "إذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالًا عليك فاستعن بالله يعطك الله القوة في علمك في عملك في صحتك في جسدك لأنك استعنت بالله لذا علمنا الله ونحن نقرأ الفاتحة في كل ركعة من صلواتنا ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾",
+          "new": "إذا لم يعنك الله فالاجتهاد الذي تجتهد يكون وبالًا عليك فاستعن بالله يعطك الله القوة في علمك في عملك في صحتك في جسدك لأنك استعنت بالله لذا علمنا الله ونحن نقرأ الفاتحة في كل ركعة من صلواتنا ﴿إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ﴾ [الفاتحة: 5].",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1235",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "ty"
+          ],
+          "base_blob_sha": "28f6bd97bbb3493bb336a8614b59188697a349f5",
+          "old": "q",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-377.md",
+      "source_lines": [
+        84,
+        90
+      ],
+      "evidence": "Exact same source and verse citation, classification benefit.",
+      "site_applied": false
+    }
+  ]
+}

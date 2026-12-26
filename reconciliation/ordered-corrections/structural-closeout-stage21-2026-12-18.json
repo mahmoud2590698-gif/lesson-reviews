@@ -1,0 +1,1532 @@
+{
+ "rows": [
+  {
+   "original_row": 9490,
+   "row_id": "batch-350.md:4e6e4bbcc2b3:306",
+   "lesson_ids": [
+    "L1127"
+   ],
+   "source_report": "batch-350.md",
+   "source_lines": [
+    306,
+    314
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1127",
+     "original_card": 1,
+     "title": "الصوم بعد رمضان",
+     "old_fields": {
+      "a": "إذن ما المقصود من دق الباب المقصود",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "a343400862188d006dffd689928559798c1804b439a0388e407e857a2091e63d",
+     "old_lesson_sha256": "88641e54df8c887c40569a385067249e274c6d6d3bd694df568cc561a8c9cc9c",
+     "actual_source": {
+      "lesson": "L1421",
+      "sec": 1,
+      "p": 0,
+      "a": "الذي أعانك وأمكنك على أن تصوم شهرًا كاملًا، وفي وقت الحر الشديد، بإمكانك أن يكون لك نصيب في",
+      "source_sha256": "bd1d8fd7fe503b4e3a25ad1f36316c92d62e52f51dae999f89945ca7b2fc6801"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "رمضان",
+       "صوم"
+      ],
+      "topic_body_terms": [
+       "رمضان",
+       "صوم"
+      ],
+      "anchor_terms": [
+       "باب"
+      ],
+      "distinctive_terms": [
+       "باب",
+       "رمضان",
+       "صوم"
+      ],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": true,
+      "margin": 24.9
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 10955,
+   "row_id": "batch-370.md:18a993872984:110",
+   "lesson_ids": [
+    "L1206"
+   ],
+   "source_report": "batch-370.md",
+   "source_lines": [
+    110,
+    118
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1206",
+     "original_card": 1,
+     "title": "ضوابط القتال وحرمة الدماء",
+     "old_fields": {
+      "a": "لكن الصبر على الطاعة يحتاج إلى حركة",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "f495ff83c5799c6557d34c0f8b5e709d5756797205295e41854a7835e3ca5457",
+     "old_lesson_sha256": "ec17f8442c68a111a70803bc15057998b78353615518cef00c3b62f96c365f2c",
+     "actual_source": {
+      "lesson": "L775",
+      "sec": 2,
+      "p": 5,
+      "a": "وقال ﷺ: «إِنَّهُ يَخْرُجُ مِنْ ضِئْضِئِ هَذَا» (رواه البخاري 4351 ومسلم 2452) أي: من أصل هذا الرجل أقوامٌ يقرؤون",
+      "source_sha256": "6b2c0b19f2cd5a0533935d28389376876647a537a9d2c1082b98b442dbd5c063"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "قتال"
+      ],
+      "topic_body_terms": [],
+      "anchor_terms": [
+       "الي",
+       "طاعة"
+      ],
+      "distinctive_terms": [
+       "الي",
+       "طاعة",
+       "قتال"
+      ],
+      "exact_title": false,
+      "direct_ref": false,
+      "ordered": true,
+      "margin": 19.0
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "رواه البخاري 4351 ومسلم 2452",
+       "card_token_start": 6,
+       "card_token_end": 6,
+       "source_token_start": 6,
+       "source_token_end": 11
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 12996,
+   "row_id": "batch-426.md:506ad64daa89:347",
+   "lesson_ids": [
+    "L1431"
+   ],
+   "source_report": "batch-426.md",
+   "source_lines": [
+    347,
+    353
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1431",
+     "original_card": 4,
+     "title": "التثبت قبل إيقاع العقوبة",
+     "old_fields": {
+      "a": "ليس بشيئين مختلفين. كما قال ﴿مَّن يُطِعِ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "065286efc5f249692ba8244c4e31e5320cf85da7d8134b6f80185f274515480d",
+     "old_lesson_sha256": "3e63f1d66b76c8cab0de0043f76aa1790dfa90ff482bf9615f5c8322adf85df4",
+     "actual_source": {
+      "lesson": "L1528",
+      "sec": 0,
+      "p": 14,
+      "a": "حتى يستبين الأمر له وحتى يتيقن من الخبر فهو معذور. ومن ثم فهو داخل تحت قول سليمان ﴿أَوْ",
+      "source_sha256": "4c23160def296945558e159c652ca97980288fc26ec82b032ac54c969ba8a679"
+     },
+     "identity_evidence": {
+      "title_terms": [],
+      "topic_body_terms": [
+       "سليمان"
+      ],
+      "anchor_terms": [
+       "بشيي",
+       "قال",
+       "كما",
+       "مختلف",
+       "يطع"
+      ],
+      "distinctive_terms": [
+       "بشيي",
+       "سليمان",
+       "قال",
+       "مختلف",
+       "يطع"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": true,
+      "margin": 52.5
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "النمل 21",
+       "card_token_start": 21,
+       "card_token_end": 21,
+       "source_token_start": 21,
+       "source_token_end": 23
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13036,
+   "row_id": "batch-427.md:882a61f520ad:121",
+   "lesson_ids": [
+    "L1433"
+   ],
+   "source_report": "batch-427.md",
+   "source_lines": [
+    121,
+    129
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1433",
+     "original_card": 3,
+     "title": "مقاصد سورة فصلت المباركة",
+     "old_fields": {
+      "a": "لا، المستقيم ممكن يخطئ، بس عنده توبة،",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "971928a53975e70e74c2741abdafbecbcd9e7d8a987ccd9d51497bfa2a43db24",
+     "old_lesson_sha256": "139d5f9676edd7a69cf8d2c891a7aa46d3d6db47d33799505d8363166e509971",
+     "actual_source": {
+      "lesson": "L1532",
+      "sec": 0,
+      "p": 2,
+      "a": "حمٓ تَنزِيلٌۭ مِّنَ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ كِتَٰبٌۭ فُصِّلَتْ ءَايَٰتُهُۥ قُرْءَانًا عَرَبِيًّۭا لِّقَوْمٍۢ يَعْلَمُونَ بَشِيرًۭا وَنَذِيرًۭا فَأَعْرَضَ أَكْثَرُهُمْ فَهُمْ لَا",
+      "source_sha256": "95e3f27585a689786ea487c6375929d0272a76fe2c54e9a029c6d59badf0fef8"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "فصلت"
+      ],
+      "topic_body_terms": [
+       "فصلت"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "فصلت"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": true,
+      "margin": 41.2
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13075,
+   "row_id": "batch-427.md:882a61f520ad:439",
+   "lesson_ids": [
+    "L1436"
+   ],
+   "source_report": "batch-427.md",
+   "source_lines": [
+    439,
+    445
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1436",
+     "original_card": 3,
+     "title": "تواصي الكفار باللغو بالقرآن",
+     "old_fields": {
+      "a": "وَمَنْ أَرَادَ ٱلْـَٔاخِرَةَ وَسَعَىٰ لَهَا سَعْيَهَا لم",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "5475f77a22e82fc06c1c7dbb21cd96470aad4430e637dec03285596cad0c8ead",
+     "old_lesson_sha256": "87d119b83dad445fa3d199c1ee7626f0c0ad1857ca5d708cd1239d6e1c7bf56a",
+     "actual_source": {
+      "lesson": "L1535",
+      "sec": 0,
+      "p": 3,
+      "a": "وَقَالَ ٱلَّذِينَ كَفَرُوا۟ لَا تَسْمَعُوا۟ لِهَٰذَا ٱلْقُرْءَانِ وَٱلْغَوْا۟ فِيهِ لَعَلَّكُمْ تَغْلِبُونَ فَلَنُذِيقَنَّ ٱلَّذِينَ كَفَرُوا۟ عَذَابًۭا شَدِيدًۭا وَلَنَجْزِيَنَّهُمْ أَسْوَأَ",
+      "source_sha256": "ecd55a4e9344d67b09f375a96b6d06aa5d6a26617072604d16840fbffe719784"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "لغو"
+      ],
+      "topic_body_terms": [
+       "فصلت"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "لغو"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": true,
+      "margin": 40.0
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13100,
+   "row_id": "batch-428-live.md:1e1272718e80:133",
+   "lesson_ids": [
+    "L1439"
+   ],
+   "source_report": "batch-428-live.md",
+   "source_lines": [
+    133,
+    140
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1439",
+     "original_card": 3,
+     "title": "إيثار ثمود للضلال",
+     "old_fields": {
+      "a": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "4720e2ce8ea8088f5b9f60a1300bcb8d6f9f4278c6ba02355bec01414733a9d6",
+     "old_lesson_sha256": "ce034297cfafcb1f068f6ab5d26f45defcb720ecfa0da953bd38ea737c23da80",
+     "actual_source": {
+      "lesson": "L1538",
+      "sec": 1,
+      "p": 0,
+      "a": "وهم لا ينصرون جملة تذييلية لبيان أنهم لا يجدون ناصرا ينصرهم أو معينا يعينهم. ثم قال الله سبحانه",
+      "source_sha256": "8cdd0022e237c9701efe00b1d252281b2f2e7ed47c5374dc00cef94816d28b8b"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "ثمود"
+      ],
+      "topic_body_terms": [
+       "ثمود"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "ثمود"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 34.0
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 17",
+       "card_token_start": 32,
+       "card_token_end": 32,
+       "source_token_start": 32,
+       "source_token_end": 34
+      },
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 17 18",
+       "card_token_start": 37,
+       "card_token_end": 37,
+       "source_token_start": 39,
+       "source_token_end": 42
+      },
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 13",
+       "card_token_start": 67,
+       "card_token_end": 67,
+       "source_token_start": 72,
+       "source_token_end": 74
+      },
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 17",
+       "card_token_start": 77,
+       "card_token_end": 77,
+       "source_token_start": 84,
+       "source_token_end": 86
+      },
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 17",
+       "card_token_start": 82,
+       "card_token_end": 82,
+       "source_token_start": 91,
+       "source_token_end": 93
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13147,
+   "row_id": "batch-428-live.md:1e1272718e80:435",
+   "lesson_ids": [
+    "L1441"
+   ],
+   "source_report": "batch-428-live.md",
+   "source_lines": [
+    435,
+    440
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1441",
+     "original_card": 1,
+     "title": "الغفلة وتضييع الأوقات",
+     "old_fields": {
+      "a": "هذه الآية الكريمة ذكرها الله في الحديث",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "e9df948f58a1c68d708988f5bc0fba327c29c84cd95606db9afae7141abc5916",
+     "old_lesson_sha256": "ba2df2d0b809d4cacffd7c9602b4841eb6754576cbed30d354fff85f07a04920",
+     "actual_source": {
+      "lesson": "L1347",
+      "sec": 2,
+      "p": 4,
+      "a": "ولذلك ربنا قال ﴿وَٱلَّذِينَ كَفَرُوا۟ يَتَمَتَّعُونَ وَيَأْكُلُونَ كَمَا تَأْكُلُ ٱلْأَنْعَٰمُ وَٱلنَّارُ مَثْوًى لَّهُمْ﴾. نسأل الله السلامة هذه الغفلة",
+      "source_sha256": "f42f89cd98681ea3a4d528a28388946946425b47e07f66059a60ff7f6b4e060f"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "اوقات",
+       "غفلة"
+      ],
+      "topic_body_terms": [
+       "اوقات",
+       "تضييع",
+       "غفلة"
+      ],
+      "anchor_terms": [
+       "اية",
+       "حديث",
+       "ذكرها",
+       "كريم"
+      ],
+      "distinctive_terms": [
+       "اوقات",
+       "اية",
+       "تضييع",
+       "حديث",
+       "ذكرها",
+       "كريم"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 64.4
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13272,
+   "row_id": "batch-429-live.md:2015ad4ee2b2:133",
+   "lesson_ids": [
+    "L1443"
+   ],
+   "source_report": "batch-429-live.md",
+   "source_lines": [
+    133,
+    139
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1443",
+     "original_card": 4,
+     "title": "حفظ القرآن وعزته وإعجازه",
+     "old_fields": {
+      "a": "طالما أَنَّ فِي الدُّنْيَا دَارَ ابْتِلَاءٍ ودَارَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "a3affd43e1c11d90550d389bfafaa7c66d5fa8f839c3bca51baca8b71c54395a",
+     "old_lesson_sha256": "060b9f8953ae1107cad4ae2d55ed1148e825c626a6d91ca0bbb4c19cfcf2bf05",
+     "actual_source": {
+      "lesson": "L1543",
+      "sec": 1,
+      "p": 2,
+      "a": "أن يكفروا بالذكر. لما جاءهم والحال أن هذا الكتاب وأن هذا الذكر كتاب عَزِيزٌ ﴿لَّا يَأْتِيهِ ٱلْبَٰطِلُ مِنۢ",
+      "source_sha256": "e9cb7c65deaf1c8bd1409f3ca65e1b9a852ca5be06112c4d4bd4cbf3883f2065"
+     },
+     "identity_evidence": {
+      "title_terms": [],
+      "topic_body_terms": [],
+      "anchor_terms": [],
+      "distinctive_terms": [],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 30.0
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "فصلت 42",
+       "card_token_start": 27,
+       "card_token_end": 27,
+       "source_token_start": 27,
+       "source_token_end": 29
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13302,
+   "row_id": "batch-429-live.md:2015ad4ee2b2:316",
+   "lesson_ids": [
+    "L1444"
+   ],
+   "source_report": "batch-429-live.md",
+   "source_lines": [
+    316,
+    321
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1444",
+     "original_card": 0,
+     "title": "التقوى وانتصار الصحابة",
+     "old_fields": {
+      "a": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "a351660d7889b9e4a7b5e7fe8afde00d36b6839c185ee023712a6e7d554e8819",
+     "old_lesson_sha256": "983ac9c622029e1688f8171cf4b1eb81f9fe9bc4bf2df4aabf82462645b3e17d",
+     "actual_source": {
+      "lesson": "L1585",
+      "sec": 0,
+      "p": 5,
+      "a": "ٱتَّقُوا۟ ٱللَّهَ وَقُولُوا۟ قَوْلًۭا سَدِيدًۭا يُصْلِحْ لَكُمْ أَعْمَٰلَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَمَن يُطِعِ ٱللَّهَ وَرَسُولَهُۥ فَقَدْ فَازَ فَوْزًا",
+      "source_sha256": "9369cc8e0e9d79719ec811e65b9c9efe42bb2cb828730f524971a560dd0be79e"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "صحاب"
+      ],
+      "topic_body_terms": [
+       "احزاب",
+       "صحاب"
+      ],
+      "anchor_terms": [
+       "ءايته",
+       "اليك",
+       "انزلنه",
+       "كتب",
+       "ليدبروا",
+       "مبرك",
+       "وليتذكر"
+      ],
+      "distinctive_terms": [
+       "ءايته",
+       "احزاب",
+       "اليك",
+       "انزلنه",
+       "صحاب",
+       "كتب",
+       "ليدبروا",
+       "مبرك",
+       "وليتذكر"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 68.2
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "التوبة 100",
+       "card_token_start": 79,
+       "card_token_end": 79,
+       "source_token_start": 79,
+       "source_token_end": 81
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13337,
+   "row_id": "batch-429-live.md:2015ad4ee2b2:543",
+   "lesson_ids": [
+    "L1446"
+   ],
+   "source_report": "batch-429-live.md",
+   "source_lines": [
+    543,
+    552
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1446",
+     "original_card": 2,
+     "title": "معنى يا صاحبي السجن",
+     "old_fields": {
+      "a": "ومع ايه ورساله، والصلاه والسلام علي نبين",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "88f9f937f5fc96ad0c2f1ae157c127230b21f23e14dfef82d4d9ba9892f15a32",
+     "old_lesson_sha256": "99d971bf4efe8a72548ae6f0aa4e87c9ec0b7eccf9bbf2b09f77da2544614e34",
+     "actual_source": {
+      "lesson": "L2412",
+      "sec": 6,
+      "p": 14,
+      "a": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ",
+      "source_sha256": "cec88eafaf69b9c1bcebd5311053441ca0e1d01bf8c75c47494897a21698d6de"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "سجن"
+      ],
+      "topic_body_terms": [
+       "سجن",
+       "يصحبي"
+      ],
+      "anchor_terms": [
+       "ايه",
+       "سلام",
+       "صلاه",
+       "علي",
+       "نبين",
+       "ورساله",
+       "ومع"
+      ],
+      "distinctive_terms": [
+       "ايه",
+       "سجن",
+       "سلام",
+       "صلاه",
+       "علي",
+       "نبين",
+       "ورساله",
+       "ومع",
+       "يصحبي"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 73.9
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "يوسف 39",
+       "card_token_start": 9,
+       "card_token_end": 9,
+       "source_token_start": 9,
+       "source_token_end": 11
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 13530,
+   "row_id": "batch-430.md:20411c723b49:185",
+   "lesson_ids": [
+    "L1446"
+   ],
+   "source_report": "batch-430.md",
+   "source_lines": [
+    185,
+    191
+   ],
+   "status": "duplicate_linked_to_resolved_row_13337",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1446",
+     "original_card": 2,
+     "title": "معنى يا صاحبي السجن",
+     "old_fields": {
+      "a": "ومع ايه ورساله، والصلاه والسلام علي نبين",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "88f9f937f5fc96ad0c2f1ae157c127230b21f23e14dfef82d4d9ba9892f15a32",
+     "old_lesson_sha256": "99d971bf4efe8a72548ae6f0aa4e87c9ec0b7eccf9bbf2b09f77da2544614e34",
+     "actual_source": {
+      "lesson": "L2412",
+      "sec": 6,
+      "p": 14,
+      "a": "يَـٰصَـٰحِبَىِ ٱلسِّجْنِ ءَأَرْبَابٌ مُّتَفَرِّقُونَ خَيْرٌ أَمِ ٱللَّهُ ٱلْوَٰحِدُ",
+      "source_sha256": "cec88eafaf69b9c1bcebd5311053441ca0e1d01bf8c75c47494897a21698d6de"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "سجن"
+      ],
+      "topic_body_terms": [
+       "سجن",
+       "يصحبي"
+      ],
+      "anchor_terms": [
+       "ايه",
+       "سلام",
+       "صلاه",
+       "علي",
+       "نبين",
+       "ورساله",
+       "ومع"
+      ],
+      "distinctive_terms": [
+       "ايه",
+       "سجن",
+       "سلام",
+       "صلاه",
+       "علي",
+       "نبين",
+       "ورساله",
+       "ومع",
+       "يصحبي"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 73.9
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "يوسف 39",
+       "card_token_start": 9,
+       "card_token_end": 9,
+       "source_token_start": 9,
+       "source_token_end": 11
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 14011,
+   "row_id": "batch-433.md:311928445edb:614",
+   "lesson_ids": [
+    "L1459"
+   ],
+   "source_report": "batch-433.md",
+   "source_lines": [
+    614,
+    623
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1459",
+     "original_card": 3,
+     "title": "مقصود سورة البقرة",
+     "old_fields": {
+      "a": "احوي والذي اخرج المرعي قوله ﴿الذي خلق فسوي والذي قدر فهدي والذيٓ اخرج المرعي﴾ هذا هو اول عطف لكنها لا تفيد تغير الذات فالذي خلق فسوي هو الذي قدر فهدي وهو الذي اخرج المرعي انما هذا العطف باعتبار تغاير الصفات.",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "c76f35988f9afebd0eff1a9b435d13c9a54c6ecaa9db3c308c027760fd9150a4",
+     "old_lesson_sha256": "3c0096a1bf2ed71c92314add6423ad0e44fc13feaca184409bf797dd59aeffeb",
+     "actual_source": {
+      "lesson": "L429",
+      "sec": 5,
+      "p": 6,
+      "a": "وقد ذكرهم الله في سورة البقرة، والله تعالى أعلم. سورة البقرة سورة جليلة عظيمة والوقت داهمنا فإذا لم",
+      "source_sha256": "13ecec2d46a06ce29827a7f3ff3252f85f52a21b2699d455582e7116298ee5d8"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "بقرة",
+       "سورة"
+      ],
+      "topic_body_terms": [
+       "بقرة",
+       "سورة",
+       "صحيح",
+       "مسلم"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "بقرة",
+       "سورة"
+      ],
+      "exact_title": true,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 46.4
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 14030,
+   "row_id": "batch-433.md:311928445edb:763",
+   "lesson_ids": [
+    "L1460"
+   ],
+   "source_report": "batch-433.md",
+   "source_lines": [
+    763,
+    769
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1460",
+     "original_card": 0,
+     "title": "جمع الصيام لمراتب الصبر",
+     "old_fields": {
+      "a": "كما أنَّ غذاء البَدَنِ موجود بفضل الله",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "7586e8aa6295e94fbdd58d16cfee5967e7943625cb904005449d1a120f11cec7",
+     "old_lesson_sha256": "eebd9262dea1eb91cd33edfcdda1652041909e7b75bede866b9b99e4398a0537",
+     "actual_source": {
+      "lesson": "L1627",
+      "sec": 1,
+      "p": 2,
+      "a": "لَعَلَّهُمْ يَرْشُدُونَ﴾ [البقرة: 186] اللهم اجعلنا من الراشدين والآية الأولى في الصوم ﴿كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ كَمَا كُتِبَ عَلَى",
+      "source_sha256": "c5200ad2a91a92ad9a657659d242251a8c65f830730e0550941986908952afce"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "صيام"
+      ],
+      "topic_body_terms": [
+       "صيام"
+      ],
+      "anchor_terms": [
+       "بدن",
+       "غذاء"
+      ],
+      "distinctive_terms": [
+       "بدن",
+       "صيام",
+       "غذاء"
+      ],
+      "exact_title": false,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 37.2
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "رواه احمد 10428",
+       "card_token_start": 43,
+       "card_token_end": 43,
+       "source_token_start": 43,
+       "source_token_end": 46
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 14141,
+   "row_id": "batch-434.md:15a290c83016:347",
+   "lesson_ids": [
+    "L1462"
+   ],
+   "source_report": "batch-434.md",
+   "source_lines": [
+    347,
+    353
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1462",
+     "original_card": 0,
+     "title": "شكر نعمة إتمام الصيام",
+     "old_fields": {
+      "a": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "e3c83c5fefff6ee256ee6337808617837872464f9d9273781c9a4e9cceca3f50",
+     "old_lesson_sha256": "5d1fb92053bb52528837d698d94ec37280f4aa464683297cfe0ad61703583c7b",
+     "actual_source": {
+      "lesson": "L1630",
+      "sec": 0,
+      "p": 4,
+      "a": "ونسأل الله القبول والإخلاص والثبات على الطاعة إلى أن نلقاه سبحانه وتعالى هذه نعمة عظيمة. ولذلك الصائم يفرح",
+      "source_sha256": "cb4021fb0b7b5c01eb42e3202415ee31644cef1d9194726838c0f541f5606aa1"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "اتمام",
+       "صيام"
+      ],
+      "topic_body_terms": [],
+      "anchor_terms": [
+       "مبرك"
+      ],
+      "distinctive_terms": [
+       "اتمام",
+       "صيام",
+       "مبرك"
+      ],
+      "exact_title": false,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 38.5
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 14142,
+   "row_id": "batch-434.md:15a290c83016:354",
+   "lesson_ids": [
+    "L1462"
+   ],
+   "source_report": "batch-434.md",
+   "source_lines": [
+    354,
+    360
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1462",
+     "original_card": 1,
+     "title": "الإتقان من اسم الحكيم",
+     "old_fields": {
+      "a": "﴿وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ﴾ أي: أخرج ما فيها",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "c8a41fb2fc62ed233345d29002a93cf1ae13d2dca836d0dd316d641f17eac1ff",
+     "old_lesson_sha256": "5d1fb92053bb52528837d698d94ec37280f4aa464683297cfe0ad61703583c7b",
+     "actual_source": {
+      "lesson": "L1631",
+      "sec": 1,
+      "p": 0,
+      "a": "وإذا أرادت أن تتقدم ما أحوجها إلى الإتقان بداية إن الذي يعلمنا الإتقان هو رب العباد جل وعلا",
+      "source_sha256": "6d395970ecea487f855c5ae4fe8ec1c49c4f3f308c858cd9d444f64623b88073"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "اتقان",
+       "حكيم"
+      ],
+      "topic_body_terms": [
+       "اتقان",
+       "حكيم"
+      ],
+      "anchor_terms": [
+       "قبور"
+      ],
+      "distinctive_terms": [
+       "اتقان",
+       "حكيم",
+       "قبور"
+      ],
+      "exact_title": false,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 40.9
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 14190,
+   "row_id": "batch-434.md:15a290c83016:750",
+   "lesson_ids": [
+    "L1464"
+   ],
+   "source_report": "batch-434.md",
+   "source_lines": [
+    750,
+    759
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1464",
+     "original_card": 3,
+     "title": "مقاصد السورة وآياتها",
+     "old_fields": {
+      "a": "﴿ووالد وما ولد﴾ ولم يقل ووالد ومن ولد ووالد ومن ولد انما قيل ﴿ووالد وما ولد﴾ ومن المعروف انه. اذا جاء وقصد بذلك العقلاء او العلماء ذوو العلم كما تقدم فان التعبير الغالب في ذلك ان يعبر بماذا ان يعبر بمن لكن جاء التعبير هنا بما قال بعض.",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "33a815b68ccaeb974813afad6684ee4b0e1b5f21440424a8cf312553d4737e38",
+     "old_lesson_sha256": "5c4c4928b7c9550ca0a66b56fd88d242357d95ec717d6f845c68e7fe58586ad6",
+     "actual_source": {
+      "lesson": "L2008",
+      "sec": 4,
+      "p": 6,
+      "a": "ولذلك جاء في السورة أيضًا: ﴿مَن كَفَرَ فَعَلَيْهِ كُفْرُهُۥ ۖ وَمَنْ عَمِلَ صَٰلِحًۭا فَلِأَنفُسِهِمْ يَمْهَدُونَ﴾ [الروم: 44]، فتذكير بالآخرة",
+      "source_sha256": "2f019b708beddec358ddd1b307b6133650a4ee09e545dcce724edf2db117ca72"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "سورة",
+       "مقاصد"
+      ],
+      "topic_body_terms": [
+       "سورة"
+      ],
+      "anchor_terms": [
+       "بعض",
+       "قال",
+       "وما"
+      ],
+      "distinctive_terms": [
+       "بعض",
+       "قال",
+       "مقاصد",
+       "وما"
+      ],
+      "exact_title": false,
+      "direct_ref": true,
+      "ordered": false,
+      "margin": 44.5
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "الروم 44",
+       "card_token_start": 14,
+       "card_token_end": 14,
+       "source_token_start": 14,
+       "source_token_end": 16
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 23803,
+   "row_id": "batch-552.md:0ea3a8983487:729",
+   "lesson_ids": [
+    "L1950"
+   ],
+   "source_report": "batch-552.md",
+   "source_lines": [
+    729,
+    740
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1950",
+     "original_card": 0,
+     "title": "معيار الزهد في المال",
+     "old_fields": {
+      "a": "المؤمن يخاف من الآخرة ﴿يَسْتَعْجِلُ بِهَا ٱلَّذِينَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "d8930106fd679a08f6cd8c1119d60d4600ece710beced1f6ef094da4fc834bdc",
+     "old_lesson_sha256": "e103f954eea457a26570d55419edae36684af9945784137c72181c577b4dfba5",
+     "actual_source": {
+      "lesson": "L1959",
+      "sec": 2,
+      "p": 8,
+      "a": "لكن لا تتكبر بهذا لا تتعالى على خلق الله بهذا لكي لا ﴿تَأْسَوْا۟ عَلَىٰ مَا فَاتَكُمْ وَلَا تَفْرَحُوا۟",
+      "source_sha256": "01abd514924d4839959a857a1053db7a70b51c98817483242ecb65fd05b37371"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "زهد"
+      ],
+      "topic_body_terms": [],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "زهد"
+      ],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 10.0
+     },
+     "text_match_basis": "reference_only",
+     "reference_differences": [
+      {
+       "kind": "insert",
+       "card_tokens": "",
+       "source_tokens": "الحديد 23",
+       "card_token_start": 19,
+       "card_token_end": 19,
+       "source_token_start": 19,
+       "source_token_end": 21
+      }
+     ],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 23847,
+   "row_id": "batch-552.md:0ea3a8983487:1218",
+   "lesson_ids": [
+    "L1952"
+   ],
+   "source_report": "batch-552.md",
+   "source_lines": [
+    1218,
+    1229
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1952",
+     "original_card": 1,
+     "title": "إعراض الكافرين عن الإنذار",
+     "old_fields": {
+      "a": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "ec6c0543620e6a5ac7b72a112acc11cdeeaa5fc0f498b15ccfd8b1b06dc403b4",
+     "old_lesson_sha256": "c51dcd1e4a8dd67e3ac5668b29d36ccec678a8d0aae679678b31798b51083544",
+     "actual_source": {
+      "lesson": "L2463",
+      "sec": 0,
+      "p": 17,
+      "a": "مَا خَلَقْنَا ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَآ إِلَّا بِٱلْحَقِّ وَأَجَلٍۢ مُّسَمًّۭى ۚ وَٱلَّذِينَ كَفَرُوا۟ عَمَّآ أُنذِرُوا۟ مُعْرِضُونَ﴾ [الأحقاف: 3] هذا",
+      "source_sha256": "0ae0519e46a08b37aebab63ce708b522ddf8b8ab41d94f003b8c09b3bcde78fd"
+     },
+     "identity_evidence": {
+      "title_terms": [],
+      "topic_body_terms": [
+       "احقاف"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 10.0
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 23911,
+   "row_id": "batch-553.md:b94ffa78e6ab:718",
+   "lesson_ids": [
+    "L1954"
+   ],
+   "source_report": "batch-553.md",
+   "source_lines": [
+    718,
+    729
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1954",
+     "original_card": 0,
+     "title": "الوصية بالوالدين والشكر",
+     "old_fields": {
+      "a": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "c906621ba79481f8abde725f32c68dd127e6165b323fdffabcbb7209634d51cf",
+     "old_lesson_sha256": "4818c97af70dd316cc9c8b0bea38420445dde9d6bb1dde6f98ffdaa132f8c275",
+     "actual_source": {
+      "lesson": "L2464",
+      "sec": 0,
+      "p": 13,
+      "a": "ويحتمل أنّ معنى. ﴿وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا ۖ حَمَلَتْهُ أُمُّهُۥ كُرْهًۭا وَوَضَعَتْهُ كُرْهًۭا ۖ وَحَمْلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهْرًا ۚ حَتَّىٰٓ إِذَا",
+      "source_sha256": "f778d8efa5c57e39fe96a1e083e022a2ff7054f1c2c3471a7d5bd72796935857"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "والد"
+      ],
+      "topic_body_terms": [
+       "احقاف"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "والد"
+      ],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 17.0
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 24636,
+   "row_id": "batch-560.md:bf4f5e57c6fc:715",
+   "lesson_ids": [
+    "L1986"
+   ],
+   "source_report": "batch-560.md",
+   "source_lines": [
+    715,
+    726
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L1986",
+     "original_card": 7,
+     "title": "مخاطر الابتداع في الدين",
+     "old_fields": {
+      "a": "النصف الأول من سورة الأنفال حديث عن",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "ecf6703af6a811d060578ad9952ad64b595fe1d94ad564571899ae8faed6e03b",
+     "old_lesson_sha256": "caacc0deded112bbe7002bb3894df94200c34ddf4d47ac07b87309f9e13ca617",
+     "actual_source": {
+      "lesson": "L1061",
+      "sec": 0,
+      "p": 2,
+      "a": "جنَّبنا الله وإياكم البدعة والضلالة والنار كما نسأله سبحانه الهداية والإخلاص والقبول والجنة، يا أيها الإخوة الكرام، من",
+      "source_sha256": "47b4177440490f4ba579fa7934e8ee26fb23ce177555b3447bae300d01f8827c"
+     },
+     "identity_evidence": {
+      "title_terms": [],
+      "topic_body_terms": [],
+      "anchor_terms": [
+       "انفال"
+      ],
+      "distinctive_terms": [],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 8.5
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 28172,
+   "row_id": "batch-610.md:e0f1d77102dd:207",
+   "lesson_ids": [
+    "L2425"
+   ],
+   "source_report": "batch-610.md",
+   "source_lines": [
+    207,
+    220
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L2425",
+     "original_card": 0,
+     "title": "محاجة الكتابيين في الله",
+     "old_fields": {
+      "a": "قال الله سبحانه: ﴿وَنُخْرِجُ لَهُۥ يَوْمَ ٱلْقِيَـٰمَةِ",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "fc32d8c12ebe83ab2716ac72c9a02bf9708a0c18ded8b341f504d6046c24c855",
+     "old_lesson_sha256": "8480e1eacbef9ea057641c5261ef97342d8d22a21d7d55823ac79b1bac2e60ba",
+     "actual_source": {
+      "lesson": "L2339",
+      "sec": 0,
+      "p": 1,
+      "a": "قُلْ أَتُحَآجُّونَنَا فِى ٱللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَآ أَعْمَٰلُنَا وَلَكُمْ أَعْمَٰلُكُمْ وَنَحْنُ",
+      "source_sha256": "4f87dac6c47f684cc69ea0ed823a64f86b1a9d98dc1b4b63bc5b40de0bcfec58"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "كتابي",
+       "محاج"
+      ],
+      "topic_body_terms": [
+       "139",
+       "بقرة"
+      ],
+      "anchor_terms": [
+       "يوم"
+      ],
+      "distinctive_terms": [
+       "139",
+       "بقرة",
+       "كتابي",
+       "محاج",
+       "يوم"
+      ],
+      "exact_title": false,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 26.9
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  },
+  {
+   "original_row": 38048,
+   "row_id": "pending-rR007.md:5fa85844a352:19/P19-21",
+   "lesson_ids": [
+    "L2687"
+   ],
+   "source_report": "pending-rR007.md",
+   "source_lines": [
+    19,
+    21
+   ],
+   "status": "resolved_hidden_source_and_coordinates",
+   "site_applied": false,
+   "source_decisions": [
+    {
+     "original_lesson": "L2687",
+     "original_card": 0,
+     "title": "الخيط الأبيض والخيط الأسود",
+     "old_fields": {
+      "a": "القلوب واثقااه فاايما اخاابر الله، فالمر",
+      "sec": 0,
+      "p": 0,
+      "status": "hidden"
+     },
+     "old_card_sha256": "53122642e1a891eead1dedf2c613f53d2b3b5ddc2cf0775f536f26053829eb48",
+     "old_lesson_sha256": "32602b4706b95c23a5f41c16e5aa820cf519602b6109f221e9c11ec583fe8652",
+     "actual_source": {
+      "lesson": "L2342",
+      "sec": 1,
+      "p": 2,
+      "a": "حَتَّىٰ يَتَبَيَّنَ لَكُمُ ٱلْخَيْطُ ٱلْأَبْيَضُ مِنَ ٱلْخَيْطِ ٱلْأَسْوَدِ مِنَ ٱلْفَجْرِ ۖ ثُمَّ أَتِمُّوا۟ ٱلصِّيَامَ إِلَى ٱلَّيْلِ﴾ (البقرة: 187) استفاد",
+      "source_sha256": "38db0b946d48114f57b995cd5fc87f80ae9f24d94bbed1a2a0879636e6de6873"
+     },
+     "identity_evidence": {
+      "title_terms": [
+       "ابيض",
+       "اسود",
+       "خيط"
+      ],
+      "topic_body_terms": [
+       "187",
+       "ابيض",
+       "اسود",
+       "بقرة",
+       "خيط",
+       "كما"
+      ],
+      "anchor_terms": [],
+      "distinctive_terms": [
+       "187",
+       "ابيض",
+       "اسود",
+       "بقرة",
+       "خيط",
+       "كما"
+      ],
+      "exact_title": true,
+      "direct_ref": false,
+      "ordered": false,
+      "margin": 47.2
+     },
+     "text_match_basis": "full_unique",
+     "reference_differences": [],
+     "visibility": "hidden",
+     "publish": false
+    }
+   ],
+   "disposition": "Reject association with original lesson; preserve hidden record and verified source map. Do not publish or relocate array entries without applying a separate guarded migration.",
+   "note": "Confirmed card identity against report wording and current source; all normalized letters match uniquely or the only source additions are literal numbered references. Source/coordinates resolved; not approved for public display."
+  }
+ ],
+ "held": [],
+ "site_applied": false,
+ "total_cards_searched": 931,
+ "strong_source_cards": 474
+}

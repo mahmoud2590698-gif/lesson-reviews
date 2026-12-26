@@ -1,0 +1,1452 @@
+{
+  "pass_no": 19,
+  "status": "partial",
+  "first_row": 7227,
+  "first_row_this_part": 7653,
+  "last_screened_row": 7771,
+  "next_row": 7772,
+  "window_first_row": 7461,
+  "window_last_row": 8460,
+  "window_row_count": 1000,
+  "previous_part_pair_count": 23,
+  "pair_count": 30,
+  "delivery_ready": false,
+  "applied": false,
+  "previous_ledger": "pass-019-part-d-ledger.json",
+  "rows": [
+    {
+      "row": 7653,
+      "id": "batch-329.md:a7cc912c30f3:80",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L80-L86",
+      "state": "partly_or_already_resolved",
+      "why": "السؤال والجواب مفصولان بعلاماتهما.",
+      "proposals": []
+    },
+    {
+      "row": 7654,
+      "id": "batch-329.md:a7cc912c30f3:87",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L87-L93",
+      "state": "held",
+      "why": "اعرض كل لفظ وعزوه مستقلًا، وبين أن عبارة «اتخذ شاعرًا» صياغة شارحة لدور حسّان، لا لفظ الرواية. في خطاب النبي لحسّان: لفظ البخاري «وجبريل معك» بعد «اهجهم أو هاجهم»، ولفظ «روح القدس معك» في طريق النسائي بتركيب آخر؛ لا تعرض جمعهما كلفظ أحد المصدرين.",
+      "proposals": []
+    },
+    {
+      "row": 7655,
+      "id": "batch-329.md:a7cc912c30f3:94",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L94-L100",
+      "state": "partly_or_already_resolved",
+      "why": "حد لفظ «اهجهم» مغلق قبل شرح الاستثناء؛ مدى الاستثناء مسجل قرار عرض.",
+      "proposals": []
+    },
+    {
+      "row": 7656,
+      "id": "batch-329.md:a7cc912c30f3:101",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L101-L107",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7657,
+      "id": "batch-329.md:a7cc912c30f3:108",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L108-L114",
+      "state": "held",
+      "why": "أضف الشواهد من مواضعها، ولا تدخل كلام الشرح في الاقتباس.",
+      "proposals": []
+    },
+    {
+      "row": 7658,
+      "id": "batch-329.md:a7cc912c30f3:115",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L115-L123",
+      "state": "hidden_no_publish",
+      "why": "أبقها مخفية إلى أن يثبت موضعها. عند إعادة الربط حرر العنوان، مثل «تسخير الريح لسليمان»، مع بقاء عزوي الآيتين.",
+      "proposals": []
+    },
+    {
+      "row": 7659,
+      "id": "batch-329.md:a7cc912c30f3:124",
+      "report": "batch-329.md",
+      "lesson": "L1037",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L124-L132",
+      "state": "held",
+      "why": "عنوان أوفى: «حكمة الشعر والاستثناء من ذمّ الشعراء». أدرج الشاهد الذي يتلو المقتطف في المتن وميّز الأحاديث كلًّا بعزوه.",
+      "proposals": []
+    },
+    {
+      "row": 7660,
+      "id": "batch-329.md:a7cc912c30f3:137",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L137-L143",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7661,
+      "id": "batch-329.md:a7cc912c30f3:144",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L144-L150",
+      "state": "proposal",
+      "why": "«رحيمٌ رؤوفٌ بعبادِه، يريد لهم الخير والنفع والتيسير».",
+      "proposals": [
+        {
+          "row": 7661,
+          "lesson": "L1038",
+          "old": "رحيم رؤوف بعبادة يريد لهم الخير والنفع والتيسير.",
+          "new": "رحيم رؤوف بعباده، يريد لهم الخير والنفع والتيسير.",
+          "layer": "body",
+          "location": {
+            "section": "مقدمة وإرادة الله التوبة لعباده",
+            "paragraph": 3,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1038/",
+          "data": "https://drmohamedhamed.com/data/l/L1038.json",
+          "refs": [],
+          "why": "تصحيف الهاء؛ ضمير الجمع في «لهم» عائد إلى العباد."
+        }
+      ]
+    },
+    {
+      "row": 7662,
+      "id": "batch-329.md:a7cc912c30f3:151",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L151-L157",
+      "state": "held",
+      "why": "اجعل آية النساء مستقلة بعزوها، ثم «وهذه الإرادة إرادة شرعية؛ يريد الله منا ذلك وأمرنا بذلك، لذا فإن الله…» خارج الاقتباس.",
+      "proposals": []
+    },
+    {
+      "row": 7663,
+      "id": "batch-329.md:a7cc912c30f3:158",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L158-L164",
+      "state": "partly_or_already_resolved",
+      "why": "عزو 27 خارج القوس والاستفهام مفصول بالفعل.",
+      "proposals": []
+    },
+    {
+      "row": 7664,
+      "id": "batch-329.md:a7cc912c30f3:165",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L165-L171",
+      "state": "held",
+      "why": "صِل «وقد يخالفها» بجملتها حيث لا يلتبس مرجع الضمير، وبيّن بدء 28 من «يريد الله أن يخفف عنكم».",
+      "proposals": []
+    },
+    {
+      "row": 7665,
+      "id": "batch-329.md:a7cc912c30f3:172",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L172-L178",
+      "state": "held",
+      "why": "اجعل الشرط والجواب جملة متصلة: «وإذا كنت ضعيف العزيمة قليل الصبر، فإن الله قد خفف عنك ويسر لك.»",
+      "proposals": []
+    },
+    {
+      "row": 7666,
+      "id": "batch-329.md:a7cc912c30f3:179",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L179-L185",
+      "state": "held",
+      "why": "عرّف المثال الافتراضي كله خارج قوس القرآن، ثم ضع اللفظ القرآني الفعلي في قوس مستقل؛ «إذا ذكر» لظرف الشرط في كلام الشرح.",
+      "proposals": []
+    },
+    {
+      "row": 7667,
+      "id": "batch-329.md:a7cc912c30f3:186",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L186-L192",
+      "state": "held",
+      "why": "اعرض البيت في سطر مستقل، وابدأ بعده «شتان بين…» في جملة شرح، مع الفصل بين المقتطفين القرآنيين بالحكاية.",
+      "proposals": []
+    },
+    {
+      "row": 7668,
+      "id": "batch-329.md:a7cc912c30f3:193",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L193-L199",
+      "state": "held",
+      "why": "إن رجع الضمير إلى ما يأخذه فالصياغة «ما ينتفع به»، وإن رجع إلى مطلق الشهوات فوضح الارتباط في التحرير دون نسبة لفظ غير مسموع.",
+      "proposals": []
+    },
+    {
+      "row": 7669,
+      "id": "batch-329.md:a7cc912c30f3:200",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L200-L206",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7670,
+      "id": "batch-329.md:a7cc912c30f3:207",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L207-L213",
+      "state": "سماع",
+      "why": "اختم كل سؤال بعلامة استفهام حيث يتم، وابدأ «قال الله» في جملة منفصلة. راجع «تأسر» بالسماع إن كان السؤال ناقص المفعول.",
+      "proposals": []
+    },
+    {
+      "row": 7671,
+      "id": "batch-329.md:a7cc912c30f3:214",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L214-L220",
+      "state": "held",
+      "why": "عند نقل لفظ الآية أثبت «أن تميلوا ميلًا عظيمًا»، واترك التحويل للإفراد في كلام الخطيب بصفته شرحًا.",
+      "proposals": []
+    },
+    {
+      "row": 7672,
+      "id": "batch-329.md:a7cc912c30f3:221",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L221-L227",
+      "state": "partly_or_already_resolved",
+      "why": "الأسئلة الثلاثة والاستئناف مفصولة في النسخة الحالية.",
+      "proposals": []
+    },
+    {
+      "row": 7673,
+      "id": "batch-329.md:a7cc912c30f3:228",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L228-L234",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7674,
+      "id": "batch-329.md:a7cc912c30f3:235",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L235-L241",
+      "state": "held",
+      "why": "أغلق حديث «المرء مع من أحب» بعزوه إلى البخاري. اعرض حديث الخليل مستقلًا عن الأول؛ لفظ أبي داود «الرجل على دين خليله».",
+      "proposals": []
+    },
+    {
+      "row": 7675,
+      "id": "batch-329.md:a7cc912c30f3:242",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L242-L248",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7676,
+      "id": "batch-329.md:a7cc912c30f3:249",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L249-L255",
+      "state": "held",
+      "why": "أبق عزو المقتطف، واعز مثال الصلاة قاعدًا إلى حديث عمران بن حصين في البخاري 1117 وميّز الشاهدين.",
+      "proposals": []
+    },
+    {
+      "row": 7677,
+      "id": "batch-329.md:a7cc912c30f3:256",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L256-L262",
+      "state": "سماع",
+      "why": "اذكر الاشتراك في حاشية، ولا تُعيّن السورة المقصودة قبل وجود سياق زائد أو سماع تتمة الشاهد.",
+      "proposals": []
+    },
+    {
+      "row": 7678,
+      "id": "batch-329.md:a7cc912c30f3:263",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L263-L269",
+      "state": "proposal",
+      "why": "«وتصير قائدةً لك، سيّدةً عليك».",
+      "proposals": [
+        {
+          "row": 7678,
+          "lesson": "L1038",
+          "old": "وتصير قائدة لك سيدة عليك.",
+          "new": "وتصير قائدةً لك، سيّدةً عليك.",
+          "layer": "body",
+          "location": {
+            "section": "إرادة أهل الشهوات الميل العظيم",
+            "paragraph": 6,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1038/",
+          "data": "https://drmohamedhamed.com/data/l/L1038.json",
+          "refs": [],
+          "why": "ضبط الخبرين والفصل بينهما دون تغيير اللفظ."
+        }
+      ]
+    },
+    {
+      "row": 7679,
+      "id": "batch-329.md:a7cc912c30f3:270",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 6 | القسم الرابع",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L270-L276",
+      "state": "held",
+      "why": "وسم المقتطف عند التلاوة الصريحة وعزوه، وافصل كلام الشرح الذي يليه بداية من «ربي خفف عنا».",
+      "proposals": []
+    },
+    {
+      "row": 7680,
+      "id": "batch-329.md:a7cc912c30f3:277",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L277-L283",
+      "state": "held",
+      "why": "افصل الشعر في أسطر مستقلة عن التلاوة والشرح، ثم ابدأ شاهد النساء بعد نهاية الإنشاد.",
+      "proposals": []
+    },
+    {
+      "row": 7681,
+      "id": "batch-329.md:a7cc912c30f3:284",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L284-L290",
+      "state": "held",
+      "why": "أغلق الاقتباس عند «من النساء»، واذكر التخريج، ثم اجعل «فهي فتنة شديدة» جملة شرح. لا تجعل الآية أو الحديث دعوى ذم عامة خارج سياق الاستدلال.",
+      "proposals": []
+    },
+    {
+      "row": 7682,
+      "id": "batch-329.md:a7cc912c30f3:291",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L291-L297",
+      "state": "held",
+      "why": "أظهر الاقتباس المتصل من «يا معشر الشباب» إلى «فإنه له وجاء»، وبعده يأتي العزو، ثم يبدأ مثال أهل العلم.",
+      "proposals": []
+    },
+    {
+      "row": 7683,
+      "id": "batch-329.md:a7cc912c30f3:298",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L298-L304",
+      "state": "held",
+      "why": "لفظ «السير» هو «لو ائتمنت على بيت مال لكنت أمينًا، ولا آمن نفسي على أمة شوهاء». ضع القول المحقق في قوس مستقل وحاشية المصدر، واجعل الشرح بعده مستقلًا؛ لا تدخل الأرقام أو الألفاظ المروية كلها في متن الأثر.",
+      "proposals": []
+    },
+    {
+      "row": 7684,
+      "id": "batch-329.md:a7cc912c30f3:305",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L305-L311",
+      "state": "held",
+      "why": "أغلق الدعاء عند «إنك حميد مجيد»، وابدأ «يا أيها الإخوة الكرام» في فقرة جديدة. لا تضف صيغة افتتاح مسكوتًا عنها.",
+      "proposals": []
+    },
+    {
+      "row": 7685,
+      "id": "batch-329.md:a7cc912c30f3:312",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L312-L318",
+      "state": "partly_or_already_resolved",
+      "why": "النقطة قبل «ما أحوجنا» مثبتة؛ يقابل حد التلاوة منفصلًا.",
+      "proposals": []
+    },
+    {
+      "row": 7686,
+      "id": "batch-329.md:a7cc912c30f3:319",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L319-L325",
+      "state": "partly_or_already_resolved",
+      "why": "«قال معاذ الله» داخل الشاهد، والسؤال منفصل بالفعل.",
+      "proposals": []
+    },
+    {
+      "row": 7687,
+      "id": "batch-329.md:a7cc912c30f3:326",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L326-L332",
+      "state": "held",
+      "why": "صِل شطري المثال وافصل الحديث عن تطبيق الخطيب، وأدرج البخاري 660 عند تمام القدر المنقول.",
+      "proposals": []
+    },
+    {
+      "row": 7688,
+      "id": "batch-329.md:a7cc912c30f3:333",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L333-L339",
+      "state": "partly_or_already_resolved",
+      "why": "الاستغفار الثلاثي مضبوط ومغلق في المتن المنشور.",
+      "proposals": []
+    },
+    {
+      "row": 7689,
+      "id": "batch-329.md:a7cc912c30f3:340",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L340-L346",
+      "state": "سماع",
+      "why": "سماع لتعيين تكرار البيت، وبيّن اتصال النداء بالاستفهام بدل ترك جملة مبتورة.",
+      "proposals": []
+    },
+    {
+      "row": 7690,
+      "id": "batch-329.md:a7cc912c30f3:347",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L347-L353",
+      "state": "held",
+      "why": "افصل تعليق الذهبي عن الرواية المرفوعة. إن أوردت لفظ الترمذي فعيّن حدّه ولا تعرض صياغة الدرس المختصرة على أنها نصه الحرفي.",
+      "proposals": []
+    },
+    {
+      "row": 7691,
+      "id": "batch-329.md:a7cc912c30f3:354",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L354-L360",
+      "state": "سماع",
+      "why": "سماع للاستفهام. افصل الشعر عن شاهد النساء، وابدأ شرح الاستعاذة بعد الشاهد بنصه.",
+      "proposals": []
+    },
+    {
+      "row": 7692,
+      "id": "batch-329.md:a7cc912c30f3:361",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L361-L367",
+      "state": "سماع",
+      "why": "سماع لتحديد المطلع وحد لفظ الدعاء؛ لا تُدرج صدر رواية مسلم داخل التفريغ دون مقابلته بالتسجيل.",
+      "proposals": []
+    },
+    {
+      "row": 7693,
+      "id": "batch-329.md:a7cc912c30f3:368",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L368-L374",
+      "state": "سماع",
+      "why": "سماع للفظ ما بعد «هب»، وأظهر شاهد «واجعلنا للمتقين إمامًا» إذا ثبتت تلاوته.",
+      "proposals": []
+    },
+    {
+      "row": 7694,
+      "id": "batch-329.md:a7cc912c30f3:375",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L375-L381",
+      "state": "held",
+      "why": "اربط متن الدعاء بالمصدر عند بدايته أو نهايته، وميّز ألفاظ الشرح والدعاء المتصرف فيه من نص الحديث.",
+      "proposals": []
+    },
+    {
+      "row": 7695,
+      "id": "batch-329.md:a7cc912c30f3:382",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L382-L388",
+      "state": "سماع",
+      "why": "سماع قبل توحيد الضمير؛ لا يُفترض أن تبديل الضمير مطبعي في كلام الدعاء من غير مقابلة.",
+      "proposals": []
+    },
+    {
+      "row": 7696,
+      "id": "batch-329.md:a7cc912c30f3:389",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L389-L397",
+      "state": "held",
+      "why": "لا تعتمدها كاقتباس حرفي. اربطها بفقرة عطاء الفعلية وبيّن أي العبارات نص الأثر وأيها تلخيص، ووثّق وصف المدة إن أُبقي.",
+      "proposals": []
+    },
+    {
+      "row": 7697,
+      "id": "batch-329.md:a7cc912c30f3:398",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L398-L406",
+      "state": "hidden_no_publish",
+      "why": "لا تعتمد افتتاحًا عامًا دليلًا على نسبة الفقرة؛ تبقى البطاقة مخفية حتى يُعرف مصدرها.",
+      "proposals": []
+    },
+    {
+      "row": 7698,
+      "id": "batch-329.md:a7cc912c30f3:407",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L407-L415",
+      "state": "hidden_no_publish",
+      "why": "اتركها مخفية حتى يُطابق لها موضعها الأصلي.",
+      "proposals": []
+    },
+    {
+      "row": 7699,
+      "id": "batch-329.md:a7cc912c30f3:416",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L416-L424",
+      "state": "hidden_no_publish",
+      "why": "لا تُعرض هنا. لا تدمجها مع البطاقة السابقة لمجرد اتحاد الآية؛ تعاد كل واحدة إلى موضعها إن ثبت الاختلاف في وظيفتها.",
+      "proposals": []
+    },
+    {
+      "row": 7700,
+      "id": "batch-329.md:a7cc912c30f3:425",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L425-L433",
+      "state": "held",
+      "why": "أضف أصل الشاهد «والله يريد أن يتوب عليكم» من الفقرة نفسها قبل وصف الإرادة، وافصل تفسيرها عن القرآن وأثبت عزو النور.",
+      "proposals": []
+    },
+    {
+      "row": 7701,
+      "id": "batch-329.md:a7cc912c30f3:434",
+      "report": "batch-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L434-L440",
+      "state": "held",
+      "why": "إضافة الشواهد المحورية وعزوها في أماكن الاستدلال، دون وضع حاشية جديدة عند كل إعادة شفوية للفظ نفسه.",
+      "proposals": []
+    },
+    {
+      "row": 7702,
+      "id": "batch-329.md:a7cc912c30f3:445",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L445-L451",
+      "state": "held",
+      "why": "ابدأ المقتطف عند «وتخفي في نفسك ما الله مبديه»، أو أورد «واتق الله» كاملة إن كانت من التلاوة المسموعة. لا تترك الاسم وحده في صدر الاقتباس.",
+      "proposals": []
+    },
+    {
+      "row": 7703,
+      "id": "batch-329.md:a7cc912c30f3:452",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L452-L458",
+      "state": "held",
+      "why": "في العرض التحريري: «وقال النبي ﷺ لزيد: ﴿أمسك عليك زوجك واتق الله﴾». في التفريغ الحرفي يكفي حاشية تعيّن طرفي الخطاب.",
+      "proposals": []
+    },
+    {
+      "row": 7704,
+      "id": "batch-329.md:a7cc912c30f3:459",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L459-L465",
+      "state": "partly_or_already_resolved",
+      "why": "الدعوى المحكية مغلقة قبل «هذا كلام باطل».",
+      "proposals": []
+    },
+    {
+      "row": 7705,
+      "id": "batch-329.md:a7cc912c30f3:466",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L466-L472",
+      "state": "held",
+      "why": "بيّن أنه وجه مروي في التفسير، لا تضمه إلى الآية. وفي العرض غير الحرفي وحّد الإحالة: «أعلم الله الرسول أنه سيكون زوجًا لها» بعد نسبة الوجه.",
+      "proposals": []
+    },
+    {
+      "row": 7706,
+      "id": "batch-329.md:a7cc912c30f3:473",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L473-L479",
+      "state": "held",
+      "why": "اجعل الجملة حكاية لاعتبار الناس في ذلك الوقت، ووضّح في الحاشية أن زيدًا كان ابنًا بالتبني لا من الصلب، اتساقًا مع الآية والفقرة التالية.",
+      "proposals": []
+    },
+    {
+      "row": 7707,
+      "id": "batch-329.md:a7cc912c30f3:480",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L480-L486",
+      "state": "سماع",
+      "why": "في الشرح التحريري: «فطلّقها زيد بن حارثة، وبعد انقضاء عدتها تزوّجها النبي ﷺ». لا يُغيَّر التفريغ الحرفي قبل سماع اللفظ.",
+      "proposals": []
+    },
+    {
+      "row": 7708,
+      "id": "batch-329.md:a7cc912c30f3:487",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L487-L493",
+      "state": "held",
+      "why": "افصل الشرح: «فمن المحرّمات على الرجل زوجةُ ابنه الذي من صلبه.» هذا تحرير للمعنى لا نسبة لعبارة للمحاضر.",
+      "proposals": []
+    },
+    {
+      "row": 7709,
+      "id": "batch-329.md:a7cc912c30f3:494",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L494-L500",
+      "state": "held",
+      "why": "افصل إبطال التبني عن بيان الحكم، وقيّد الجواز بانقضاء العدة وانتفاء الموانع الأخرى. في التفريغ الحرفي يثبت القيد بحاشية لا بتغيير رواية النص.",
+      "proposals": []
+    },
+    {
+      "row": 7710,
+      "id": "batch-329.md:a7cc912c30f3:501",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L501-L507",
+      "state": "held",
+      "why": "أضف مدخلًا لكل شاهد أساسي بعد ضبط حدود اقتباسه.",
+      "proposals": []
+    },
+    {
+      "row": 7711,
+      "id": "batch-329.md:a7cc912c30f3:508",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L508-L516",
+      "state": "hidden_no_publish",
+      "why": "اتركها مخفية حتى يثبت الدرس المصدر وأضف عزو الحديد هناك.",
+      "proposals": []
+    },
+    {
+      "row": 7712,
+      "id": "batch-329.md:a7cc912c30f3:517",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L517-L525",
+      "state": "hidden_no_publish",
+      "why": "لا تعتمدها هنا. عند العثور على المصدر افصل خاتمة الموعظة عن افتتاح الخطبة التالية.",
+      "proposals": []
+    },
+    {
+      "row": 7713,
+      "id": "batch-329.md:a7cc912c30f3:526",
+      "report": "batch-329.md",
+      "lesson": "L1039",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-329.md#L526-L534",
+      "state": "held",
+      "why": "عنوان أقرب: «ما أخفاه النبي وما قاله لزيد». عيّن صاحب الخطاب، وبيّن أن التفصيل وجه تفسيري، وأضف العزو وأكمل المرساة.",
+      "proposals": []
+    },
+    {
+      "row": 7714,
+      "id": "pending-329.md:626ab7ac542f:1/P3-3",
+      "report": "pending-329.md",
+      "lesson": "L1040",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L3-L3",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7715,
+      "id": "pending-329.md:626ab7ac542f:1/P5-5",
+      "report": "pending-329.md",
+      "lesson": "",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L5-L5",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7716,
+      "id": "pending-329.md:626ab7ac542f:7/P9-9",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L9-L9",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7717,
+      "id": "pending-329.md:626ab7ac542f:10",
+      "report": "pending-329.md",
+      "lesson": "L1037",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L10-L10",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7718,
+      "id": "pending-329.md:626ab7ac542f:11",
+      "report": "pending-329.md",
+      "lesson": "L1038",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L11-L11",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7719,
+      "id": "pending-329.md:626ab7ac542f:12",
+      "report": "pending-329.md",
+      "lesson": "L1038 / L1039",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L12-L14",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7720,
+      "id": "pending-329.md:626ab7ac542f:15",
+      "report": "pending-329.md",
+      "lesson": "",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L15-L16",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7721,
+      "id": "pending-329.md:626ab7ac542f:17",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L17-L17",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7722,
+      "id": "pending-329.md:626ab7ac542f:18",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L18-L18",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7723,
+      "id": "pending-329.md:626ab7ac542f:19",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L19-L19",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7724,
+      "id": "pending-329.md:626ab7ac542f:20",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "sec[2]/p[3]",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L20-L21",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7725,
+      "id": "pending-329.md:626ab7ac542f:22",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L22-L24",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7726,
+      "id": "pending-329.md:626ab7ac542f:25/P27-27",
+      "report": "pending-329.md",
+      "lesson": "L1036",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-329.md#L27-L27",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7727,
+      "id": "batch-330.md:c1188798561c:1/P3-3",
+      "report": "batch-330.md",
+      "lesson": "",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L3-L3",
+      "state": "report_summary_revisit_if_needed",
+      "why": "صف إحالة أو تلخيص، لا قاعدة استبدال مستقلة من دون إثبات نصي.",
+      "proposals": []
+    },
+    {
+      "row": 7728,
+      "id": "batch-330.md:c1188798561c:9",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L9-L15",
+      "state": "partly_or_already_resolved",
+      "why": "العزو في المتن إلى الجمعة 11 ثابت؛ إنشاء مدخل منفصل قرار بنيوي.",
+      "proposals": []
+    },
+    {
+      "row": 7729,
+      "id": "batch-330.md:c1188798561c:16",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L16-L22",
+      "state": "proposal",
+      "why": "اعز خبر جابر، وقف بعد «إلا اثني عشر رجلًا»، وابدأ التعليق في جملة مستقلة.",
+      "proposals": [
+        {
+          "row": 7729,
+          "lesson": "L1040",
+          "old": "انصرف الناس إلا اثني عشر رجلًا. هذا فيه تهوين للأمر",
+          "new": "انصرف الناس إلا اثني عشر رجلًا (رواه مسلم عن جابر، 863a). هذا فيه تهوين للأمر",
+          "layer": "body",
+          "location": {
+            "section": "تسلية الدعاة بترك القائم",
+            "paragraph": 2,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1040/",
+          "data": "https://drmohamedhamed.com/data/l/L1040.json",
+          "refs": [
+            "https://sunnah.com/muslim:863a"
+          ],
+          "why": "عزو القصة بصيغة النقل بالمعنى، لا ادعاء مطابقة ألفاظ الرواية."
+        }
+      ]
+    },
+    {
+      "row": 7730,
+      "id": "batch-330.md:c1188798561c:23",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L23-L29",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7731,
+      "id": "batch-330.md:c1188798561c:30",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L30-L36",
+      "state": "partly_or_already_resolved",
+      "why": "علامات السؤال والجواب مثبتة.",
+      "proposals": []
+    },
+    {
+      "row": 7732,
+      "id": "batch-330.md:c1188798561c:37",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L37-L43",
+      "state": "held",
+      "why": "وثّق الموضعين مستقلين، وميّز جمع السياق في كلام الخطيب عن ملابسات كل شاهد؛ لا تُسند «مليم» آليًا إلى جملة الخروج.",
+      "proposals": []
+    },
+    {
+      "row": 7733,
+      "id": "batch-330.md:c1188798561c:44",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L44-L50",
+      "state": "سماع",
+      "why": "أحِل إلى الآية التالية في حاشية الاستدلال، من غير ادّعاء أن لفظها سقط من التفريغ قبل السماع.",
+      "proposals": []
+    },
+    {
+      "row": 7734,
+      "id": "batch-330.md:c1188798561c:51",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L51-L57",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7735,
+      "id": "batch-330.md:c1188798561c:58",
+      "report": "batch-330.md",
+      "lesson": "L1040",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L58-L66",
+      "state": "held",
+      "why": "أثبت «ألا ترون» بما يطابق المتن، ونظّم السؤال وجوابه بالوقف، ولا تغيّر لفظ الصفحة من أجل اختلاف البطاقة.",
+      "proposals": []
+    },
+    {
+      "row": 7736,
+      "id": "batch-330.md:c1188798561c:71",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L71-L77",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7737,
+      "id": "batch-330.md:c1188798561c:78",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3 | المقتطف الأول",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L78-L84",
+      "state": "held",
+      "why": "إذا أُريد عرض الآية بطولها في هذا الموضع فصِل الجملة من «وتزوّدوا» إلى تعليلها دون عزو في الوسط.",
+      "proposals": []
+    },
+    {
+      "row": 7738,
+      "id": "batch-330.md:c1188798561c:85",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L85-L91",
+      "state": "held",
+      "why": "ميّز خبر ابن عباس بكامل القدر المنقول عن التطبيق اللاحق. أضف العزو بعده وقبل التفسير.",
+      "proposals": []
+    },
+    {
+      "row": 7739,
+      "id": "batch-330.md:c1188798561c:92",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L92-L98",
+      "state": "held",
+      "why": "صِل الاقتباس في موضع إعادة السبب، ثم افصل «أن من توكل على الله أخذ بالأسباب» بوصفه شرحًا.",
+      "proposals": []
+    },
+    {
+      "row": 7740,
+      "id": "batch-330.md:c1188798561c:99",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L99-L105",
+      "state": "partly_or_already_resolved",
+      "why": "«ولذا فإنّ الحج» متصلة بالفعل؛ لا يُرسل بدل قديم غير مطابق.",
+      "proposals": []
+    },
+    {
+      "row": 7741,
+      "id": "batch-330.md:c1188798561c:106",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L106-L112",
+      "state": "proposal",
+      "why": "«ولا تنسَ أن تتزوّد»، وصِل «فما أحوج الإنسان» بـ«إلى أن يعرف حقيقة هذا الزاد».",
+      "proposals": [
+        {
+          "row": 7741,
+          "lesson": "L1041",
+          "old": "ولا تنسى أن تتزود بخير زاد",
+          "new": "ولا تنسَ أن تتزود بخير زاد",
+          "layer": "body",
+          "location": {
+            "section": "الزاد من لوازم التوكل",
+            "paragraph": 1,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1041/",
+          "data": "https://drmohamedhamed.com/data/l/L1041.json",
+          "refs": [],
+          "why": "حذف حرف العلة بعد لا الناهية؛ وصل الفقرتين محفوظ كقرار تنسيق منفصل."
+        }
+      ]
+    },
+    {
+      "row": 7742,
+      "id": "batch-330.md:c1188798561c:113",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L113-L119",
+      "state": "سماع",
+      "why": "سماع",
+      "proposals": []
+    },
+    {
+      "row": 7743,
+      "id": "batch-330.md:c1188798561c:120",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L120-L126",
+      "state": "سماع",
+      "why": "سماع للفظ «المحرمات»؛ أبق «صنع ذلك» متصلة في عرض السؤال.",
+      "proposals": []
+    },
+    {
+      "row": 7744,
+      "id": "batch-330.md:c1188798561c:127",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L127-L133",
+      "state": "سماع",
+      "why": "أثبت نص البخاري في الاقتباس مستقلًا عن شرح القائل، وبيّن أن المراد الحسين ابن بنت النبي، لا بنت النبي. سماع عند تعيين لفظ الأداء في هذه الإعادة.",
+      "proposals": []
+    },
+    {
+      "row": 7745,
+      "id": "batch-330.md:c1188798561c:134",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L134-L140",
+      "state": "سماع",
+      "why": "افصل الدعاء عن بدء الأثر؛ سماع للفظ الوصل إن أريد التفريغ الحرفي، واكتب عزو الأثر موقوفًا لا على أنه متن نبوي.",
+      "proposals": []
+    },
+    {
+      "row": 7746,
+      "id": "batch-330.md:c1188798561c:141",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L141-L147",
+      "state": "held",
+      "why": "اقفل الأثر قبل نداء «اسمع يا رعاك الله» واعزّه إلى مصدره عند مقابلة اللفظ، ثم افصل أسئلة الشرح.",
+      "proposals": []
+    },
+    {
+      "row": 7747,
+      "id": "batch-330.md:c1188798561c:148",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L148-L154",
+      "state": "held",
+      "why": "اعز هذا الحديث عند مسلم 38 بلفظه، وافصل روايات أحمد وترقيم ابن حبان من غير إعادة اسم الكتاب أو دمج الصيغ.",
+      "proposals": []
+    },
+    {
+      "row": 7748,
+      "id": "batch-330.md:c1188798561c:155",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L155-L161",
+      "state": "سماع",
+      "why": "سماع. أظهر الفرق في العرض بين تلاوة الآية وشرح «طائف» اللاحق لها.",
+      "proposals": []
+    },
+    {
+      "row": 7749,
+      "id": "batch-330.md:c1188798561c:162",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L162-L168",
+      "state": "held",
+      "why": "أثبت عزو حديث ابن عباس بعد الاقتباس المستقل.",
+      "proposals": []
+    },
+    {
+      "row": 7750,
+      "id": "batch-330.md:c1188798561c:169",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L169-L175",
+      "state": "held",
+      "why": "أفرد شاهد البقرة 152 وعزوه عن شاهد إبراهيم 7.",
+      "proposals": []
+    },
+    {
+      "row": 7751,
+      "id": "batch-330.md:c1188798561c:176",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L176-L182",
+      "state": "held",
+      "why": "أغلق الأثر بعد «مخافة عذاب الله»، وابدأ الشرح من «كلام سديد»؛ وثّق لفظ الأثر بعزوه إن ثبتت مقابلة النسخة.",
+      "proposals": []
+    },
+    {
+      "row": 7752,
+      "id": "batch-330.md:c1188798561c:183",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L183-L189",
+      "state": "held",
+      "why": "صِل «حقيقة الأمر» بين الفقرتين، واسمع تركيب السؤال قبل تغيير لفظ «بحق».",
+      "proposals": []
+    },
+    {
+      "row": 7753,
+      "id": "batch-330.md:c1188798561c:190",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L190-L196",
+      "state": "held",
+      "why": "أغلق الرأي المحكي قبل «وهل كل الناس…؟»، ثم ابدأ جواب الخطيب من «إننا نقول».",
+      "proposals": []
+    },
+    {
+      "row": 7754,
+      "id": "batch-330.md:c1188798561c:197",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L197-L203",
+      "state": "partly_or_already_resolved",
+      "why": "الرسم الحرفي «ي دخل» غير ثابت في المتن المفحوص؛ نسبة القول تبقى موضع سماع.",
+      "proposals": []
+    },
+    {
+      "row": 7755,
+      "id": "batch-330.md:c1188798561c:204",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L204-L210",
+      "state": "held",
+      "why": "أثبت حديث الحج المبرور منفردًا بعزوه، واعرض حديث الرجوع يوم الولادة من الطريق المطابق للفظه بعده.",
+      "proposals": []
+    },
+    {
+      "row": 7756,
+      "id": "batch-330.md:c1188798561c:211",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L211-L217",
+      "state": "held",
+      "why": "احفظ السؤال والاستفهام، ثم ابدأ الجواب من «لا يا ابنة الصديق»، واعز الحديث بمجموعه ولا تُدخل الآية في كلام عائشة.",
+      "proposals": []
+    },
+    {
+      "row": 7757,
+      "id": "batch-330.md:c1188798561c:218",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 5",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L218-L224",
+      "state": "held",
+      "why": "بيّن حد الحديث وموضع الشاهد الذي بعده، وابدأ جملة تشير إلى رجوع الشرح إلى أثر طلق.",
+      "proposals": []
+    },
+    {
+      "row": 7758,
+      "id": "batch-330.md:c1188798561c:225",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 6",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L225-L231",
+      "state": "held",
+      "why": "اجمع صدر الحديث بعجزه في القوس، ووثّق رقم الرواية بحسب الطبعة، ثم «لذلك قالوا: إن التقوى على درجات».",
+      "proposals": []
+    },
+    {
+      "row": 7759,
+      "id": "batch-330.md:c1188798561c:232",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 3",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L232-L238",
+      "state": "proposal",
+      "why": "أثبت المقتطف متصلًا «ومن يتق الله يجعل له من أمره يسرًا»، بلفظ المصحف، دون نقل «يسره» إلى كلام الشرح.",
+      "proposals": [
+        {
+          "row": 7759,
+          "lesson": "L1041",
+          "old": "ومَنْ يتقي ﴿ٱللَّهَ يَجْعَل لَّهُۥ مِنْ أَمْرِهِۦ﴾ [الطلاق: 4] يسره",
+          "new": "﴿وَمَن يَتَّقِ ٱللَّهَ يَجْعَل لَّهُۥ مِنْ أَمْرِهِۦ يُسْرًۭا﴾ [الطلاق: 4].",
+          "layer": "body",
+          "location": {
+            "section": "الخطبة الثانية والتمادي في الذنب",
+            "paragraph": 3,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1041/",
+          "data": "https://drmohamedhamed.com/data/l/L1041.json",
+          "refs": [
+            "https://quran.com/65/4"
+          ],
+          "why": "تصحيح حد شاهد صريح بعد «قال الله» ولفظه من المصحف."
+        }
+      ]
+    },
+    {
+      "row": 7760,
+      "id": "batch-330.md:c1188798561c:239",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L239-L245",
+      "state": "held",
+      "why": "اعز دعاء المسافر إلى طريقه، وأبق شاهد البقرة في جملة مستقلة.",
+      "proposals": []
+    },
+    {
+      "row": 7761,
+      "id": "batch-330.md:c1188798561c:246",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L246-L252",
+      "state": "سماع",
+      "why": "اعرض الشعر في أسطر منفصلة؛ سماع عند تعيين حده أو مواضع تصحيفه، ولا تنسبه لشاعر بلا مصدر.",
+      "proposals": []
+    },
+    {
+      "row": 7762,
+      "id": "batch-330.md:c1188798561c:253",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 1",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L253-L259",
+      "state": "سماع",
+      "why": "افصل الأبيات عن خبر الوصية. «سماع» لحسم تكرار الشطر.",
+      "proposals": []
+    },
+    {
+      "row": 7763,
+      "id": "batch-330.md:c1188798561c:260",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L260-L266",
+      "state": "proposal",
+      "why": "أغلق الاقتباس بعد «عابر سبيل» وأثبت رقم البخاري، ثم ابدأ استنباط الدرس في جملة مستقلة.",
+      "proposals": [
+        {
+          "row": 7763,
+          "lesson": "L1041",
+          "old": "«كن في الدنيا كأنَّك غريب أو عابر سبيل». حجاج بيت الله الحرام",
+          "new": "«كن في الدنيا كأنَّك غريب أو عابر سبيل» (رواه البخاري 6416). حجاج بيت الله الحرام",
+          "layer": "body",
+          "location": {
+            "section": "أبيات التمادي والستر",
+            "paragraph": 2,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1041/",
+          "data": "https://drmohamedhamed.com/data/l/L1041.json",
+          "refs": [
+            "https://sunnah.com/bukhari:6416"
+          ],
+          "why": "العزو بعد نهاية الحديث، مع بقاء الألفاظ كما تظهر في الدرس."
+        }
+      ]
+    },
+    {
+      "row": 7764,
+      "id": "batch-330.md:c1188798561c:267",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 2",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L267-L273",
+      "state": "proposal",
+      "why": "«يشعرون بالتقوى وبأنهم موقوفون» في التحرير، أو «وأنهم» مع بقاء العطف في التفريغ.",
+      "proposals": [
+        {
+          "row": 7764,
+          "lesson": "L1041",
+          "old": "يشعرون بالتقوى وانهم موقوفون",
+          "new": "يشعرون بالتقوى وأنهم موقوفون",
+          "layer": "body",
+          "location": {
+            "section": "أبيات التمادي والستر",
+            "paragraph": 2,
+            "count": 1
+          },
+          "live": "https://drmohamedhamed.com/lesson/L1041/",
+          "data": "https://drmohamedhamed.com/data/l/L1041.json",
+          "refs": [],
+          "why": "إثبات الهمزة فقط والحفاظ على العطف."
+        }
+      ]
+    },
+    {
+      "row": 7765,
+      "id": "batch-330.md:c1188798561c:274",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L274-L280",
+      "state": "partly_or_already_resolved",
+      "why": "المقتطف المتصل معزو إلى الحج 1 بالفعل.",
+      "proposals": []
+    },
+    {
+      "row": 7766,
+      "id": "batch-330.md:c1188798561c:281",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L281-L287",
+      "state": "held",
+      "why": "إذا قال الخطيب «وأستغفر الله» فاعرضها كاملة في كلامه، ولا تستبدلها بلفظ الآية. إن ثبتت تلاوة الشاهد استعد لفظ المصحف.",
+      "proposals": []
+    },
+    {
+      "row": 7767,
+      "id": "batch-330.md:c1188798561c:288",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "الفقرة 4",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L288-L294",
+      "state": "held",
+      "why": "أظهر شاهد البقرة 201 في قوس واحد. وافصل المأثور من دعاء الخطيب مع عزوه عند نهاية القدر الذي يطابق الحديث، لا في وسط الدعاء.",
+      "proposals": []
+    },
+    {
+      "row": 7768,
+      "id": "batch-330.md:c1188798561c:295",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L295-L301",
+      "state": "held",
+      "why": "عنوان الواجهة «وتزوّدوا فإنَّ خيرَ الزادِ التقوى».",
+      "proposals": []
+    },
+    {
+      "row": 7769,
+      "id": "batch-330.md:c1188798561c:302",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L302-L310",
+      "state": "held",
+      "why": "أبق نسبة الأثر موقوفة، واربط البطاقة بفقرة «كما ذكر عبد الله بن مسعود» بدل مرساة لا وجود لها هنا.",
+      "proposals": []
+    },
+    {
+      "row": 7770,
+      "id": "batch-330.md:c1188798561c:311",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L311-L319",
+      "state": "hidden_no_publish",
+      "why": "لا تُعرض هنا. في الدرس الصحيح عنونها «إفشاء السلام وإطعام الطعام وصلة الأرحام» واذكر الراوي وتخريجه.",
+      "proposals": []
+    },
+    {
+      "row": 7771,
+      "id": "batch-330.md:c1188798561c:320",
+      "report": "batch-330.md",
+      "lesson": "L1041",
+      "topic": "",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-330.md#L320-L327",
+      "state": "hidden_no_publish",
+      "why": "لا تُعرض تحت هذا الدرس. لا تُنقل لموضع آخر إلا بعد مطابقة المصدر والتحقق من العزو، ولا تُضمَن مواد خلافية لا يقتضيها درس التقوى.",
+      "proposals": []
+    }
+  ]
+}

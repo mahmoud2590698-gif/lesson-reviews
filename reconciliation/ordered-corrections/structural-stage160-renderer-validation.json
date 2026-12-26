@@ -1,0 +1,421 @@
+{
+  "current_historical": {
+    "main": "c0c26d6e1cf0013aac6ff0dfd8c498df609504c8",
+    "actual_CUA": true,
+    "observer": "root browser operator",
+    "tests": [
+      {
+        "path": "browser89/batch-01.html",
+        "sha256": "81c6aebe3a3c26df73ed6ad084393ca174e1968f95252afa38602022a3a1e42e",
+        "expected": 252,
+        "passed": 252,
+        "failed": [],
+        "rows": [
+          4374,
+          4566,
+          5145,
+          5296,
+          11754,
+          11845,
+          12220,
+          13510,
+          14780,
+          14812,
+          14978,
+          15318,
+          15817,
+          15972
+        ]
+      },
+      {
+        "path": "browser89/batch-02.html",
+        "sha256": "7dd2a13de4d79b569ad0720af191916bac9943c7f9d375c0ed971272d1bf9f28",
+        "expected": 252,
+        "passed": 252,
+        "failed": [],
+        "rows": [
+          16121,
+          16412,
+          16416,
+          16470,
+          16518,
+          16579,
+          17239,
+          17417,
+          17620,
+          17718,
+          20258,
+          20974,
+          22766
+        ]
+      },
+      {
+        "path": "browser89/batch-03.html",
+        "sha256": "d72fd6fe6b351447999b28301498ff23bfa29788d71400551aae550fb4baf116",
+        "expected": 342,
+        "passed": 342,
+        "failed": [],
+        "rows": [
+          22953,
+          23066,
+          23107,
+          23383,
+          23670,
+          24845,
+          25161,
+          25267,
+          25596,
+          25611,
+          25617,
+          25644,
+          25691,
+          25775,
+          26214,
+          26389
+        ]
+      },
+      {
+        "path": "browser89/batch-04.html",
+        "sha256": "cdb80fc6f600a3f2c2fcdca2a9c1ae329ce73f0724f457982d0f8313ccf4bf2d",
+        "expected": 540,
+        "passed": 540,
+        "failed": [],
+        "rows": [
+          26551,
+          26827,
+          26905,
+          27068,
+          27459,
+          27555,
+          27601,
+          27991,
+          28923,
+          29089,
+          29139,
+          29155,
+          29231,
+          29320,
+          29414,
+          29485
+        ]
+      },
+      {
+        "path": "browser89/batch-05.html",
+        "sha256": "650d3d79dacae127d3a2d94fe0ef0919d8adeeb83f8fe284b179140f92cdc334",
+        "expected": 486,
+        "passed": 486,
+        "failed": [],
+        "rows": [
+          29594,
+          29612,
+          29638,
+          29752,
+          29781,
+          30030,
+          30139,
+          30316,
+          32427,
+          32729,
+          32792,
+          32916,
+          33140,
+          33744,
+          34108,
+          34460
+        ]
+      },
+      {
+        "path": "browser89/batch-06.html",
+        "sha256": "fb7a8a5020dacff046f30a428a469f4685e970885cb77ebb5da9843a999436b3",
+        "expected": 270,
+        "passed": 270,
+        "failed": [],
+        "rows": [
+          34586,
+          34761,
+          35058,
+          35059,
+          35087,
+          35088,
+          35090,
+          35105,
+          35106,
+          35133,
+          35134,
+          35135,
+          35136,
+          35219
+        ]
+      },
+      {
+        "path": "browser7/index.html",
+        "sha256": "af260b42fd2feb071cfb419baa45ba95a0db93649e8aea0ddce979425e666653",
+        "expected": 405,
+        "passed": 405,
+        "failed": [],
+        "rows": [
+          18947,
+          20856,
+          25545,
+          25762,
+          27575,
+          35061,
+          35062
+        ],
+        "separation": 0
+      },
+      {
+        "path": "browser3/index.html",
+        "sha256": "ec96e2c8498d0219a6363d68e72ace3706eb178877ecd6a4fc77a561fe29bed5",
+        "expected": 162,
+        "passed": 162,
+        "failed": [],
+        "rows": [
+          21343,
+          33196,
+          37002
+        ],
+        "separation": 0
+      },
+      {
+        "path": "browser26321/index.html",
+        "sha256": "1d2e30f4f2e1d8e141fd26d93bc4362eac4734d53b2c4143fd7556a8f81b2ffb",
+        "expected": 81,
+        "passed": 81,
+        "failed": [],
+        "rows": [
+          26321
+        ],
+        "separation": 9
+      }
+    ],
+    "passed": 2790,
+    "failed": [],
+    "separation_passed": 9,
+    "distinct_rows": 100,
+    "scope": "Current and historical renderer/source/static, actual HQ and MF click handlers, three route modes and deliberately native short-anchor fallback; V2 review-only, no arbitrary long-q guarantee; no publication",
+    "preview_stopped_after_root_confirmation": true
+  },
+  "historical_projected": {
+    "main": "c0c26d6e1cf0013aac6ff0dfd8c498df609504c8",
+    "historical": "11b19efab6208b346e27e64afd8118596cd91feb",
+    "rows": 100,
+    "records": 141,
+    "checks": 1269,
+    "passed": 1269,
+    "failed": [],
+    "actual_browser": "root CUA cloud Chromium via isolated private local preview, no publication",
+    "batches": [
+      {
+        "file": "batch-01.html",
+        "sha256": "320408a366838747b16d0bb19dc359b50755edea41faf3390179155e1f44da86",
+        "row_count": 16,
+        "rows": [
+          4374,
+          4566,
+          5145,
+          5296,
+          11754,
+          11845,
+          12220,
+          13510,
+          14780,
+          14812,
+          14978,
+          15318,
+          15817,
+          15972,
+          16121,
+          16412
+        ],
+        "checks": 144,
+        "passed": 144,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-02.html",
+        "sha256": "6464ae25885d00ee92090d1f601564875f2ce087adc97edf0a40049e0c8db23e",
+        "row_count": 16,
+        "rows": [
+          16416,
+          16470,
+          16518,
+          16579,
+          17239,
+          17417,
+          17620,
+          17718,
+          18947,
+          20258,
+          20856,
+          20974,
+          21343,
+          22766,
+          22953,
+          23066
+        ],
+        "checks": 180,
+        "passed": 180,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-03.html",
+        "sha256": "db4aaa42f1a4f33f403ecfbc38e82b2397eb670246aa604ae7c9a361e9911bb8",
+        "row_count": 16,
+        "rows": [
+          23107,
+          23383,
+          23670,
+          24845,
+          25161,
+          25267,
+          25545,
+          25596,
+          25611,
+          25617,
+          25644,
+          25691,
+          25762,
+          25775,
+          26214,
+          26321
+        ],
+        "checks": 171,
+        "passed": 171,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-04.html",
+        "sha256": "55dd765eba823339a5cc1f0e84587ab8187a37e707aeac71ad6b4c5d6240771b",
+        "row_count": 16,
+        "rows": [
+          26389,
+          26551,
+          26827,
+          26905,
+          27068,
+          27459,
+          27555,
+          27575,
+          27601,
+          27991,
+          28923,
+          29089,
+          29139,
+          29155,
+          29231,
+          29320
+        ],
+        "checks": 306,
+        "passed": 306,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-05.html",
+        "sha256": "2f1f4a7902f4edb2ff441db40d43fc498b4d7c5d10467cc50256f656dee072f2",
+        "row_count": 16,
+        "rows": [
+          29414,
+          29485,
+          29594,
+          29612,
+          29638,
+          29752,
+          29781,
+          30030,
+          30139,
+          30316,
+          32427,
+          32729,
+          32792,
+          32916,
+          33140,
+          33196
+        ],
+        "checks": 261,
+        "passed": 261,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-06.html",
+        "sha256": "2f3b9842779dda8f372833ac4798779e9a600bdcdd2f8cc1febb13d4865825b3",
+        "row_count": 16,
+        "rows": [
+          33744,
+          34108,
+          34460,
+          34586,
+          34761,
+          35058,
+          35059,
+          35061,
+          35062,
+          35087,
+          35088,
+          35090,
+          35105,
+          35106,
+          35133,
+          35134
+        ],
+        "checks": 153,
+        "passed": 153,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      },
+      {
+        "file": "batch-07.html",
+        "sha256": "c1de0e5e052b7218e9ddd89015331942bb13327de0a2ebeaa3b28c5df4c50145",
+        "row_count": 4,
+        "rows": [
+          35135,
+          35136,
+          35219,
+          37002
+        ],
+        "checks": 54,
+        "passed": 54,
+        "failed": [],
+        "observation": "root actual CUA cloud Chromium rendered #out and read DOM; DONE"
+      }
+    ],
+    "service_stopped": true
+  },
+  "current_text_first": {
+    "main": "c0c26d6e1cf0013aac6ff0dfd8c498df609504c8",
+    "row": 35087,
+    "expected": 9,
+    "sha256": "f46e0ee330730a29ee1a91c4baa0d15f3c02e95aab7d839226ebaf20b24edde5",
+    "literal_q_unique": true,
+    "actual_browser": true,
+    "actual_observer": "root CUA cloud Chromium observed rendered #out DONE18/18",
+    "actual_count": 18,
+    "passed": 18,
+    "failed": [],
+    "metadata_expected_stale": 9,
+    "reason_actual_count": "2 current renderer variants (shipped current and review V2) ×3 route modes (preview/reader/static) ×3 anchor payload modes (both/q/alt)",
+    "coordinates": {
+      "preview": [
+        6,
+        10
+      ],
+      "reader": [
+        6,
+        10
+      ],
+      "static": [
+        6,
+        8
+      ]
+    },
+    "preview_stopped": true
+  },
+  "actual_anchor_observations": 4077,
+  "actual_separation_checks": 9,
+  "all_actual": true
+}

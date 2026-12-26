@@ -1,0 +1,5118 @@
+{
+  "historical": {
+    "6923": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          5
+        ],
+        [
+          "rx",
+          5
+        ],
+        [
+          "t",
+          5
+        ]
+      ]
+    },
+    "9144": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          16
+        ],
+        [
+          "rx",
+          16
+        ],
+        [
+          "t",
+          16
+        ]
+      ]
+    },
+    "9160": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          20
+        ],
+        [
+          "rx",
+          20
+        ],
+        [
+          "t",
+          20
+        ]
+      ]
+    },
+    "10335": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "10909": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "11148": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "11208": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11270": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11306": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11337": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11339": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "11423": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          5
+        ],
+        [
+          "rx",
+          5
+        ],
+        [
+          "t",
+          5
+        ]
+      ]
+    },
+    "11455": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "11515": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "11647": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11713": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "11715": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "11749": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "11813": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "11814": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "11846": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          2
+        ],
+        [
+          "rx",
+          2
+        ],
+        [
+          "t",
+          2
+        ]
+      ]
+    },
+    "11929": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          29
+        ],
+        [
+          "rx",
+          29
+        ],
+        [
+          "t",
+          29
+        ]
+      ]
+    },
+    "12485": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          12
+        ],
+        [
+          "rx",
+          12
+        ],
+        [
+          "t",
+          12
+        ]
+      ]
+    },
+    "13308": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          15
+        ],
+        [
+          "rx",
+          15
+        ],
+        [
+          "t",
+          15
+        ]
+      ]
+    },
+    "16737": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          37
+        ],
+        [
+          "rx",
+          37
+        ],
+        [
+          "t",
+          37
+        ]
+      ]
+    },
+    "17719": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          25
+        ],
+        [
+          "rx",
+          25
+        ],
+        [
+          "t",
+          25
+        ]
+      ]
+    },
+    "18096": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          6
+        ],
+        [
+          "rx",
+          6
+        ],
+        [
+          "t",
+          6
+        ]
+      ]
+    },
+    "19092": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          26
+        ],
+        [
+          "rx",
+          26
+        ],
+        [
+          "t",
+          26
+        ]
+      ]
+    },
+    "19093": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          26
+        ],
+        [
+          "rx",
+          26
+        ],
+        [
+          "t",
+          26
+        ]
+      ]
+    },
+    "20566": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          30
+        ],
+        [
+          "rx",
+          30
+        ],
+        [
+          "t",
+          30
+        ]
+      ]
+    },
+    "20584": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          13
+        ],
+        [
+          "rx",
+          13
+        ],
+        [
+          "t",
+          13
+        ]
+      ]
+    },
+    "20618": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          7
+        ],
+        [
+          "rx",
+          7
+        ],
+        [
+          "t",
+          7
+        ]
+      ]
+    },
+    "20656": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          31
+        ],
+        [
+          "rx",
+          31
+        ],
+        [
+          "t",
+          31
+        ]
+      ]
+    },
+    "20677": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          31
+        ],
+        [
+          "rx",
+          31
+        ],
+        [
+          "t",
+          31
+        ]
+      ]
+    },
+    "20713": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          14
+        ],
+        [
+          "rx",
+          14
+        ],
+        [
+          "t",
+          14
+        ]
+      ]
+    },
+    "20963": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          11
+        ],
+        [
+          "rx",
+          11
+        ],
+        [
+          "t",
+          11
+        ]
+      ]
+    },
+    "21145": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          70
+        ],
+        [
+          "rx",
+          70
+        ],
+        [
+          "t",
+          70
+        ]
+      ]
+    },
+    "21318": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          48
+        ],
+        [
+          "rx",
+          48
+        ],
+        [
+          "t",
+          48
+        ]
+      ]
+    },
+    "21335": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          54
+        ],
+        [
+          "rx",
+          54
+        ],
+        [
+          "t",
+          54
+        ]
+      ]
+    },
+    "21383": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          57
+        ],
+        [
+          "rx",
+          57
+        ],
+        [
+          "t",
+          57
+        ]
+      ]
+    },
+    "21681": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          9
+        ],
+        [
+          "rx",
+          9
+        ],
+        [
+          "t",
+          9
+        ]
+      ]
+    },
+    "21682": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          9
+        ],
+        [
+          "rx",
+          9
+        ],
+        [
+          "t",
+          9
+        ]
+      ]
+    },
+    "21700": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          15
+        ],
+        [
+          "rx",
+          15
+        ],
+        [
+          "t",
+          15
+        ]
+      ]
+    },
+    "23317": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          8
+        ],
+        [
+          "rx",
+          8
+        ],
+        [
+          "t",
+          8
+        ]
+      ]
+    },
+    "23868": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          10
+        ],
+        [
+          "rx",
+          10
+        ],
+        [
+          "t",
+          10
+        ]
+      ]
+    },
+    "23896": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          20
+        ],
+        [
+          "rx",
+          20
+        ],
+        [
+          "t",
+          20
+        ]
+      ]
+    },
+    "23918": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          7
+        ],
+        [
+          "rx",
+          7
+        ],
+        [
+          "t",
+          7
+        ]
+      ]
+    },
+    "24239": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          15
+        ],
+        [
+          "rx",
+          15
+        ],
+        [
+          "t",
+          15
+        ]
+      ]
+    },
+    "24253": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          15
+        ],
+        [
+          "rx",
+          15
+        ],
+        [
+          "t",
+          15
+        ]
+      ]
+    },
+    "24358": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          23
+        ],
+        [
+          "rx",
+          23
+        ],
+        [
+          "t",
+          23
+        ]
+      ]
+    },
+    "24389": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "24412": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "25315": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          52
+        ],
+        [
+          "rx",
+          52
+        ],
+        [
+          "t",
+          52
+        ]
+      ]
+    },
+    "25554": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          27
+        ],
+        [
+          "rx",
+          27
+        ],
+        [
+          "t",
+          27
+        ]
+      ]
+    },
+    "25589": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          28
+        ],
+        [
+          "rx",
+          28
+        ],
+        [
+          "t",
+          28
+        ]
+      ]
+    },
+    "25616": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          25
+        ],
+        [
+          "rx",
+          25
+        ],
+        [
+          "t",
+          25
+        ]
+      ]
+    },
+    "25711": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          48
+        ],
+        [
+          "rx",
+          48
+        ],
+        [
+          "t",
+          48
+        ]
+      ]
+    },
+    "25746": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          45
+        ],
+        [
+          "rx",
+          45
+        ],
+        [
+          "t",
+          45
+        ]
+      ]
+    },
+    "25761": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          46
+        ],
+        [
+          "rx",
+          46
+        ],
+        [
+          "t",
+          46
+        ]
+      ]
+    },
+    "25847": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          23
+        ],
+        [
+          "rx",
+          23
+        ],
+        [
+          "t",
+          23
+        ]
+      ]
+    },
+    "26315": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          8
+        ],
+        [
+          "rx",
+          8
+        ],
+        [
+          "t",
+          8
+        ]
+      ]
+    },
+    "27078": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "27405": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "27461": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "27573": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "27576": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "27648": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "27724": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "28215": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "28293": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "28665": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "28712": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "28792": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "29007": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "29097": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "29108": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "29207": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          3
+        ],
+        [
+          "rx",
+          3
+        ],
+        [
+          "t",
+          3
+        ]
+      ]
+    },
+    "29260": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "29444": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "29472": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "29570": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          4
+        ],
+        [
+          "rx",
+          4
+        ],
+        [
+          "t",
+          4
+        ]
+      ]
+    },
+    "29661": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "29786": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "30244": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "30297": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "32240": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "32246": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "32251": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "32818": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          7
+        ],
+        [
+          "rx",
+          7
+        ],
+        [
+          "t",
+          7
+        ]
+      ]
+    },
+    "33399": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "33623": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "33722": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "34549": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "34741": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "34834": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          2
+        ],
+        [
+          "rx",
+          2
+        ],
+        [
+          "t",
+          2
+        ]
+      ]
+    },
+    "34926": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "34937": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          1
+        ],
+        [
+          "rx",
+          1
+        ],
+        [
+          "t",
+          1
+        ]
+      ]
+    },
+    "36713": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "36898": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          0
+        ],
+        [
+          "rx",
+          0
+        ],
+        [
+          "t",
+          0
+        ]
+      ]
+    },
+    "36939": {
+      "ok": true,
+      "info": [
+        [
+          "default",
+          22
+        ],
+        [
+          "rx",
+          22
+        ],
+        [
+          "t",
+          22
+        ]
+      ]
+    }
+  },
+  "historical_actual_mf_jumps": {
+    "25315": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "1:4",
+          "after": "1:3",
+          "want": "1:3",
+          "ok": true,
+          "matchedText": "التناسب بين"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "1:4",
+          "after": "1:3",
+          "want": "1:3",
+          "ok": true,
+          "matchedText": "التناسب بين"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "1:4",
+          "after": "1:3",
+          "want": "1:3",
+          "ok": true,
+          "matchedText": "التناسب بين"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "1:4",
+          "after": "1:3",
+          "want": "1:3",
+          "ok": true,
+          "matchedText": "التناسب بين"
+        }
+      ]
+    },
+    "25554": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "0:7",
+          "after": "0:7",
+          "want": "0:7",
+          "ok": true,
+          "matchedText": "سورة مدنية "
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "0:7",
+          "after": "0:7",
+          "want": "0:7",
+          "ok": true,
+          "matchedText": "سورة مدنية "
+        }
+      ]
+    },
+    "25589": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "3:0",
+          "after": "3:0",
+          "want": "3:0",
+          "ok": true,
+          "matchedText": "سبب نزول"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "3:0",
+          "after": "3:0",
+          "want": "3:0",
+          "ok": true,
+          "matchedText": "سبب نزول"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "3:0",
+          "after": "3:0",
+          "want": "3:0",
+          "ok": true,
+          "matchedText": "سبب نزول"
+        }
+      ]
+    },
+    "25616": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:8",
+          "after": "2:8",
+          "want": "2:8",
+          "ok": true,
+          "matchedText": "بعد أن قرر الله قضية البر والإقساط، وقلنا هناك فرق بين الإحسان والبر والإقساط في المعاملة وبين"
+        },
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "0:8",
+          "after": "0:8",
+          "want": "0:8",
+          "ok": true,
+          "matchedText": "مقصود السورة"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:8",
+          "after": "2:8",
+          "want": "2:8",
+          "ok": true,
+          "matchedText": "بعد أن قرر الله قضية البر والإقساط، وقلنا هناك فرق بين الإحسان والبر والإقساط في المعاملة وبين"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:8",
+          "after": "2:8",
+          "want": "2:8",
+          "ok": true,
+          "matchedText": "بعد أن قرر الله قضية البر والإقساط، وقلنا هناك فرق بين الإحسان والبر والإقساط في المعاملة وبين"
+        },
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "0:8",
+          "after": "0:8",
+          "want": "0:8",
+          "ok": true,
+          "matchedText": "مقصود السورة"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:8",
+          "after": "2:8",
+          "want": "2:8",
+          "ok": true,
+          "matchedText": "بعد أن قرر الله قضية البر والإقساط، وقلنا هناك فرق بين الإحسان والبر والإقساط في المعاملة وبين"
+        }
+      ]
+    },
+    "25711": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        },
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        },
+        {
+          "path": "publish/assets/js/lamha-mahawir-data.js",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:5",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ]
+    },
+    "25746": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:1",
+          "after": "2:1",
+          "want": "2:1",
+          "ok": true,
+          "matchedText": "يستفاد من قوله"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:1",
+          "after": "2:1",
+          "want": "2:1",
+          "ok": true,
+          "matchedText": "يستفاد من قوله"
+        },
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله: ﴿"
+        },
+        {
+          "path": "publish/assets/js/lamha-nazair-data.js",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:1",
+          "after": "2:1",
+          "want": "2:1",
+          "ok": true,
+          "matchedText": "يستفاد من قوله"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:1",
+          "after": "2:1",
+          "want": "2:1",
+          "ok": true,
+          "matchedText": "يستفاد من قوله"
+        },
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله: ﴿"
+        },
+        {
+          "path": "publish/assets/js/lamha-nazair-data.js",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "0:3",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        }
+      ]
+    },
+    "25761": {
+      "historical": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله: ﴿"
+        },
+        {
+          "path": "publish/assets/js/lamha-nazair-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/lamha-fawaid-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله: ﴿"
+        },
+        {
+          "path": "publish/assets/js/lamha-nazair-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        },
+        {
+          "path": "publish/data/lamha_fawaid.json",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "كما قال الله:﴿"
+        }
+      ]
+    },
+    "27078": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:4",
+          "after": "4:12",
+          "want": "4:12",
+          "ok": true,
+          "matchedText": "هكذا يعتذرون في آل عمران —"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "4:1",
+          "after": "4:1",
+          "want": "4:1",
+          "ok": true,
+          "matchedText": "نظير هذه"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "4:1",
+          "after": "4:1",
+          "want": "4:1",
+          "ok": true,
+          "matchedText": "نظير هذه"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:4",
+          "after": "4:12",
+          "want": "4:12",
+          "ok": true,
+          "matchedText": "هكذا يعتذرون في آل عمران —"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "head:4",
+          "after": "4:12",
+          "want": "4:12",
+          "ok": true,
+          "matchedText": "هكذا يعتذرون في آل عمران —"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "4:1",
+          "after": "4:1",
+          "want": "4:1",
+          "ok": true,
+          "matchedText": "نظير هذه"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "4:1",
+          "after": "4:1",
+          "want": "4:1",
+          "ok": true,
+          "matchedText": "نظير هذه"
+        }
+      ]
+    },
+    "27405": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:1",
+          "after": "0:2",
+          "want": "0:2",
+          "ok": true,
+          "matchedText": "سورة الأنعام تتحدث عن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:1",
+          "after": "0:2",
+          "want": "0:2",
+          "ok": true,
+          "matchedText": "سورة الأنعام تتحدث عن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:1",
+          "after": "0:1",
+          "want": "0:1",
+          "ok": true,
+          "matchedText": "سياق الآيات"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:1",
+          "after": "0:2",
+          "want": "0:2",
+          "ok": true,
+          "matchedText": "سورة الأنعام تتحدث عن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:1",
+          "after": "0:2",
+          "want": "0:2",
+          "ok": true,
+          "matchedText": "سورة الأنعام تتحدث عن"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:1",
+          "after": "0:2",
+          "want": "0:2",
+          "ok": true,
+          "matchedText": "سورة الأنعام تتحدث عن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:1",
+          "after": "0:1",
+          "want": "0:1",
+          "ok": true,
+          "matchedText": "سياق الآيات"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:1",
+          "after": "0:1",
+          "want": "0:1",
+          "ok": true,
+          "matchedText": "سياق الآيات"
+        }
+      ]
+    },
+    "27573": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:1",
+          "after": "1:25",
+          "want": "1:25",
+          "ok": true,
+          "matchedText": "مقصد سورة الأنفال: الكريمة: بيان هذا المعنى"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:6",
+          "after": "1:25",
+          "want": "1:25",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:1",
+          "after": "1:25",
+          "want": "1:25",
+          "ok": true,
+          "matchedText": "مقصد سورة الأنفال: الكريمة: بيان هذا المعنى"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "head:1",
+          "after": "1:25",
+          "want": "1:25",
+          "ok": true,
+          "matchedText": "مقصد سورة الأنفال: الكريمة: بيان هذا المعنى"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:6",
+          "after": "1:25",
+          "want": "1:25",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ]
+    },
+    "27576": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:12",
+          "want": "0:12",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:12",
+          "want": "0:12",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:6",
+          "after": "0:12",
+          "want": "0:12",
+          "ok": true,
+          "matchedText": "من مقاصد السورة"
+        }
+      ]
+    },
+    "27648": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "هو قريب"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "هو قريب"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "هو قريب"
+        }
+      ]
+    },
+    "27724": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "وهذا يدل على"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "وهذا يدل على"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "وهذا يدل على"
+        }
+      ]
+    },
+    "28215": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "مما يستفاد من"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "مما يستفاد من"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:3",
+          "after": "2:3",
+          "want": "2:3",
+          "ok": true,
+          "matchedText": "مما يستفاد من"
+        }
+      ]
+    },
+    "28293": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:39",
+          "after": "0:39",
+          "want": "0:39",
+          "ok": true,
+          "matchedText": "في سورة البقرة ﴿"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "0:39",
+          "after": "0:39",
+          "want": "0:39",
+          "ok": true,
+          "matchedText": "في سورة البقرة ﴿"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:39",
+          "after": "0:39",
+          "want": "0:39",
+          "ok": true,
+          "matchedText": "في سورة البقرة ﴿"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "0:39",
+          "after": "0:39",
+          "want": "0:39",
+          "ok": true,
+          "matchedText": "في سورة البقرة ﴿"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:39",
+          "after": "0:39",
+          "want": "0:39",
+          "ok": true,
+          "matchedText": "في سورة البقرة ﴿"
+        }
+      ]
+    },
+    "28712": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:21",
+          "after": "2:28",
+          "want": "2:28",
+          "ok": true,
+          "matchedText": "سر التعبير"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:21",
+          "after": "2:28",
+          "want": "2:28",
+          "ok": true,
+          "matchedText": "سر التعبير"
+        }
+      ]
+    },
+    "28792": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:15",
+          "want": "0:15",
+          "ok": true,
+          "matchedText": "الحواميم"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:6",
+          "after": "0:15",
+          "want": "0:15",
+          "ok": true,
+          "matchedText": "الحواميم"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:15",
+          "want": "0:15",
+          "ok": true,
+          "matchedText": "الحواميم"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "0:6",
+          "after": "0:15",
+          "want": "0:15",
+          "ok": true,
+          "matchedText": "الحواميم"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:6",
+          "after": "0:15",
+          "want": "0:15",
+          "ok": true,
+          "matchedText": "الحواميم"
+        }
+      ]
+    },
+    "29007": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:21",
+          "after": "2:21",
+          "want": "2:21",
+          "ok": true,
+          "matchedText": "ودليل ذلك"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:21",
+          "after": "2:21",
+          "want": "2:21",
+          "ok": true,
+          "matchedText": "ودليل ذلك"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:21",
+          "after": "2:21",
+          "want": "2:21",
+          "ok": true,
+          "matchedText": "ودليل ذلك"
+        }
+      ]
+    },
+    "29097": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:2",
+          "after": "3:2",
+          "want": "3:2",
+          "ok": true,
+          "matchedText": "فرق بين"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "3:9",
+          "after": "3:9",
+          "want": "3:9",
+          "ok": true,
+          "matchedText": "بخلاف قوله"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:21",
+          "after": "1:21",
+          "want": "1:21",
+          "ok": true,
+          "matchedText": "وهذا كثير في القرآن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "1:21",
+          "after": "1:21",
+          "want": "1:21",
+          "ok": true,
+          "matchedText": "وهذا كثير في القرآن"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:2",
+          "after": "3:2",
+          "want": "3:2",
+          "ok": true,
+          "matchedText": "فرق بين"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:2",
+          "after": "3:2",
+          "want": "3:2",
+          "ok": true,
+          "matchedText": "فرق بين"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "3:9",
+          "after": "3:9",
+          "want": "3:9",
+          "ok": true,
+          "matchedText": "بخلاف قوله"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "3:9",
+          "after": "3:9",
+          "want": "3:9",
+          "ok": true,
+          "matchedText": "بخلاف قوله"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:21",
+          "after": "1:21",
+          "want": "1:21",
+          "ok": true,
+          "matchedText": "وهذا كثير في القرآن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "1:21",
+          "after": "1:21",
+          "want": "1:21",
+          "ok": true,
+          "matchedText": "وهذا كثير في القرآن"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:21",
+          "after": "1:21",
+          "want": "1:21",
+          "ok": true,
+          "matchedText": "وهذا كثير في القرآن"
+        }
+      ]
+    },
+    "29108": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:20",
+          "after": "1:19",
+          "want": "1:19",
+          "ok": true,
+          "matchedText": "يرد عليه"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:20",
+          "after": "1:19",
+          "want": "1:19",
+          "ok": true,
+          "matchedText": "يرد عليه"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:20",
+          "after": "1:19",
+          "want": "1:19",
+          "ok": true,
+          "matchedText": "يرد عليه"
+        }
+      ]
+    },
+    "29207": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "5:15",
+          "after": "5:15",
+          "want": "5:15",
+          "ok": true,
+          "matchedText": "أمثلة في القرآن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "5:15",
+          "after": "5:15",
+          "want": "5:15",
+          "ok": true,
+          "matchedText": "أمثلة في القرآن"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "5:15",
+          "after": "5:15",
+          "want": "5:15",
+          "ok": true,
+          "matchedText": "أمثلة في القرآن"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "5:15",
+          "after": "5:15",
+          "want": "5:15",
+          "ok": true,
+          "matchedText": "أمثلة في القرآن"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "5:15",
+          "after": "5:15",
+          "want": "5:15",
+          "ok": true,
+          "matchedText": "أمثلة في القرآن"
+        }
+      ]
+    },
+    "29260": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:20",
+          "after": "1:22",
+          "want": "1:22",
+          "ok": true,
+          "matchedText": "الوجوه والنظائر"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "1:20",
+          "after": "1:22",
+          "want": "1:22",
+          "ok": true,
+          "matchedText": "الوجوه والنظائر"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:20",
+          "after": "1:22",
+          "want": "1:22",
+          "ok": true,
+          "matchedText": "الوجوه والنظائر"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "1:20",
+          "after": "1:22",
+          "want": "1:22",
+          "ok": true,
+          "matchedText": "الوجوه والنظائر"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:20",
+          "after": "1:22",
+          "want": "1:22",
+          "ok": true,
+          "matchedText": "الوجوه والنظائر"
+        }
+      ]
+    },
+    "29444": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "يستدل بالآية"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "تأتي على معان"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "تأتي على معان"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "يستدل بالآية"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "يستدل بالآية"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "تأتي على معان"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-nazair-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "تأتي على معان"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "تأتي على معان"
+        }
+      ]
+    },
+    "29472": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:14",
+          "after": "1:16",
+          "want": "1:16",
+          "ok": true,
+          "matchedText": "مسؤولية الإنسان عن أعماله في الدنيا والآخرة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:14",
+          "after": "1:16",
+          "want": "1:16",
+          "ok": true,
+          "matchedText": "مسؤولية الإنسان عن أعماله في الدنيا والآخرة"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:14",
+          "after": "1:16",
+          "want": "1:16",
+          "ok": true,
+          "matchedText": "مسؤولية الإنسان عن أعماله في الدنيا والآخرة"
+        }
+      ]
+    },
+    "29570": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:4",
+          "after": "0:4",
+          "want": "0:4",
+          "ok": true,
+          "matchedText": "النشور، وأيضاً ﴿فَلْيَنظُرِ ٱلْإِنسَـٰنُ إِلَىٰ"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:4",
+          "after": "0:4",
+          "want": "0:4",
+          "ok": true,
+          "matchedText": "النشور، وأيضاً ﴿فَلْيَنظُرِ ٱلْإِنسَـٰنُ إِلَىٰ"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:4",
+          "after": "0:4",
+          "want": "0:4",
+          "ok": true,
+          "matchedText": "النشور، وأيضاً ﴿فَلْيَنظُرِ ٱلْإِنسَـٰنُ إِلَىٰ"
+        }
+      ]
+    },
+    "29661": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "من فوائد الآيات"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "من فوائد الآيات"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "1:1",
+          "after": "1:1",
+          "want": "1:1",
+          "ok": true,
+          "matchedText": "من فوائد الآيات"
+        }
+      ]
+    },
+    "29786": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "من الفوائد العظيمة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "من الفوائد العظيمة"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "0:6",
+          "after": "0:6",
+          "want": "0:6",
+          "ok": true,
+          "matchedText": "من الفوائد العظيمة"
+        }
+      ]
+    },
+    "36898": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:3",
+          "after": "3:8",
+          "want": "3:8",
+          "ok": true,
+          "matchedText": "بين الحق والباطل؛ أنزل الله الفرقان الفارق بين الحق والباطل، ﴿لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ لَهُمْ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا نُزُلًا مِّنْ عِندِ ٱللَّهِ ۗ وَمَا عِندَ ٱللَّهِ خَيْرٌ لِّلْأَبْرَارِ﴾ (آل عمران: 198) وبعضهم قال {وأنزل ٱلفرقان} أي: القرآن، فذكر الله القرآن في البداية وختم به، وسماه في أول الأمر كتاباً وسماه في آخره فرق"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:3",
+          "after": "3:8",
+          "want": "3:8",
+          "ok": true,
+          "matchedText": "بين الحق والباطل؛ أنزل الله الفرقان الفارق بين الحق والباطل، ﴿لَـٰكِنِ ٱلَّذِينَ ٱتَّقَوْا۟ رَبَّهُمْ لَهُمْ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ خَـٰلِدِينَ فِيهَا نُزُلًا مِّنْ عِندِ ٱللَّهِ ۗ وَمَا عِندَ ٱللَّهِ خَيْرٌ لِّلْأَبْرَارِ﴾ (آل عمران: 198) وبعضهم قال {وأنزل ٱلفرقان} أي: القرآن، فذكر الله القرآن في البداية وختم به، وسماه في أول الأمر كتاباً وسماه في آخره فرق"
+        }
+      ]
+    },
+    "36939": {
+      "historical": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "ومن فضائل سورة الفاتحة نزول ملك يبشر الرسول"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "ومن فضائل سورة الفاتحة نزول ملك يبشر الرسول"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:2",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "فضائل الفاتحة وأحكام البسملة وإعرابها ومسألة عد الآي"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "فضائل سورة الفاتحة"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "فضائل سورة الفاتحة"
+        }
+      ],
+      "current": [
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "ومن فضائل سورة الفاتحة نزول ملك يبشر الرسول"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "ومن فضائل سورة الفاتحة نزول ملك يبشر الرسول"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "head:2",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "فضائل الفاتحة وأحكام البسملة وإعرابها ومسألة عد الآي"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "head:2",
+          "after": "2:5",
+          "want": "2:5",
+          "ok": true,
+          "matchedText": "فضائل الفاتحة وأحكام البسملة وإعرابها ومسألة عد الآي"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-fawaid-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "فضائل سورة الفاتحة"
+        },
+        {
+          "path": "publish/assets/js/mukhtasar-mahawir-data.js",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "فضائل سورة الفاتحة"
+        },
+        {
+          "path": "publish/data/mukhtasar_fawaid.json",
+          "before": "2:0",
+          "after": "2:0",
+          "want": "2:0",
+          "ok": true,
+          "matchedText": "فضائل سورة الفاتحة"
+        }
+      ]
+    }
+  },
+  "current_b860": {
+    "6923": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          5,
+          5
+        ],
+        [
+          "rx",
+          5,
+          5
+        ],
+        [
+          "t",
+          5,
+          5
+        ]
+      ]
+    },
+    "9144": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          16,
+          16
+        ],
+        [
+          "rx",
+          16,
+          16
+        ],
+        [
+          "t",
+          16,
+          16
+        ]
+      ]
+    },
+    "9160": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          20,
+          20
+        ],
+        [
+          "rx",
+          20,
+          20
+        ],
+        [
+          "t",
+          20,
+          20
+        ]
+      ]
+    },
+    "10335": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "10909": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "11148": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "11208": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11270": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11306": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11337": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11339": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "11423": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          5,
+          5
+        ],
+        [
+          "rx",
+          5,
+          5
+        ],
+        [
+          "t",
+          5,
+          5
+        ]
+      ]
+    },
+    "11455": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "11515": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          4,
+          4
+        ],
+        [
+          "rx",
+          4,
+          4
+        ],
+        [
+          "t",
+          4,
+          4
+        ]
+      ]
+    },
+    "11647": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11713": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "11715": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "11749": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "11813": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          4,
+          4
+        ],
+        [
+          "rx",
+          4,
+          4
+        ],
+        [
+          "t",
+          4,
+          4
+        ]
+      ]
+    },
+    "11814": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          4
+        ],
+        [
+          "rx",
+          3,
+          4
+        ],
+        [
+          "t",
+          3,
+          4
+        ]
+      ]
+    },
+    "11846": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          2,
+          2
+        ],
+        [
+          "rx",
+          2,
+          2
+        ],
+        [
+          "t",
+          2,
+          2
+        ]
+      ]
+    },
+    "11929": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          29,
+          29
+        ],
+        [
+          "rx",
+          29,
+          29
+        ],
+        [
+          "t",
+          29,
+          29
+        ]
+      ]
+    },
+    "12485": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          12,
+          12
+        ],
+        [
+          "rx",
+          12,
+          12
+        ],
+        [
+          "t",
+          12,
+          12
+        ]
+      ]
+    },
+    "13308": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          14,
+          15
+        ],
+        [
+          "rx",
+          14,
+          15
+        ],
+        [
+          "t",
+          14,
+          15
+        ]
+      ]
+    },
+    "16737": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          37,
+          37
+        ],
+        [
+          "rx",
+          37,
+          37
+        ],
+        [
+          "t",
+          37,
+          37
+        ]
+      ]
+    },
+    "17719": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          25,
+          25
+        ],
+        [
+          "rx",
+          25,
+          25
+        ],
+        [
+          "t",
+          25,
+          25
+        ]
+      ]
+    },
+    "18096": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          6,
+          6
+        ],
+        [
+          "rx",
+          6,
+          6
+        ],
+        [
+          "t",
+          6,
+          6
+        ]
+      ]
+    },
+    "19092": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          25,
+          25
+        ],
+        [
+          "rx",
+          25,
+          25
+        ],
+        [
+          "t",
+          25,
+          25
+        ]
+      ]
+    },
+    "19093": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          25,
+          25
+        ],
+        [
+          "rx",
+          25,
+          25
+        ],
+        [
+          "t",
+          25,
+          25
+        ]
+      ]
+    },
+    "20566": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          30,
+          30
+        ],
+        [
+          "rx",
+          30,
+          30
+        ],
+        [
+          "t",
+          30,
+          30
+        ]
+      ]
+    },
+    "20584": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          13,
+          13
+        ],
+        [
+          "rx",
+          13,
+          13
+        ],
+        [
+          "t",
+          13,
+          13
+        ]
+      ]
+    },
+    "20618": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          7,
+          7
+        ],
+        [
+          "rx",
+          7,
+          7
+        ],
+        [
+          "t",
+          7,
+          7
+        ]
+      ]
+    },
+    "20656": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          31,
+          31
+        ],
+        [
+          "rx",
+          31,
+          31
+        ],
+        [
+          "t",
+          31,
+          31
+        ]
+      ]
+    },
+    "20677": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          31,
+          31
+        ],
+        [
+          "rx",
+          31,
+          31
+        ],
+        [
+          "t",
+          31,
+          31
+        ]
+      ]
+    },
+    "20713": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          14,
+          14
+        ],
+        [
+          "rx",
+          14,
+          14
+        ],
+        [
+          "t",
+          14,
+          14
+        ]
+      ]
+    },
+    "20963": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          11,
+          11
+        ],
+        [
+          "rx",
+          11,
+          11
+        ],
+        [
+          "t",
+          11,
+          11
+        ]
+      ]
+    },
+    "21145": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          70,
+          70
+        ],
+        [
+          "rx",
+          70,
+          70
+        ],
+        [
+          "t",
+          70,
+          70
+        ]
+      ]
+    },
+    "21318": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          48,
+          48
+        ],
+        [
+          "rx",
+          48,
+          48
+        ],
+        [
+          "t",
+          48,
+          48
+        ]
+      ]
+    },
+    "21335": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          54,
+          54
+        ],
+        [
+          "rx",
+          54,
+          54
+        ],
+        [
+          "t",
+          54,
+          54
+        ]
+      ]
+    },
+    "21383": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          57,
+          57
+        ],
+        [
+          "rx",
+          57,
+          57
+        ],
+        [
+          "t",
+          57,
+          57
+        ]
+      ]
+    },
+    "21681": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          9,
+          9
+        ],
+        [
+          "rx",
+          9,
+          9
+        ],
+        [
+          "t",
+          9,
+          9
+        ]
+      ]
+    },
+    "21682": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          9,
+          9
+        ],
+        [
+          "rx",
+          9,
+          9
+        ],
+        [
+          "t",
+          9,
+          9
+        ]
+      ]
+    },
+    "21700": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          15,
+          15
+        ],
+        [
+          "rx",
+          15,
+          15
+        ],
+        [
+          "t",
+          15,
+          15
+        ]
+      ]
+    },
+    "23317": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          8,
+          8
+        ],
+        [
+          "rx",
+          8,
+          8
+        ],
+        [
+          "t",
+          8,
+          8
+        ]
+      ]
+    },
+    "23868": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          10,
+          10
+        ],
+        [
+          "rx",
+          10,
+          10
+        ],
+        [
+          "t",
+          10,
+          10
+        ]
+      ]
+    },
+    "23896": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          20,
+          20
+        ],
+        [
+          "rx",
+          20,
+          20
+        ],
+        [
+          "t",
+          20,
+          20
+        ]
+      ]
+    },
+    "23918": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          7,
+          7
+        ],
+        [
+          "rx",
+          7,
+          7
+        ],
+        [
+          "t",
+          7,
+          7
+        ]
+      ]
+    },
+    "24239": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          15,
+          15
+        ],
+        [
+          "rx",
+          15,
+          15
+        ],
+        [
+          "t",
+          15,
+          15
+        ]
+      ]
+    },
+    "24253": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          15,
+          15
+        ],
+        [
+          "rx",
+          15,
+          15
+        ],
+        [
+          "t",
+          15,
+          15
+        ]
+      ]
+    },
+    "24358": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          23,
+          23
+        ],
+        [
+          "rx",
+          23,
+          23
+        ],
+        [
+          "t",
+          23,
+          23
+        ]
+      ]
+    },
+    "24389": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "24412": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          4,
+          4
+        ],
+        [
+          "rx",
+          4,
+          4
+        ],
+        [
+          "t",
+          4,
+          4
+        ]
+      ]
+    },
+    "25315": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          52,
+          52
+        ],
+        [
+          "rx",
+          52,
+          52
+        ],
+        [
+          "t",
+          52,
+          52
+        ]
+      ]
+    },
+    "25554": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          27,
+          27
+        ],
+        [
+          "rx",
+          27,
+          27
+        ],
+        [
+          "t",
+          27,
+          27
+        ]
+      ]
+    },
+    "25589": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          28,
+          28
+        ],
+        [
+          "rx",
+          28,
+          28
+        ],
+        [
+          "t",
+          28,
+          28
+        ]
+      ]
+    },
+    "25616": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          25,
+          25
+        ],
+        [
+          "rx",
+          25,
+          25
+        ],
+        [
+          "t",
+          25,
+          25
+        ]
+      ]
+    },
+    "25711": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          48,
+          48
+        ],
+        [
+          "rx",
+          48,
+          48
+        ],
+        [
+          "t",
+          48,
+          48
+        ]
+      ]
+    },
+    "25746": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          45,
+          45
+        ],
+        [
+          "rx",
+          45,
+          45
+        ],
+        [
+          "t",
+          45,
+          45
+        ]
+      ]
+    },
+    "25761": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          46,
+          46
+        ],
+        [
+          "rx",
+          46,
+          46
+        ],
+        [
+          "t",
+          46,
+          46
+        ]
+      ]
+    },
+    "25847": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          23,
+          23
+        ],
+        [
+          "rx",
+          23,
+          23
+        ],
+        [
+          "t",
+          23,
+          23
+        ]
+      ]
+    },
+    "26315": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          8,
+          8
+        ],
+        [
+          "rx",
+          8,
+          8
+        ],
+        [
+          "t",
+          8,
+          8
+        ]
+      ]
+    },
+    "27078": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "27405": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "27461": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "27573": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "27576": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "27648": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "27724": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "28215": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "28293": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "28665": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "28712": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "28792": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "29007": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "29097": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "29108": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "29207": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          3,
+          3
+        ],
+        [
+          "rx",
+          3,
+          3
+        ],
+        [
+          "t",
+          3,
+          3
+        ]
+      ]
+    },
+    "29260": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          4,
+          4
+        ],
+        [
+          "rx",
+          4,
+          4
+        ],
+        [
+          "t",
+          4,
+          4
+        ]
+      ]
+    },
+    "29444": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "29472": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "29570": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          4,
+          4
+        ],
+        [
+          "rx",
+          4,
+          4
+        ],
+        [
+          "t",
+          4,
+          4
+        ]
+      ]
+    },
+    "29661": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "29786": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          1
+        ],
+        [
+          "rx",
+          0,
+          1
+        ],
+        [
+          "t",
+          0,
+          1
+        ]
+      ]
+    },
+    "30244": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "30297": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "32240": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "32246": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "32251": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "32818": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          7,
+          7
+        ],
+        [
+          "rx",
+          7,
+          7
+        ],
+        [
+          "t",
+          7,
+          7
+        ]
+      ]
+    },
+    "33399": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "33623": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "33722": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "34549": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "34741": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "34834": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          2,
+          2
+        ],
+        [
+          "rx",
+          2,
+          2
+        ],
+        [
+          "t",
+          2,
+          2
+        ]
+      ]
+    },
+    "34926": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "34937": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          1,
+          1
+        ],
+        [
+          "rx",
+          1,
+          1
+        ],
+        [
+          "t",
+          1,
+          1
+        ]
+      ]
+    },
+    "36713": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "36898": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          0,
+          0
+        ],
+        [
+          "rx",
+          0,
+          0
+        ],
+        [
+          "t",
+          0,
+          0
+        ]
+      ]
+    },
+    "36939": {
+      "ok": true,
+      "issues": [],
+      "detail": [
+        [
+          "default",
+          22,
+          22
+        ],
+        [
+          "rx",
+          22,
+          22
+        ],
+        [
+          "t",
+          22,
+          22
+        ]
+      ]
+    }
+  }
+}

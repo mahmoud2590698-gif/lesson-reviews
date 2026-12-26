@@ -1,0 +1,335 @@
+{
+  "round": "pending-review",
+  "batch": 32,
+  "base_review_head": "5b496322d29f24105e170cfaf5f3e830eb537b3c",
+  "observed_utc": "2026-12-15T19:12:20.166398+00:00",
+  "first_original_row": 1437,
+  "last_original_row": 1458,
+  "reviewed": 17,
+  "closed": 7,
+  "partial": 4,
+  "listening": 5,
+  "non_executable_context": 1,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1459,
+  "evidence_by_lesson": {
+    "L90": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L90/",
+        "sha256": "c38e4e103eb488c4bf87a13a11432d9c7e75f700e69084d9d608656e9467eb37"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L90.json",
+        "sha256": "fe80b7852aa3e34010961f31f9079f877e454a525ac731d6cb9b2e79dd64ee8f"
+      }
+    },
+    "L91": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L91/",
+        "sha256": "a58761bc31d033c84d5098350eb63d3f22507ee6f4805893d3526aabfda93ace"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L91.json",
+        "sha256": "257e00957dee20667f74ab5800e9c624fb0a1a054373f7d2e57393ec0e7498a0"
+      }
+    },
+    "L92": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L92/",
+        "sha256": "14f70e45141eef1f0821ad20ba97922d04c61cfd74af07ec3f59aa29e3ce53ec"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L92.json",
+        "sha256": "7b3525e2bc7de87b1983cbe7c9ffad40d065e6ebf127267135c239f64c2c7eab"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L92.json",
+        "sha256": "d86eb3a58dd5bd46e37474e6c796760eae570d63276c2531dad2eb0cb2302be9"
+      }
+    },
+    "L93": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L93/",
+        "sha256": "f83892009859b2db7da319396f472b386058398b89ad3fd96f957dc62f909c71"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L93.json",
+        "sha256": "c60afd49f919352507c08e69351e5e67ef14df8b14b1245612062adf4496af22"
+      }
+    },
+    "L94": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L94/",
+        "sha256": "9bdde9fd54c9897fc524d8721839b9423166e0e436e3c0627ba087c9c200cbc8"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L94.json",
+        "sha256": "2f2b2ed65b84e7912628a34a4c42bcbe1b5c8f5147651f687ed1fd2279fc9f0c"
+      }
+    },
+    "L95": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L95/",
+        "sha256": "48ceb3ac4baf689c6b4f53064c11a17a7f92e1ab639055dd75481218c6901ad8"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L95.json",
+        "sha256": "89604942524e592f024ddb504312b4a82ae54f7fb2d8312ef731ba5933f1471f"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1437,
+      "row_id": "batch-098.md:02d23921d7be:12",
+      "lesson": "L90",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [شرح يونس: ٣٥](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L90/index.html#L101): «من يعبد غير الله… هذا الذي يعبده، يعني: ينتهي به الأمر إلى الحق» تبدو تقريرًا، بينما الآية تفرّق بين من يهدي للحق ومن لا يهتدي إلا أن يُهدى. **ما أضفتش نفيًا بالتخمين**؛ التسجيل يحسم هل سقط سؤال أو نفي، أو إن الجملة التالية اتوصلت بالمثال الخطأ. النص نفسه موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L90/index.html#L104). [يونس: ٣٥](https://quran.com/10/35)",
+      "status": "listening",
+      "decision": "الجملة «هذا الذي يعبده، يعني: ينتهي به الأمر إلى الحق» ما زالت في sec[7] بعد مثال صرف العبادة لغير الله. التقابل في الآية يكشف الإشكال، لكنه لا يثبت نفيًا أو استفهامًا بعينه. لا رقعة.",
+      "evidence_lessons": [
+        "L90"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/35"
+      ]
+    },
+    {
+      "original_row": 1440,
+      "row_id": "batch-098.md:02d23921d7be:15",
+      "lesson": "L90",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [معاينة «دلالة تعدية الهداية»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L90/index.html#L62): تبدأ بـ«﴿أنما﴾»، بينما [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L90/index.html#L102) يبدأ بكلمة شرح عادية: «إنما قال اهدنا الصراط مباشرة». التصحيح مطلوب في المعاينة، لا في المتن.",
+      "status": "closed_new_confirmed",
+      "decision": "المعاينة تعرض ﴿أنما﴾، وreels[2][1] يطبع «أَنَّمَا»، أما المتن فيبدأ الجملة «إنما قال اهدنا الصراط مباشرة.» بلا وسم. تُستعاد الجملة من المتن في المعاينة فقط وتُعرض كنثر. هذا القرار لا يشمل نهاية المعاينة القرآنية.",
+      "evidence_lessons": [
+        "L90"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L90 reels[2][1] فقط: دلالة تعدية الهداية",
+          "before": "أَنَّمَا قال اهدنا الصراط مباشرة.",
+          "after": "إِنَّمَا قال اهدنا الصراط مباشرةً.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1441,
+      "row_id": "batch-098.md:02d23921d7be:18",
+      "lesson": "L91",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [مشارطة العين](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L91/index.html#L82): «سأتفكر في ﴿خلقوا السماوات والأرض﴾» تجعل جزءًا من سؤال الطور جوابًا لجملة في الشرح. نفس الإدراج في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L91/index.html#L93). المعنى الظاهر «خلق السماوات والأرض»؛ اللفظ المنطوق يحتاج مقابلة. [الطور: ٣٦](https://quran.com/52/36)",
+      "status": "listening",
+      "decision": "وسم الطور 36 لا يزال داخل مثال «سأتفكر في». لا تنشر الجملة كاقتباس قرآني؛ اللفظ البديل يُؤخذ من التسجيل، لا من المعنى المحتمل.",
+      "evidence_lessons": [
+        "L91"
+      ],
+      "comparison_refs": [
+        "https://quran.com/52/36"
+      ]
+    },
+    {
+      "original_row": 1442,
+      "row_id": "batch-098.md:02d23921d7be:19",
+      "lesson": "L91",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث عبادة بن الصامت](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L91/index.html#L73): بعد جواب النبي يظهر «قال: إيمان بالله» مرة تانية، فتضيع نقلة الحوار. في رواية أحمد ٢٢٧١٧، السائل يطلب ما هو أهون، فيأتي جواب «السماحة والصبر». لو المقصود تلخيص الرواية، ما يتعرضش كله كحوار حرفي. [نص مسند أحمد](https://www.islamweb.net/ar/library/content/6/21660/)",
+      "status": "partial",
+      "decision": "الجواب مكرر في صيغة الحوار الحالية. يمكن عرض الرواية الموثقة في حاشية مستقلة وتمييزها من التلخيص، لكن لا يعاد تركيب سؤال السائل وجوابه في تفريغ الشيخ من المصدر وحده.",
+      "evidence_lessons": [
+        "L91"
+      ],
+      "comparison_refs": [
+        "https://www.islamweb.net/ar/library/content/6/21660/"
+      ]
+    },
+    {
+      "original_row": 1443,
+      "row_id": "batch-098.md:02d23921d7be:20",
+      "lesson": "L91",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [مثال فوات الفجر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L91/index.html#L86): «اقرأ مكان ذلك بعض الأجزاء» ممكن تُفهم إن القراءة بدلٌ عن الصلاة، مع إن الفقرة بتتكلم عن محاسبة النفس. يُراجع التسجيل ويتوضح المقصود قبل النشر، من غير نسبة هذا الفهم للشيخ.",
+      "status": "listening",
+      "decision": "العبارة باقية في سياق محاسبة النفس. لا يُقدّم المقتطف على أنه حكم في قضاء الفجر، ولا تُبدّل «مكان ذلك» قبل سماع حدود الشرح.",
+      "evidence_lessons": [
+        "L91"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1444,
+      "row_id": "batch-098.md:02d23921d7be:21",
+      "lesson": "L91",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح إقحامان:** رجعت [«يقفوا بين يدي الله الكريم»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L91/index.html#L70) بعد حذف الحجرات: ١ من [موضعها القديم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L91/index.html#L81)، وحُذفت الحاقة: ٣٥ من [جملة «يرغب في بقائه» القديمة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L91/index.html#L85). لكن [الفقرة الحالية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L91/index.html#L74) ما زالت فيها عبارة مبتورة: «أو آمن ع».",
+      "status": "partial",
+      "decision": "الجملتان عند «يقفوا بين يدي الله الكريم» و«يرغب في بقائه» سليمتان من الإقحامين في العرض؛ «أو آمن ع» باقية ومبتورة. تثبيت نهايتها يحتاج سماعًا.",
+      "evidence_lessons": [
+        "L91"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1445,
+      "row_id": "batch-098.md:02d23921d7be:24",
+      "lesson": "L92",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **التصحيح لم يصل لكل العرض:** [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L92) رجع إلى «بفضل الله»، لكن [معاينة رفقة النبي بالطاعة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L64) لسه فيها «بفضل ﴿الله رب العالمين﴾». الإقحام اتشال من المتن مقارنةً بـ[نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L92/index.html#L99)، وبقي في المعاينة.",
+      "status": "structural",
+      "decision": "المتن وreels[1][1] وبطاقة الموضع فيها «بفضل الله»، بينما HTML المعاينة لا يزال يطبع «بفضل ﴿ٱللَّهِ رَبِّ ٱلْعَـٰلَمِينَ﴾» بحسب العرض. تُحدَّث المعاينة من بياناتها الصحيحة ويمنع الوسم القرآني هنا؛ لا تُكتب رقعة على الحقل السليم.",
+      "evidence_lessons": [
+        "L92"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1446,
+      "row_id": "batch-098.md:02d23921d7be:25",
+      "lesson": "L92",
+      "original_location": "المقتطف 10109",
+      "report": "2. [بطاقة «الصراط مجمع السبل»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L59): تبدأ بذيل يوسف: ١٠٨، وتفتح القوس عند «الله» بعد «وسبحان». نفس القطع في [المقتطف ١٠١٠٩](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L92.json)، مع إن [الشاهد الكامل موجود في المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L82). [يوسف: ١٠٨](https://quran.com/12/108)",
+      "status": "structural",
+      "decision": "في البطاقة الحالية و10109 يبدأ المقتطف بذيل يوسف 108، وإن صار «وسبحان الله» داخل القوس. عند إعادة الاقتطاع يبدأ شرح الصراط من السؤال «ما الفرق بين السبيل والصراط»، ويُعرض الشاهد مستقلاً كاملًا عند الحاجة؛ لا تعديل للمتن.",
+      "evidence_lessons": [
+        "L92"
+      ],
+      "comparison_refs": [
+        "https://quran.com/12/108"
+      ]
+    },
+    {
+      "original_row": 1447,
+      "row_id": "batch-098.md:02d23921d7be:26",
+      "lesson": "L92",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [وصف الصراط في مسلم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L77): يُحافَظ على «بلغني» لأنها من كلام أبي سعيد، مش رفعٌ مباشر للنبي ﷺ في هذه الرواية. وتفسير الاتساع للمؤمنين المذكور بعدها منفصل عن لفظ مسلم؛ ما يتاخدش على إنه جزء من الرواية. [صحيح مسلم](https://sunnah.com/muslim:183a)",
+      "status": "closed_no_new_edit",
+      "decision": "«بلغني» مثبتة داخل النقل عن أبي سعيد في العرض، والشرح بعد قفل القوس. لا تُرفع العبارة مباشرة إلى النبي ﷺ ولا يضم إليها شرح الاتساع.",
+      "evidence_lessons": [
+        "L92"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:183a"
+      ]
+    },
+    {
+      "original_row": 1448,
+      "row_id": "batch-098.md:02d23921d7be:27",
+      "lesson": "L92",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [حديث كافل اليتيم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L92/index.html#L95): الاقتباس «أنا وكافل اليتيم كهاتين» أسقط **«في الجنة»**، وهو القيد اللي عليه الاستدلال بالرفقة في الفقرة نفسها. [البخاري ٦٠٠٥](https://sunnah.com/bukhari:6005)\n\nالإجمالي ثابت عند **٢٩١ صفحة مميزة**؛ الدفعة إعادة مراجعة. التالي **L93–L96**. مراجعة على GitHub فقط، من غير تعديل أو اختبار أو دمج.",
+      "status": "partial",
+      "decision": "قيد الجنة غائب من اقتباس sec[6] الظاهر. يُثبت لفظ البخاري في حاشية مستقلة، لكن تغيير «كهاتين» أو إضافة القيد إلى تفريغ الشيخ يحتاج دليلًا على الحد المنطوق.",
+      "evidence_lessons": [
+        "L92"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6005"
+      ]
+    },
+    {
+      "original_row": 1449,
+      "row_id": "batch-099.md:999e6b5fb8df:1/P3-3",
+      "lesson": "L93",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر: L93 يوهم بالدعاء أن نكون من أصحاب القلوب التي تشربت الفتن، وL96 يوهم بأن الفجر لا يُصلّى إلا بعد الشروق.** العبارتان موجودتان في نسخة ٧ ديسمبر، ومحل الملاحظة هو النص المكتوب، مش كلام الشيخ قبل مقابلة التسجيل.",
+      "status": "non_executable_context",
+      "decision": "تمهيد للأولوية في L93 وL96؛ لا يُحسب قرارًا أو مراجعة لدروس خارج نطاق هذا السجل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1450,
+      "row_id": "batch-099.md:999e6b5fb8df:6",
+      "lesson": "L93",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [حديث عرض الفتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L93/index.html#L76): بعد ذكر النقطة السوداء يأتي «اللهم اجعلنا من هؤلاء»، ثم وصف القلب الأسود. سقط من العرض وصف القلب الذي أنكر الفتنة، فضاع المرجع السليم للدعاء. السقط موجود في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L93/index.html#L81). [صحيح مسلم](https://sunnah.com/muslim:144a)",
+      "status": "listening",
+      "decision": "«اللهم اجعلنا من هؤلاء» لا تزال بعد النكتة السوداء، ووصف القلب السليم غائب قبل الدعاء في الموضع. لا يعتمد المقتطف بهذا القطع، وتحديد مرجع الضمير في كلام الشيخ يستلزم التسجيل. لا إقحام لنص مسلم في التفريغ.",
+      "evidence_lessons": [
+        "L93"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:144a"
+      ]
+    },
+    {
+      "original_row": 1452,
+      "row_id": "batch-099.md:999e6b5fb8df:8",
+      "lesson": "L93",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **اتصلح شاهد النور:** [النص الحالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L93/index.html#L75) استعاد «أم ارتابوا» وجمع صدر الآية وآخرها، بعدما كان الصدر خارج القوس والعبارة ساقطة في [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L93/index.html#L80). [النور: ٥٠](https://quran.com/24/50)",
+      "status": "partial",
+      "decision": "«أم ارتابوا» موجودة في البيانات والعرض. القوس الظاهر يضم صدر الآية، لكن وسم HTML يبدأ من «أم ارتابوا» دون «أفي قلوبهم مرض»؛ يُصلح حد الوسم ولا يُعدّل اللفظ.",
+      "evidence_lessons": [
+        "L93"
+      ],
+      "comparison_refs": [
+        "https://quran.com/24/50"
+      ]
+    },
+    {
+      "original_row": 1453,
+      "row_id": "batch-099.md:999e6b5fb8df:9",
+      "lesson": "L93",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [عنوان «اتهام وعد الله وتوالد أمراض القلب»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L93/index.html#L80) فوق فقرة بدايتها عن **القلب السليم ودفع الوسوسة**. العنوان الأنسب موجود بالفعل في المعاينة «دفع مداخل الشيطان»، بينما كلام توالد المرض موجود في [الفقرة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L93/index.html#L79). الخلل في توزيع العناوين، لا في الاستشهاد.",
+      "status": "structural",
+      "decision": "عنوان sec[5] في الصفحة والبيانات صار «كيف يدفع القلب السليم الرياء والكبر والحسد»، مطابقًا لبداية القسم. عنوان «اتهام وعد الله…» ما زال في رابط الفهرس لهذا القسم؛ قرار العنوان الأساسي منتهٍ مع لزوم مزامنة اسم الرابط.",
+      "evidence_lessons": [
+        "L93"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1455,
+      "row_id": "batch-099.md:999e6b5fb8df:13",
+      "lesson": "L94",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث طول الأمل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L94/index.html#L84): تنبيه التخريج يقطع «طول الأمل» بين الكلمتين، ويُدخل لفظ مسلم داخل الاقتباس المعزوّ للبخاري. البخاري يقول «قلب الكبير» و«حب الدنيا وطول الأمل»، ومسلم هنا يروي «قلب الشيخ» و«طول الحياة وحب المال». يتفصل اللفظان. [البخاري ٦٤٢٠](https://sunnah.com/bukhari:6420) · [مسلم](https://sunnah.com/muslim:1046a)",
+      "status": "closed_no_new_edit",
+      "decision": "علامة [26] بعد نهاية اقتباس «طول الأمل» لا بين كلمتيه، والحاشية تميز صيغة البخاري عن لفظ الدرس. لا يُضاف لفظ مسلم إلى الاقتباس.",
+      "evidence_lessons": [
+        "L94"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6420",
+        "https://sunnah.com/muslim:1046a"
+      ]
+    },
+    {
+      "original_row": 1457,
+      "row_id": "batch-099.md:999e6b5fb8df:15",
+      "lesson": "L94",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتشال الشاهد الدخيل** من [فقرة إباحة الأكل لآدم وزوجه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L94/index.html#L89): [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L94/index.html#L95) كانت تُدخل «منها حيث شئتم رغدًا» من البقرة: ٥٨ في حديث البقرة: ٣٥. لسه باقية الوصلة المكسورة «جنة كلا» بعد الحذف؛ ما تتعالجش بإعادة الآية الدخيلة. [البقرة: ٣٥](https://quran.com/2/35)",
+      "status": "listening",
+      "decision": "الموضع لا يعرض شاهد البقرة 58 الدخيل الآن. بين شاهدي البقرة 35 بقيت الوصلة «جنة كلا»؛ لا تُحذف ولا تستعاد بالحدس.",
+      "evidence_lessons": [
+        "L94"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/35"
+      ]
+    },
+    {
+      "original_row": 1458,
+      "row_id": "batch-099.md:999e6b5fb8df:18",
+      "lesson": "L95",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [البقرة: ١١](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L95/index.html#L87): التصحيح عدّل حركة الهمزة فقط، لكن الناتج «إَنَّمَا» يجمع فتحة الهمزة مع كتابتها تحت الألف. الصواب **«إِنَّمَا نحن مصلحون»**. [النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L95/index.html#L95) كانت تطبع «أَنَّمَا». [البقرة: ١١](https://quran.com/2/11)",
+      "status": "closed_no_new_edit",
+      "decision": "في العرض الحالي ضُبطت الكلمة «إِنَّمَا» بكسر الهمزة في شاهد البقرة 11؛ خطأ الفتحة محل البلاغ غير قائم.",
+      "evidence_lessons": [
+        "L95"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/11"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3598 @@
+{
+  "stage": 82,
+  "parts": [
+    {
+      "file": "hidden-rehome-stage82-part01.json",
+      "cards": 20,
+      "commit": "8b75250798c4a4e11d8a7138f177dbb67a1f4911",
+      "blob_sha": "8712faf1f29aa10783fa09e7417def72fc581526"
+    },
+    {
+      "file": "hidden-rehome-stage82-part02.json",
+      "cards": 20,
+      "commit": "26ae80731d36f965ae66a9ce9caf0bfc07d6e16f",
+      "blob_sha": "c24e3ff2abbe98f6682837de581701dfb52a6b28"
+    },
+    {
+      "file": "hidden-rehome-stage82-part03.json",
+      "cards": 20,
+      "commit": "25275735340c8b5a13780833435461d6abe91402",
+      "blob_sha": "29a4ce8206c1e13070efba3bcfae7d936111212d"
+    },
+    {
+      "file": "hidden-rehome-stage82-part04.json",
+      "cards": 20,
+      "commit": "e67d30a930d505fa44348cc6c99d1ba7659c531c",
+      "blob_sha": "2200632d61fcd8b211ab374068185b5c36ed079e"
+    },
+    {
+      "file": "hidden-rehome-stage82-part05.json",
+      "cards": 20,
+      "commit": "2a4157bc4d416dc63984a9c0e92261fb70987037",
+      "blob_sha": "9ea2b27ce224cfbc07f48a15d9965842395037a4"
+    },
+    {
+      "file": "hidden-rehome-stage82-part06.json",
+      "cards": 20,
+      "commit": "0f6dd228cc049f1f0eee8190ce184fa5bd6e4695",
+      "blob_sha": "1599dd74ad85d897c0d02115437eff513fda160b"
+    },
+    {
+      "file": "hidden-rehome-stage82-part07.json",
+      "cards": 20,
+      "commit": "1c37ac7b1d09a5bd0c44b04d926faac98bdb928d",
+      "blob_sha": "06e7561126f409b21994d424ca54ae9702405414"
+    },
+    {
+      "file": "hidden-rehome-stage82-part08.json",
+      "cards": 20,
+      "commit": "79a9a7c23d35f05ab4117a5d9d805fa21b079029",
+      "blob_sha": "297fd1d1ce752b211706d7de03057f6b39fb758b"
+    },
+    {
+      "file": "hidden-rehome-stage82-part09.json",
+      "cards": 20,
+      "commit": "d66e5066e3b70be70f8bb717c63bd66ef3e379ab",
+      "blob_sha": "2dc3c35c877713ca183058b01728f1aa17e5e516"
+    },
+    {
+      "file": "hidden-rehome-stage82-part10.json",
+      "cards": 20,
+      "commit": "e835682223e6f47af6462eb6f232044b0e9e208a",
+      "blob_sha": "94705a3c08cadaa2edaf7820f8074f6cffff3efa"
+    },
+    {
+      "file": "hidden-rehome-stage82-part11.json",
+      "cards": 15,
+      "commit": "055f34b18cc3524ba410c36a6d68f667c351bd8b",
+      "blob_sha": "72a72c61df5f827dcf353c51e0831918f1d6041f"
+    }
+  ],
+  "validation": {
+    "cards": 215,
+    "rows": 206,
+    "corpus_lessons_scanned": 2407,
+    "strict_normalized_full_excerpt_matches": 1154,
+    "main_data_and_title_verified": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "source_only_or_exact_boundary_rows": true,
+    "site_applied": false
+  },
+  "rows": [
+    {
+      "original_row": 25965,
+      "row_id": "batch-575.md:f4b8c5a58d43:1038",
+      "lesson": "L2047",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2047:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-575.md",
+      "source_lines": [
+        1038,
+        1057
+      ],
+      "site_applied": false,
+      "source_blob_sha": "662c97e2b43ce22e302848cec2852ba31d825110"
+    },
+    {
+      "original_row": 25981,
+      "row_id": "batch-575.md:f4b8c5a58d43:1455",
+      "lesson": "L2048",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2048:5"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-575.md",
+      "source_lines": [
+        1455,
+        1477
+      ],
+      "site_applied": false,
+      "source_blob_sha": "662c97e2b43ce22e302848cec2852ba31d825110"
+    },
+    {
+      "original_row": 26043,
+      "row_id": "batch-576.md:fd134dceb9a2:651",
+      "lesson": "L2050",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2050:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-576.md",
+      "source_lines": [
+        651,
+        660
+      ],
+      "site_applied": false,
+      "source_blob_sha": "51e67998c47de1ff04253cde3230e7dda093d299"
+    },
+    {
+      "original_row": 26077,
+      "row_id": "batch-576.md:fd134dceb9a2:997",
+      "lesson": "L2052",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2052:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-576.md",
+      "source_lines": [
+        997,
+        1006
+      ],
+      "site_applied": false,
+      "source_blob_sha": "51e67998c47de1ff04253cde3230e7dda093d299"
+    },
+    {
+      "original_row": 26099,
+      "row_id": "batch-577.md:3f7daf0a18ff:195",
+      "lesson": "L2053",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2053:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-577.md",
+      "source_lines": [
+        195,
+        204
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7aaa5284dddc9bea17411bc8cab1efde2c2e8c0d"
+    },
+    {
+      "original_row": 26168,
+      "row_id": "batch-577.md:3f7daf0a18ff:969",
+      "lesson": "L2056",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2056:5"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-577.md",
+      "source_lines": [
+        969,
+        979
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7aaa5284dddc9bea17411bc8cab1efde2c2e8c0d"
+    },
+    {
+      "original_row": 26420,
+      "row_id": "batch-582.md:b50eacf90ef9:687",
+      "lesson": "L2075",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2075:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-582.md",
+      "source_lines": [
+        687,
+        700
+      ],
+      "site_applied": false,
+      "source_blob_sha": "11dd5c8de2b1b5199b9a03943d897f479f9faecb"
+    },
+    {
+      "original_row": 26565,
+      "row_id": "batch-584.md:01be5f775bec:973",
+      "lesson": "L2084",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2084:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-584.md",
+      "source_lines": [
+        973,
+        986
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8cd05c2dea1179dc0bd6d5efad2c544b779549a2"
+    },
+    {
+      "original_row": 26952,
+      "row_id": "batch-591.md:fdf67cf0394a:175",
+      "lesson": "L2349",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2349:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-591.md",
+      "source_lines": [
+        175,
+        188
+      ],
+      "site_applied": false,
+      "source_blob_sha": "59fcd4870d87e241db9b01fde563b7d602ceb643"
+    },
+    {
+      "original_row": 27115,
+      "row_id": "batch-593.md:6d0ceb30a24b:558",
+      "lesson": "L2359",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2359:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-593.md",
+      "source_lines": [
+        558,
+        571
+      ],
+      "site_applied": false,
+      "source_blob_sha": "29e45b02e80a54d91f371f695d083344811612fb"
+    },
+    {
+      "original_row": 27673,
+      "row_id": "batch-602.md:3a94858b0be8:889",
+      "lesson": "L2396",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2396:0",
+        "L2396:1",
+        "L2396:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-602.md",
+      "source_lines": [
+        889,
+        918
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3cebb7610bf8803c8cf1119b7fc18ac31f899cd3"
+    },
+    {
+      "original_row": 27919,
+      "row_id": "batch-606.md:5729f72d546f:696",
+      "lesson": "L2411",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2411:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-606.md",
+      "source_lines": [
+        696,
+        711
+      ],
+      "site_applied": false,
+      "source_blob_sha": "73fb4c4f344136f22b1f67e637ec5e7f99ff6ccc"
+    },
+    {
+      "original_row": 28033,
+      "row_id": "batch-608.md:71b82ddc80b1:393",
+      "lesson": "L2418",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2418:0",
+        "L2418:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-608.md",
+      "source_lines": [
+        393,
+        412
+      ],
+      "site_applied": false,
+      "source_blob_sha": "32cef471477c40db21ce001a1aa34c71999dd74f"
+    },
+    {
+      "original_row": 28096,
+      "row_id": "batch-609.md:8ae56566a93c:489",
+      "lesson": "L2421",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2421:0",
+        "L2421:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-609.md",
+      "source_lines": [
+        489,
+        512
+      ],
+      "site_applied": false,
+      "source_blob_sha": "433be2ac12817ea9b4b24d582aaa818f0850bbd6"
+    },
+    {
+      "original_row": 28135,
+      "row_id": "batch-609.md:8ae56566a93c:1427",
+      "lesson": "L2423",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2423:1",
+        "L2423:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-609.md",
+      "source_lines": [
+        1427,
+        1447
+      ],
+      "site_applied": false,
+      "source_blob_sha": "433be2ac12817ea9b4b24d582aaa818f0850bbd6"
+    },
+    {
+      "original_row": 28341,
+      "row_id": "batch-612.md:89e0aebde7ef:427",
+      "lesson": "L2434",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2434:1",
+        "L2434:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-612.md",
+      "source_lines": [
+        427,
+        452
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bc47476dd5a59550a5f56c421b3fc2499293f0e7"
+    },
+    {
+      "original_row": 28639,
+      "row_id": "batch-616.md:2397c4036de9:371",
+      "lesson": "L2449",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2449:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-616.md",
+      "source_lines": [
+        371,
+        386
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6368aaa1e0d01ef7e0f0260f7922ae794c87ac2c"
+    },
+    {
+      "original_row": 28720,
+      "row_id": "batch-617.md:7e57e846c09d:403",
+      "lesson": "L2453",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2453:2",
+        "L2453:3",
+        "L2453:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-617.md",
+      "source_lines": [
+        403,
+        451
+      ],
+      "site_applied": false,
+      "source_blob_sha": "292f07e9c8cf1d9bfb91a9c059cc903befb99fda"
+    },
+    {
+      "original_row": 18826,
+      "row_id": "batch-484-live.md:9873747e3d37:246",
+      "lesson": "L1663",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1663:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-484-live.md",
+      "source_lines": [
+        246,
+        250
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cd3e69191432082b4a7770457f531501435d9444"
+    },
+    {
+      "original_row": 19603,
+      "row_id": "batch-492-live.md:0727eb99bb01:473",
+      "lesson": "L1696",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1696:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-492-live.md",
+      "source_lines": [
+        473,
+        477
+      ],
+      "site_applied": false,
+      "source_blob_sha": "9b3bfdfc0b918eb27662d45032c542ba7a8f4e1c"
+    },
+    {
+      "original_row": 19921,
+      "row_id": "batch-496-live.md:427b429b85f8:278",
+      "lesson": "L1712",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1712:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-496-live.md",
+      "source_lines": [
+        278,
+        446
+      ],
+      "site_applied": false,
+      "source_blob_sha": "713abaf375886a031bdfa815068fc2f2131f8e77"
+    },
+    {
+      "original_row": 20346,
+      "row_id": "batch-502.md:dfd459a04cfb:276",
+      "lesson": "L1735",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1735:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-502.md",
+      "source_lines": [
+        276,
+        280
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ef8ff650aa3805c936ae79561e34ed404fefbdd0"
+    },
+    {
+      "original_row": 21186,
+      "row_id": "batch-512.md:d3596a646912:261",
+      "lesson": "L1779",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1779:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-512.md",
+      "source_lines": [
+        261,
+        266
+      ],
+      "site_applied": false,
+      "source_blob_sha": "061ba016cc446aa6f33661c3edae50319b522046"
+    },
+    {
+      "original_row": 21381,
+      "row_id": "batch-515.md:6cdc5f3fa8a8:332",
+      "lesson": "L1793",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1793:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-515.md",
+      "source_lines": [
+        332,
+        337
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cd2761d1a0c4331d42d6490747cdd8ec2d206bb4"
+    },
+    {
+      "original_row": 21455,
+      "row_id": "batch-516.md:d00af2d95c59:432",
+      "lesson": "L1797",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1797:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-516.md",
+      "source_lines": [
+        432,
+        438
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8a4fe98ae7181950198d3d871ed5413506631f0d"
+    },
+    {
+      "original_row": 21525,
+      "row_id": "batch-517.md:ccf265a3446e:424",
+      "lesson": "L1801",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1801:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-517.md",
+      "source_lines": [
+        424,
+        430
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cc560971ae831aee11a423cb43939ce9694b6bd3"
+    },
+    {
+      "original_row": 21628,
+      "row_id": "batch-519.md:ff30ed4eb1a8:183",
+      "lesson": "L1807",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1807:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-519.md",
+      "source_lines": [
+        183,
+        189
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2798b311281ea1471da88a014df4df4cb15ef4f9"
+    },
+    {
+      "original_row": 21629,
+      "row_id": "batch-519.md:ff30ed4eb1a8:190",
+      "lesson": "L1807",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1807:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-519.md",
+      "source_lines": [
+        190,
+        196
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2798b311281ea1471da88a014df4df4cb15ef4f9"
+    },
+    {
+      "original_row": 21630,
+      "row_id": "batch-519.md:ff30ed4eb1a8:197",
+      "lesson": "L1807",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1807:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-519.md",
+      "source_lines": [
+        197,
+        203
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2798b311281ea1471da88a014df4df4cb15ef4f9"
+    },
+    {
+      "original_row": 21679,
+      "row_id": "batch-520.md:d679a598ece4:168",
+      "lesson": "L1811",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1811:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-520.md",
+      "source_lines": [
+        168,
+        174
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4c7fb00bfa67386529e196267e77031bb69ac39c"
+    },
+    {
+      "original_row": 21680,
+      "row_id": "batch-520.md:d679a598ece4:175",
+      "lesson": "L1811",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1811:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-520.md",
+      "source_lines": [
+        175,
+        181
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4c7fb00bfa67386529e196267e77031bb69ac39c"
+    },
+    {
+      "original_row": 21694,
+      "row_id": "batch-520.md:d679a598ece4:275",
+      "lesson": "L1812",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1812:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-520.md",
+      "source_lines": [
+        275,
+        281
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4c7fb00bfa67386529e196267e77031bb69ac39c"
+    },
+    {
+      "original_row": 21708,
+      "row_id": "batch-521.md:21c87e56b4ad:41",
+      "lesson": "L1814",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1814:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-521.md",
+      "source_lines": [
+        41,
+        47
+      ],
+      "site_applied": false,
+      "source_blob_sha": "143eb3524b3548299930f7d21df9a6fed8c5d4a1"
+    },
+    {
+      "original_row": 21776,
+      "row_id": "batch-522.md:927319ab1fbe:196",
+      "lesson": "L1821",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1821:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-522.md",
+      "source_lines": [
+        196,
+        202
+      ],
+      "site_applied": false,
+      "source_blob_sha": "92517b0d742a8f2da0f7ec2985837c24d9014f52"
+    },
+    {
+      "original_row": 21851,
+      "row_id": "batch-523.md:6d8dabf35712:732",
+      "lesson": "L1825",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1825:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-523.md",
+      "source_lines": [
+        732,
+        745
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b913146c1f033a916442b890f7f183412ba58243"
+    },
+    {
+      "original_row": 21863,
+      "row_id": "batch-523.md:6d8dabf35712:886",
+      "lesson": "L1826",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1826:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-523.md",
+      "source_lines": [
+        886,
+        899
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b913146c1f033a916442b890f7f183412ba58243"
+    },
+    {
+      "original_row": 22116,
+      "row_id": "batch-527.md:86768b7a82a3:235",
+      "lesson": "L1842",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1842:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-527.md",
+      "source_lines": [
+        235,
+        248
+      ],
+      "site_applied": false,
+      "source_blob_sha": "05a46663b90660a17b15f425d6c37100d49db474"
+    },
+    {
+      "original_row": 22213,
+      "row_id": "batch-528.md:f1a42cff8653:515",
+      "lesson": "L1847",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1847:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-528.md",
+      "source_lines": [
+        515,
+        531
+      ],
+      "site_applied": false,
+      "source_blob_sha": "9e85807bd6056ecd82dfa17cb59419c257c47ec6"
+    },
+    {
+      "original_row": 22410,
+      "row_id": "batch-530.md:6408219c9482:1049",
+      "lesson": "L1857",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1857:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-530.md",
+      "source_lines": [
+        1049,
+        1065
+      ],
+      "site_applied": false,
+      "source_blob_sha": "919e80c90c4ce903c85722d483ed7c09bd0eb516"
+    },
+    {
+      "original_row": 22519,
+      "row_id": "batch-532.md:607051e7a91d:728",
+      "lesson": "L1865",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1865:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-532.md",
+      "source_lines": [
+        728,
+        745
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1eb8bb42f5c5713df30ca37377dc18b6fe322b85"
+    },
+    {
+      "original_row": 22644,
+      "row_id": "batch-534.md:46bc865081f9:569",
+      "lesson": "L1872",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1872:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-534.md",
+      "source_lines": [
+        569,
+        582
+      ],
+      "site_applied": false,
+      "source_blob_sha": "fff48303be84c3c9a3ea4a2bf69742ad4ae009c2"
+    },
+    {
+      "original_row": 22645,
+      "row_id": "batch-534.md:46bc865081f9:583",
+      "lesson": "L1872",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1872:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-534.md",
+      "source_lines": [
+        583,
+        596
+      ],
+      "site_applied": false,
+      "source_blob_sha": "fff48303be84c3c9a3ea4a2bf69742ad4ae009c2"
+    },
+    {
+      "original_row": 22665,
+      "row_id": "batch-534.md:46bc865081f9:855",
+      "lesson": "L1873",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1873:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-534.md",
+      "source_lines": [
+        855,
+        868
+      ],
+      "site_applied": false,
+      "source_blob_sha": "fff48303be84c3c9a3ea4a2bf69742ad4ae009c2"
+    },
+    {
+      "original_row": 23504,
+      "row_id": "batch-549.md:64ff3a62f59f:532",
+      "lesson": "L1938",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1938:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-549.md",
+      "source_lines": [
+        532,
+        543
+      ],
+      "site_applied": false,
+      "source_blob_sha": "da51f41982fa80c31ff889805fc6b3d2434a2bb4"
+    },
+    {
+      "original_row": 23577,
+      "row_id": "batch-550.md:75a8bf4fab05:212",
+      "lesson": "L1941",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1941:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-550.md",
+      "source_lines": [
+        212,
+        225
+      ],
+      "site_applied": false,
+      "source_blob_sha": "9b61a953e1ec9911d74b865eccd577528d9a3af8"
+    },
+    {
+      "original_row": 23694,
+      "row_id": "batch-551.md:3f2ca31a7e34:459",
+      "lesson": "L1946",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1946:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-551.md",
+      "source_lines": [
+        459,
+        470
+      ],
+      "site_applied": false,
+      "source_blob_sha": "074d634a3d58707ca255937e0ea38318d7ac5e0d"
+    },
+    {
+      "original_row": 24344,
+      "row_id": "batch-557.md:3852e9f66d2c:935",
+      "lesson": "L1971",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1971:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-557.md",
+      "source_lines": [
+        935,
+        946
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2d8b98e9e0e941221f6510a349a9ae8f23cee1e6"
+    },
+    {
+      "original_row": 24512,
+      "row_id": "batch-559.md:cc6f3aa738cc:456",
+      "lesson": "L1982",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1982:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-559.md",
+      "source_lines": [
+        456,
+        467
+      ],
+      "site_applied": false,
+      "source_blob_sha": "61fb4a21c4735d98845a5fa9723f9810267dd66c"
+    },
+    {
+      "original_row": 24609,
+      "row_id": "batch-560.md:bf4f5e57c6fc:370",
+      "lesson": "L1985",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1985:18"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-560.md",
+      "source_lines": [
+        370,
+        381
+      ],
+      "site_applied": false,
+      "source_blob_sha": "5d3511f08e0c1e2aaee27cd1090f93d69c2a53f6"
+    },
+    {
+      "original_row": 24638,
+      "row_id": "batch-560.md:bf4f5e57c6fc:740",
+      "lesson": "L1986",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1986:10"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-560.md",
+      "source_lines": [
+        740,
+        755
+      ],
+      "site_applied": false,
+      "source_blob_sha": "5d3511f08e0c1e2aaee27cd1090f93d69c2a53f6"
+    },
+    {
+      "original_row": 24841,
+      "row_id": "batch-562.md:56f7825a3bca:223",
+      "lesson": "L1994",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1994:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-562.md",
+      "source_lines": [
+        223,
+        236
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c8d27baa3ac89a84d725de8f4dbd8a2e073381"
+    },
+    {
+      "original_row": 24896,
+      "row_id": "batch-562.md:56f7825a3bca:889",
+      "lesson": "L1996",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1996:5"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-562.md",
+      "source_lines": [
+        889,
+        901
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c8d27baa3ac89a84d725de8f4dbd8a2e073381"
+    },
+    {
+      "original_row": 25235,
+      "row_id": "batch-566.md:bfe3c7862a2b:692",
+      "lesson": "L2010",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2010:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-566.md",
+      "source_lines": [
+        692,
+        711
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3cf91d2eb535c2163df11abc86aaf6e948253281"
+    },
+    {
+      "original_row": 25552,
+      "row_id": "batch-569.md:de094663e1a9:1365",
+      "lesson": "L2024",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2024:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-569.md",
+      "source_lines": [
+        1365,
+        1384
+      ],
+      "site_applied": false,
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6"
+    },
+    {
+      "original_row": 25553,
+      "row_id": "batch-569.md:de094663e1a9:1385",
+      "lesson": "L2024",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2024:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-569.md",
+      "source_lines": [
+        1385,
+        1404
+      ],
+      "site_applied": false,
+      "source_blob_sha": "dddd670cc43d30217eee2da14915f3c965c50fd6"
+    },
+    {
+      "original_row": 25639,
+      "row_id": "batch-570.md:0a7e67d2ce2e:1437",
+      "lesson": "L2028",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2028:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-570.md",
+      "source_lines": [
+        1437,
+        1456
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4236cc32af82f0b431d76a172d00a4ab2751c57a"
+    },
+    {
+      "original_row": 25709,
+      "row_id": "batch-571.md:1eeee17156b9:1008",
+      "lesson": "L2031",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2031:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        1008,
+        1027
+      ],
+      "site_applied": false,
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a"
+    },
+    {
+      "original_row": 11094,
+      "row_id": "batch-373.md:865151eb634c:68",
+      "lesson": "L1218",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1218:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-373.md",
+      "source_lines": [
+        68,
+        75
+      ],
+      "site_applied": false,
+      "source_blob_sha": "920328033368893856258362d5b3f62083beae18"
+    },
+    {
+      "original_row": 11318,
+      "row_id": "batch-381.md:f22dd02cfd34:121",
+      "lesson": "L1251",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1251:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-381.md",
+      "source_lines": [
+        121,
+        130
+      ],
+      "site_applied": false,
+      "source_blob_sha": "06425112397cd22e9f27c3890b2c0911ce63e36c"
+    },
+    {
+      "original_row": 12089,
+      "row_id": "batch-408.md:1671c29e8835:379",
+      "lesson": "L1360",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1360:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-408.md",
+      "source_lines": [
+        379,
+        386
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a07a91d9a6f2be05f93c427600430698cfc8867"
+    },
+    {
+      "original_row": 12091,
+      "row_id": "batch-408.md:1671c29e8835:395",
+      "lesson": "L1360",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1360:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-408.md",
+      "source_lines": [
+        395,
+        402
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a07a91d9a6f2be05f93c427600430698cfc8867"
+    },
+    {
+      "original_row": 12118,
+      "row_id": "batch-409.md:97559b6833f9:90",
+      "lesson": "L1362",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1362:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-409.md",
+      "source_lines": [
+        90,
+        97
+      ],
+      "site_applied": false,
+      "source_blob_sha": "a74ee5c1eb23109e0b11d8b24f75dd328f2445c1"
+    },
+    {
+      "original_row": 12247,
+      "row_id": "batch-411.md:61f10f8228ad:181",
+      "lesson": "L1371",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1371:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-411.md",
+      "source_lines": [
+        181,
+        188
+      ],
+      "site_applied": false,
+      "source_blob_sha": "581d94168b5bdec8c936df11602d08827b936e3d"
+    },
+    {
+      "original_row": 12273,
+      "row_id": "batch-411.md:61f10f8228ad:398",
+      "lesson": "L1373",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1373:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-411.md",
+      "source_lines": [
+        398,
+        405
+      ],
+      "site_applied": false,
+      "source_blob_sha": "581d94168b5bdec8c936df11602d08827b936e3d"
+    },
+    {
+      "original_row": 12349,
+      "row_id": "batch-413.md:e0633cf88def:251",
+      "lesson": "L1380",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1380:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-413.md",
+      "source_lines": [
+        251,
+        259
+      ],
+      "site_applied": false,
+      "source_blob_sha": "adf718fb98150c5cf8b706cc7781cdecc4187851"
+    },
+    {
+      "original_row": 12616,
+      "row_id": "batch-419-live.md:7b77df92f978:120",
+      "lesson": "L1404",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1404:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-419-live.md",
+      "source_lines": [
+        120,
+        128
+      ],
+      "site_applied": false,
+      "source_blob_sha": "a28054b0bc60537c3b5ad822cebc48c2f05b6383"
+    },
+    {
+      "original_row": 14216,
+      "row_id": "batch-435-live.md:9da172fb3b4b:155",
+      "lesson": "L1467",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1467:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-435-live.md",
+      "source_lines": [
+        155,
+        160
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8d7fb7db43dbb1e3f361e4cd748034c410389cb4"
+    },
+    {
+      "original_row": 14264,
+      "row_id": "batch-435-live.md:9da172fb3b4b:453",
+      "lesson": "L1469",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1469:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-435-live.md",
+      "source_lines": [
+        453,
+        458
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8d7fb7db43dbb1e3f361e4cd748034c410389cb4"
+    },
+    {
+      "original_row": 14334,
+      "row_id": "batch-436-live.md:3fe32043801d:202",
+      "lesson": "L1471",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1471:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-436-live.md",
+      "source_lines": [
+        202,
+        208
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2ab527eb935d3c48191702191cfad953cfb2a3e5"
+    },
+    {
+      "original_row": 14471,
+      "row_id": "batch-437-live.md:80554704ba6a:216",
+      "lesson": "L1475",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1475:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        216,
+        222
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14503,
+      "row_id": "batch-437-live.md:80554704ba6a:453",
+      "lesson": "L1476",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1476:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        453,
+        459
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14534,
+      "row_id": "batch-437-live.md:80554704ba6a:687",
+      "lesson": "L1477",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1477:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        687,
+        693
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14535,
+      "row_id": "batch-437-live.md:80554704ba6a:694",
+      "lesson": "L1477",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1477:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        694,
+        700
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14562,
+      "row_id": "batch-437-live.md:80554704ba6a:897",
+      "lesson": "L1478",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1478:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        897,
+        903
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14564,
+      "row_id": "batch-437-live.md:80554704ba6a:911",
+      "lesson": "L1478",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1478:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-437-live.md",
+      "source_lines": [
+        911,
+        917
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b5c7b951027de3891d3206ea38fc34a55fe83af7"
+    },
+    {
+      "original_row": 14620,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:390",
+      "lesson": "L1480",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1480:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        390,
+        396
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14656,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:661",
+      "lesson": "L1481",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1481:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        661,
+        667
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14681,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:853",
+      "lesson": "L1482",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1482:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        853,
+        859
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14682,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:860",
+      "lesson": "L1482",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1482:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        860,
+        866
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14762,
+      "row_id": "batch-439-live.md:705d6c8fe2bf:592",
+      "lesson": "L1485",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1485:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-439-live.md",
+      "source_lines": [
+        592,
+        598
+      ],
+      "site_applied": false,
+      "source_blob_sha": "085df93b4a44c3b1a924edff5c0fbfd00da197a2"
+    },
+    {
+      "original_row": 14899,
+      "row_id": "batch-441-live.md:448ded8f1c66:196",
+      "lesson": "L1491",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1491:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-441-live.md",
+      "source_lines": [
+        196,
+        202
+      ],
+      "site_applied": false,
+      "source_blob_sha": "fe97254e452a2cddf5cc16a1b1b17303a8a4d357"
+    },
+    {
+      "original_row": 15009,
+      "row_id": "batch-442-live.md:dc78f5098c77:229",
+      "lesson": "L1495",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1495:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-442-live.md",
+      "source_lines": [
+        229,
+        235
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ff49bc6510deb77e2012932082fabf37ff2d48ad"
+    },
+    {
+      "original_row": 15087,
+      "row_id": "batch-442-live.md:dc78f5098c77:877",
+      "lesson": "L1498",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1498:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-442-live.md",
+      "source_lines": [
+        877,
+        883
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ff49bc6510deb77e2012932082fabf37ff2d48ad"
+    },
+    {
+      "original_row": 15120,
+      "row_id": "batch-443-live.md:81707d6215a4:233",
+      "lesson": "L1499",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1499:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-443-live.md",
+      "source_lines": [
+        233,
+        239
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b6a84da8f848748d4e3fc3ac206af2cec03ce86a"
+    },
+    {
+      "original_row": 15161,
+      "row_id": "batch-443-live.md:81707d6215a4:590",
+      "lesson": "L1501",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1501:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-443-live.md",
+      "source_lines": [
+        590,
+        599
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b6a84da8f848748d4e3fc3ac206af2cec03ce86a"
+    },
+    {
+      "original_row": 15277,
+      "row_id": "batch-444-live.md:99fe6cff378a:759",
+      "lesson": "L1505",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1505:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        759,
+        767
+      ],
+      "site_applied": false,
+      "source_blob_sha": "72df77114bcd3bb0798fd698560a533ef8480b9b"
+    },
+    {
+      "original_row": 15468,
+      "row_id": "batch-446-live.md:fc4ffa237506:407",
+      "lesson": "L1512",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1512:5"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-446-live.md",
+      "source_lines": [
+        407,
+        415
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3cf3f7e02aabfb173ca090d605801203afaf117e"
+    },
+    {
+      "original_row": 15614,
+      "row_id": "batch-447-live.md:0bc7b3d5fbd2:734",
+      "lesson": "L1517",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1517:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-447-live.md",
+      "source_lines": [
+        734,
+        742
+      ],
+      "site_applied": false,
+      "source_blob_sha": "0c024c65650a6920b5c7ed716e8bee891abc19d0"
+    },
+    {
+      "original_row": 15745,
+      "row_id": "batch-448-live.md:a57b0b20a5b5:741",
+      "lesson": "L1521",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1521:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-448-live.md",
+      "source_lines": [
+        741,
+        749
+      ],
+      "site_applied": false,
+      "source_blob_sha": "eebee362185ff080dbf1c4bcff9f0cb32b935fb0"
+    },
+    {
+      "original_row": 15815,
+      "row_id": "batch-449-live.md:b9988fde0ac1:273",
+      "lesson": "L1523",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1523:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-449-live.md",
+      "source_lines": [
+        273,
+        283
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f3dc9642b7ab55ab31c80039ba43543036845276"
+    },
+    {
+      "original_row": 16073,
+      "row_id": "batch-451-live.md:111a358ac8e3:241",
+      "lesson": "L1531",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1531:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-451-live.md",
+      "source_lines": [
+        241,
+        249
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1652d37fd0d1340a02a1826053b51b037afc0d35"
+    },
+    {
+      "original_row": 16171,
+      "row_id": "batch-452-live.md:85ff1e3a596e:310",
+      "lesson": "L1536",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1536:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-452-live.md",
+      "source_lines": [
+        310,
+        318
+      ],
+      "site_applied": false,
+      "source_blob_sha": "65ddd56a5473037fa270e5ec56f98c47b3ee5416"
+    },
+    {
+      "original_row": 16233,
+      "row_id": "batch-452-live.md:85ff1e3a596e:842",
+      "lesson": "L1538",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1538:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-452-live.md",
+      "source_lines": [
+        842,
+        854
+      ],
+      "site_applied": false,
+      "source_blob_sha": "65ddd56a5473037fa270e5ec56f98c47b3ee5416"
+    },
+    {
+      "original_row": 16637,
+      "row_id": "batch-457-live.md:692b5d7707a2:390",
+      "lesson": "L1557",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1557:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-457-live.md",
+      "source_lines": [
+        390,
+        398
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c24feedf9cad5715ce4e9bf90cb6c9e8551f76f8"
+    },
+    {
+      "original_row": 17014,
+      "row_id": "batch-461-live.md:6f6636e4e7a7:514",
+      "lesson": "L1572",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1572:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-461-live.md",
+      "source_lines": [
+        514,
+        520
+      ],
+      "site_applied": false,
+      "source_blob_sha": "facd2a8a23cb16e457694e5b44302d0a9b6653ad"
+    },
+    {
+      "original_row": 17049,
+      "row_id": "batch-462-live.md:1108bb6ab6bf:160",
+      "lesson": "L1575",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1575:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-462-live.md",
+      "source_lines": [
+        160,
+        168
+      ],
+      "site_applied": false,
+      "source_blob_sha": "315de90e65d528efd331e1db2277f7819becf1e2"
+    },
+    {
+      "original_row": 17398,
+      "row_id": "batch-465-live.md:d66f6fa6b337:246",
+      "lesson": "L1587",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1587:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-465-live.md",
+      "source_lines": [
+        246,
+        254
+      ],
+      "site_applied": false,
+      "source_blob_sha": "856bf0c59125983ff2940feb6f1db03fcbc31d52"
+    },
+    {
+      "original_row": 17752,
+      "row_id": "batch-471-live.md:b99712612d19:851",
+      "lesson": "L1614",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1614:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-471-live.md",
+      "source_lines": [
+        851,
+        862
+      ],
+      "site_applied": false,
+      "source_blob_sha": "032743ca4352e0f0c9c904422a6306b698c9ca9b"
+    },
+    {
+      "original_row": 5171,
+      "row_id": "batch-302.md:4c894768cb36:63",
+      "lesson": "L928",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L928:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-302.md",
+      "source_lines": [
+        63,
+        71
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2b67ca6a7831f20fd63190bb6703f271c618cdf3"
+    },
+    {
+      "original_row": 5424,
+      "row_id": "batch-305.md:8a45b02b7f43:571",
+      "lesson": "L942",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L942:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-305.md",
+      "source_lines": [
+        571,
+        578
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2bd441d2bd93968295f58d7cb01aa25cc3d55262"
+    },
+    {
+      "original_row": 5456,
+      "row_id": "batch-305.md:8a45b02b7f43:802",
+      "lesson": "L943",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L943:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-305.md",
+      "source_lines": [
+        802,
+        809
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2bd441d2bd93968295f58d7cb01aa25cc3d55262"
+    },
+    {
+      "original_row": 5512,
+      "row_id": "batch-306.md:c3a168ec3d54:343",
+      "lesson": "L946",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L946:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-306.md",
+      "source_lines": [
+        343,
+        350
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4b1fd6efabd737be881192d7f4f0ea1f3c735e90"
+    },
+    {
+      "original_row": 5562,
+      "row_id": "batch-307.md:a4f36a5cc908:142",
+      "lesson": "L949",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L949:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-307.md",
+      "source_lines": [
+        142,
+        149
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c72fdc715b3ef0b4223c7b96811535055a9634f4"
+    },
+    {
+      "original_row": 5612,
+      "row_id": "batch-308.md:f7f84fabcbeb:71",
+      "lesson": "L952",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L952:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-308.md",
+      "source_lines": [
+        71,
+        79
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f97bd2f8a8f4f9e1c5bf62d3349f7656eaebf9da"
+    },
+    {
+      "original_row": 5686,
+      "row_id": "batch-309.md:1f06363b8695:181",
+      "lesson": "L956",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L956:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        181,
+        188
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 5701,
+      "row_id": "batch-309.md:1f06363b8695:295",
+      "lesson": "L957",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L957:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        295,
+        302
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 5717,
+      "row_id": "batch-309.md:1f06363b8695:416",
+      "lesson": "L958",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L958:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        416,
+        423
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 5718,
+      "row_id": "batch-309.md:1f06363b8695:424",
+      "lesson": "L958",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L958:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-309.md",
+      "source_lines": [
+        424,
+        431
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7c5bf317a283d9babd18a18425716236ee5a0aee"
+    },
+    {
+      "original_row": 5764,
+      "row_id": "batch-310.md:859f3a1da4e7:111",
+      "lesson": "L960",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L960:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-310.md",
+      "source_lines": [
+        111,
+        118
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b9fb5baf812e2298cb925065d3cff88f2788ada9"
+    },
+    {
+      "original_row": 5798,
+      "row_id": "batch-310.md:859f3a1da4e7:367",
+      "lesson": "L962",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L962:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-310.md",
+      "source_lines": [
+        367,
+        374
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b9fb5baf812e2298cb925065d3cff88f2788ada9"
+    },
+    {
+      "original_row": 5799,
+      "row_id": "batch-310.md:859f3a1da4e7:375",
+      "lesson": "L962",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L962:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-310.md",
+      "source_lines": [
+        375,
+        382
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b9fb5baf812e2298cb925065d3cff88f2788ada9"
+    },
+    {
+      "original_row": 5857,
+      "row_id": "batch-311.md:233a34a21f34:189",
+      "lesson": "L966",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L966:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-311.md",
+      "source_lines": [
+        189,
+        196
+      ],
+      "site_applied": false,
+      "source_blob_sha": "998101e4c2c8b39e16567e57fb3aec93eafafec2"
+    },
+    {
+      "original_row": 5887,
+      "row_id": "batch-312.md:8564a57cec0f:84",
+      "lesson": "L968",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L968:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-312.md",
+      "source_lines": [
+        84,
+        91
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b4f84fcf46b578c02bbb517b3177dc8729d11546"
+    },
+    {
+      "original_row": 5907,
+      "row_id": "batch-312.md:8564a57cec0f:238",
+      "lesson": "L969",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L969:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-312.md",
+      "source_lines": [
+        238,
+        245
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b4f84fcf46b578c02bbb517b3177dc8729d11546"
+    },
+    {
+      "original_row": 6307,
+      "row_id": "batch-316.md:f1b036dac4ad:173",
+      "lesson": "L984",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L984:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-316.md",
+      "source_lines": [
+        173,
+        181
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681"
+    },
+    {
+      "original_row": 6512,
+      "row_id": "batch-317.md:59c34a285b20:658",
+      "lesson": "L991",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L991:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-317.md",
+      "source_lines": [
+        658,
+        666
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3901cd5f1cc27daac3153ebb9ee64ec479d03687"
+    },
+    {
+      "original_row": 6513,
+      "row_id": "batch-317.md:59c34a285b20:667",
+      "lesson": "L991",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L991:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-317.md",
+      "source_lines": [
+        667,
+        675
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3901cd5f1cc27daac3153ebb9ee64ec479d03687"
+    },
+    {
+      "original_row": 6660,
+      "row_id": "batch-319.md:388e222bdd3e:172",
+      "lesson": "L996",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L996:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-319.md",
+      "source_lines": [
+        172,
+        180
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bebe8c4e21df6768916f446e7e6521a185e88f57"
+    },
+    {
+      "original_row": 6682,
+      "row_id": "batch-319.md:388e222bdd3e:337",
+      "lesson": "L997",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L997:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-319.md",
+      "source_lines": [
+        337,
+        345
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bebe8c4e21df6768916f446e7e6521a185e88f57"
+    },
+    {
+      "original_row": 6683,
+      "row_id": "batch-319.md:388e222bdd3e:346",
+      "lesson": "L997",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L997:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-319.md",
+      "source_lines": [
+        346,
+        355
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bebe8c4e21df6768916f446e7e6521a185e88f57"
+    },
+    {
+      "original_row": 6763,
+      "row_id": "batch-320.md:2d70ef88b271:144",
+      "lesson": "L1000",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1000:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-320.md",
+      "source_lines": [
+        144,
+        152
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f281c2fd0012ff73b006b384bc21289705791301"
+    },
+    {
+      "original_row": 6764,
+      "row_id": "batch-320.md:2d70ef88b271:153",
+      "lesson": "L1000",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1000:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-320.md",
+      "source_lines": [
+        153,
+        161
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f281c2fd0012ff73b006b384bc21289705791301"
+    },
+    {
+      "original_row": 6929,
+      "row_id": "batch-321.md:e618b71c2079:569",
+      "lesson": "L1006",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1006:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-321.md",
+      "source_lines": [
+        569,
+        577
+      ],
+      "site_applied": false,
+      "source_blob_sha": "df58b4fb0739fdd72307256ca2a088845c9d8864"
+    },
+    {
+      "original_row": 7091,
+      "row_id": "batch-323.md:a8eacdef8721:183",
+      "lesson": "L1012",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1012:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        183,
+        191
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 7148,
+      "row_id": "batch-323.md:a8eacdef8721:596",
+      "lesson": "L1014",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1014:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        596,
+        604
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 7171,
+      "row_id": "batch-323.md:a8eacdef8721:774",
+      "lesson": "L1015",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1015:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        774,
+        782
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 7172,
+      "row_id": "batch-323.md:a8eacdef8721:783",
+      "lesson": "L1015",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1015:1",
+        "L1015:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        783,
+        791
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 7218,
+      "row_id": "batch-324.md:8219abf4479c:223",
+      "lesson": "L1016",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1016:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-324.md",
+      "source_lines": [
+        223,
+        232
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c87fb863c4606d630ef8ad15439476255621b47d"
+    },
+    {
+      "original_row": 7244,
+      "row_id": "batch-324.md:8219abf4479c:412",
+      "lesson": "L1017",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1017:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-324.md",
+      "source_lines": [
+        412,
+        420
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c87fb863c4606d630ef8ad15439476255621b47d"
+    },
+    {
+      "original_row": 7270,
+      "row_id": "batch-324.md:8219abf4479c:606",
+      "lesson": "L1018",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1018:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-324.md",
+      "source_lines": [
+        606,
+        618
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c87fb863c4606d630ef8ad15439476255621b47d"
+    },
+    {
+      "original_row": 7697,
+      "row_id": "batch-329.md:a7cc912c30f3:398",
+      "lesson": "L1038",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1038:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-329.md",
+      "source_lines": [
+        398,
+        406
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b52b681795fff26accfe0842fc2832b1f33d4970"
+    },
+    {
+      "original_row": 7803,
+      "row_id": "batch-330.md:c1188798561c:551",
+      "lesson": "L1042",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1042:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-330.md",
+      "source_lines": [
+        551,
+        559
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8b871e162a1dacf5f648d523a9ec1fb0c7ee41af"
+    },
+    {
+      "original_row": 8345,
+      "row_id": "batch-335.md:1e244a7aca33:615",
+      "lesson": "L1063",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1063:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-335.md",
+      "source_lines": [
+        615,
+        623
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b"
+    },
+    {
+      "original_row": 8366,
+      "row_id": "batch-335.md:1e244a7aca33:772",
+      "lesson": "L1064",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1064:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-335.md",
+      "source_lines": [
+        772,
+        780
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b"
+    },
+    {
+      "original_row": 8425,
+      "row_id": "batch-336.md:e741e298244e:318",
+      "lesson": "L1066",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1066:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-336.md",
+      "source_lines": [
+        318,
+        326
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1fe9bb3c29f020a3c38f89ef07273ef5ea9fe8c9"
+    },
+    {
+      "original_row": 8504,
+      "row_id": "batch-337.md:535856b33eac:58",
+      "lesson": "L1069",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1069:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-337.md",
+      "source_lines": [
+        58,
+        66
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f5b94660568758930d9aaf16218bd3a4617b18da"
+    },
+    {
+      "original_row": 8528,
+      "row_id": "batch-337.md:535856b33eac:254",
+      "lesson": "L1072",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1072:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-337.md",
+      "source_lines": [
+        254,
+        262
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f5b94660568758930d9aaf16218bd3a4617b18da"
+    },
+    {
+      "original_row": 8573,
+      "row_id": "batch-338.md:d283b95a79ed:248",
+      "lesson": "L1076",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1076:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-338.md",
+      "source_lines": [
+        248,
+        256
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8805a428438393863ffe453e3b882ad2602a490f"
+    },
+    {
+      "original_row": 8721,
+      "row_id": "batch-341.md:3cbfa8fd0f90:140",
+      "lesson": "L1085",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1085:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-341.md",
+      "source_lines": [
+        140,
+        148
+      ],
+      "site_applied": false,
+      "source_blob_sha": "177c1b6debc254d342e3ecc954382d46bc18538a"
+    },
+    {
+      "original_row": 8806,
+      "row_id": "batch-342.md:1d4e7f021112:269",
+      "lesson": "L1090",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1090:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-342.md",
+      "source_lines": [
+        269,
+        277
+      ],
+      "site_applied": false,
+      "source_blob_sha": "127c698bcb462d955ce3d2f17a4e00978c8d9ac3"
+    },
+    {
+      "original_row": 8868,
+      "row_id": "batch-343.md:c530bd010ec7:98",
+      "lesson": "L1093",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1093:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        98,
+        106
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 8869,
+      "row_id": "batch-343.md:c530bd010ec7:107",
+      "lesson": "L1093",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1093:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        107,
+        115
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 8885,
+      "row_id": "batch-343.md:c530bd010ec7:233",
+      "lesson": "L1094",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1094:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        233,
+        241
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 8886,
+      "row_id": "batch-343.md:c530bd010ec7:242",
+      "lesson": "L1094",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1094:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-343.md",
+      "source_lines": [
+        242,
+        253
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6a6577933b45cae8e774bbaf58ed64263b747142"
+    },
+    {
+      "original_row": 8998,
+      "row_id": "batch-344.md:5887a3b156ec:473",
+      "lesson": "L1100",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1100:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-344.md",
+      "source_lines": [
+        473,
+        481
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cff8fad915d9322b7c3d2cacca91d19188d49806"
+    },
+    {
+      "original_row": 9001,
+      "row_id": "batch-344.md:5887a3b156ec:500",
+      "lesson": "L1100",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1100:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-344.md",
+      "source_lines": [
+        500,
+        510
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cff8fad915d9322b7c3d2cacca91d19188d49806"
+    },
+    {
+      "original_row": 9029,
+      "row_id": "batch-345.md:6eaee58c4ceb:82",
+      "lesson": "L1101",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1101:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-345.md",
+      "source_lines": [
+        82,
+        90
+      ],
+      "site_applied": false,
+      "source_blob_sha": "0940976ddc1a957c5111582ade65e0409f2e602b"
+    },
+    {
+      "original_row": 9030,
+      "row_id": "batch-345.md:6eaee58c4ceb:91",
+      "lesson": "L1101",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1101:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-345.md",
+      "source_lines": [
+        91,
+        101
+      ],
+      "site_applied": false,
+      "source_blob_sha": "0940976ddc1a957c5111582ade65e0409f2e602b"
+    },
+    {
+      "original_row": 9116,
+      "row_id": "batch-346.md:235aa00cae9c:117",
+      "lesson": "L1105",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1105:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-346.md",
+      "source_lines": [
+        117,
+        125
+      ],
+      "site_applied": false,
+      "source_blob_sha": "58bd6b0bde2fd22dd0da0aa15ab7c98209719c96"
+    },
+    {
+      "original_row": 9559,
+      "row_id": "batch-351.md:2a4309b116e4:113",
+      "lesson": "L1130",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1130:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-351.md",
+      "source_lines": [
+        113,
+        124
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1934302caf897ff1a4c2d677ea86766806be69e4"
+    },
+    {
+      "original_row": 9646,
+      "row_id": "batch-352.md:e98b23c7f524:123",
+      "lesson": "L1134",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1134:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-352.md",
+      "source_lines": [
+        123,
+        133
+      ],
+      "site_applied": false,
+      "source_blob_sha": "602ce3dfe58e01e7b2de50668d4bbc7e65dfe7a3"
+    },
+    {
+      "original_row": 9678,
+      "row_id": "batch-352.md:e98b23c7f524:383",
+      "lesson": "L1136",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1136:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-352.md",
+      "source_lines": [
+        383,
+        393
+      ],
+      "site_applied": false,
+      "source_blob_sha": "602ce3dfe58e01e7b2de50668d4bbc7e65dfe7a3"
+    },
+    {
+      "original_row": 9679,
+      "row_id": "batch-352.md:e98b23c7f524:394",
+      "lesson": "L1136",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1136:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-352.md",
+      "source_lines": [
+        394,
+        404
+      ],
+      "site_applied": false,
+      "source_blob_sha": "602ce3dfe58e01e7b2de50668d4bbc7e65dfe7a3"
+    },
+    {
+      "original_row": 9680,
+      "row_id": "batch-352.md:e98b23c7f524:405",
+      "lesson": "L1136",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1136:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-352.md",
+      "source_lines": [
+        405,
+        413
+      ],
+      "site_applied": false,
+      "source_blob_sha": "602ce3dfe58e01e7b2de50668d4bbc7e65dfe7a3"
+    },
+    {
+      "original_row": 9846,
+      "row_id": "batch-354.md:4b4dc80df680:406",
+      "lesson": "L1143",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1143:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-354.md",
+      "source_lines": [
+        406,
+        415
+      ],
+      "site_applied": false,
+      "source_blob_sha": "196c9239fe8cd3398d8c7d97be55676dc60151d3"
+    },
+    {
+      "original_row": 10092,
+      "row_id": "batch-357.md:a52c20e22d99:330",
+      "lesson": "L1156",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1156:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-357.md",
+      "source_lines": [
+        330,
+        338
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ff443a37c8fb99aa913661d3622a241f8de4d075"
+    },
+    {
+      "original_row": 10400,
+      "row_id": "batch-362.md:7ae0de99d985:113",
+      "lesson": "L1174",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1174:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-362.md",
+      "source_lines": [
+        113,
+        121
+      ],
+      "site_applied": false,
+      "source_blob_sha": "efa3dd19f3efd9aba44633d2683804e1ccec76cd"
+    },
+    {
+      "original_row": 10632,
+      "row_id": "batch-365.md:ffe8d302b133:417",
+      "lesson": "L1188",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1188:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-365.md",
+      "source_lines": [
+        417,
+        425
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1f107c41cd9b6cdf15bbaef5b38b6bf7df013044"
+    },
+    {
+      "original_row": 10643,
+      "row_id": "batch-365.md:ffe8d302b133:502",
+      "lesson": "L1189",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1189:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-365.md",
+      "source_lines": [
+        502,
+        510
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1f107c41cd9b6cdf15bbaef5b38b6bf7df013044"
+    },
+    {
+      "original_row": 10700,
+      "row_id": "batch-366.md:b0f632e0ba92:317",
+      "lesson": "L1191",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1191:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-366.md",
+      "source_lines": [
+        317,
+        325
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3db4650b30642a9c0e2862518642247293a11784"
+    },
+    {
+      "original_row": 10751,
+      "row_id": "batch-367.md:5ac31706bc6e:93",
+      "lesson": "L1194",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1194:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-367.md",
+      "source_lines": [
+        93,
+        101
+      ],
+      "site_applied": false,
+      "source_blob_sha": "a0f8266af76221acc64095a74c9443c539fa02d5"
+    },
+    {
+      "original_row": 10767,
+      "row_id": "batch-367.md:5ac31706bc6e:221",
+      "lesson": "L1195",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1195:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-367.md",
+      "source_lines": [
+        221,
+        229
+      ],
+      "site_applied": false,
+      "source_blob_sha": "a0f8266af76221acc64095a74c9443c539fa02d5"
+    },
+    {
+      "original_row": 10847,
+      "row_id": "batch-368.md:a2d21a470b7f:337",
+      "lesson": "L1199",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1199:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-368.md",
+      "source_lines": [
+        337,
+        345
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8c516fa96016746fd1c90d372858d3e9a309b43f"
+    },
+    {
+      "original_row": 28116,
+      "row_id": "batch-609.md:8ae56566a93c:1007",
+      "lesson": "L2422",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2422:1",
+        "L2422:2",
+        "L2422:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-609.md",
+      "source_lines": [
+        1007,
+        1033
+      ],
+      "site_applied": false,
+      "source_blob_sha": "433be2ac12817ea9b4b24d582aaa818f0850bbd6"
+    },
+    {
+      "original_row": 29270,
+      "row_id": "batch-623.md:f30afcac5330:596",
+      "lesson": "L2479",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2479:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-623.md",
+      "source_lines": [
+        596,
+        611
+      ],
+      "site_applied": false,
+      "source_blob_sha": "40400f921a4b237e9970e56afb241668d97b006e"
+    },
+    {
+      "original_row": 29281,
+      "row_id": "batch-623.md:f30afcac5330:781",
+      "lesson": "L2480",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2480:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-623.md",
+      "source_lines": [
+        781,
+        795
+      ],
+      "site_applied": false,
+      "source_blob_sha": "40400f921a4b237e9970e56afb241668d97b006e"
+    },
+    {
+      "original_row": 20112,
+      "row_id": "batch-499.md:fa36a93232a6:164",
+      "lesson": "L1724",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1724:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-499.md",
+      "source_lines": [
+        164,
+        168
+      ],
+      "site_applied": false,
+      "source_blob_sha": "59d84c1e2f11a747df7f8e22c473fb19844a40ad"
+    },
+    {
+      "original_row": 21342,
+      "row_id": "batch-515.md:6cdc5f3fa8a8:83",
+      "lesson": "L1790",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1790:7"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-515.md",
+      "source_lines": [
+        83,
+        89
+      ],
+      "site_applied": false,
+      "source_blob_sha": "cd2761d1a0c4331d42d6490747cdd8ec2d206bb4"
+    },
+    {
+      "original_row": 21936,
+      "row_id": "batch-524.md:c616c7001600:948",
+      "lesson": "L1833",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1833:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-524.md",
+      "source_lines": [
+        948,
+        961
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f2b2f1461928519e7d3d4c8859197808f2634e70"
+    },
+    {
+      "original_row": 23454,
+      "row_id": "batch-548.md:16f78e2a8595:866",
+      "lesson": "L1936",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1936:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-548.md",
+      "source_lines": [
+        866,
+        877
+      ],
+      "site_applied": false,
+      "source_blob_sha": "60cccb82835cf6ee5bc2e536d860fc165da8250c"
+    },
+    {
+      "original_row": 23599,
+      "row_id": "batch-550.md:75a8bf4fab05:481",
+      "lesson": "L1942",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1942:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-550.md",
+      "source_lines": [
+        481,
+        494
+      ],
+      "site_applied": false,
+      "source_blob_sha": "9b61a953e1ec9911d74b865eccd577528d9a3af8"
+    },
+    {
+      "original_row": 24261,
+      "row_id": "batch-556.md:66731d98d759:886",
+      "lesson": "L1968",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1968:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-556.md",
+      "source_lines": [
+        886,
+        897
+      ],
+      "site_applied": false,
+      "source_blob_sha": "92489b6777e891775ef69e3d4264ea77f85fb838"
+    },
+    {
+      "original_row": 24536,
+      "row_id": "batch-559.md:cc6f3aa738cc:787",
+      "lesson": "L1983",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1983:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-559.md",
+      "source_lines": [
+        787,
+        800
+      ],
+      "site_applied": false,
+      "source_blob_sha": "61fb4a21c4735d98845a5fa9723f9810267dd66c"
+    },
+    {
+      "original_row": 25314,
+      "row_id": "batch-567.md:d88370e70f25:262",
+      "lesson": "L2013",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2013:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-567.md",
+      "source_lines": [
+        262,
+        281
+      ],
+      "site_applied": false,
+      "source_blob_sha": "d87c964c96983858d870f9f604dfcbf084f7a2a8"
+    },
+    {
+      "original_row": 25613,
+      "row_id": "batch-570.md:0a7e67d2ce2e:982",
+      "lesson": "L2027",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L2027:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-570.md",
+      "source_lines": [
+        982,
+        1001
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4236cc32af82f0b431d76a172d00a4ab2751c57a"
+    },
+    {
+      "original_row": 10973,
+      "row_id": "batch-370.md:18a993872984:244",
+      "lesson": "L1207",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1207:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-370.md",
+      "source_lines": [
+        244,
+        252
+      ],
+      "site_applied": false,
+      "source_blob_sha": "82483a5eadf02efbb6d38398fd05c30e391aa422"
+    },
+    {
+      "original_row": 11745,
+      "row_id": "batch-399.md:382d923f83b9:41",
+      "lesson": "L1322",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1322:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-399.md",
+      "source_lines": [
+        41,
+        48
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bd54cff05f19c2a7b39de5d69dfbb3097858def4"
+    },
+    {
+      "original_row": 11962,
+      "row_id": "batch-406.md:3d7ef1154521:168",
+      "lesson": "L1351",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1351:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-406.md",
+      "source_lines": [
+        168,
+        175
+      ],
+      "site_applied": false,
+      "source_blob_sha": "31795837d5ed93e832aa35f1f76f654015007e94"
+    },
+    {
+      "original_row": 12947,
+      "row_id": "batch-426-live.md:a40a96186386:15",
+      "lesson": "L1431",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1431:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-426-live.md",
+      "source_lines": [
+        15,
+        20
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3b8cdebf42b2ce760d4c60c16529a0787c3699d8"
+    },
+    {
+      "original_row": 12995,
+      "row_id": "batch-426.md:506ad64daa89:340",
+      "lesson": "L1431",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1431:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-426.md",
+      "source_lines": [
+        340,
+        346
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6823b9793f7839db28ba5a1179a8149e869c4519"
+    },
+    {
+      "original_row": 13012,
+      "row_id": "batch-426.md:506ad64daa89:484",
+      "lesson": "L1432",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1432:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-426.md",
+      "source_lines": [
+        484,
+        490
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6823b9793f7839db28ba5a1179a8149e869c4519"
+    },
+    {
+      "original_row": 13013,
+      "row_id": "batch-426.md:506ad64daa89:491",
+      "lesson": "L1432",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1432:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-426.md",
+      "source_lines": [
+        491,
+        497
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6823b9793f7839db28ba5a1179a8149e869c4519"
+    },
+    {
+      "original_row": 13062,
+      "row_id": "batch-427.md:882a61f520ad:331",
+      "lesson": "L1435",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1435:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-427.md",
+      "source_lines": [
+        331,
+        337
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6359bb15322925c2dc96e85346309fc4d269935e"
+    },
+    {
+      "original_row": 14335,
+      "row_id": "batch-436-live.md:3fe32043801d:209",
+      "lesson": "L1471",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1471:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-436-live.md",
+      "source_lines": [
+        209,
+        215
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2ab527eb935d3c48191702191cfad953cfb2a3e5"
+    },
+    {
+      "original_row": 14657,
+      "row_id": "batch-438-live.md:2f1fc1d11f1f:668",
+      "lesson": "L1481",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1481:4"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-438-live.md",
+      "source_lines": [
+        668,
+        674
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6fce94e4bf01dc06f2007d731a81a5d620c37de2"
+    },
+    {
+      "original_row": 14701,
+      "row_id": "batch-439-live.md:705d6c8fe2bf:119",
+      "lesson": "L1483",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1483:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-439-live.md",
+      "source_lines": [
+        119,
+        125
+      ],
+      "site_applied": false,
+      "source_blob_sha": "085df93b4a44c3b1a924edff5c0fbfd00da197a2"
+    },
+    {
+      "original_row": 14872,
+      "row_id": "batch-440-live.md:565821d9f5b7:743",
+      "lesson": "L1490",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1490:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-440-live.md",
+      "source_lines": [
+        743,
+        749
+      ],
+      "site_applied": false,
+      "source_blob_sha": "01c9a7ea970011d8869e145bf60c9cea995d3e30"
+    },
+    {
+      "original_row": 14873,
+      "row_id": "batch-440-live.md:565821d9f5b7:750",
+      "lesson": "L1490",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1490:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-440-live.md",
+      "source_lines": [
+        750,
+        763
+      ],
+      "site_applied": false,
+      "source_blob_sha": "01c9a7ea970011d8869e145bf60c9cea995d3e30"
+    },
+    {
+      "original_row": 15182,
+      "row_id": "batch-443-live.md:81707d6215a4:772",
+      "lesson": "L1502",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1502:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-443-live.md",
+      "source_lines": [
+        772,
+        784
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b6a84da8f848748d4e3fc3ac206af2cec03ce86a"
+    },
+    {
+      "original_row": 15276,
+      "row_id": "batch-444-live.md:99fe6cff378a:750",
+      "lesson": "L1505",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1505:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-444-live.md",
+      "source_lines": [
+        750,
+        758
+      ],
+      "site_applied": false,
+      "source_blob_sha": "72df77114bcd3bb0798fd698560a533ef8480b9b"
+    },
+    {
+      "original_row": 16892,
+      "row_id": "batch-460-live.md:13589fc04380:202",
+      "lesson": "L1567",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1567:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-460-live.md",
+      "source_lines": [
+        202,
+        212
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f1ac572ec0db53b9ffe61411d3ff00f6706db87f"
+    },
+    {
+      "original_row": 17947,
+      "row_id": "batch-473-live.md:916ca17c246b:746",
+      "lesson": "L1621",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1621:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-473-live.md",
+      "source_lines": [
+        746,
+        754
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f8b91809c6a3b1fc3653b2c2ffcb7b381c111c32"
+    },
+    {
+      "original_row": 5611,
+      "row_id": "batch-308.md:f7f84fabcbeb:63",
+      "lesson": "L952",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L952:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-308.md",
+      "source_lines": [
+        63,
+        70
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f97bd2f8a8f4f9e1c5bf62d3349f7656eaebf9da"
+    },
+    {
+      "original_row": 5782,
+      "row_id": "batch-310.md:859f3a1da4e7:247",
+      "lesson": "L961",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L961:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-310.md",
+      "source_lines": [
+        247,
+        254
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b9fb5baf812e2298cb925065d3cff88f2788ada9"
+    },
+    {
+      "original_row": 6085,
+      "row_id": "batch-314.md:51c79a3c6a71:374",
+      "lesson": "L978",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L978:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-314.md",
+      "source_lines": [
+        374,
+        382
+      ],
+      "site_applied": false,
+      "source_blob_sha": "40acb344f6ff0be05651cd85209fbfea69fbbad2"
+    },
+    {
+      "original_row": 6403,
+      "row_id": "batch-316.md:f1b036dac4ad:885",
+      "lesson": "L987",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L987:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-316.md",
+      "source_lines": [
+        885,
+        893
+      ],
+      "site_applied": false,
+      "source_blob_sha": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681"
+    },
+    {
+      "original_row": 6482,
+      "row_id": "batch-317.md:59c34a285b20:433",
+      "lesson": "L990",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L990:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-317.md",
+      "source_lines": [
+        433,
+        441
+      ],
+      "site_applied": false,
+      "source_blob_sha": "3901cd5f1cc27daac3153ebb9ee64ec479d03687"
+    },
+    {
+      "original_row": 6728,
+      "row_id": "batch-319.md:388e222bdd3e:680",
+      "lesson": "L999",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L999:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-319.md",
+      "source_lines": [
+        680,
+        688
+      ],
+      "site_applied": false,
+      "source_blob_sha": "bebe8c4e21df6768916f446e7e6521a185e88f57"
+    },
+    {
+      "original_row": 7149,
+      "row_id": "batch-323.md:a8eacdef8721:605",
+      "lesson": "L1014",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1014:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-323.md",
+      "source_lines": [
+        605,
+        613
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7605d0cc8a8f93be99b1ab14fd9455b5c40ccdaf"
+    },
+    {
+      "original_row": 7651,
+      "row_id": "batch-329.md:a7cc912c30f3:58",
+      "lesson": "L1036",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1036:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-329.md",
+      "source_lines": [
+        58,
+        66
+      ],
+      "site_applied": false,
+      "source_blob_sha": "b52b681795fff26accfe0842fc2832b1f33d4970"
+    },
+    {
+      "original_row": 8286,
+      "row_id": "batch-335.md:1e244a7aca33:186",
+      "lesson": "L1061",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1061:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-335.md",
+      "source_lines": [
+        186,
+        194
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b"
+    },
+    {
+      "original_row": 8505,
+      "row_id": "batch-337.md:535856b33eac:67",
+      "lesson": "L1069",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1069:1"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-337.md",
+      "source_lines": [
+        67,
+        75
+      ],
+      "site_applied": false,
+      "source_blob_sha": "f5b94660568758930d9aaf16218bd3a4617b18da"
+    },
+    {
+      "original_row": 9489,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:297",
+      "lesson": "L1127",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1127:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-350.md",
+      "source_lines": [
+        297,
+        305
+      ],
+      "site_applied": false,
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292"
+    },
+    {
+      "original_row": 9776,
+      "row_id": "batch-353.md:aae157444940:472",
+      "lesson": "L1141",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1141:3"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-353.md",
+      "source_lines": [
+        472,
+        480
+      ],
+      "site_applied": false,
+      "source_blob_sha": "a4dba5fca476f2e429ac47ab8c089432886472db"
+    },
+    {
+      "original_row": 9950,
+      "row_id": "batch-355.md:49782f317dc3:381",
+      "lesson": "L1148",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1148:0"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-355.md",
+      "source_lines": [
+        381,
+        389
+      ],
+      "site_applied": false,
+      "source_blob_sha": "81acda2216642f980a918d6f69511edd968dbd80"
+    },
+    {
+      "original_row": 14782,
+      "row_id": "batch-439-live.md:705d6c8fe2bf:752",
+      "lesson": "L1486",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1486:2"
+      ],
+      "evidence": "The report requests source attribution only. All explicitly named hidden cards resolved to unique source excerpts with >=98% normalized full-text coverage, verified literal source coordinates, remain hidden. No publication.",
+      "source_report": "batch-439-live.md",
+      "source_lines": [
+        752,
+        762
+      ],
+      "site_applied": false,
+      "source_blob_sha": "085df93b4a44c3b1a924edff5c0fbfd00da197a2"
+    }
+  ],
+  "site_applied": false
+}

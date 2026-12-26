@@ -1,0 +1,367 @@
+{
+  "stage": 64,
+  "parts": [
+    {
+      "file": "hidden-rehome-stage64-part01.json",
+      "cards": 25,
+      "commit": "9b77c1742387e368ff1c46d15bd8cd76d354ce53",
+      "blob_sha": "5edb136aeefe184e4056a74d38ca839fdf362c2d"
+    },
+    {
+      "file": "hidden-rehome-stage64-part02.json",
+      "cards": 25,
+      "commit": "54f5e17623a04fc8d3046daf6bad07766013add2",
+      "blob_sha": "1dfda90b93db31a5fc03ddcb24b81f39bb4a67a2"
+    },
+    {
+      "file": "hidden-rehome-stage64-part03.json",
+      "cards": 25,
+      "commit": "79030996151e13d3a9a5c1d20c7b0170c2a451a0",
+      "blob_sha": "61af329241d5c0ba744c4daba4934bc19658a945"
+    },
+    {
+      "file": "hidden-rehome-stage64-part04.json",
+      "cards": 23,
+      "commit": "0ed817347dabe78f170900ebf81ff78767fdda36",
+      "blob_sha": "c380deeaa56a30b6e5f9e6dbbd87c45ca5c24314"
+    }
+  ],
+  "validation": {
+    "cards": 98,
+    "lessons": 177,
+    "card_count_before": 828,
+    "card_count_after": 828,
+    "approved_unchanged": 317,
+    "source_rows_fully_resolved": 14,
+    "source_rows_with_partial_provenance": 81,
+    "exact_target_anchors": true,
+    "independent_body_corrections": 1
+  },
+  "rows": [
+    {
+      "original_row": 3764,
+      "row_id": "batch-235.md:5db540d8c107:63",
+      "lesson": "L652",
+      "source_lesson": "L784",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L652:1",
+      "evidence": "Wrong attribution replaced by unique source L784; recut from complete explanatory sentence, excludes corrupt leading hadith fragment and dangling transition, remains hidden.",
+      "source_report": "batch-235.md",
+      "source_lines": [
+        63,
+        70
+      ],
+      "source_blob_sha": "bad2b3376f424bc1914a5ec8e006ffcafe504b6d",
+      "site_applied": false
+    },
+    {
+      "original_row": 3899,
+      "row_id": "batch-243.md:f9f1899690ed:64",
+      "lesson": "L685",
+      "source_lesson": "L824",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L685:1",
+      "evidence": "Retain complete first Quran quotation and its explanation; exclude damaged second repetition and following incomplete hadith instead of joining commentary into Quran.",
+      "source_report": "batch-243.md",
+      "source_lines": [
+        64,
+        71
+      ],
+      "source_blob_sha": "bf2a6af11697737a454a8dcc65c591ce7b761efa",
+      "site_applied": false
+    },
+    {
+      "original_row": 3970,
+      "row_id": "batch-247.md:4bd39e7f4e87:120",
+      "lesson": "L702",
+      "source_lesson": "L2465",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L702:1",
+      "evidence": "Original source matches both parts, but next paragraph is on another context; separate them by retaining only question, explicitly titled as question, not answer.",
+      "source_report": "batch-247.md",
+      "source_lines": [
+        120,
+        129
+      ],
+      "source_blob_sha": "60a6636d05eb85b08a99ebf6be797d709907f5c3",
+      "site_applied": false
+    },
+    {
+      "original_row": 11144,
+      "row_id": "batch-374.md:ed3112bd6c84:169",
+      "lesson": "L1225",
+      "source_lesson": "L978",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1225:1",
+      "evidence": "Start with family thesis rather than alien opening verse fragment; restore exact conditional answer from next paragraph.",
+      "source_report": "batch-374.md",
+      "source_lines": [
+        169,
+        175
+      ],
+      "source_blob_sha": "6c3b3ba3f727ad723146078271f37f8e1265bb8d",
+      "site_applied": false
+    },
+    {
+      "original_row": 11173,
+      "row_id": "batch-375.md:3fb1018bcb1b:176",
+      "lesson": "L1229",
+      "source_lesson": "L1038",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1229:2",
+      "evidence": "Actual source paragraph contains all three exact verse references and clean complete quotation النساء:27. Preserve text as current source.",
+      "source_report": "batch-375.md",
+      "source_lines": [
+        176,
+        182
+      ],
+      "source_blob_sha": "cec19255244c7fa9d2838666bb7d50c7082f841c",
+      "site_applied": false
+    },
+    {
+      "original_row": 11881,
+      "row_id": "batch-404.md:5ca7d4132233:276",
+      "lesson": "L1344",
+      "source_lesson": "L1951",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1344:2",
+      "evidence": "Restore first verse complete as actually recorded (الواقعة:59), both quotations cited; preserve explanation.",
+      "source_report": "batch-404.md",
+      "source_lines": [
+        276,
+        283
+      ],
+      "source_blob_sha": "a4aa045e7d498664563aa2787aa3a4a2cad4b568",
+      "site_applied": false
+    },
+    {
+      "original_row": 11928,
+      "row_id": "batch-405.md:db4d53d8569f:294",
+      "lesson": "L1348",
+      "source_lesson": "L388",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1348:3",
+      "evidence": "Recovered unique source; correct mistaken Quran span and reference from explicit report (النحل:21), separate قال الله as prose.",
+      "source_report": "batch-405.md",
+      "source_lines": [
+        294,
+        301
+      ],
+      "source_blob_sha": "a679ccf413a679bb63014636c7dde9822af4b2bd",
+      "site_applied": false
+    },
+    {
+      "original_row": 12148,
+      "row_id": "batch-409.md:97559b6833f9:338",
+      "lesson": "L1364",
+      "source_lesson": "L2401",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1364:2",
+      "evidence": "Actual next sentence explicitly names Yunus and explains repeated term. Extend excerpt just to that context.",
+      "source_report": "batch-409.md",
+      "source_lines": [
+        338,
+        345
+      ],
+      "source_blob_sha": "a74ee5c1eb23109e0b11d8b24f75dd328f2445c1",
+      "site_applied": false
+    },
+    {
+      "original_row": 12305,
+      "row_id": "batch-412.md:0d4d05398e7a:264",
+      "lesson": "L1376",
+      "source_lesson": "L1818",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1376:0",
+      "evidence": "Source explicitly explains طه:120; title accurately identifies subject without falsely promising exposure of nakedness.",
+      "source_report": "batch-412.md",
+      "source_lines": [
+        264,
+        271
+      ],
+      "source_blob_sha": "cdf554f2bbcd0add09357e1bbb7c052dff04172a",
+      "site_applied": false
+    },
+    {
+      "original_row": 12554,
+      "row_id": "batch-417.md:c059666fe68b:333",
+      "lesson": "L1396",
+      "source_lesson": "L2426",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1396:4",
+      "evidence": "Limit to connected discussion of denial of resurrection at الإسراء:49, exclude unrelated succeeding benefits heading and verse 40 as report directs.",
+      "source_report": "batch-417.md",
+      "source_lines": [
+        333,
+        342
+      ],
+      "source_blob_sha": "a894c5f1b6b10fd0cb2632e1de8d82207dacc0ba",
+      "site_applied": false
+    },
+    {
+      "original_row": 12737,
+      "row_id": "batch-422-live.md:b1d8ae4424ab:131",
+      "lesson": "L1416",
+      "source_lesson": "L1519",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1416:3",
+      "evidence": "Restore complete quoted opening from Naml 60 with citation, preserve local commentary before next incomplete transition.",
+      "source_report": "batch-422-live.md",
+      "source_lines": [
+        131,
+        139
+      ],
+      "source_blob_sha": "5e2d96b896c786ca7f20571d9140bd9bbd73b12c",
+      "site_applied": false
+    },
+    {
+      "original_row": 18844,
+      "row_id": "batch-484-live.md:9873747e3d37:759",
+      "lesson": "L1664",
+      "source_lesson": "L2490",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1664:0",
+      "evidence": "Verified exact source on naming Surat Nuh and Yunus, not bodily testimony; correct misleading title and include complete source explanation.",
+      "source_report": "batch-484-live.md",
+      "source_lines": [
+        759,
+        763
+      ],
+      "source_blob_sha": "cd3e69191432082b4a7770457f531501435d9444",
+      "site_applied": false
+    },
+    {
+      "original_row": 24485,
+      "row_id": "batch-559.md:cc6f3aa738cc:123",
+      "lesson": "L1981",
+      "source_lesson": "L1579",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L1981:2",
+      "evidence": "Recover the actual conclusion of Ibn Mas'ud incident from consecutive source paragraphs, no invented words.",
+      "source_report": "batch-559.md",
+      "source_lines": [
+        123,
+        136
+      ],
+      "source_blob_sha": "61fb4a21c4735d98845a5fa9723f9810267dd66c",
+      "site_applied": false
+    },
+    {
+      "original_row": 25059,
+      "row_id": "batch-564.md:fd9bb54a8f83:759",
+      "lesson": "L2003",
+      "source_lesson": "L1065",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_key": "L2003:1",
+      "evidence": "Original title falsely suggests loyalty to enemies. Exact source identifies discussion of Mu'adh; remove fragment of prior context, use descriptive title and complete adjacent explanation.",
+      "source_report": "batch-564.md",
+      "source_lines": [
+        759,
+        770
+      ],
+      "source_blob_sha": "bfbe434f544a637045510751983444454262a9dd",
+      "site_applied": false
+    }
+  ],
+  "partial_source_rows": [
+    11905,
+    12178,
+    12441,
+    12605,
+    12606,
+    12616,
+    13076,
+    14164,
+    18193,
+    18388,
+    18413,
+    21184,
+    23577,
+    24134,
+    24235,
+    24262,
+    24322,
+    24376,
+    24536,
+    11524,
+    11558,
+    11572,
+    11573,
+    11574,
+    15160,
+    18272,
+    18323,
+    18348,
+    18357,
+    18450,
+    19554,
+    21059,
+    21060,
+    21142,
+    22829,
+    23453,
+    23507,
+    24793,
+    24944,
+    24964,
+    25086,
+    32745,
+    19104,
+    19166,
+    19198,
+    19356,
+    19485,
+    19880,
+    20368,
+    10489,
+    28359,
+    37028,
+    18152,
+    22870,
+    4378,
+    12852,
+    15138,
+    16092,
+    16624,
+    18053,
+    20627,
+    20819,
+    22857,
+    22940,
+    22981,
+    25085,
+    32749,
+    18692,
+    18777,
+    18955,
+    19165,
+    19576,
+    19729,
+    19754,
+    20907,
+    20975,
+    4198,
+    4276,
+    4956,
+    5169,
+    11370
+  ],
+  "independent_text_repairs": [
+    {
+      "lesson": "L388",
+      "layer": "l",
+      "path": [
+        "sec",
+        0,
+        1
+      ],
+      "base_blob_sha": "9f0f1c4518d743fb8d36bd8e4c30c40bdcef73c9",
+      "old": "قال ﴿ٱللَّهُ ۚ وَمَا يَشْعُرُونَ أَيَّانَ يُبْعَثُونَ﴾ [النمل: 65]",
+      "new": "قال الله: ﴿وَمَا يَشْعُرُونَ أَيَّانَ يُبْعَثُونَ﴾ [النحل: 21]",
+      "precondition": "current_or_rebased_exact_substring",
+      "reason": "Same wrong quote exists in source body; exact contextual fix, independently tracked."
+    }
+  ],
+  "release_gate": "Apply relocation after preceding index-based operations, locate exact archived original by object identity, preserve hidden state, remove old association and append target in one transaction, regenerate metadata/indexes, no publication of hidden cards. Rebase against all previous plans.",
+  "site_applied": false
+}

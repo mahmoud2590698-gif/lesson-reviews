@@ -1,0 +1,242 @@
+{
+  "stage": 102,
+  "rows": [
+    {
+      "original_row": 8822,
+      "row_id": "batch-342.md:1d4e7f021112:395",
+      "lesson": "L1091",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1091:1"
+      ],
+      "evidence": "Verified source passage and full explicitly requested Yusuf witness; restored punctuation only, hidden.",
+      "source_report": "batch-342.md",
+      "source_lines": [
+        395,
+        405
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 8840,
+      "row_id": "batch-342.md:1d4e7f021112:535",
+      "lesson": "L1092",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1092:3"
+      ],
+      "evidence": "Exact source paragraph and following explanation, removed isolated stray diacritic specified in report; hidden retained.",
+      "source_report": "batch-342.md",
+      "source_lines": [
+        535,
+        543
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 6199,
+      "row_id": "batch-315.md:ac5a55f157e4:452",
+      "lesson": "L981",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L981:2"
+      ],
+      "evidence": "Exact source sentence and Najm citation; only report-specified punctuation, no change in quoted words.",
+      "source_report": "batch-315.md",
+      "source_lines": [
+        452,
+        460
+      ],
+      "site_applied": false
+    },
+    {
+      "original_row": 6404,
+      "row_id": "batch-316.md:f1b036dac4ad:894",
+      "lesson": "L987",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L987:2"
+      ],
+      "evidence": "Restored complete preceding Quran witness with its citation and independent conclusion from actual source.",
+      "source_report": "batch-316.md",
+      "source_lines": [
+        894,
+        902
+      ],
+      "site_applied": false
+    }
+  ],
+  "plans": [
+    {
+      "original_lesson": "L1091",
+      "original_card_index": 1,
+      "original_lesson_blob_sha": "cce19fb0b30c2e283f915a92b5b646f26d40e34c",
+      "original_card": {
+        "t": "سلسلة وقفات مع آيات من القرآن الكريم -وقفات مع سورة الفاتحة جزء2 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "مراتب كيد الشيطان",
+        "q": "وقد قال هذا إبليس: ﴿فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ﴾ (ص: 82-83)، ولذلك الكريم يوسف عليه السلام سلَّمه الله من الفتنة، لماذا قال: ﴿كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ﴾ (يوسف: 24) لماذا\n\n﴿إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ﴾ (يوسف: 24) عليه الصلاة والسلام.",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "ما اجمل ان تعيش علي هذا المقصود وانت في حياتك وانت في ذهابك وايابك، وفي حلك وترحالك في رمضان، وفي غير رمضان في المسجد، وفي خارج المسجد في البيت، وفي العمل في كل احوالك تستشعر انك تسعي تجاه رضا الله.",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1412",
+      "target_lesson_blob_sha": "df537b9ebe593b019438f47f450dcd0a055d43d1",
+      "target_title_html_blob_sha": "ecd55ff95bb2c22bc18d09ec88361c5900d2ee0e",
+      "target_card": {
+        "t": "وقفات مع قوله تعالى: يا أيها الذين آمنوا ادخلوا في السلم كافة",
+        "h": "مراتب كيد الشيطان",
+        "q": "وقد قال هذا إبليس: ﴿فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ﴾ [ص: 82-83]، ولذلك الكريم يوسف عليه السلام سلَّمه الله من الفتنة، لماذا؟ قال: ﴿كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ﴾ [يوسف: 24] لماذا؟\n﴿إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ﴾ [يوسف: 24] عليه الصلاة والسلام.",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "وقد قال هذا إبليس: ﴿فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ إِلَّا عِبَادَكَ",
+        "sec": 4,
+        "p": 8
+      },
+      "source_paragraph": "وقد قال هذا إبليس: ﴿فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ﴾ [ص: 82-83]، ولذلك الكريم يوسف عليه السلام سلَّمه الله من الفتنة، لماذا قال: ﴿كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ﴾ [يوسف: 24] لماذا",
+      "source_match": "Unique matched source; exact original field and exact source span checked against main; row-specific excerpt and title reviewed.",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        8822
+      ],
+      "source_literal": "وقد قال هذا إبليس: ﴿فَبِعِزَّتِكَ لَأُغْوِيَنَّهُمْ أَجْمَعِينَ إِلَّا عِبَادَكَ مِنْهُمُ ٱلْمُخْلَصِينَ﴾ [ص: 82-83]، ولذلك الكريم يوسف عليه السلام سلَّمه الله من الفتنة، لماذا قال: ﴿كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ وَٱلْفَحْشَآءَ﴾ [يوسف: 24] لماذا\n﴿إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ﴾ [يوسف: 24] عليه الصلاة والسلام.",
+      "source_punctuation_repairs": [
+        [
+          "الفتنة، لماذا قال:",
+          "الفتنة، لماذا؟ قال:"
+        ],
+        [
+          " لماذا\n﴿",
+          " لماذا؟\n﴿"
+        ]
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L1092",
+      "original_card_index": 3,
+      "original_lesson_blob_sha": "c6eb675acfad805e829c4c3e4f60a7412cc19dd5",
+      "original_card": {
+        "t": "سلسلة وقفات مع آيات من القرآن الكريم -وقفات مع سورة الفاتحة جزء9 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "معنى مدهنون في الآية",
+        "q": "كما جاء في قوله ﴿وَتَضْحَكُونَ وَلَا تَبْكُونَ﴾ (النجم: 60)ْ مُدْهِنُونَ أي: تُدْهِنُونَ الْمُشْرِكِينَ تُلَايِنُونَهُمْ فلأجل ذلك تكذبون بهذا القرآن، ولا تستجيبون للنبي عليه الصلاة والسلام، ﴿أَفَبِهَـٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ﴾ (الواقعة: 81).",
+        "status": "hidden",
+        "cat": "التفسير وعلوم القرآن",
+        "a": "ولذلك يقولون: سرط الأكلَ، أي: ابتلعه بسرعة",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1954",
+      "target_lesson_blob_sha": "dbc436b5deb8642694192916287e493734e37827",
+      "target_title_html_blob_sha": "b6969cfa50ba9d68b8a916789fad3780c176e346",
+      "target_card": {
+        "t": "تفسير سورة الواقعة جزء 9 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "معنى مدهنون في الآية",
+        "q": "كما جاء في قوله ﴿وَتَضْحَكُونَ وَلَا تَبْكُونَ﴾ [النجم: 60] مُدْهِنُونَ أي: تُدْهِنُونَ الْمُشْرِكِينَ تُلَايِنُونَهُمْ\nفلأجل ذلك تكذبون بهذا القرآن، ولا تستجيبون للنبي عليه الصلاة والسلام، ﴿أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ﴾ [الواقعة: 81]",
+        "status": "hidden",
+        "cat": "التفسير وعلوم القرآن",
+        "a": "كما جاء في قوله ﴿وَتَضْحَكُونَ وَلَا تَبْكُونَ﴾ [النجم: 60]ْ",
+        "sec": 0,
+        "p": 4
+      },
+      "source_paragraph": "كما جاء في قوله ﴿وَتَضْحَكُونَ وَلَا تَبْكُونَ﴾ [النجم: 60]ْ مُدْهِنُونَ أي: تُدْهِنُونَ الْمُشْرِكِينَ تُلَايِنُونَهُمْ",
+      "source_match": "Unique matched source; exact original field and exact source span checked against main; row-specific excerpt and title reviewed.",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        8840
+      ],
+      "source_literal": "كما جاء في قوله ﴿وَتَضْحَكُونَ وَلَا تَبْكُونَ﴾ [النجم: 60]ْ مُدْهِنُونَ أي: تُدْهِنُونَ الْمُشْرِكِينَ تُلَايِنُونَهُمْ\nفلأجل ذلك تكذبون بهذا القرآن، ولا تستجيبون للنبي عليه الصلاة والسلام، ﴿أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ﴾ [الواقعة: 81]",
+      "source_punctuation_repairs": [
+        [
+          "[النجم: 60]ْ",
+          "[النجم: 60]"
+        ]
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L981",
+      "original_card_index": 2,
+      "original_lesson_blob_sha": "52bdf7e76afd64e3937fb96b580ab580e9744865",
+      "original_card": {
+        "t": "لماذا نكره الشيعه ؟",
+        "h": "صحف موسى وإبراهيم",
+        "q": "وفيها. كذلك عظات ونصائح هي. كذلك مسجلة في الكتب السابقة ﴿أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ وَأَن لَّيْسَ لِلْإِنسَـٰنِ إِلَّا مَا سَعَىٰ وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ﴾ (النجم: 36-41).",
+        "status": "hidden",
+        "cat": "الخطب والمواعظ",
+        "a": "إذن وهو يتقرب بالكذب أيضًا يتقرب بالكذب",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1507",
+      "target_lesson_blob_sha": "1487e0cc419756589b2a831ab4bb02c09820ac8d",
+      "target_title_html_blob_sha": "79d7c281064e5b601c090ded6c41b0ccca2b4647",
+      "target_card": {
+        "t": "تفسير سورة النجم جزء1 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "صحف موسى وإبراهيم",
+        "q": "وفيها كذلك عظات ونصائح، هي كذلك مسجلة في الكتب السابقة ﴿أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ﴾ [النجم: 36-41]",
+        "status": "hidden",
+        "cat": "الخطب والمواعظ",
+        "a": "وفيها. كذلك عظات ونصائح هي كذلك مسجلة في الكتب",
+        "sec": 0,
+        "p": 6
+      },
+      "source_paragraph": "وفيها. كذلك عظات ونصائح هي كذلك مسجلة في الكتب السابقة ﴿أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ﴾ [النجم: 36-41]",
+      "source_match": "Unique matched source; exact original field and exact source span checked against main; row-specific excerpt and title reviewed.",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        6199
+      ],
+      "source_literal": "وفيها. كذلك عظات ونصائح هي كذلك مسجلة في الكتب السابقة ﴿أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ أَلَّا تَزِرُ وَازِرَةٌۭ وِزْرَ أُخْرَىٰ وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ وَأَنَّ سَعْيَهُۥ سَوْفَ يُرَىٰ ثُمَّ يُجْزَىٰهُ ٱلْجَزَآءَ ٱلْأَوْفَىٰ﴾ [النجم: 36-41]",
+      "source_punctuation_repairs": [
+        [
+          "وفيها. كذلك",
+          "وفيها كذلك"
+        ],
+        [
+          "عظات ونصائح هي",
+          "عظات ونصائح، هي"
+        ]
+      ],
+      "delivery_action": "move_hidden_card_to_target"
+    },
+    {
+      "original_lesson": "L987",
+      "original_card_index": 2,
+      "original_lesson_blob_sha": "6404f1a4e31b674c2cc547820f092fe1212ade07",
+      "original_card": {
+        "t": "ماذا بعد رمضان",
+        "h": "تنزيه الله في الصافات",
+        "q": "159، 160] هنا تنزيه لله سبحان الله، ولذلك في آخر السورة أيضًا ﴿سُبْحَـٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ﴾ [الصافات: 180] فهذا من مقاصد السورة.",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "فاذا اردت ان يحبك الله فواظب علي الفرائض وفعل النوافل واشكر ربك واطع الله سبحانه وتعالي فهذه علامه حب وليس الشان ان تدعي حب الله ولكن الشان يحبك الله.",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L2448",
+      "target_lesson_blob_sha": "560e0283bbd1f0a158550c74fd1b40921714c5cf",
+      "target_title_html_blob_sha": "821e9392f52a30915ce3cd858dc50805826db259",
+      "target_card": {
+        "t": "سورة الصافات",
+        "h": "تنزيه الله في الصافات",
+        "q": "ثم قال: ﴿سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ﴾ [الصافات: 159، 160] هنا تنزيه لله سبحان الله، ولذلك في آخر السورة أيضًا ﴿سُبْحَٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ﴾ [الصافات: 180] فهذا من مقاصد السورة.",
+        "status": "hidden",
+        "cat": "جماليات",
+        "a": "ثم قال: ﴿سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ إِلَّا عِبَادَ ٱللَّهِ",
+        "sec": 6,
+        "p": 4
+      },
+      "source_paragraph": "فالله سبحانه وتعالى لم يتخذ صاحبة ولا ولدًا، وتأمل التعبير القرآني ﴿وَجَعَلُوا۟﴾ [الصافات: 158] لم يبين لنا من الذين جعلوا يعني ما قال: وجعل المشركون وهو معروف، ولكن كأن المعنى وجعلوا ﴿وَمَا يَنۢبَغِى﴾ [مريم: 92] أن يجعلوا من هذا الذي يقول هذا القول، ثم قال: ﴿سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ﴾ [الصافات: 159، 160] هنا تنزيه لله سبحان الله، ولذلك في آخر السورة أيضًا ﴿سُبْحَٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ﴾ [الصافات: 180] فهذا من مقاصد السورة.",
+      "source_match": "Unique matched source; exact original field and exact source span checked against main; row-specific excerpt and title reviewed.",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        6404
+      ],
+      "source_literal": "ثم قال: ﴿سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ﴾ [الصافات: 159، 160] هنا تنزيه لله سبحان الله، ولذلك في آخر السورة أيضًا ﴿سُبْحَٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ﴾ [الصافات: 180] فهذا من مقاصد السورة.",
+      "source_punctuation_repairs": [],
+      "delivery_action": "move_hidden_card_to_target"
+    }
+  ]
+}

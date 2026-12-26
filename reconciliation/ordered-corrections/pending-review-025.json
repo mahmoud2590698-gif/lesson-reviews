@@ -1,0 +1,344 @@
+{
+  "round": "pending-review",
+  "batch": "025",
+  "base_review_head": "2a35aefca803be4a7a71cb4f26dc4ccc02345dc0",
+  "observed_utc": "2026-12-15T15:43:36.207Z",
+  "first_original_row": 1288,
+  "last_original_row": 1311,
+  "reviewed": 20,
+  "closed": 18,
+  "partial": 0,
+  "listening": 2,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1312,
+  "evidence_by_lesson": {
+    "L55": {
+      "https://drmohamedhamed.com/lesson/L55/": "6a31a62d20356df4202795df82885375992f7688bb23b3ac25d683c52f30b99a",
+      "https://drmohamedhamed.com/data/l/L55.json": "4dc181d44b99004351edc9cbd91cd8117d512c9088d99138b3c7f097b72dc31d"
+    },
+    "L56": {
+      "https://drmohamedhamed.com/lesson/L56/": "18dfbd1fbeb27df34530618861077b7f172c3b16ae9a08c6415dce7c2b0c7cb8",
+      "https://drmohamedhamed.com/data/l/L56.json": "9d4e241dcf387e12e5fbd1bbd39e9d95ed236552f142e87f2e8e74e9155676d1"
+    },
+    "L57": {
+      "https://drmohamedhamed.com/lesson/L57/": "04381f6637a253b12b9f15d106e90ab29a1d64e7e91259f5cedcd04923e79e03",
+      "https://drmohamedhamed.com/data/l/L57.json": "7e55e1af5d09abc18e7c854e5b822d849e1ed2dee0d766c23fbfcfa588e4e7ab"
+    },
+    "L58": {
+      "https://drmohamedhamed.com/lesson/L58/": "aa78f4851c4b3842af58336703898c337b536a997deb5ddd91cb9940b92442e5",
+      "https://drmohamedhamed.com/data/l/L58.json": "9cb4091f6b5f431c2124d35333135043e49621579ce76bb712426c3fe35e65a0"
+    },
+    "L59": {
+      "https://drmohamedhamed.com/lesson/L59/": "c2127a60aa216b0dec7b14a866f44bbd102c0395406e308fcf0253840af692d8",
+      "https://drmohamedhamed.com/data/l/L59.json": "442ca62cb7c124c48e642a2b6c9a4f4e071e0307351dc1711efc4ba9faa3dbfb"
+    },
+    "L60": {
+      "https://drmohamedhamed.com/lesson/L60/": "6bb519d1c2391f39ca18c67d67534b02e68ff5965078dbe24bf81fbd3b05986a",
+      "https://drmohamedhamed.com/data/l/L60.json": "1e9149096098741337b60f66a560ca0f4449da4b11141654719bd8559a3037ee"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1288,
+      "row_id": "batch-089.md:df60a932af5c:18",
+      "lesson": "L55",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 18–18",
+      "status": "listening",
+      "decision": "sec[4] والصفحة ما زالا يثبتان «يذكر له المنهيات» مع أن الشرح يصرح لاحقًا بترك ذكرها. لا يُثبت لفظ النفي في التفريغ من السياق وحده؛ سماع.",
+      "evidence_lessons": [
+        "L55"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:11a"
+      ]
+    },
+    {
+      "original_row": 1290,
+      "row_id": "batch-089.md:df60a932af5c:20",
+      "lesson": "L55",
+      "original_location": "الحاشية [7]",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "خاتمة «لئن صدق ليدخلن الجنة» منسوبة الآن لمسلم في sec[5] والحاشيتين notes[6–7]، دون دعوى الاتفاق على اللفظ.",
+      "evidence_lessons": [
+        "L55"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:12a",
+        "https://sunnah.com/bukhari:63"
+      ]
+    },
+    {
+      "original_row": 1291,
+      "row_id": "batch-089.md:df60a932af5c:21",
+      "lesson": "L55",
+      "original_location": "الحاشية [3]",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 21–22",
+      "status": "closed_no_new_edit",
+      "decision": "علامة الحاشية 3 في الصفحة بعد ختام «فَقَدْ أَشْرَكَ»، لا بين «أبي» و«داود»؛ notes[2] مرتبطة بعبارة الحديث.",
+      "evidence_lessons": [
+        "L55"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1292,
+      "row_id": "batch-089.md:df60a932af5c:24",
+      "lesson": "L56",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 24–24",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] والصفحة الكلام داخل تنصيص الحديث الواحد، بلا أقواس قرآنية أو إحالة النساء: 136 في داخله. بقاء الرسم العثماني في بعض الكلمات لا يعني وجود إحالة مستقلة.",
+      "evidence_lessons": [
+        "L56"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://quran.com/4/136"
+      ]
+    },
+    {
+      "original_row": 1293,
+      "row_id": "batch-089.md:df60a932af5c:25",
+      "lesson": "L56",
+      "original_location": "الحاشية [22]",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 25–25",
+      "status": "closed_no_new_edit",
+      "decision": "حاشية الشاهد المنشورة وnotes[22] تسمي النساء: 59، لا البقرة: 228؛ لا تغيير للمتن.",
+      "evidence_lessons": [
+        "L56"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/59",
+        "https://quran.com/2/228"
+      ]
+    },
+    {
+      "original_row": 1294,
+      "row_id": "batch-089.md:df60a932af5c:26",
+      "lesson": "L56",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 26–26",
+      "status": "closed_no_new_edit",
+      "decision": "notes[17] والصفحة يعزوان صيغة تكرار «أطيعوا» إلى النور: 54 وحدها؛ لا تجمع معها آل عمران: 32 تحت نفس اللفظ.",
+      "evidence_lessons": [
+        "L56"
+      ],
+      "comparison_refs": [
+        "https://quran.com/24/54",
+        "https://quran.com/3/32"
+      ]
+    },
+    {
+      "original_row": 1295,
+      "row_id": "batch-089.md:df60a932af5c:27",
+      "lesson": "L56",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-089.md، أسطر 27–29",
+      "status": "closed_no_new_edit",
+      "decision": "وصف reels[0] المعروض أصبح يصل إلى الإجابة «مصدق ومهيمن» بعد السؤال، فلا حاجة لتمديده لهذا البلاغ.",
+      "evidence_lessons": [
+        "L56"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1297,
+      "row_id": "batch-090.md:8fc017bcf3a8:6",
+      "lesson": "L57",
+      "original_location": "الحاشية [9]",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 6–6",
+      "status": "structural",
+      "decision": "تلاوة 35–36 كاملة في مواضعها قبل المثال وبعده، وnotes[8] تبيّن أن «المؤمنين» افتراض. اجعل بيان الافتراض في سطر العرض نفسه قبل اللفظ الافتراضي؛ لا تستبدل «المؤمنين» بـ«المسلمين» داخل مثال الشيخ.",
+      "evidence_lessons": [
+        "L57"
+      ],
+      "comparison_refs": [
+        "https://quran.com/51/36"
+      ]
+    },
+    {
+      "original_row": 1298,
+      "row_id": "batch-090.md:8fc017bcf3a8:7",
+      "lesson": "L57",
+      "original_location": "الحاشية [7]",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 7–7",
+      "status": "structural",
+      "decision": "الحاشية notes[6] تميّز رواية البخاري التي يجعل فيها النبي ﷺ السؤال، بينما sec[4] يعرض صياغةً بالمعنى على لسان الوفد. يميّز العرض الرواية بلفظها في الحاشية عن سرد الشرح دون نقل السؤال بين المتكلمين في التفريغ.",
+      "evidence_lessons": [
+        "L57"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:53"
+      ]
+    },
+    {
+      "original_row": 1299,
+      "row_id": "batch-090.md:8fc017bcf3a8:8",
+      "lesson": "L57",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 8–8",
+      "status": "closed_no_new_edit",
+      "decision": "جواب جبريل في خاتمة sec[5] معروض داخل تنصيص حديثي واحد بلا إحالة النساء: 136 داخله. الإحالة للنساء ظاهرة في مثال آخر من الشرح، وتبقى مستقلة.",
+      "evidence_lessons": [
+        "L57"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://quran.com/4/136"
+      ]
+    },
+    {
+      "original_row": 1300,
+      "row_id": "batch-090.md:8fc017bcf3a8:9",
+      "lesson": "L57",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 9–10",
+      "status": "listening",
+      "decision": "«ما يتعلق بهذا الماء» مثبتة في sec[5] وcards[3] والصفحة. لا تُقترح كلمة من السياق؛ يُترك تحديث البطاقة لتثبيت المنطوق أولًا.",
+      "evidence_lessons": [
+        "L57"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1301,
+      "row_id": "batch-090.md:8fc017bcf3a8:12",
+      "lesson": "L58",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 12–12",
+      "status": "structural",
+      "decision": "sec[0] لا يزال يضع عزو مسلم 105 بين أبي أيوب والترضي عنه. يُفصل الطريق الثاني عند بدء إسناده، وينقل عزوه بعد عبارة الإحالة «بمثل هذا الحديث»، بلا تغيير للسند.",
+      "evidence_lessons": [
+        "L58"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:13a",
+        "https://sunnah.com/muslim:13b"
+      ]
+    },
+    {
+      "original_row": 1303,
+      "row_id": "batch-090.md:8fc017bcf3a8:14",
+      "lesson": "L58",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 14–14",
+      "status": "closed_no_new_edit",
+      "decision": "الطريقان والشرح يميزون عمرو بن عثمان ومحمد بن عثمان؛ لا توحيد للاسم، لأنه موضع مناقشة الإسناد.",
+      "evidence_lessons": [
+        "L58"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:13a",
+        "https://sunnah.com/muslim:13b"
+      ]
+    },
+    {
+      "original_row": 1304,
+      "row_id": "batch-090.md:8fc017bcf3a8:15",
+      "lesson": "L58",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "notes[6] والشاهد المعروض يثبتان تمام قيد الصيام؛ لا يُستعاد القيد مرة ثانية في الحاشية ولا يوسّع المقتبس في المتن دون دليل.",
+      "evidence_lessons": [
+        "L58"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:142"
+      ]
+    },
+    {
+      "original_row": 1305,
+      "row_id": "batch-090.md:8fc017bcf3a8:18",
+      "lesson": "L59",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 18–18",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[1] والعرض تُغلق يمين الأعرابي عند «ولا أنقص منه»، ثم تنفصل البشارة ويبدأ بعدها السند التالي.",
+      "evidence_lessons": [
+        "L59"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:14b"
+      ]
+    },
+    {
+      "original_row": 1306,
+      "row_id": "batch-090.md:8fc017bcf3a8:19",
+      "lesson": "L59",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 19–19",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] والعرض «إن تمسك بما أمر به دخل الجنة» بالتنصيص، ثم العزو والشرح خارجه. التصحيح المبلّغ عنه موجود.",
+      "evidence_lessons": [
+        "L59"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:14a"
+      ]
+    },
+    {
+      "original_row": 1307,
+      "row_id": "batch-090.md:8fc017bcf3a8:20",
+      "lesson": "L59",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "cards[10] تصرّح في آخر وصفها بأن اللفظ مركب من طريقين وتعيّن الطريق الذي يسميه والطريق الذي فيه الزيادة. لا تعديل لهذا البلاغ ولا اعتماد عام للمرساة.",
+      "evidence_lessons": [
+        "L59"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:15a",
+        "https://sunnah.com/muslim:15b"
+      ]
+    },
+    {
+      "original_row": 1308,
+      "row_id": "batch-090.md:8fc017bcf3a8:21",
+      "lesson": "L59",
+      "original_location": "الحاشية [8]",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 21–22",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية الحالية الموافقة لعبيد الله بن موسى عن شيبان عن الأعمش تحيل إلى مسلم 15ب؛ لا يظهر فيها عزو النسائي 5540 المبلّغ عنه.",
+      "evidence_lessons": [
+        "L59"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:15b",
+        "https://sunnah.com/nasai:5540"
+      ]
+    },
+    {
+      "original_row": 1310,
+      "row_id": "batch-090.md:8fc017bcf3a8:25",
+      "lesson": "L60",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 25–25",
+      "status": "structural",
+      "decision": "sec[1] يثبت «وجبريل يعلم هذا» ثم يصرح في الجملة التالية بأن الله لم يطلع أحدًا على وقت الساعة. يُفسر مرجع «هذا» في حاشية عرض صغيرة، ولا يضاف نفي إلى كلام الشيخ.",
+      "evidence_lessons": [
+        "L60"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1311,
+      "row_id": "batch-090.md:8fc017bcf3a8:26",
+      "lesson": "L60",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 26–26",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهد في sec[2] والعرض يضم «ثقلت في السماوات والأرض» داخل الاقتباس متصلة؛ لا تعديل لهذا البلاغ.",
+      "evidence_lessons": [
+        "L60"
+      ],
+      "comparison_refs": [
+        "https://quran.com/7/187"
+      ]
+    }
+  ]
+}

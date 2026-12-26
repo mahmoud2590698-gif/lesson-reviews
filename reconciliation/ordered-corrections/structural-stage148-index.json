@@ -1,0 +1,3997 @@
+[
+  {
+    "row": 5930,
+    "lesson": "L971",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-312.md:8564a57cec0f:418",
+      "source_ledger": "pass-016-ledger.json",
+      "first_line": 418,
+      "last_line": 425,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L971",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "9bc50f7c0f4f7b7e522dae815793e898449772d2"
+      },
+      {
+        "layer": "l",
+        "lesson": "L971",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "9bc50f7c0f4f7b7e522dae815793e898449772d2"
+      },
+      {
+        "layer": "l",
+        "lesson": "L971",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "9bc50f7c0f4f7b7e522dae815793e898449772d2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L971",
+        "path": [
+          "fw",
+          2,
+          "t"
+        ],
+        "source_blob": "e2be8a0ef1ad23389878aaf81deca827a2618993"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 8692,
+    "lesson": "L1081",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-340.md:850e227eb4a0:11",
+      "source_ledger": "pass-020-ledger.json",
+      "first_line": 11,
+      "last_line": 11,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1083",
+        "path": [
+          "notes",
+          1,
+          1
+        ],
+        "source_blob": "3e6f75a531a3e4b7b6784d570c5aa25f94b5ffce"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 9288,
+    "lesson": "L1114",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-348.md:eedd03504b92:300",
+      "source_ledger": "pass-021-ledger.json",
+      "first_line": 300,
+      "last_line": 308,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1114",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "dda0a8c46e21cfd0e4eb38a08d0cfd72e3f8420b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1114",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "dda0a8c46e21cfd0e4eb38a08d0cfd72e3f8420b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1114",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "dda0a8c46e21cfd0e4eb38a08d0cfd72e3f8420b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1114",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "dda0a8c46e21cfd0e4eb38a08d0cfd72e3f8420b"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1114",
+        "path": [
+          "fw",
+          2,
+          "t"
+        ],
+        "source_blob": "64f6cccdc1f0f0b15a3194b114bb8e3293a4ade7"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 9366,
+    "lesson": "L1118",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-349.md:4845282e6d51:203",
+      "source_ledger": "pass-021-ledger.json",
+      "first_line": 203,
+      "last_line": 209,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1118",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "19a1503a1bb315b1f3f17c18d2187017ed594750"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1118",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "19a1503a1bb315b1f3f17c18d2187017ed594750"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 11201,
+    "lesson": "L1233",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-376.md:fd08d064ac50:171",
+      "source_ledger": "pass-022-ledger.json",
+      "first_line": 171,
+      "last_line": 176,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L1233",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "35b9864de39c616b64c7d21bf8315552e2227689"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 11244,
+    "lesson": "L1240",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-378.md:31be3016152d:93",
+      "source_ledger": "pass-022-ledger.json",
+      "first_line": 93,
+      "last_line": 98,
+      "repo_report_blob": null
+    },
+    "fields": [],
+    "derived_files": [
+      "publish/assets/js/library.js",
+      "publish/seo-index.json",
+      "publish/lesson/L1240/index.html"
+    ]
+  },
+  {
+    "row": 12304,
+    "lesson": "L1376",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-412.md:0d4d05398e7a:256",
+      "source_ledger": "pass-023-part-d-ledger.json",
+      "first_line": 256,
+      "last_line": 263,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L1376",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "c1062ed6a9b60057b11cc9274b2bf7d282070fc4"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12391,
+    "lesson": "L1384",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-414.md:40d9f38468bd:273",
+      "source_ledger": "pass-023-part-d-ledger.json",
+      "first_line": 273,
+      "last_line": 281,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1384",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "ff853df9e2d993623ad398614d1521b94c2bb7c7"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1384",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "ff853df9e2d993623ad398614d1521b94c2bb7c7"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1384",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "ff853df9e2d993623ad398614d1521b94c2bb7c7"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12569,
+    "lesson": "L1399",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-418-live.md:0d8d24b0f578:43",
+      "source_ledger": "pass-023-part-e-ledger.json",
+      "first_line": 43,
+      "last_line": 51,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1399",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "178deba15dc005228d32befe9367b3ad34f52874"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12612,
+    "lesson": "L1403",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-419-live.md:7b77df92f978:80",
+      "source_ledger": "pass-023-part-e-ledger.json",
+      "first_line": 80,
+      "last_line": 88,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1403",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "a1f7c43e2edf6e13a7d27bcac70284c0d4133462"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12979,
+    "lesson": "L1430",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-426.md:506ad64daa89:211",
+      "source_ledger": "pass-024-part-a-ledger.json",
+      "first_line": 211,
+      "last_line": 219,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1430",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "ca9b0db7800ec392ad9ef7e031b9b122c265bdbe"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1430",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "cc7bcb88d77d4bec7fc2f97edf583603bd29720d"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1430",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "ca9b0db7800ec392ad9ef7e031b9b122c265bdbe"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12993,
+    "lesson": "L1431",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-426.md:506ad64daa89:326",
+      "source_ledger": "pass-024-part-a-ledger.json",
+      "first_line": 326,
+      "last_line": 332,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1431",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "45c856e8380fcb0b8dcd2b0d14cc1a427893582e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 12994,
+    "lesson": "L1431",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-426.md:506ad64daa89:333",
+      "source_ledger": "pass-024-part-a-ledger.json",
+      "first_line": 333,
+      "last_line": 339,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          2,
+          "sec"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1431",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "274a8b9a83f72f90425b41dace3f88b83be517f9"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1431",
+        "path": [
+          "fw",
+          2,
+          "t"
+        ],
+        "source_blob": "45c856e8380fcb0b8dcd2b0d14cc1a427893582e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 13005,
+    "lesson": "L1432",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-426.md:506ad64daa89:433",
+      "source_ledger": "pass-024-part-a-ledger.json",
+      "first_line": 433,
+      "last_line": 439,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1432",
+        "path": [
+          "sec",
+          3,
+          0
+        ],
+        "source_blob": "cf1e34fc3eb6bb95ed8577322424508ffd7d1734"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 13451,
+    "lesson": "L1447",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-430-live.md:2b2169fded69:67",
+      "source_ledger": "pass-024-part-c-ledger.json",
+      "first_line": 67,
+      "last_line": 72,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1447",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "eb2a3a960d0fc9fe5874c91a3c9b6d24c80d1ae5"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 13624,
+    "lesson": "L1454",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-431-live.md:e606d475630c:380",
+      "source_ledger": "pass-024-part-c-ledger.json",
+      "first_line": 380,
+      "last_line": 385,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1454",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "fe1f90d8992165c55ba42a4ac32e9a464f46163a"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 13797,
+    "lesson": "L1454",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-432.md:a7f599708fda:124",
+      "source_ledger": "pass-025-part-a-ledger.json",
+      "first_line": 124,
+      "last_line": 128,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1454",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "fe1f90d8992165c55ba42a4ac32e9a464f46163a"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 14526,
+    "lesson": "L1477",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-437-live.md:80554704ba6a:630",
+      "source_ledger": "pass-025-part-b-ledger.json",
+      "first_line": 630,
+      "last_line": 637,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1477",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "f3e7827997fe91fbb2478d95c42a42e60d495ec8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 14671,
+    "lesson": "L1482",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-438-live.md:2f1fc1d11f1f:780",
+      "source_ledger": "pass-025-part-c-ledger.json",
+      "first_line": 780,
+      "last_line": 786,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1482",
+        "path": [
+          "sec",
+          3
+        ],
+        "source_blob": "e7576e67ebc45246d69d253ee85663f0de7cda2c"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 14754,
+    "lesson": "L1485",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-439-live.md:705d6c8fe2bf:530",
+      "source_ledger": "pass-025-part-c-ledger.json",
+      "first_line": 530,
+      "last_line": 538,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1485",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "3b9e4938d29b6723d0ba4126d20c8d2057782f38"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 14815,
+    "lesson": "L1488",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-440-live.md:565821d9f5b7:265",
+      "source_ledger": "pass-025-part-c-ledger.json",
+      "first_line": 265,
+      "last_line": 275,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1488",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "4bab344aa2f24b28531f755f7842954bd10ef00e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1488",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "4bab344aa2f24b28531f755f7842954bd10ef00e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 15222,
+    "lesson": "L1503",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-444-live.md:99fe6cff378a:294",
+      "source_ledger": "pass-026-part-a-ledger.json",
+      "first_line": 294,
+      "last_line": 300,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L1503",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "57f9aabd5209433534ed7a4d1b14d9badbbdf510"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 15613,
+    "lesson": "L1517",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-447-live.md:0bc7b3d5fbd2:723",
+      "source_ledger": "pass-026-part-b-ledger.json",
+      "first_line": 723,
+      "last_line": 733,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1517",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "39852ddf1f42113e674347d07b74359d909c35e8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 15708,
+    "lesson": "L1520",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-448-live.md:a57b0b20a5b5:400",
+      "source_ledger": "pass-026-part-b-ledger.json",
+      "first_line": 400,
+      "last_line": 408,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1520",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "4611a57addcf5157042fe61f1efce467897ae90d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1520",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "4611a57addcf5157042fe61f1efce467897ae90d"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16221,
+    "lesson": "L1538",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-452-live.md:85ff1e3a596e:746",
+      "source_ledger": "pass-027-part-a-ledger.json",
+      "first_line": 746,
+      "last_line": 758,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1538",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "86905b10d2393bd60bcbae2c7ffb26df3a968b92"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1538",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "86905b10d2393bd60bcbae2c7ffb26df3a968b92"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1538",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "86905b10d2393bd60bcbae2c7ffb26df3a968b92"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16670,
+    "lesson": "L1558",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-457-live.md:692b5d7707a2:657",
+      "source_ledger": "pass-027-part-b-ledger.json",
+      "first_line": 657,
+      "last_line": 667,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1558",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "f58f6ca5fcfc8f80d50fe81b244481ca6cf31241"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1558",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "f58f6ca5fcfc8f80d50fe81b244481ca6cf31241"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1558",
+        "path": [
+          "notes",
+          23
+        ],
+        "source_blob": "f58f6ca5fcfc8f80d50fe81b244481ca6cf31241"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16752,
+    "lesson": "L1561",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-458-live.md:06a558bdba80:647",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 647,
+      "last_line": 657,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1561",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "6a7514729482c3af68bba9e039c090ddae27e9a3"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16771,
+    "lesson": "L1562",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-458-live.md:06a558bdba80:823",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 823,
+      "last_line": 833,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1562",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "ad75fb5c0cd4bd874b5864b33bb796a9f021cfd8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16773,
+    "lesson": "L1562",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-458-live.md:06a558bdba80:841",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 841,
+      "last_line": 849,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1562",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "ad75fb5c0cd4bd874b5864b33bb796a9f021cfd8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16850,
+    "lesson": "L1565",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-459-live.md:0bf00640dadb:570",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 570,
+      "last_line": 580,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1565",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "20ebfb7e1c2d0a1ec321471c97641a75db24fef5"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16885,
+    "lesson": "L1567",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-460-live.md:13589fc04380:137",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 137,
+      "last_line": 149,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1567",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "8e343b428334d8bbc8cd5b6db9a9f2a83569d561"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 16996,
+    "lesson": "L1572",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-461-live.md:6f6636e4e7a7:330",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 330,
+      "last_line": 342,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1572",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "3fd618a564c8c81da9270f12d3c688a781279c5b"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 17007,
+    "lesson": "L1572",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-461-live.md:6f6636e4e7a7:429",
+      "source_ledger": "pass-028-part-a-ledger.json",
+      "first_line": 429,
+      "last_line": 441,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1572",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "3fd618a564c8c81da9270f12d3c688a781279c5b"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 17836,
+    "lesson": "L1618",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-472-live.md:6cf9ce8dbe1e:739",
+      "source_ledger": "pass-029-part-a-ledger.json",
+      "first_line": 739,
+      "last_line": 747,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1618",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "7ec623e4932921fd2ffb8f29917c7953901e526c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1618",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "7ec623e4932921fd2ffb8f29917c7953901e526c"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 17860,
+    "lesson": "L1618",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-472-live.md:6cf9ce8dbe1e:929",
+      "source_ledger": "pass-029-part-a-ledger.json",
+      "first_line": 929,
+      "last_line": 937,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1618",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "7ec623e4932921fd2ffb8f29917c7953901e526c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1618",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "7ec623e4932921fd2ffb8f29917c7953901e526c"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 18404,
+    "lesson": "L1648",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-480-live.md:ac9e9b039a35:453",
+      "source_ledger": "pass-029-part-b-ledger.json",
+      "first_line": 453,
+      "last_line": 465,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1648",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "b768397fb422cacbe6737791a63fdf6121e729e3"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1648",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "b768397fb422cacbe6737791a63fdf6121e729e3"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 18434,
+    "lesson": "L1650",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-480-live.md:ac9e9b039a35:762",
+      "source_ledger": "pass-029-part-b-ledger.json",
+      "first_line": 762,
+      "last_line": 774,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1650",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "69ab042fe9a3c26868504c99dc249d780d8ec82a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1650",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "69ab042fe9a3c26868504c99dc249d780d8ec82a"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 18438,
+    "lesson": "L1650",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-480-live.md:ac9e9b039a35:806",
+      "source_ledger": "pass-029-part-b-ledger.json",
+      "first_line": 806,
+      "last_line": 818,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1650",
+        "path": [
+          "sec",
+          2
+        ],
+        "source_blob": "69ab042fe9a3c26868504c99dc249d780d8ec82a"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 18534,
+    "lesson": "L1652",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-481-live.md:2df357578e75:517",
+      "source_ledger": "pass-029-part-c-ledger.json",
+      "first_line": 517,
+      "last_line": 521,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1652",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "6ffbd8fb6ac4614daa1ce926aaa797e0570e24b2"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1652",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "6ffbd8fb6ac4614daa1ce926aaa797e0570e24b2"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19350,
+    "lesson": "L1682",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-488-live.md:6f38a9a1d7c4:889",
+      "source_ledger": "pass-030-part-a-ledger.json",
+      "first_line": 889,
+      "last_line": 893,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1682",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "ed6e6baa45afacf17393bfcd8745720625f3aa36"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19426,
+    "lesson": "L1685",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-489-live.md:ea2a9a38cc7f:971",
+      "source_ledger": "pass-030-part-a-ledger.json",
+      "first_line": 971,
+      "last_line": 975,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1685",
+        "path": [
+          "cards",
+          0,
+          "h"
+        ],
+        "source_blob": "aaae79843aeb3cc024345de9176eec6e9e46ed18"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19467,
+    "lesson": "L1689",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-490-live.md:4b32c77db23b:326",
+      "source_ledger": "pass-030-part-a-ledger.json",
+      "first_line": 326,
+      "last_line": 330,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1689",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "4cd56ddd0d0a1c165ff64adee22b7a717f391c51"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1689",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "4cd56ddd0d0a1c165ff64adee22b7a717f391c51"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19475,
+    "lesson": "L1690",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-490-live.md:4b32c77db23b:460",
+      "source_ledger": "pass-030-part-a-ledger.json",
+      "first_line": 460,
+      "last_line": 464,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1690",
+        "path": [
+          "cards",
+          0,
+          "h"
+        ],
+        "source_blob": "951bc443e88b3a9c9881f5022fc29cb0a0ef3c65"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1690",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "951bc443e88b3a9c9881f5022fc29cb0a0ef3c65"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1690",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "951bc443e88b3a9c9881f5022fc29cb0a0ef3c65"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1690",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "951bc443e88b3a9c9881f5022fc29cb0a0ef3c65"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1690",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "9889307dff1eea8e4f813e6e6e2a46b142684e6e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19531,
+    "lesson": "L1694",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-491-live.md:ac257911e2c0:451",
+      "source_ledger": "pass-030-part-b-ledger.json",
+      "first_line": 451,
+      "last_line": 455,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1694",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "7e0d8f12d57ad253377105c21f969f94ffb42baf"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1694",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "7e0d8f12d57ad253377105c21f969f94ffb42baf"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 19818,
+    "lesson": "L1708",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-495-live.md:be708f5c04e1:276",
+      "source_ledger": "pass-030-part-b-ledger.json",
+      "first_line": 276,
+      "last_line": 280,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1708",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "b19404dfd93008e6c340f444dd8d6f5b0f4d16d5"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1708",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "b19404dfd93008e6c340f444dd8d6f5b0f4d16d5"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 20168,
+    "lesson": "L1729",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-500.md:f3f0ac438e00:236",
+      "source_ledger": "pass-031-part-a-ledger.json",
+      "first_line": 236,
+      "last_line": 310,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1729",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "8d23b6ddc233835388590fc88d991f0ce7731015"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1729",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "8d23b6ddc233835388590fc88d991f0ce7731015"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 21452,
+    "lesson": "L1797",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-516.md:d00af2d95c59:411",
+      "source_ledger": "pass-032-part-a-ledger.json",
+      "first_line": 411,
+      "last_line": 417,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1797",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "50d5bfd3430843835e5fbdd528cf6c6076ce40da"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1797",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "50d5bfd3430843835e5fbdd528cf6c6076ce40da"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1797",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "50d5bfd3430843835e5fbdd528cf6c6076ce40da"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 22029,
+    "lesson": "L1838",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-526.md:390f3371120d:139",
+      "source_ledger": "pass-032-part-b-ledger.json",
+      "first_line": 139,
+      "last_line": 156,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "sec",
+          6,
+          1
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "sec",
+          7,
+          1
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 22033,
+    "lesson": "L1838",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-526.md:390f3371120d:201",
+      "source_ledger": "pass-032-part-b-ledger.json",
+      "first_line": 201,
+      "last_line": 214,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 22034,
+    "lesson": "L1838",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-526.md:390f3371120d:215",
+      "source_ledger": "pass-032-part-b-ledger.json",
+      "first_line": 215,
+      "last_line": 228,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1838",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "759e0a408c8b44229a1532d445f0da826e5314c9"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 22425,
+    "lesson": "L1859",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-531.md:cf111045af27:183",
+      "source_ledger": "pass-033-part-a-ledger.json",
+      "first_line": 183,
+      "last_line": 196,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1859",
+        "path": [
+          "reels",
+          0,
+          1
+        ],
+        "source_blob": "898cda599b07b3866564e662860714b52cbe6ae3"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 22834,
+    "lesson": "L1886",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-537.md:ddf633f75d81:507",
+      "source_ledger": "pass-033-part-b-ledger.json",
+      "first_line": 507,
+      "last_line": 520,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1886",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "514dd1d2ade6776d9ee21fa4ea6739a4229ff72b"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 23780,
+    "lesson": "L1949",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-552.md:0ea3a8983487:456",
+      "source_ledger": "pass-033-part-c-ledger.json",
+      "first_line": 456,
+      "last_line": 467,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1949",
+        "path": [
+          "sec",
+          4,
+          0
+        ],
+        "source_blob": "2681bead57846ebf872b2a6a68c24db784af608f"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1949",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "2681bead57846ebf872b2a6a68c24db784af608f"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 24099,
+    "lesson": "L1961",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-555.md:eb4c4bc0c011:45",
+      "source_ledger": "pass-034-part-a-ledger.json",
+      "first_line": 45,
+      "last_line": 56,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1961",
+        "path": [
+          "sec",
+          1
+        ],
+        "source_blob": "996b248ae7048e9a867896116ca9670a960e0397"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 24173,
+    "lesson": "L1964",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-555.md:eb4c4bc0c011:872",
+      "source_ledger": "pass-034-part-a-ledger.json",
+      "first_line": 872,
+      "last_line": 883,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1964",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "f0b116a2a017cff6fc674a6eb1f346233d68bf1e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 24515,
+    "lesson": "L1982",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-559.md:cc6f3aa738cc:504",
+      "source_ledger": "pass-034-part-b-ledger.json",
+      "first_line": 504,
+      "last_line": 523,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          4,
+          "p"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1982",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "17b8c942bc62f05c0a201cefcee7106d071b7c3a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ]
+  },
+  {
+    "row": 24516,
+    "lesson": "L1982",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-559.md:cc6f3aa738cc:524",
+      "source_ledger": "pass-034-part-b-ledger.json",
+      "first_line": 524,
+      "last_line": 537,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          5,
+          "h"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          5,
+          "q"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          5,
+          "sec"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1982",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "17b8c942bc62f05c0a201cefcee7106d071b7c3a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ]
+  },
+  {
+    "row": 24520,
+    "lesson": "L1982",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-559.md:cc6f3aa738cc:579",
+      "source_ledger": "pass-034-part-b-ledger.json",
+      "first_line": 579,
+      "last_line": 590,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1982",
+        "path": [
+          "notes",
+          151,
+          0
+        ],
+        "source_blob": "796b1861c77f1235456c2e7370f713ac38040af6"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 24985,
+    "lesson": "L2000",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-563.md:f5ea275ee62a:937",
+      "source_ledger": "pass-034-part-c-ledger.json",
+      "first_line": 937,
+      "last_line": 952,
+      "repo_report_blob": "c531a899d773ca087b0633d66a5bea59849f33bf"
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 24992,
+    "lesson": "L2000",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-563.md:f5ea275ee62a:1041",
+      "source_ledger": "pass-034-part-c-ledger.json",
+      "first_line": 1041,
+      "last_line": 1053,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          14,
+          "q"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          14,
+          "a"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          14,
+          "sec"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2000",
+        "path": [
+          "cards",
+          14,
+          "p"
+        ],
+        "source_blob": "9e43e780283c79e66d14e7950fc04e19cde293db"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 25121,
+    "lesson": "L2006",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-565.md:98afe013fc34:417",
+      "source_ledger": "pass-034-part-c-ledger.json",
+      "first_line": 417,
+      "last_line": 447,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2006",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "cfb94e9c57e3274140a848a312a5a0b8414f39b9"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 25306,
+    "lesson": "L2013",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-567.md:d88370e70f25:129",
+      "source_ledger": "pass-034-part-c-ledger.json",
+      "first_line": 129,
+      "last_line": 152,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2013",
+        "path": [
+          "sec",
+          2
+        ],
+        "source_blob": "0700dba4cce5cd93f0c68e90515dab4c6244323a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2013",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "0700dba4cce5cd93f0c68e90515dab4c6244323a"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 25570,
+    "lesson": "L2025",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-570.md:0a7e67d2ce2e:217",
+      "source_ledger": "pass-035-part-a-ledger.json",
+      "first_line": 217,
+      "last_line": 240,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2025",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "d89722a7e8f32b903ccfbd8fd1d8ffd13f2e5038"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 25962,
+    "lesson": "L2047",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-575.md:f4b8c5a58d43:974",
+      "source_ledger": "pass-035-part-b-ledger.json",
+      "first_line": 974,
+      "last_line": 989,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2047",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "afb0879a8c7b19b46efe5c572968b4d5a8874fa3"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 26768,
+    "lesson": "L2336",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-587.md:22a43a650a50:874",
+      "source_ledger": "pass-035-part-c-ledger.json",
+      "first_line": 874,
+      "last_line": 887,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2336",
+        "path": [
+          "mf",
+          4,
+          "text"
+        ],
+        "source_blob": "f5ec3550b9f0f6896458c2260a342327501d02a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2336",
+        "path": [
+          "mf",
+          4,
+          "textLen"
+        ],
+        "source_blob": "f5ec3550b9f0f6896458c2260a342327501d02a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2336",
+        "path": [
+          "mf",
+          4,
+          "matchedText"
+        ],
+        "source_blob": "f5ec3550b9f0f6896458c2260a342327501d02a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2336",
+        "path": [
+          "mf",
+          4,
+          "highlightAnchor"
+        ],
+        "source_blob": "f5ec3550b9f0f6896458c2260a342327501d02a2"
+      }
+    ],
+    "derived_files": [
+      "publish/data/mukhtasar_fawaid.json",
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-mahawir-data.js"
+    ]
+  },
+  {
+    "row": 27373,
+    "lesson": "L2377",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-598.md:3614707b10c2:127",
+      "source_ledger": "pass-036-part-a-ledger.json",
+      "first_line": 127,
+      "last_line": 146,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          13,
+          "text"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          13,
+          "textLen"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          13,
+          "highlightAnchor"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      }
+    ],
+    "derived_files": [
+      "publish/data/mukhtasar_fawaid.json",
+      "publish/assets/js/mukhtasar-fawaid-data.js",
+      "publish/assets/js/mukhtasar-nazair-data.js"
+    ]
+  },
+  {
+    "row": 27375,
+    "lesson": "L2377",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-598.md:3614707b10c2:166",
+      "source_ledger": "pass-036-part-a-ledger.json",
+      "first_line": 166,
+      "last_line": 184,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          10,
+          "text"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          10,
+          "textLen"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          10,
+          "matchedText"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2377",
+        "path": [
+          "mf",
+          10,
+          "highlightAnchor"
+        ],
+        "source_blob": "e924f4376c27066bd88d7f13befeb49ca6dd00a2"
+      }
+    ],
+    "derived_files": [
+      "publish/data/mukhtasar_fawaid.json",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ]
+  },
+  {
+    "row": 27376,
+    "lesson": "L2377",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-598.md:3614707b10c2:185",
+      "source_ledger": "pass-036-part-a-ledger.json",
+      "first_line": 185,
+      "last_line": 207,
+      "repo_report_blob": "58f9a98d4bcd4c1b05a865e79058597001f6ac46"
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2377",
+        "path": [
+          "cards",
+          8,
+          "sec"
+        ],
+        "source_blob": "ab26b0bb044999a7cf02854e27d14caa7db7f5af"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2377",
+        "path": [
+          "cards",
+          8,
+          "p"
+        ],
+        "source_blob": "ab26b0bb044999a7cf02854e27d14caa7db7f5af"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2377",
+        "path": [
+          "cards",
+          8,
+          "a"
+        ],
+        "source_blob": "ab26b0bb044999a7cf02854e27d14caa7db7f5af"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 27401,
+    "lesson": "L2379",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-598.md:3614707b10c2:594",
+      "source_ledger": "pass-036-part-a-ledger.json",
+      "first_line": 594,
+      "last_line": 622,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          7,
+          "p"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2379",
+        "path": [
+          "cards",
+          7,
+          "a"
+        ],
+        "source_blob": "71064c710b8ef7f9e140fac876079a00e1bbaef8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 27418,
+    "lesson": "L2380",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-598.md:3614707b10c2:889",
+      "source_ledger": "pass-036-part-a-ledger.json",
+      "first_line": 889,
+      "last_line": 906,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2380",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "be5a2eb9055bfe4c82338587339249441cd1d87d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2380",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "be5a2eb9055bfe4c82338587339249441cd1d87d"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 27554,
+    "lesson": "L2389",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-601.md:e13140452304:11",
+      "source_ledger": "pass-036-part-b-ledger.json",
+      "first_line": 11,
+      "last_line": 27,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2389",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "9de733f5be3ea3ece7312651466504425000caab"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 28815,
+    "lesson": "L2457",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-618.md:ed0869d2e78e:402",
+      "source_ledger": "pass-036-part-c-ledger.json",
+      "first_line": 402,
+      "last_line": 421,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2457",
+        "path": [
+          "mf",
+          28,
+          "text"
+        ],
+        "source_blob": "6d66d16810c883dd45af23124f92103d182029ae"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2457",
+        "path": [
+          "mf",
+          28,
+          "textLen"
+        ],
+        "source_blob": "6d66d16810c883dd45af23124f92103d182029ae"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2457",
+        "path": [
+          "mf",
+          28,
+          "matchedText"
+        ],
+        "source_blob": "6d66d16810c883dd45af23124f92103d182029ae"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2457",
+        "path": [
+          "mf",
+          28,
+          "highlightAnchor"
+        ],
+        "source_blob": "6d66d16810c883dd45af23124f92103d182029ae"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2457",
+        "path": [
+          "cards",
+          7,
+          "q"
+        ],
+        "source_blob": "4368b9a8f6d9c4e688edebf035271944211a3e0a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2457",
+        "path": [
+          "cards",
+          7,
+          "a"
+        ],
+        "source_blob": "4368b9a8f6d9c4e688edebf035271944211a3e0a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2457",
+        "path": [
+          "cards",
+          7,
+          "p"
+        ],
+        "source_blob": "4368b9a8f6d9c4e688edebf035271944211a3e0a"
+      }
+    ],
+    "derived_files": [
+      "publish/data/mukhtasar_fawaid.json",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ]
+  },
+  {
+    "row": 29109,
+    "lesson": "L2471",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-621.md:a44698539330:410",
+      "source_ledger": "pass-037-part-a-ledger.json",
+      "first_line": 410,
+      "last_line": 427,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "ls",
+        "lesson": "L2471",
+        "path": [
+          "mf",
+          1,
+          "text"
+        ],
+        "source_blob": "f39f885b55978b34ed19ab6fe743f1e0138ba60e"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2471",
+        "path": [
+          "mf",
+          1,
+          "textLen"
+        ],
+        "source_blob": "f39f885b55978b34ed19ab6fe743f1e0138ba60e"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2471",
+        "path": [
+          "mf",
+          1,
+          "matchedText"
+        ],
+        "source_blob": "f39f885b55978b34ed19ab6fe743f1e0138ba60e"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2471",
+        "path": [
+          "mf",
+          1,
+          "highlightAnchor"
+        ],
+        "source_blob": "f39f885b55978b34ed19ab6fe743f1e0138ba60e"
+      }
+    ],
+    "derived_files": [
+      "publish/data/mukhtasar_fawaid.json",
+      "publish/assets/js/mukhtasar-fawaid-data.js"
+    ]
+  },
+  {
+    "row": 29361,
+    "lesson": "L2485",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-624.md:f8bd02056fea:836",
+      "source_ledger": "pass-037-part-a-ledger.json",
+      "first_line": 836,
+      "last_line": 850,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2485",
+        "path": [
+          "cards",
+          3,
+          "h"
+        ],
+        "source_blob": "13dd19b8ecc2d522ba81150a2c0dd23699e1a1e8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2485",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "13dd19b8ecc2d522ba81150a2c0dd23699e1a1e8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2485",
+        "path": [
+          "cards",
+          3,
+          "sec"
+        ],
+        "source_blob": "13dd19b8ecc2d522ba81150a2c0dd23699e1a1e8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2485",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "13dd19b8ecc2d522ba81150a2c0dd23699e1a1e8"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 30207,
+    "lesson": "L2550",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-640.md:9311947ec84c:433",
+      "source_ledger": "pass-037-part-b-ledger.json",
+      "first_line": 433,
+      "last_line": 446,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2550",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "af432101befce6270b0c009b9ec2e05aea6a42a6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2550",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "af432101befce6270b0c009b9ec2e05aea6a42a6"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 32203,
+    "lesson": "L2594",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-651.md:1a5522e31397:2678/P2682-2682",
+      "source_ledger": "pass-037-part-e-ledger.json",
+      "first_line": 2682,
+      "last_line": 2682,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2594",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "ead7bc2decd0445a27c1a12b7d5f9f1b55a42b69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2594",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "ead7bc2decd0445a27c1a12b7d5f9f1b55a42b69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2594",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "ead7bc2decd0445a27c1a12b7d5f9f1b55a42b69"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 32204,
+    "lesson": "L2594",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-651.md:1a5522e31397:2678/P2686-2686",
+      "source_ledger": "pass-037-part-e-ledger.json",
+      "first_line": 2686,
+      "last_line": 2686,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2594",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "ead7bc2decd0445a27c1a12b7d5f9f1b55a42b69"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 32217,
+    "lesson": "L2595",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-651.md:1a5522e31397:2799/P2803-2803",
+      "source_ledger": "pass-037-part-e-ledger.json",
+      "first_line": 2803,
+      "last_line": 2803,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2595",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "8a10f3cdfbce31734a68e97924771615cc068515"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2595",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "8a10f3cdfbce31734a68e97924771615cc068515"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2595",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "8a10f3cdfbce31734a68e97924771615cc068515"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 32218,
+    "lesson": "L2595",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-651.md:1a5522e31397:2799/P2807-2807",
+      "source_ledger": "pass-037-part-e-ledger.json",
+      "first_line": 2807,
+      "last_line": 2807,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2595",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "8a10f3cdfbce31734a68e97924771615cc068515"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2595",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "8a10f3cdfbce31734a68e97924771615cc068515"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 33299,
+    "lesson": "L2639",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-662.md:56a386d649a0:1621",
+      "source_ledger": "pass-037-part-f-ledger.json",
+      "first_line": 1621,
+      "last_line": 1626,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2639",
+        "path": [
+          "cards",
+          1,
+          "h"
+        ],
+        "source_blob": "fd938a398e7011cab1cbc6737c94e9dd2dfd7e10"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2639",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "fd938a398e7011cab1cbc6737c94e9dd2dfd7e10"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2639",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "fd938a398e7011cab1cbc6737c94e9dd2dfd7e10"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2639",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "fd938a398e7011cab1cbc6737c94e9dd2dfd7e10"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 33333,
+    "lesson": "L2640",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-663.md:b61feec3aba1:153",
+      "source_ledger": "pass-037-part-f-ledger.json",
+      "first_line": 153,
+      "last_line": 157,
+      "repo_report_blob": "de5dbb9fa8c50d5e181928f1b022a4aa6ee0c6ce"
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2640",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "aa62854c2bafad89f0b15038b639f84d82625fea"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2640",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "aa62854c2bafad89f0b15038b639f84d82625fea"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2640",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "aa62854c2bafad89f0b15038b639f84d82625fea"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2640",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "aa62854c2bafad89f0b15038b639f84d82625fea"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2640",
+        "path": [
+          "cards",
+          0,
+          "h"
+        ],
+        "source_blob": "aa62854c2bafad89f0b15038b639f84d82625fea"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ]
+  },
+  {
+    "row": 33500,
+    "lesson": "L2646",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-664.md:d6c12d84d12d:613",
+      "source_ledger": "pass-037-part-f-ledger.json",
+      "first_line": 613,
+      "last_line": 616,
+      "repo_report_blob": "1323cbd89ca4b5b16f87d46073cbf739806b0098"
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2646",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "e17d7b970577a0ebc6a6536b788ec871caae3ba9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2646",
+        "path": [
+          "sec",
+          2,
+          0
+        ],
+        "source_blob": "e17d7b970577a0ebc6a6536b788ec871caae3ba9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2646",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "e17d7b970577a0ebc6a6536b788ec871caae3ba9"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34002,
+    "lesson": "L2663",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-668.md:599f26f6b567:564",
+      "source_ledger": "pass-038-part-a-ledger.json",
+      "first_line": 564,
+      "last_line": 569,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2663",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "f4656f76345ac52e34a18d83ab487e44b074e576"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2663",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "f4656f76345ac52e34a18d83ab487e44b074e576"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2663",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "f4656f76345ac52e34a18d83ab487e44b074e576"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2663",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "f4656f76345ac52e34a18d83ab487e44b074e576"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2663",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "5df87db6e93a7cfe7c14a24232f486a9cbd0355f"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34160,
+    "lesson": "L2665",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-668.md:599f26f6b567:1502",
+      "source_ledger": "pass-038-part-a-ledger.json",
+      "first_line": 1502,
+      "last_line": 1507,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34165,
+    "lesson": "L2665",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-668.md:599f26f6b567:1531",
+      "source_ledger": "pass-038-part-a-ledger.json",
+      "first_line": 1531,
+      "last_line": 1536,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34174,
+    "lesson": "L2665",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-668.md:599f26f6b567:1581",
+      "source_ledger": "pass-038-part-a-ledger.json",
+      "first_line": 1581,
+      "last_line": 1586,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2665",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "ef314b5eca6391824ff3832df18e441e8f6ac342"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34678,
+    "lesson": "L2676",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-671.md:4f549ad29bcd:769",
+      "source_ledger": "pass-038-part-b-ledger.json",
+      "first_line": 769,
+      "last_line": 780,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2676",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "ba43c0804090468a72b92f6a17c457a8167a5d33"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2676",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "ba43c0804090468a72b92f6a17c457a8167a5d33"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2676",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "ba43c0804090468a72b92f6a17c457a8167a5d33"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 34679,
+    "lesson": "L2676",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-671.md:4f549ad29bcd:781",
+      "source_ledger": "pass-038-part-b-ledger.json",
+      "first_line": 781,
+      "last_line": 792,
+      "repo_report_blob": "a81f56d594183f68183629281de9c63fbd67d7b2"
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2676",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "ba43c0804090468a72b92f6a17c457a8167a5d33"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2676",
+        "path": [
+          "cards",
+          0,
+          "h"
+        ],
+        "source_blob": "ba43c0804090468a72b92f6a17c457a8167a5d33"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ]
+  },
+  {
+    "row": 35207,
+    "lesson": "L2695",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-R002.md:3a2af49c01ad:85",
+      "source_ledger": "pass-038-part-b-ledger.json",
+      "first_line": 85,
+      "last_line": 90,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2695",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "093e2d523d517be6c35cc800cb2caae5f452f941"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2695",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "093e2d523d517be6c35cc800cb2caae5f452f941"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 35701,
+    "lesson": "L2681",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-R013.md:eefb3467534a:15",
+      "source_ledger": "pass-039-part-a-ledger.json",
+      "first_line": 15,
+      "last_line": 16,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2681",
+        "path": [
+          "sec",
+          3,
+          0
+        ],
+        "source_blob": "364a24b89fb8b0f6464a1c9fcc2a1c4cc603911f"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 36938,
+    "lesson": "L1666",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-R270.md:0b9f7ad41619:23",
+      "source_ledger": "pass-039-part-b-ledger.json",
+      "first_line": 23,
+      "last_line": 26,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1666",
+        "path": [
+          "cards",
+          13,
+          "q"
+        ],
+        "source_blob": "c685579a347df15b8694c0426a821d06fe6cc0c5"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1666",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "c685579a347df15b8694c0426a821d06fe6cc0c5"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1666",
+        "path": [
+          "fw",
+          2,
+          "t"
+        ],
+        "source_blob": "511c9f3c9d275ee96ca42dc431a51fa697a56c9e"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 36988,
+    "lesson": "L2500",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "batch-R273.md:8c118540942e:19",
+      "source_ledger": "pass-039-part-b-ledger.json",
+      "first_line": 19,
+      "last_line": 19,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2500",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "f95a59609d58914527e589512bfbde555b58ef69"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2500",
+        "path": [
+          "fw",
+          1,
+          "t"
+        ],
+        "source_blob": "170b4e4d0d0f2f54a180877a25c0e7c21ff20ae8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2500",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "f95a59609d58914527e589512bfbde555b58ef69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2500",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "f95a59609d58914527e589512bfbde555b58ef69"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2500",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "f95a59609d58914527e589512bfbde555b58ef69"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2500",
+        "path": [
+          "fw",
+          2,
+          "t"
+        ],
+        "source_blob": "170b4e4d0d0f2f54a180877a25c0e7c21ff20ae8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2500",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "f95a59609d58914527e589512bfbde555b58ef69"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38058,
+    "lesson": "L2686",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR008.md:0bd20972f7a0:16/P16-17",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 16,
+      "last_line": 17,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2686",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "b0622bc24edfd415043155d3563186e3189b10a4"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2686",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "b0622bc24edfd415043155d3563186e3189b10a4"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2686",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "b0622bc24edfd415043155d3563186e3189b10a4"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38124,
+    "lesson": "L2675",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR019.md:9525b308a696:15/P15-16",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 15,
+      "last_line": 16,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2675",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "244ac33ee474467a044a4701893d6fd69f1643cd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2675",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "f2fc11e66a6e21611d9b61ba49ef86de4324c29d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2675",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "244ac33ee474467a044a4701893d6fd69f1643cd"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2675",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "244ac33ee474467a044a4701893d6fd69f1643cd"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2675",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "244ac33ee474467a044a4701893d6fd69f1643cd"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38128,
+    "lesson": "L2674",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR020.md:cc3ec3abef85:28/P28-29",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 28,
+      "last_line": 29,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2674",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "310effc43a2bb8f7617aea898373cbaae120d0ba"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2674",
+        "path": [
+          "fw",
+          0,
+          "t"
+        ],
+        "source_blob": "829bbd1874f47ccf720b7a450f7bca0ff6e0b6fa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2674",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "310effc43a2bb8f7617aea898373cbaae120d0ba"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2674",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "310effc43a2bb8f7617aea898373cbaae120d0ba"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38175,
+    "lesson": "L2662",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR032.md:ff72eec4a2d7:9/P9-12",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 9,
+      "last_line": 12,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2662",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "47bed36e4fc7005296b68744112b10eef3a98ec0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2662",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "47bed36e4fc7005296b68744112b10eef3a98ec0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2662",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "47bed36e4fc7005296b68744112b10eef3a98ec0"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38184,
+    "lesson": "L2657",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR035.md:73c31c2b7bc1:9/P9-12",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 9,
+      "last_line": 12,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2657",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "9ef7075d9a5c0203e0de810005b7126461b78d17"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2657",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "9ef7075d9a5c0203e0de810005b7126461b78d17"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2657",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "9ef7075d9a5c0203e0de810005b7126461b78d17"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38187,
+    "lesson": "L2656",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR036.md:2a867cff4d6a:9/P9-12",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 9,
+      "last_line": 12,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2656",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "6a12e9482554525df9db8ab1c0aa035dba2ebe82"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2656",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "6a12e9482554525df9db8ab1c0aa035dba2ebe82"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2656",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "6a12e9482554525df9db8ab1c0aa035dba2ebe82"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38206,
+    "lesson": "L2652",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR040.md:a50e0bd7861c:20/P20-21",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 20,
+      "last_line": 21,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2652",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "bbe25a92efd2c64f230511f2269d3bdab1e6285d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2652",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "bbe25a92efd2c64f230511f2269d3bdab1e6285d"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2652",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "bbe25a92efd2c64f230511f2269d3bdab1e6285d"
+      }
+    ],
+    "derived_files": []
+  },
+  {
+    "row": 38211,
+    "lesson": "L2651",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "historical_id": "pending-rR041.md:2f2ef9b8c7f4:13/P13-15",
+      "source_ledger": "pass-039-part-c-ledger.json",
+      "first_line": 13,
+      "last_line": 15,
+      "repo_report_blob": null
+    },
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2651",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "fa97829d2bd98159ad0358eebffcf5017a4d47ae"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2651",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "fa97829d2bd98159ad0358eebffcf5017a4d47ae"
+      },
+      {
+        "layer": "l",
+        "lesson": "L2651",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "fa97829d2bd98159ad0358eebffcf5017a4d47ae"
+      }
+    ],
+    "derived_files": []
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "round": "pending-review",
+  "batch": 28,
+  "base_review_head": "2f4a48a8bbd443807cac1861dc81d0e7fed183b5",
+  "observed_utc": "2026-12-15T17:12:30.882193+00:00",
+  "first_original_row": 1352,
+  "last_original_row": 1367,
+  "reviewed": 15,
+  "closed": 10,
+  "partial": 3,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1369,
+  "evidence_by_lesson": {
+    "L70": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L70/",
+        "sha256": "e148eb4292d659ce0b127d35b05f21ef61796add7b555ae5e1000d8d22365f08"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L70.json",
+        "sha256": "509cd90db95ed8d37908fda75d39b7c1c3d051b0abdf971c473429a33d6f8966"
+      }
+    },
+    "L71": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L71/",
+        "sha256": "5d9cc7e89c68e9f86efcb7fb1e0d0df518f09e7ec9836d506d6cbf94a4a3c630"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L71.json",
+        "sha256": "fd1c4779503e0787aa3499825c20cb931a2c71e7c0805e8cfe98eb1c45cc38ab"
+      }
+    },
+    "L72": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L72/",
+        "sha256": "ec85561ff99610310787b48a29fc6c1e3ef50088a00b2538eb682a77aebadbf1"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L72.json",
+        "sha256": "6fd18fb2207cc579245338f17799ea6cf2a2e06b7a79a7a9035ef7175b99924f"
+      }
+    },
+    "L73": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L73/",
+        "sha256": "d161615f5068281a4c067e20c5c06e30aa20be38debf50f931801461a7edcdcc"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L73.json",
+        "sha256": "7ea8a362b42831a0ff2dcda6613adcdae249c5b7b8d02bde4d7c405dd705d0b5"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1352,
+      "row_id": "batch-093.md:a2083f419da9:12",
+      "lesson": "L70",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 98](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L98): بعد التعداد الصحيح لأيام التشريق (١١–١٣)، يعيد النص حصر أربعة أيام: يذكر ١٠ و١١ و١٢، ثم يقفز إلى عرفة. الثابت من سياق الدرس أن الرابع **١٣ ذي الحجة**؛ وعرفة موضوع منفصل. [الرخصة لمن لم يجد الهدي مذكورة لاحقًا](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L100) وتُبقى. [صحيح البخاري](<https://beta.sunnah.com/bukhari%3A1997%2C%201998?utm_source=chatgpt.com>)",
+      "status": "partial",
+      "decision": "التعداد الأول في sec[4] يثبت أيام التشريق ١١–١٣، والثاني يسقط الثالث عشر ثم ينتقل إلى عرفة. يُستكمل العدد في تنبيه تحريري مستقل إن عُرض المقتطف، ولا يُدرج لفظ على لسان الشيخ بلا سماع. تبقى رخصة من لم يجد الهدي مستقلة.",
+      "evidence_lessons": [
+        "L70"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1353,
+      "row_id": "batch-093.md:a2083f419da9:13",
+      "lesson": "L70",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L80): «إنه كان» مميّزة بأقواس القرآن داخل شرح عن أبي ذر، من غير آية أو عزو، وتقطع جملة «يدّعي بعض الناس… ثَمّة خلاف». نفس الوسم موجود في النسخة الأسبق؛ المتيقّن إزالة صفة الاقتباس القرآني، لا تخمين ما قيل في التسجيل.",
+      "status": "partial",
+      "decision": "في الصفحة الحالية زال وسم القرآن عند العبارة عن أبي ذر. بقي تركيب «يدعي بعض الناس إِنَّهُۥ كَانَ ثَمَّة خلاف» مضطربًا؛ لا يُستعاد التفريغ من السياق وحده.",
+      "evidence_lessons": [
+        "L70"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1354,
+      "row_id": "batch-093.md:a2083f419da9:14",
+      "lesson": "L70",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 89](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L89): حاشية حديث إذن الزوج [11] تركب على كلمة «الحافظ»، لا على الحديث. و[الحاشية نفسها](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L131) تنتهي بـ«زاد أبو داود» ولا تذكر ما زاده: **«غير رمضان»**. القيد موجود في المتن، لكن لازم يظهر في التخريج لو اتقرأ وحده. [أبو داود 2458](https://sunnah.com/abudawud:2458)",
+      "status": "structural",
+      "decision": "الحاشية [11] الحالية تتضمن زيادة أبي داود «غَيْرَ رَمَضَانَ» فعلاً؛ لا تُكرر. ما زالت العلامة على «الحافظ» قبل الحديث: انقل العلامة إلى نهاية الاقتباس الأول الذي ينتهي عند «إلا بإذنه»، قبل التخريج، دون تغيير المتن.",
+      "evidence_lessons": [
+        "L70"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:2458"
+      ]
+    },
+    {
+      "original_row": 1355,
+      "row_id": "batch-093.md:a2083f419da9:15",
+      "lesson": "L70",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L70/index.html#L105): حاشية حديث الجمعة تفصل «مِن بين» عن «الأيام» وتسبق الاستثناء المتصل به. يُثبت النص كاملًا مع استثناء موافقة الصوم المعتاد، ثم يأتي رقم الحاشية. [صحيح مسلم](https://sunnah.com/muslim:1144)",
+      "status": "structural",
+      "decision": "الاستثناء موجود في المتن والحاشية [14]. العلامة وحدها تقطع «من بين الأيام» في sec[5]؛ توضع بعد «إلا أن يكون في صوم يصومه أحدكم»، قبل «رواه مسلم».",
+      "evidence_lessons": [
+        "L70"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1144"
+      ]
+    },
+    {
+      "original_row": 1356,
+      "row_id": "batch-093.md:a2083f419da9:18",
+      "lesson": "L71",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 71](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L71/index.html#L71): تكرر خطأ L67: «تعليقًا» تتبع قائمة فيها ابن حبان وابن خزيمة والنسائي. لكن [سطر 85](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L71/index.html#L85) ينقل عبارة ابن حجر صحيحة ويشرحها: «ذكره البخاري تعليقًا». النص الواحد فيه العزو المختل وتصحيحه. [بلوغ المرام](<https://babelmadina.com/livre/s_bulugh/79?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "افتتاح L71 يخص البخاري بالتعليق، ويفصل إسناد النسائي وتصحيح ابن خزيمة وابن حبان، والشرح يوافق هذا الفصل.",
+      "evidence_lessons": [
+        "L71"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1357,
+      "row_id": "batch-093.md:a2083f419da9:19",
+      "lesson": "L71",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 81](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L71/index.html#L81): بعد «كأن الرسول قال»، تمتد علامة الاقتباس إلى تعليل الشارح عن عمار وشرح مصطلح «له حكم الرفع». يُفصل المعنى المستنبط عن لفظ الأثر وعن شرح المصطلح، حتى لا يبدو التعليل كلامًا مرفوعًا.",
+      "status": "closed_no_new_edit",
+      "decision": "في العرض الحالي قُصر الاقتباس بعد «كأن الرسول ﷺ قال» على المثال «لا تصوموا يوم الشك». التعليل وشرح حكم الرفع خارج الاقتباس؛ تحفظ «كأن» حتى لا يبدو المثال رواية حرفية.",
+      "evidence_lessons": [
+        "L71"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1358,
+      "row_id": "batch-093.md:a2083f419da9:20",
+      "lesson": "L71",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 91](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L71/index.html#L91): روايتا البخاري ظاهرتان باللفظ نفسه «فأكملوا العدة ثلاثين»، مع أن رواية أبي هريرة فيها **«عدة شعبان»**. التمييز هنا يخدم حجة الشرح نفسها: أيّ عدة يُراد إكمالها؟ [حديث ابن عمر](https://sunnah.com/bukhari:1907) · [حديث أبي هريرة](https://sunnah.com/bukhari:1909)",
+      "status": "closed_no_new_edit",
+      "decision": "يفصل المتن بين «العدة» في الرواية الأولى و«عدة شعبان» في رواية أبي هريرة، ويعيد الفرق في الشرح. لا تعديل.",
+      "evidence_lessons": [
+        "L71"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1907",
+        "https://sunnah.com/bukhari:1909"
+      ]
+    },
+    {
+      "original_row": 1359,
+      "row_id": "batch-093.md:a2083f419da9:21",
+      "lesson": "L71",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 112](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L71/index.html#L112): «يا أيها الناس» عوملت كآية من البقرة: 21، لكنها هنا تكملة لنداء افتراضي في الشرح، بعد سؤال «مَن رأى أيضًا؟» في السطر السابق. **المطابقة اللفظية وحدها لا تجعلها اقتباسًا قرآنيًا.**",
+      "status": "closed_no_new_edit",
+      "decision": "النداء التمثيلي بعد سؤال من رأى الهلال ظاهر كشرح لا كآية؛ لا يظهر نص الآية الذي أشار إليه التقرير في الموضع الحالي.",
+      "evidence_lessons": [
+        "L71"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1360,
+      "row_id": "batch-093.md:a2083f419da9:24",
+      "lesson": "L72",
+      "original_location": "الحاشية 14",
+      "report": "1. [في النسخة الأسبق](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L72/index.html#L114) كانت يونس: 107 داخل شرح أثر ابن مسعود. [المتن الحالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L72/index.html#L105) سليم عند «من يقم الحول يصب ليلة القدر»، لكن [الحاشية 14](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L72/index.html#L141) لسه تدمج الآية في الأثر. التصحيح جزئي: يُحافظ على المتن السليم، وتُراجع الحاشية وحدها. [الأثر في صحيح مسلم](https://sunnah.com/muslim:762d)",
+      "status": "closed_no_new_edit",
+      "decision": "متن أثر ابن مسعود سليم، وحاشية [14] وخريطة عرضها الآن على الأثر لا آية يونس. لا تعديل.",
+      "evidence_lessons": [
+        "L72"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:762d"
+      ]
+    },
+    {
+      "original_row": 1361,
+      "row_id": "batch-093.md:a2083f419da9:25",
+      "lesson": "L72",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 95](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L72/index.html#L95): «وقد اعتكف في الجاهلية ثم سأل» تنقل وقوع **الاعتكاف** إلى الجاهلية، بينما الرواية تضع **النذر** فيها، ثم يأتي السؤال والأمر بالوفاء. فرق ثابت بالمصدر، مش اختلاف صياغة. [البخاري 2032](https://sunnah.com/bukhari:2032)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن الحالي يقول «وقد نذر في الجاهلية ثم سأل الرسول عن ذلك»، وهو التمييز المطلوب. لا تعديل.",
+      "evidence_lessons": [
+        "L72"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2032"
+      ]
+    },
+    {
+      "original_row": 1362,
+      "row_id": "batch-093.md:a2083f419da9:26",
+      "lesson": "L72",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 101](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L72/index.html#L101): «والسبع الأواخر تبتدئ بليلة. من رمضان إذا كان رمضان 30 يومًا» فيها سقوط رقم الليلة، ثم «وليلة ال» بعد التاسعة والعشرين. حديث الرؤيا نفسه مفهوم؛ الخلل في تفريغ شرح العد، فلا يُستكمل كلام الشيخ من الحساب وحده.",
+      "status": "listening",
+      "decision": "الفجوتان في تعداد الليالي ما زالتا ظاهرتين؛ هما من شرح العد لا من ألفاظ حديث الرؤيا، ولا يُستخرج اللفظ المنطوق من الحساب.",
+      "evidence_lessons": [
+        "L72"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1364,
+      "row_id": "batch-094.md:7301b83a9689:1/P3-3",
+      "lesson": "L74 / L75",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "يا محمود، **في L74 اتشالت آية الحج الدخيلة من شرح السحور، لكن «إثم عليه» لسه موسومة كقرآن.** وفي L75 الخطر في المعاينة: سؤال الشارح عن تكفير الكبائر ممكن يتقري كأنه حكم مقرر.",
+      "status": "non_executable_context",
+      "decision": "تمهيد عن L74 وL75، وليس بديلًا عن قرارات الصفوف المفصلة الخاصة بهما.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1365,
+      "row_id": "batch-094.md:7301b83a9689:6",
+      "lesson": "L73",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 71](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L73/index.html#L71): الحاشية والعزو يقطعان «فليس لله حاجة في أن يدع…»، والاقتباس لا يُغلق قبل التخريج. كمان «واللفظ له» جزء من نقل ابن حجر، بينما [الشرح](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L73/index.html#L87) يناقش نسبة اللفظ. لازم يظهر الفرق بين النقل عن الكتاب وتعقيب الشارح. [بلوغ المرام](<https://sunnah.com/urn/2059130?utm_source=chatgpt.com>) · [البخاري 6057](https://sunnah.com/bukhari:6057)",
+      "status": "structural",
+      "decision": "الحاشية [3] الآن بعد قفل الحديث وقبل التخريج. بقي تداخل العزو: صيغة الافتتاح المشتملة على «والجهل» توافق البخاري 6057، بخلاف أبي داود 2362. يُفصَل العزو التحريري عن نقل الشيخ لعبارة «واللفظ له»، وتوضح الحاشية الفرق بين الطريقين دون حذف تعقيبه.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6057",
+        "https://sunnah.com/abudawud:2362"
+      ]
+    },
+    {
+      "original_row": 1366,
+      "row_id": "batch-094.md:7301b83a9689:7",
+      "lesson": "L73",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 100](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L73/index.html#L100): عبارة «بأبي أنت… أو بأبي أنت وأمي» مش في رواية عمر بن أبي سلمة المشار إليها من مسلم. وفيها استشهاد بلفظ من سورة الفتح، لكن العبارة كلها هنا على لسان السائل، لا تلاوة مستقلة. يُفصل لفظ الرواية عن توسعة الشرح. [مسلم 1108](https://sunnah.com/muslim:1108)",
+      "status": "partial",
+      "decision": "لا يظهر وسم قرآن مستقل داخل قول السائل الآن. التوسعة في النداء لا ترد في مسلم 1108؛ يمكن توثيق لفظ المصدر في حاشية مستقلة، ولا يُحرر تفريغ نداء الشيخ من غير سماع.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1108"
+      ]
+    },
+    {
+      "original_row": 1367,
+      "row_id": "batch-094.md:7301b83a9689:8",
+      "lesson": "L73",
+      "original_location": "الحاشية [11]",
+      "report": "3. [سطر 106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L73/index.html#L106): الحاشية [11] لشاهد حفظ الفروج تفتح على «5-7)» فقط، رغم إن [ملف المصدر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L73.json) فيه اسم السورة. دي إحالة اتكسرت في الصفحة، مش خطأ في نص الآيات. [المؤمنون: 5–7](https://quran.com/23/5-7)",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية الظاهرة وخريطة فتح [11] تحفظان (المؤمنون: 5-7)، لا الرقم وحده، والعلامة بعد قفل الشاهد.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "comparison_refs": [
+        "https://quran.com/23/5-7"
+      ]
+    }
+  ]
+}

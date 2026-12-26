@@ -1,0 +1,340 @@
+{
+  "round": "pending-review",
+  "batch": "026",
+  "base_review_head": "93371645f84b243d877d12f5da24724c8e08a18e",
+  "observed_utc": "2026-12-15T16:12:13.974Z",
+  "first_original_row": 1312,
+  "last_original_row": 1333,
+  "reviewed": 20,
+  "closed": 13,
+  "partial": 1,
+  "listening": 4,
+  "non_executable_context": 2,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1334,
+  "evidence_by_lesson": {
+    "L60": {
+      "https://drmohamedhamed.com/lesson/L60/": "32331fe527b8b3d6b94573a89c9dad0c63bc2248035d88a9e8c389e4514f7408",
+      "https://drmohamedhamed.com/data/l/L60.json": "1e9149096098741337b60f66a560ca0f4449da4b11141654719bd8559a3037ee"
+    },
+    "L61": {
+      "https://drmohamedhamed.com/lesson/L61/": "addd11feadab10506f2834658ca1858762ac41993e808eb0a434c099b9d87844",
+      "https://drmohamedhamed.com/data/l/L61.json": "24e0ceadc764e942ee528377d95c53287e76cdecf589850dd900367d9b4cdaa4"
+    },
+    "L62": {
+      "https://drmohamedhamed.com/lesson/L62/": "d485fe103989b97cc4d3ef820c8aaaf5d5836d6049177e66d9e603c3625b1202",
+      "https://drmohamedhamed.com/data/l/L62.json": "fe05469ba3fc2de3b9daf5e6e527876a2d07e230160970f510b4f407066853c4"
+    },
+    "L63": {
+      "https://drmohamedhamed.com/lesson/L63/": "60913ad28620ad03813e69743d4f48c6a13f8a6cde40d4f8ab894924ae3db463",
+      "https://drmohamedhamed.com/data/l/L63.json": "024e77361d1c423c7a000cf7ca5270cffd6461f0f12946fbf72c51b7584a867c"
+    },
+    "L64": {
+      "https://drmohamedhamed.com/lesson/L64/": "598b809e41c468b8ab8da4c62bab9fc15f80e533354a83cc204eb59a07f6b460",
+      "https://drmohamedhamed.com/data/l/L64.json": "de6effffc3c1ca5bc457b8cbcb681980e9de39a6da3a1aaed85bfee773718306"
+    },
+    "L65": {
+      "https://drmohamedhamed.com/lesson/L65/": "6cac333e1603914b9603e1a239f038cce482f447a4359edb7873221dce2e71e5",
+      "https://drmohamedhamed.com/data/l/L65.json": "3d714a9aab7e3b1da5928773668ee2d466e3c2d6efeb732f42284262aab5ef65"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1312,
+      "row_id": "batch-090.md:8fc017bcf3a8:27",
+      "lesson": "L60",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-090.md، أسطر 27–29",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[5] وصفحة الدرس رضي الله عنه متصلة، ولا تظهر «في الأصل — مسلم 93» داخلها. روايتا ربتها وربها معروضتان منفصلتين.",
+      "evidence_lessons": [
+        "L60"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a",
+        "https://sunnah.com/muslim:8e"
+      ]
+    },
+    {
+      "original_row": 1313,
+      "row_id": "batch-091.md:c2ede3cc55b2:1/P3-3",
+      "lesson": "L61 / L63 / L64",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 3–3",
+      "status": "non_executable_context",
+      "decision": "مقدمة تلخص ثلاثة بلاغات مفصلة أدناه؛ لا تعد بندًا مستقلاً.",
+      "evidence_lessons": [
+        "L61",
+        "L63",
+        "L64"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1314,
+      "row_id": "batch-091.md:c2ede3cc55b2:6",
+      "lesson": "L61",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "خاتمة حديث أبي أيوب مثبتة بالفعل في sec[0] والصفحة. عبارة الانتقال «أن ابن أبيديث أبي أيوب» ما تزال مشوهة وتحتاج سماعًا؛ لا تستعاد من التخمين.",
+      "evidence_lessons": [
+        "L61"
+      ],
+      "comparison_refs": [
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=11649"
+      ]
+    },
+    {
+      "original_row": 1315,
+      "row_id": "batch-091.md:c2ede3cc55b2:7",
+      "lesson": "L61",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 7–7",
+      "status": "closed_no_new_edit",
+      "decision": "sec[0] والعرض يغلقان الاقتباس بعد «دع الناقة»، ويذكران طريق يحيى وطريق أبي بكر بن أبي شيبة عن أبي الأحوص دون الصيغة القديمة.",
+      "evidence_lessons": [
+        "L61"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:13b",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=11649"
+      ]
+    },
+    {
+      "original_row": 1317,
+      "row_id": "batch-091.md:c2ede3cc55b2:9",
+      "lesson": "L61",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 9–10",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة cards[3] تثبت «نزلت في المتحابين» وتعيّن أبا الأحوص بأنه عوف بن مالك الجشمي.",
+      "evidence_lessons": [
+        "L61"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1318,
+      "row_id": "batch-091.md:c2ede3cc55b2:12",
+      "lesson": "L62",
+      "original_location": "الحاشية [2]",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 12–12",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] وnotes[1] والعرض «وكتابه» بالإفراد لهذا الطريق؛ الجمع باقٍ حيث يناقشه الشرح.",
+      "evidence_lessons": [
+        "L62"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8e"
+      ]
+    },
+    {
+      "original_row": 1319,
+      "row_id": "batch-091.md:c2ede3cc55b2:13",
+      "lesson": "L62",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 13–13",
+      "status": "structural",
+      "decision": "اقتباس الأمر ثم تعريف جبريل منفصلان الآن. يبقى بدء متابعة ابن نمير بفاصل تحريري مستقل بعد تعريف جبريل؛ لا تعديل لألفاظ الروايتين.",
+      "evidence_lessons": [
+        "L62"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8e",
+        "https://sunnah.com/muslim:9"
+      ]
+    },
+    {
+      "original_row": 1320,
+      "row_id": "batch-091.md:c2ede3cc55b2:14",
+      "lesson": "L62",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 14–14",
+      "status": "structural",
+      "decision": "علامتا الإيمان والإسلام صارتا بعد «البعث الآخر» و«تصوم رمضان». ما زالت علامة 5 تفصل «يا رسول الله» عن سؤال الساعة في العرض؛ يُربط المرجع بعد تمام الشاهد بدل النداء.",
+      "evidence_lessons": [
+        "L62"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1321,
+      "row_id": "batch-091.md:c2ede3cc55b2:15",
+      "lesson": "L62",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 15–16",
+      "status": "listening",
+      "decision": "«وأما أنه قدم السؤال عن» باقية مبتورة في sec[4] والصفحة؛ المعنى العام معروف لكن تحديد اللفظ المنطوق يحتاج سماعًا.",
+      "evidence_lessons": [
+        "L62"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1322,
+      "row_id": "batch-091.md:c2ede3cc55b2:18",
+      "lesson": "L63",
+      "original_location": "الحاشية 4",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 18–18",
+      "status": "closed_no_new_edit",
+      "decision": "زالت «واللفظ ليعقوب» من الصفحة؛ notes[8] تعرض سند إسماعيل بن إبراهيم عن أبي حيان عن أبي زرعة عن أبي هريرة. البلاغ القديم عن السند المخالف لم يعد قائمًا.",
+      "evidence_lessons": [
+        "L63"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8e"
+      ]
+    },
+    {
+      "original_row": 1323,
+      "row_id": "batch-091.md:c2ede3cc55b2:19",
+      "lesson": "L63",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 19–19",
+      "status": "closed_no_new_edit",
+      "decision": "المتن وcards[5] «مراتب الدين الثلاث» يثبتان «وكتابه» في الطريق المقتبس، بلا تعميم على بقية الطرق.",
+      "evidence_lessons": [
+        "L63"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8e"
+      ]
+    },
+    {
+      "original_row": 1325,
+      "row_id": "batch-091.md:c2ede3cc55b2:21",
+      "lesson": "L63",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 21–22",
+      "status": "closed_new_confirmed",
+      "decision": "في sec[3] والعرض تتكرر صور الاسم من غير تمييز. ضبط القائمة تحريرياً من نص النووي، الذي يجعل الاختلاف في حركة النون لا حركة أول الاسم، مع الهمز وتركه. الضبط يجمع الأوجه الستة ولا يثبت ترتيب نطق الشيخ.",
+      "evidence_lessons": [
+        "L63"
+      ],
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/5509/173?lang=ar"
+      ],
+      "proposals": [
+        {
+          "scope": "L63 sec[3] قائمة ضبط يونس فقط؛ ترتيب تحريري للأوجه",
+          "before": "فيقال له: يونس ويونس ويؤنس ويؤنس ويؤنس ويؤنس، يعني: ضمًّا وفتحًا وكسرًا، وبالهمزة وبدون همزة.",
+          "after": "فيقال له: يُونُس ويُؤْنُس، ويُونَس ويُؤْنَس، ويُونِس ويُؤْنِس، يعني: ضمًّا وفتحًا وكسرًا، وبالهمزة وبدون همزة.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1326,
+      "row_id": "batch-091.md:c2ede3cc55b2:24",
+      "lesson": "L64",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 24–24",
+      "status": "listening",
+      "decision": "الصفحة وملف الدرس ما زالا يعرضان قسمًا واحدًا قصيرًا لا يغطي عنوان المجلس. لا يختار بين نقص التفريغ وخطأ المطابقة من غير مقابلة التسجيل.",
+      "evidence_lessons": [
+        "L64"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1327,
+      "row_id": "batch-091.md:c2ede3cc55b2:25",
+      "lesson": "L64",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 25–25",
+      "status": "listening",
+      "decision": "«بقى السابق طيب بس» باقية بين الافتتاح وشرح المجرم. لا حذف ولا إعادة بناء الانتقال من غير تسجيل.",
+      "evidence_lessons": [
+        "L64"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1328,
+      "row_id": "batch-091.md:c2ede3cc55b2:26",
+      "lesson": "L64",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 26–26",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقتا المادة عنوانهما يدور حول لفظ المجرم والمقابلة مع المسلمين؛ زال عنوان «رأفة النبي بالمؤمنين» عن البطاقة المعنية. عنوان القسم مسألة مختلفة عن هذا البند.",
+      "evidence_lessons": [
+        "L64"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1329,
+      "row_id": "batch-091.md:c2ede3cc55b2:27",
+      "lesson": "L64",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-091.md، أسطر 27–29",
+      "status": "closed_no_new_edit",
+      "decision": "القلم: 35 موجودة في notes[3] وفي قائمة شواهد الصفحة إلى جانب المتن.",
+      "evidence_lessons": [
+        "L64"
+      ],
+      "comparison_refs": [
+        "https://quran.com/68/35"
+      ]
+    },
+    {
+      "original_row": 1330,
+      "row_id": "batch-092.md:31091b288d48:1/P3-3",
+      "lesson": "L65 / L67",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-092.md، أسطر 3–3",
+      "status": "non_executable_context",
+      "decision": "مقدمة تجمع بلاغي الشهادة في L65 والاعتكاف في L67؛ ليست قرارًا على أي منهما. بند الاعتكاف يبقى لمساره المتتابع.",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1331,
+      "row_id": "batch-092.md:31091b288d48:6",
+      "lesson": "L65",
+      "original_location": "الحاشية [2]",
+      "report": "الأصول-الخاصة/batch-092.md، أسطر 6–6",
+      "status": "closed_no_new_edit",
+      "decision": "في الصفحة علامة 2 بعد جواب الإسلام كاملًا؛ الشهادة و«ويصدقه» ظاهرتان دون الفصل المبلّغ عنه.",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 1332,
+      "row_id": "batch-092.md:31091b288d48:7",
+      "lesson": "L65",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-092.md، أسطر 7–7",
+      "status": "listening",
+      "decision": "الصيغتان تبدوان متطابقتين في العرض حول «لا يقول هذا». لا تعديل للشهادة قبل سماع فرق النطق.",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1333,
+      "row_id": "batch-092.md:31091b288d48:8",
+      "lesson": "L65",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "الأصول-الخاصة/batch-092.md، أسطر 8–8",
+      "status": "closed_no_new_edit",
+      "decision": "يظهر القيد «ثم لم يؤمن بالذي جئت به» متصلًا في sec[2] والصفحة، والعزو بعد «إلا كان من أهل النار».",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:153"
+      ]
+    }
+  ]
+}

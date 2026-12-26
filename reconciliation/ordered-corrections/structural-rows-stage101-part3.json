@@ -1,0 +1,275 @@
+{
+  "stage": 101,
+  "rows": [
+    {
+      "original_row": 13775,
+      "row_id": "batch-432-live.md:812c341c0e19:476",
+      "lesson": "L1458",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1458",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "36de124f6b7b30f8f58d47046d052f385ef65ef7",
+          "old": "القرآن الكريم راع هذه الضوابط والأصول كلها",
+          "new": "فعندنا في باب الصيام ربنا قال",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1458",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "36de124f6b7b30f8f58d47046d052f385ef65ef7",
+          "old": "القرآن الكريم راع هذه الضوابط والأصول كلها فعندنا في باب الصيام ربنا قال ﴿فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ﴾ (البقرة: 184)",
+          "new": "فعندنا في باب الصيام ربنا قال ﴿فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍۢ فَعِدَّةٌۭ مِّنْ أَيَّامٍ أُخَرَ﴾ [البقرة: 184] طب المريض يفطر لأنه مريض طب المسافر بيفطر ليه؟\nالسؤال المسافر لماذا يفطر المسافر يفطر حتى يحافظ على صحته. هو الأصل المسافر مش مريض ولا حاجة. بس لأنَّ السفر فيه مشقة وفيه حركة وربما حدث له تغيرات أفسدت عليه صحته فرخص له في الفطر. يبقى ده حفاظًا على الصحة.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-432-live.md",
+      "source_lines": [
+        476,
+        481
+      ],
+      "evidence": "Source-only complete concession and its explanation, clearly after Quran citation; no altered quotation or medical interpretation attributed to Quran.",
+      "site_applied": false
+    },
+    {
+      "original_row": 8653,
+      "row_id": "batch-340.md:0f4fc81097ee:72",
+      "lesson": "L1081",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1081",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "6ed743d2993dae61958ffbb53d26b76e6c0583c1",
+          "old": "قد غارتا من هذا الصنيع من كونه",
+          "new": "ثم إن عائشة وحفصة رضي الله عنهما",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1081",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "6ed743d2993dae61958ffbb53d26b76e6c0583c1",
+          "old": 1,
+          "new": 0,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1081",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "6ed743d2993dae61958ffbb53d26b76e6c0583c1",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1081",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "6ed743d2993dae61958ffbb53d26b76e6c0583c1",
+          "old": "قد غارتا من هذا الصنيع من كونه يحتبس أحيانًا عند زينب من أجل شرب هذا العسل فاتفقتا على شيء يقولانه للرسول عليه الصلاة والسلام، فلما دخل على إحداهما قالت له: «أَكَلْتَ مَغَافِيرَ؟»",
+          "new": "ثم إن عائشة وحفصة رضي الله عنهما، قد غارتا من هذا الصنيع من كونه يحتبس أحيانًا عند زينب من أجل شرب هذا العسل فاتفقتا على شيء يقولانه للرسول عليه الصلاة والسلام، فلما دخل على إحداهما قالت له: «أَكَلْتَ مَغَافِيرَ؟»",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-340.md",
+      "source_lines": [
+        72,
+        80
+      ],
+      "evidence": "Exact requested local opening with both names, complete question and correct source paragraph; no revision of wording.",
+      "site_applied": false
+    },
+    {
+      "original_row": 34882,
+      "row_id": "batch-674.md:ce00360e26ae:275",
+      "lesson": "L2686",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2686",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "458950947193a7d8e10f4c48a6a127951d208ff7",
+          "old": "واخيرا ايها الاخوه الكرام الرحمه ليس معناها الاهمال وليس معني الرحمه التفريط وليس معني الرحمه عدم الحزم وانما الرحمه مع الحزم هي عين الرحمه فالاب الذي يشد امر اولاده ويشد عليهم والاب الذي يربي اولاده وربما عاتبهم بل وضربهم هو رحيم بهم",
+          "new": "وأخيرًا أيها الإخوة الكرام الرحمة ليس معناها: الإهمال",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2686",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "458950947193a7d8e10f4c48a6a127951d208ff7",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2686",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "458950947193a7d8e10f4c48a6a127951d208ff7",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-674.md",
+      "source_lines": [
+        275,
+        286
+      ],
+      "evidence": "Exact text and section 6 paragraph 2 as identified, leave prose card and benefit distinct from attributed religious quotation.",
+      "site_applied": false
+    },
+    {
+      "original_row": 34971,
+      "row_id": "batch-675.md:7cb953265150:401",
+      "lesson": "L2691",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2691",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "ba12bd7a0cfdd18310b549a67b784d84df50ab2d",
+          "old": "واما مساله شكر الله سبحانه وتعالي علي نعمه القران والصبر علي تبليغه فهذا ايضا واضح في هذه السوره المباركه لان النعمه تستوجب الشكر",
+          "new": "واما مساله شكر الله سبحانه وتعالى على نعمه القران والصبر على تبليغه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2691",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "ba12bd7a0cfdd18310b549a67b784d84df50ab2d",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2691",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "ba12bd7a0cfdd18310b549a67b784d84df50ab2d",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-675.md",
+      "source_lines": [
+        401,
+        412
+      ],
+      "evidence": "Exact raw source in section 2 paragraph 5 after Hud citation; edited prose card preserved unchanged.",
+      "site_applied": false
+    },
+    {
+      "original_row": 5685,
+      "row_id": "batch-309.md:1f06363b8695:173",
+      "lesson": "L956",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": "إذًا بخطاب شرعي متراخٍ عنه، ﴿قُلْنَا يَـٰنَارُ",
+          "new": "كيف نحسن أخلاقنا وكيف نحسن أخلاق أولادنا بالدعاء",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "sec"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L956",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "02da331dc31ff8ba15ff9e6cbd2d571577519bdd",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-309.md",
+      "source_lines": [
+        173,
+        180
+      ],
+      "evidence": "Report-specific local source, existing correctly vocalized distinction preserved.",
+      "site_applied": false
+    }
+  ]
+}

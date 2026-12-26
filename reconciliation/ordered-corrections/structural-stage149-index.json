@@ -1,0 +1,5521 @@
+[
+  {
+    "row": 2249,
+    "lesson": "L283",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-146.md",
+      "blob": "f13c3ee2659e67cb44ef76430a04fba45bb9bf22",
+      "first_line": 10,
+      "last_line": 20
+    },
+    "proof": "إكمال طرف المقابلة في مقتطف الدرس من شاهد موجود في الأصل؛ المتن غير معدّل.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L283",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "360bf751b652b88a27fd521fb44aaa6cd520a18a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L283",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "360bf751b652b88a27fd521fb44aaa6cd520a18a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        7
+      ],
+      [
+        "rx",
+        7,
+        7
+      ],
+      [
+        "t",
+        7,
+        7
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2252,
+    "lesson": "L284",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-146.md",
+      "blob": "f13c3ee2659e67cb44ef76430a04fba45bb9bf22",
+      "first_line": 15,
+      "last_line": 25
+    },
+    "proof": "عرض طلب الخير وخوف الخزي بحدود واضحة، من شواهد الدرس الموجودة، وضبط المرساة في الفقرة الثانية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L284",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "143c8e2445d9aa8ed61019d0003317cd69053079"
+      },
+      {
+        "layer": "l",
+        "lesson": "L284",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "143c8e2445d9aa8ed61019d0003317cd69053079"
+      },
+      {
+        "layer": "l",
+        "lesson": "L284",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "143c8e2445d9aa8ed61019d0003317cd69053079"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L284",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "a01540a20c12e5712ca65dec55cc28b3488f6391"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        6,
+        6
+      ],
+      [
+        "rx",
+        6,
+        6
+      ],
+      [
+        "t",
+        6,
+        6
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2275,
+    "lesson": "L289",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-147.md",
+      "blob": "1c11df5d96083ba17173b7a6ce5a1d739928945a",
+      "first_line": 23,
+      "last_line": 33
+    },
+    "proof": "ربط المقتطف بأول السؤال قبل التفصيل، وإعادة صدر الجملة إلى المشتق الذي كان يبدأ في وسطها.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L289",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "9c331ea8f71030c208465ee99941f8bd6cb1a977"
+      },
+      {
+        "layer": "l",
+        "lesson": "L289",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "9c331ea8f71030c208465ee99941f8bd6cb1a977"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L289",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "4ac1213b085f65d46ed1097bab1bf2e2647cd9c5"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        96,
+        96
+      ],
+      [
+        "rx",
+        96,
+        96
+      ],
+      [
+        "t",
+        96,
+        96
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2304,
+    "lesson": "L297",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-149.md",
+      "blob": "9fa2c2d4082c46b3583a9702f04467bab3c2c786",
+      "first_line": 16,
+      "last_line": 26
+    },
+    "proof": "بدء البطاقة بشاهد الأنعام الموافق دون مقدّمة المجادلة. لا تعديل للمتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L297",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "22bc1411e038eaffea728e3af635d158b168cf0c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L297",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "22bc1411e038eaffea728e3af635d158b168cf0c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L297",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "22bc1411e038eaffea728e3af635d158b168cf0c"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        121,
+        121
+      ],
+      [
+        "rx",
+        121,
+        121
+      ],
+      [
+        "t",
+        121,
+        121
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2311,
+    "lesson": "L299",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-149.md",
+      "blob": "9fa2c2d4082c46b3583a9702f04467bab3c2c786",
+      "first_line": 27,
+      "last_line": 37
+    },
+    "proof": "تصحيح عنوان البطاقة ومرساتها وفصل الشاهد المقروء كامل العبارة من ألفاظ تعداد الجمل، دون ادعاء إكمال الآية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L299",
+        "path": [
+          "cards",
+          5,
+          "h"
+        ],
+        "source_blob": "d20dd5ac3bff332a20fc7a36cde2e14ace296788"
+      },
+      {
+        "layer": "l",
+        "lesson": "L299",
+        "path": [
+          "cards",
+          5,
+          "q"
+        ],
+        "source_blob": "d20dd5ac3bff332a20fc7a36cde2e14ace296788"
+      },
+      {
+        "layer": "l",
+        "lesson": "L299",
+        "path": [
+          "cards",
+          5,
+          "a"
+        ],
+        "source_blob": "d20dd5ac3bff332a20fc7a36cde2e14ace296788"
+      },
+      {
+        "layer": "l",
+        "lesson": "L299",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "d20dd5ac3bff332a20fc7a36cde2e14ace296788"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L299",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "d8146954c087a8def2a83452b0babcd15347e21d"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        17,
+        17
+      ],
+      [
+        "rx",
+        17,
+        17
+      ],
+      [
+        "t",
+        17,
+        17
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2355,
+    "lesson": "L310",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-152.md",
+      "blob": "b1221a3636504c5202dff33c8fa9b4428cc036b4",
+      "first_line": 14,
+      "last_line": 24
+    },
+    "proof": "تمييز البطاقتين بتحديد مقصد كل واحدة وبمرساتهما المستقلتين؛ بقيت أبيات الذكرى وكلمات المتن كاملة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          3,
+          "h"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          5,
+          "q"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          5,
+          "a"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "l",
+        "lesson": "L310",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "4538c55c4399c422f5766adc7b918063dbef2ce0"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L310",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "1aaefb8136615fadd7c150ad3747ff0e7a8e829b"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        35,
+        35
+      ],
+      [
+        "rx",
+        35,
+        35
+      ],
+      [
+        "t",
+        35,
+        35
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2400,
+    "lesson": "L321",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-155.md",
+      "blob": "4ad628a7815fc40c0274ecb2577142b7cf22fc42",
+      "first_line": 6,
+      "last_line": 16
+    },
+    "proof": "فصل عبارة التفسير عن اقتباس الآية وضبط مرساة البطاقة عند المبحث الموافق.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L321",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "ad018d3bf2fe96cefadd875448f0decbe2c07020"
+      },
+      {
+        "layer": "l",
+        "lesson": "L321",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "ad018d3bf2fe96cefadd875448f0decbe2c07020"
+      },
+      {
+        "layer": "l",
+        "lesson": "L321",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "ad018d3bf2fe96cefadd875448f0decbe2c07020"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        21,
+        21
+      ],
+      [
+        "rx",
+        21,
+        21
+      ],
+      [
+        "t",
+        21,
+        21
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2419,
+    "lesson": "L325",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-156.md",
+      "blob": "e7f4b3b5796f5553193eca3b2960eae426ad9ad0",
+      "first_line": 10,
+      "last_line": 20
+    },
+    "proof": "حصر المقتطف في مناقشة آية الإخفاء، وعزل انتقال فداء الأسرى دون إلغاء شيء من متن الدرس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L325",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "0d541d27db4fd4eed8848725ae59b3fa1b09c075"
+      },
+      {
+        "layer": "l",
+        "lesson": "L325",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "0d541d27db4fd4eed8848725ae59b3fa1b09c075"
+      },
+      {
+        "layer": "l",
+        "lesson": "L325",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "0d541d27db4fd4eed8848725ae59b3fa1b09c075"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        61,
+        61
+      ],
+      [
+        "rx",
+        61,
+        61
+      ],
+      [
+        "t",
+        61,
+        61
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2423,
+    "lesson": "L326",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-156.md",
+      "blob": "e7f4b3b5796f5553193eca3b2960eae426ad9ad0",
+      "first_line": 16,
+      "last_line": 26
+    },
+    "proof": "فصل إطار الدعاء عن آيات الإخلاص المحفوظة في الفقرة التالية، واستبقاء تمام الدعاء وعزوِه في مشتقاته.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L326",
+        "path": [
+          "cards",
+          5,
+          "q"
+        ],
+        "source_blob": "2fa512c66dd7fed25cb70a335cf0ad65e42c8043"
+      },
+      {
+        "layer": "l",
+        "lesson": "L326",
+        "path": [
+          "cards",
+          5,
+          "a"
+        ],
+        "source_blob": "2fa512c66dd7fed25cb70a335cf0ad65e42c8043"
+      },
+      {
+        "layer": "l",
+        "lesson": "L326",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "2fa512c66dd7fed25cb70a335cf0ad65e42c8043"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L326",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "a8f30ad194268535a457a43cc55e9c3822e5d50c"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        19,
+        19
+      ],
+      [
+        "rx",
+        19,
+        19
+      ],
+      [
+        "t",
+        19,
+        19
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2429,
+    "lesson": "L328",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-156.md",
+      "blob": "e7f4b3b5796f5553193eca3b2960eae426ad9ad0",
+      "first_line": 26,
+      "last_line": 36
+    },
+    "proof": "عنوان يسمي موضوع البطاقة حقيقةً، وربط المشتق بنفس الفقرة دون تغيير المتن أو المقتطف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L328",
+        "path": [
+          "cards",
+          5,
+          "h"
+        ],
+        "source_blob": "15905869ed2a5342730dd74970e98c6e5e501938"
+      },
+      {
+        "layer": "l",
+        "lesson": "L328",
+        "path": [
+          "cards",
+          5,
+          "a"
+        ],
+        "source_blob": "15905869ed2a5342730dd74970e98c6e5e501938"
+      },
+      {
+        "layer": "l",
+        "lesson": "L328",
+        "path": [
+          "cards",
+          5,
+          "p"
+        ],
+        "source_blob": "15905869ed2a5342730dd74970e98c6e5e501938"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        47,
+        47
+      ],
+      [
+        "rx",
+        47,
+        47
+      ],
+      [
+        "t",
+        47,
+        47
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2430,
+    "lesson": "L328",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-156.md",
+      "blob": "e7f4b3b5796f5553193eca3b2960eae426ad9ad0",
+      "first_line": 27,
+      "last_line": 37
+    },
+    "proof": "فصل موضوع الآيات المقترَحة عن آيات التلاوة في عنوان البطاقة والمشتق وربطه بالشاهد.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L328",
+        "path": [
+          "cards",
+          4,
+          "h"
+        ],
+        "source_blob": "15905869ed2a5342730dd74970e98c6e5e501938"
+      },
+      {
+        "layer": "l",
+        "lesson": "L328",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "15905869ed2a5342730dd74970e98c6e5e501938"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        47,
+        47
+      ],
+      [
+        "rx",
+        47,
+        47
+      ],
+      [
+        "t",
+        47,
+        47
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2434,
+    "lesson": "L329",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-157.md",
+      "blob": "727bdc26d28ac6918394d5353ac0c6a649c3454c",
+      "first_line": 8,
+      "last_line": 18
+    },
+    "proof": "حُددت البطاقة وعرضها المشتق عند شاهد الإسراف وحده، دون ضم بقية درس المعاملات أو قطع شاهد السمع والبصر وسط كلمة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L329",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "eafb4c95ecd3fb77d7517be80d4adf8d2d893c10"
+      },
+      {
+        "layer": "l",
+        "lesson": "L329",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "eafb4c95ecd3fb77d7517be80d4adf8d2d893c10"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L329",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "309756c3f34e26c3bbab415bdddc92fcd875e742"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        35,
+        35
+      ],
+      [
+        "rx",
+        35,
+        35
+      ],
+      [
+        "t",
+        35,
+        35
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2919,
+    "lesson": "L440",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-184.md",
+      "blob": "b61e2ba4d86dd0689f7f345d6bc1602f79a44ea2",
+      "first_line": 14,
+      "last_line": 14
+    },
+    "proof": "عنوان يصف الانتقال دون إضافة قول أو تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L440",
+        "path": [
+          "sec",
+          3,
+          0
+        ],
+        "source_blob": "c61661ba5b75071d19d74d16f8693ed03ee62e9d"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        18,
+        18
+      ],
+      [
+        "rx",
+        18,
+        18
+      ],
+      [
+        "t",
+        18,
+        18
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2933,
+    "lesson": "L443",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-185.md",
+      "blob": "23ec85138734e027c235315f406474a1f5003b64",
+      "first_line": 10,
+      "last_line": 10
+    },
+    "proof": "عنوان الرزق الواسع يطابق أمثلة العلم والصحة والإيمان. مرساة البطاقة مسألة أخرى.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L443",
+        "path": [
+          "sec",
+          3,
+          0
+        ],
+        "source_blob": "3523cc8f7e71ed8a33084514bd47f5bd99e47190"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        9
+      ],
+      [
+        "rx",
+        9,
+        9
+      ],
+      [
+        "t",
+        9,
+        9
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 2974,
+    "lesson": "L454",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-187.md",
+      "blob": "da2df6f177284d6a1f1607339699f6df05c8e620",
+      "first_line": 17,
+      "last_line": 27
+    },
+    "proof": "رُبطت ثلاث بطاقات محلية بشواهدها الدقيقة بدل السميع والشهود والعفو؛ 1053 مادة مستقلة لا تعرض نص البطاقة المعنية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          2,
+          "sec"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      },
+      {
+        "layer": "l",
+        "lesson": "L454",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "4f5d975f1ddf5908062f8100a4bbd7cea7af0f7a"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js",
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        14
+      ],
+      [
+        "rx",
+        14,
+        14
+      ],
+      [
+        "t",
+        14,
+        14
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3000,
+    "lesson": "L460",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-188.md",
+      "blob": "38c04e975a3f9172d8fa5f4c1761096deb52489f",
+      "first_line": 29,
+      "last_line": 39
+    },
+    "proof": "أُصلحت المرساة المستوردة من ختام درس آخر بالموضع الثابت للنفي والإثبات؛ العنوان والنص محفوظان.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L460",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "c957ca0ac759f15cc3b0abf6adf998d7850b6635"
+      },
+      {
+        "layer": "l",
+        "lesson": "L460",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "c957ca0ac759f15cc3b0abf6adf998d7850b6635"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        9
+      ],
+      [
+        "rx",
+        9,
+        9
+      ],
+      [
+        "t",
+        9,
+        9
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3014,
+    "lesson": "L463",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-189.md",
+      "blob": "3610d4d5bf84d8c09a7642a0a75f4083fb1b39cb",
+      "first_line": 23,
+      "last_line": 33
+    },
+    "proof": "أُصلحت مرساة هداية التوفيق الشاردة وربطت بعبارة الدعاء الفعلية؛ 1076 مقتطف مستقل مختلف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L463",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "5cc9a8d231ac8d5d52aff3b34d0a9ebca00e9453"
+      },
+      {
+        "layer": "l",
+        "lesson": "L463",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "5cc9a8d231ac8d5d52aff3b34d0a9ebca00e9453"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        6,
+        6
+      ],
+      [
+        "rx",
+        6,
+        6
+      ],
+      [
+        "t",
+        6,
+        6
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3559,
+    "lesson": "L604",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-223.md",
+      "blob": "e8816cc8ad2e6e51d6897bc690a3937dacda9dfb",
+      "first_line": 39,
+      "last_line": 49
+    },
+    "proof": "عزو مستقل لحديث صلاة الجماعة، مع بقاء أبي داود 4985 عند أرحنا بها فقط، ولم يتبدّل اللفظ.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L604",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "53873387edc6ef9794e07ab59b0192def026617e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L604",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "53873387edc6ef9794e07ab59b0192def026617e"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        15
+      ],
+      [
+        "rx",
+        14,
+        15
+      ],
+      [
+        "t",
+        14,
+        15
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:644",
+      "https://sunnah.com/abudawud:548"
+    ]
+  },
+  {
+    "row": 3561,
+    "lesson": "L604",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-223.md",
+      "blob": "e8816cc8ad2e6e51d6897bc690a3937dacda9dfb",
+      "first_line": 51,
+      "last_line": 61
+    },
+    "proof": "استُبدلت مرساة المال بسياق الصلاة الفعلي، ووُثِّق الاقتباس في البطاقة دون تعديل حكاية الشيخ.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L604",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "53873387edc6ef9794e07ab59b0192def026617e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L604",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "53873387edc6ef9794e07ab59b0192def026617e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L604",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "53873387edc6ef9794e07ab59b0192def026617e"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        14
+      ],
+      [
+        "rx",
+        14,
+        14
+      ],
+      [
+        "t",
+        14,
+        14
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/nasai:3940"
+    ]
+  },
+  {
+    "row": 3727,
+    "lesson": "L643",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-233.md",
+      "blob": "57d7e9866a5206a154f741bbcb864fe48a8a53ae",
+      "first_line": 25,
+      "last_line": 35
+    },
+    "proof": "موضوع البطاقة الخوف من النار لا إنفاق المال. العنوان والمرساة يوافقان الفقرة المحلية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L643",
+        "path": [
+          "cards",
+          2,
+          "h"
+        ],
+        "source_blob": "c12ec6c6440756e64d1dcf97393b3e080e94f081"
+      },
+      {
+        "layer": "l",
+        "lesson": "L643",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "c12ec6c6440756e64d1dcf97393b3e080e94f081"
+      },
+      {
+        "layer": "l",
+        "lesson": "L643",
+        "path": [
+          "cards",
+          2,
+          "sec"
+        ],
+        "source_blob": "c12ec6c6440756e64d1dcf97393b3e080e94f081"
+      },
+      {
+        "layer": "l",
+        "lesson": "L643",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "c12ec6c6440756e64d1dcf97393b3e080e94f081"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        20,
+        20
+      ],
+      [
+        "rx",
+        20,
+        20
+      ],
+      [
+        "t",
+        20,
+        20
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3735,
+    "lesson": "L645",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-233.md",
+      "blob": "57d7e9866a5206a154f741bbcb864fe48a8a53ae",
+      "first_line": 80,
+      "last_line": 90
+    },
+    "proof": "صحح عنوان البطاقة والمقتطف ليعبرا عن قبول العمل بدل حصره في الطالب، ونقل الرابط من صيانة الوقت إلى موضع الفائدة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L645",
+        "path": [
+          "cards",
+          1,
+          "h"
+        ],
+        "source_blob": "74b09465ca849252e384c1a02afc8f2c229be3b9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L645",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "74b09465ca849252e384c1a02afc8f2c229be3b9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L645",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "74b09465ca849252e384c1a02afc8f2c229be3b9"
+      },
+      {
+        "layer": "l",
+        "lesson": "L645",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "74b09465ca849252e384c1a02afc8f2c229be3b9"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        20,
+        20
+      ],
+      [
+        "rx",
+        20,
+        20
+      ],
+      [
+        "t",
+        20,
+        20
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3906,
+    "lesson": "L687",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-243.md",
+      "blob": "bf2a6af11697737a454a8dcc65c591ce7b761efa",
+      "first_line": 124,
+      "last_line": 124
+    },
+    "proof": "عرض الوجهين بلا حصر تفسيري.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L687",
+        "path": [
+          "sec",
+          1,
+          0
+        ],
+        "source_blob": "27210fed541160620f1131e8cdc9a93c7c836b29"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3948,
+    "lesson": "L697",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-246.md",
+      "blob": "6144726c920c6204dc4d0aaab3c29f78972499dc",
+      "first_line": 64,
+      "last_line": 64
+    },
+    "proof": "بداية العنوان عند كلام الشيخ عن الإخلاص المتعلم من رمضان؛ حفظ المثال والدعاء.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L697",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "5f7521c9c4c96c3ac0642f290b4e6284612d00da"
+      },
+      {
+        "layer": "l",
+        "lesson": "L697",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "5f7521c9c4c96c3ac0642f290b4e6284612d00da"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3958,
+    "lesson": "L699",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-246.md",
+      "blob": "6144726c920c6204dc4d0aaab3c29f78972499dc",
+      "first_line": 172,
+      "last_line": 172
+    },
+    "proof": "جمع «وهذا» عند الحد، ولم يتغير لفظ الأبيات.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L699",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "333a2601dfd49cdd0e71f30d23ab68c78fdf12a3"
+      },
+      {
+        "layer": "l",
+        "lesson": "L699",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "333a2601dfd49cdd0e71f30d23ab68c78fdf12a3"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        27,
+        27
+      ],
+      [
+        "rx",
+        27,
+        27
+      ],
+      [
+        "t",
+        27,
+        27
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 3974,
+    "lesson": "L703",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-247.md",
+      "blob": "60a6636d05eb85b08a99ebf6be797d709907f5c3",
+      "first_line": 161,
+      "last_line": 171
+    },
+    "proof": "وصل الدعوة بالنص الموجود للصفات الأربع في المقتطف دون تغيير المتن، ووُسم العزو بأنه لأصل الحديث لتمييز لفظ الشرح.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L703",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "8e9860e7f4fcc6493f61fa1457ae47c660ea39e2"
+      },
+      {
+        "layer": "l",
+        "lesson": "L703",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "8e9860e7f4fcc6493f61fa1457ae47c660ea39e2"
+      },
+      {
+        "layer": "l",
+        "lesson": "L703",
+        "path": [
+          "cards",
+          4,
+          "p"
+        ],
+        "source_blob": "8e9860e7f4fcc6493f61fa1457ae47c660ea39e2"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        29,
+        29
+      ],
+      [
+        "rx",
+        29,
+        29
+      ],
+      [
+        "t",
+        29,
+        29
+      ]
+    ],
+    "references": [
+      "https://dorar.net/hadith/sharh/172986"
+    ]
+  },
+  {
+    "row": 4041,
+    "lesson": "L722",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-251.md",
+      "blob": "b57c832ed06e6e959fb2756786577c9e83187901",
+      "first_line": 172,
+      "last_line": 172
+    },
+    "proof": "العنوان يبدأ من أول القصة، والمقارنة مع آيات النور في الفقرة التالية دون عنوان يقسم الشاهد.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L722",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "143176adabbdf33c2c6f7f9d588aff432e5ead5e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L722",
+        "path": [
+          "sec",
+          5,
+          1
+        ],
+        "source_blob": "143176adabbdf33c2c6f7f9d588aff432e5ead5e"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        17,
+        17
+      ],
+      [
+        "rx",
+        17,
+        17
+      ],
+      [
+        "t",
+        17,
+        17
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 4050,
+    "lesson": "L724",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-252.md",
+      "blob": "a063f48f128b43bb89aad044e1d843cccbd18551",
+      "first_line": 86,
+      "last_line": 96
+    },
+    "proof": "من مرساة اشتقاق لفظ غريب إلى جملة الاجتهاد، مع توثيق أصل خبر عائشة على جميع المشتقات.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L724",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "74368b009ba2324f4918a6a91724d8fc036ba978"
+      },
+      {
+        "layer": "l",
+        "lesson": "L724",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "74368b009ba2324f4918a6a91724d8fc036ba978"
+      },
+      {
+        "layer": "l",
+        "lesson": "L724",
+        "path": [
+          "cards",
+          3,
+          "sec"
+        ],
+        "source_blob": "74368b009ba2324f4918a6a91724d8fc036ba978"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L724",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "58adacb4810c3b2448f7db941dc9164b63a7d110"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        14
+      ],
+      [
+        "rx",
+        14,
+        14
+      ],
+      [
+        "t",
+        14,
+        14
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:1175"
+    ]
+  },
+  {
+    "row": 4106,
+    "lesson": "L739",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-255.md",
+      "blob": "243e7d2c65d8b1fc2fd266e188fa359cf3a80fd8",
+      "first_line": 135,
+      "last_line": 135
+    },
+    "proof": "إزالة جزأي العزو التحريري المكرر وحدهما، وحفظ إعادة وأحسنوا.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L739",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "9d074370cfcb76ba97d598c956dd2f784ee79601"
+      },
+      {
+        "layer": "l",
+        "lesson": "L739",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "9d074370cfcb76ba97d598c956dd2f784ee79601"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        19,
+        19
+      ],
+      [
+        "rx",
+        19,
+        19
+      ],
+      [
+        "t",
+        19,
+        19
+      ]
+    ],
+    "references": [
+      "https://quran.com/2/195"
+    ]
+  },
+  {
+    "row": 4135,
+    "lesson": "L745",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-257.md",
+      "blob": "73163da4751db90cbd3ff181cf62b4077fd636a2",
+      "first_line": 79,
+      "last_line": 79
+    },
+    "proof": "مرساة الحاشية هي الشاهد الموجود بالحرف، دون إضافة إلى المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L745",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "2c99a0dbd388a3acc297b9f1eb43b3b2f88713cd"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        20,
+        20
+      ],
+      [
+        "rx",
+        20,
+        20
+      ],
+      [
+        "t",
+        20,
+        20
+      ]
+    ],
+    "references": [
+      "https://quran.com/71/10-14"
+    ]
+  },
+  {
+    "row": 4856,
+    "lesson": "L897",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-294.md",
+      "blob": "552e2981e378d84ef3127a736bc572fbd6d77978",
+      "first_line": 56,
+      "last_line": 66
+    },
+    "proof": "تثبيت مرجع الأنعام في البطاقة والمقتطف، والحاشية على الشاهد الحرفي. البطاقة غير المحلية المخفية لم تُمس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L897",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "9756cf6c91cdc1dd6e3e5886c6ae362e4b0dfe87"
+      },
+      {
+        "layer": "l",
+        "lesson": "L897",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "9756cf6c91cdc1dd6e3e5886c6ae362e4b0dfe87"
+      },
+      {
+        "layer": "l",
+        "lesson": "L897",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "9756cf6c91cdc1dd6e3e5886c6ae362e4b0dfe87"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        11,
+        11
+      ],
+      [
+        "rx",
+        11,
+        11
+      ],
+      [
+        "t",
+        11,
+        11
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 4947,
+    "lesson": "L908",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-297.md",
+      "blob": "080f3e881e386c4a1398fcdac49f9c080b5eb663",
+      "first_line": 24,
+      "last_line": 31
+    },
+    "proof": "جمع صدر الحديث وتتمته الموجودة، ونقل العزو التحريري إلى آخره.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L908",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "d855ba90d8e7ebd96da97bb37df2116b0309d0c5"
+      },
+      {
+        "layer": "l",
+        "lesson": "L908",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "d855ba90d8e7ebd96da97bb37df2116b0309d0c5"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        16,
+        16
+      ],
+      [
+        "rx",
+        16,
+        16
+      ],
+      [
+        "t",
+        16,
+        16
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:7405"
+    ]
+  },
+  {
+    "row": 5166,
+    "lesson": "L928",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-302.md",
+      "blob": "2b67ca6a7831f20fd63190bb6703f271c618cdf3",
+      "first_line": 23,
+      "last_line": 33
+    },
+    "proof": "حاشية منفصلة لشرط الاستقرار في موضعه المطابق، دون خلطها بشاهد التجلي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L928",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "24bde5ce3504dcc5b671e8d2a20e66962d3f73e5"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        10
+      ],
+      [
+        "rx",
+        9,
+        10
+      ],
+      [
+        "t",
+        9,
+        10
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 5283,
+    "lesson": "L936",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-304.md",
+      "blob": "103e8bbe70556df862960b8e33092cdabdf38827",
+      "first_line": 46,
+      "last_line": 56
+    },
+    "proof": "ثلاث مراسٍ مستقلة ليونس والأنبياء والصافات بحروف الشواهد الموجودة؛ لا استكمال أو تعديل للمتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L936",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "9ca96acd1b46c68f136d437b15930b6e711dc665"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        4
+      ],
+      [
+        "rx",
+        1,
+        4
+      ],
+      [
+        "t",
+        1,
+        4
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 5355,
+    "lesson": "L940",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-305.md",
+      "blob": "2bd441d2bd93968295f58d7cb01aa25cc3d55262",
+      "first_line": 62,
+      "last_line": 72
+    },
+    "proof": "فصل الحديث وقراءة الآية من شرح الخطيب، ووصل «في حقيقة الأمر». نقل الإحالة المكررة من وسط الكلام إلى شاهدها.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L940",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "a1ef71b356a347431ad5ba8054347aebd7c1c545"
+      },
+      {
+        "layer": "l",
+        "lesson": "L940",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "a1ef71b356a347431ad5ba8054347aebd7c1c545"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        8
+      ],
+      [
+        "rx",
+        7,
+        8
+      ],
+      [
+        "t",
+        7,
+        8
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:4686",
+      "https://sunnah.com/muslim:2583"
+    ]
+  },
+  {
+    "row": 5550,
+    "lesson": "L949",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-307.md",
+      "blob": "c72fdc715b3ef0b4223c7b96811535055a9634f4",
+      "first_line": 52,
+      "last_line": 62
+    },
+    "proof": "جمع سؤال أبي موسى وجوابه، ووضع إحالة الحديث الآخر بعد لفظه لا داخل كلام الشيخ.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L949",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "2695b7a4611e1adf3d048f253d439bafa416d2dc"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 5953,
+    "lesson": "L972",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-313.md",
+      "blob": "abd2a195e61c829d093c32079e701447cfaabf67",
+      "first_line": 64,
+      "last_line": 71
+    },
+    "proof": "وصل الآية بالألفاظ الموجودة وأبقى عزوًا واحدًا؛ يبدأ القسم التالي بالشرح.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L972",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "f12f45bc43f54165e67994562c55e82dbbb1b393"
+      },
+      {
+        "layer": "l",
+        "lesson": "L972",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "f12f45bc43f54165e67994562c55e82dbbb1b393"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": [
+      "https://quran.com/17/52"
+    ]
+  },
+  {
+    "row": 6362,
+    "lesson": "L986",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-316.md",
+      "blob": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681",
+      "first_line": 582,
+      "last_line": 590
+    },
+    "proof": "إزالة تكرار التخريج في آخر الدرس، وإتاحة مرساة للشاهد الموجود في حديث أبي هريرة دون لمس الصيغة المنقولة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L986",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "84cd696e7a95945b8c4a750233b7f60062c2305f"
+      },
+      {
+        "layer": "l",
+        "lesson": "L986",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "84cd696e7a95945b8c4a750233b7f60062c2305f"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        5
+      ],
+      [
+        "rx",
+        4,
+        5
+      ],
+      [
+        "t",
+        4,
+        5
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 6397,
+    "lesson": "L987",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-316.md",
+      "blob": "8b76fc5244810ab25ca9ee28f8ba8715d2c8c681",
+      "first_line": 837,
+      "last_line": 844
+    },
+    "proof": "جُمع الشرط والجواب وأُرجع أصل قول أبي بكر إلى البخاري، وفُصل تعقيب رمضان دون استعادة كلام غير موجود.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L987",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "6c60d96f7ecb6a2a4584f63da21c48680776feda"
+      },
+      {
+        "layer": "l",
+        "lesson": "L987",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "6c60d96f7ecb6a2a4584f63da21c48680776feda"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:3667"
+    ]
+  },
+  {
+    "row": 6447,
+    "lesson": "L989",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-317.md",
+      "blob": "3901cd5f1cc27daac3153ebb9ee64ec479d03687",
+      "first_line": 172,
+      "last_line": 180
+    },
+    "proof": "ربط الإحالة بسياق الحديث ورفع سطر التخريج المنقطع من آخر الدرس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L989",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "a2745277175cc791376283ddbf074485a6d3dc7e"
+      },
+      {
+        "layer": "l",
+        "lesson": "L989",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "a2745277175cc791376283ddbf074485a6d3dc7e"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        8
+      ],
+      [
+        "rx",
+        7,
+        8
+      ],
+      [
+        "t",
+        7,
+        8
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 6591,
+    "lesson": "L993",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-318.md",
+      "blob": "9b530373cafcd3849e2ee69b9ada0d5df7687097",
+      "first_line": 428,
+      "last_line": 436
+    },
+    "proof": "بقي العزو الأصلي عند الرواية، ونُقل الهامش المنفصل من بعد إقامة الصلاة إلى شاهد حق الله.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L993",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "ba00d634d791f7c0701213a2ddc5e10b2706f0df"
+      },
+      {
+        "layer": "l",
+        "lesson": "L993",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "ba00d634d791f7c0701213a2ddc5e10b2706f0df"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        5
+      ],
+      [
+        "rx",
+        4,
+        5
+      ],
+      [
+        "t",
+        4,
+        5
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 6664,
+    "lesson": "L997",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-319.md",
+      "blob": "bebe8c4e21df6768916f446e7e6521a185e88f57",
+      "first_line": 209,
+      "last_line": 217
+    },
+    "proof": "مطلع الآية متصل بالفعل في المصدر الحالي؛ صُححت حاشية الدرس وحدودها إلى الشاهد الحرفي دون تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L997",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "59ca0b0cd0abe824c9ba09a9583d2e68f5e20d91"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 6840,
+    "lesson": "L1000",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "pending-320.md",
+      "blob": "d6ba2fd770669bde1cd43aadc7279e7a26fe412b",
+      "first_line": 9,
+      "last_line": 17
+    },
+    "proof": "مطلع الآية متصل بالفعل في المصدر الحالي؛ صُححت حاشية الدرس وحدودها إلى الشاهد الحرفي دون تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1000",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "8aedd78d264a16350c19d558874dfd6463842f92"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        7
+      ],
+      [
+        "rx",
+        7,
+        7
+      ],
+      [
+        "t",
+        7,
+        7
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 6909,
+    "lesson": "L1006",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-321.md",
+      "blob": "df58b4fb0739fdd72307256ca2a088845c9d8864",
+      "first_line": 429,
+      "last_line": 437
+    },
+    "proof": "مطلع الآية متصل بالفعل في المصدر الحالي؛ صُححت حاشية الدرس وحدودها إلى الشاهد الحرفي دون تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1006",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "380086aa79685c06a325c7e462cd79d7ce0c8e52"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7005,
+    "lesson": "L1010",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-322.md",
+      "blob": "2668147239142ef600ec8be6d6e2955e6d9affc5",
+      "first_line": 256,
+      "last_line": 264
+    },
+    "proof": "مطلع الآية متصل بالفعل في المصدر الحالي؛ صُححت حاشية الدرس وحدودها إلى الشاهد الحرفي دون تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1010",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "cb8007d5b88315e5f5a6cb0f907d1efbc4ee5d16"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7346,
+    "lesson": "L1021",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-325.md",
+      "blob": "febbf64ce04998982a3c39191c33c5459339f5d0",
+      "first_line": 276,
+      "last_line": 284
+    },
+    "proof": "مرساة حاشية الرعد باتت مطابقة للحروف الموجودة مع لفظ الجلالة؛ لم يُستكمَل بقيّة الآية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1021",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "27e9158303605d724ea41d505999169335a41cad"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        18,
+        18
+      ],
+      [
+        "rx",
+        18,
+        18
+      ],
+      [
+        "t",
+        18,
+        18
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7484,
+    "lesson": "L1027",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-326.md",
+      "blob": "bf05308057d7d533540994597a335544c2c779c2",
+      "first_line": 505,
+      "last_line": 513
+    },
+    "proof": "ربط البطاقة بالمرساة الكاملة، وإظهار موضع «يظنون» من مقدار التلاوة المتصل في المتن دون إضافة إلى التسجيل.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1027",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "f2ed1322f623f3d2c6eda2ce431f9accdb15d1bf"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1027",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "f2ed1322f623f3d2c6eda2ce431f9accdb15d1bf"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7519,
+    "lesson": "L1030",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-327.md",
+      "blob": "2956e1c62746b034a0b73fd0e03e82fd441515b7",
+      "first_line": 188,
+      "last_line": 196
+    },
+    "proof": "نقل مرساة البطاقة إلى سؤال الصبر وجوابه الموجود، ووضع عنوان الدرس الحرفي في حقل البطاقة، مثبتًا من عنوان صفحة HTML بالبصمة 1f0457943cfb047bc7e09ddd4baffa26a58a498d.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1030",
+        "path": [
+          "cards",
+          2,
+          "t"
+        ],
+        "source_blob": "a9d2dd5ae3b72900d71a9b8cc9584615bebf8be6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1030",
+        "path": [
+          "cards",
+          2,
+          "h"
+        ],
+        "source_blob": "a9d2dd5ae3b72900d71a9b8cc9584615bebf8be6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1030",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "a9d2dd5ae3b72900d71a9b8cc9584615bebf8be6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1030",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "a9d2dd5ae3b72900d71a9b8cc9584615bebf8be6"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1030",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "a9d2dd5ae3b72900d71a9b8cc9584615bebf8be6"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1030",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "85ba177f67b8d2668b75e5a5945e0eee8035a4f8"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": [
+      "https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/11b19efab6208b346e27e64afd8118596cd91feb/publish/lesson/L1030/index.html#L6"
+    ]
+  },
+  {
+    "row": 7627,
+    "lesson": "L1035",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-328.md",
+      "blob": "cbf23ccf51dacab4f7cac487f90858319fc2198d",
+      "first_line": 609,
+      "last_line": 617
+    },
+    "proof": "عرض نص الشاهد الكامل في الحاشية لأن المرساة والمتن يحملانه فعلًا.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1035",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "d6d496a55f724807721794ed89c36118e63fa236"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        10,
+        11
+      ],
+      [
+        "rx",
+        10,
+        11
+      ],
+      [
+        "t",
+        10,
+        11
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7628,
+    "lesson": "L1035",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-328.md",
+      "blob": "cbf23ccf51dacab4f7cac487f90858319fc2198d",
+      "first_line": 616,
+      "last_line": 624
+    },
+    "proof": "نُقل الهامش إلى حديث أنس الذي تطابق عبارته المصدر، واعتمد ترقيمًا معلومًا بدل رقم غير مسمّى.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1035",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "d6d496a55f724807721794ed89c36118e63fa236"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1035",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "d6d496a55f724807721794ed89c36118e63fa236"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        10
+      ],
+      [
+        "rx",
+        9,
+        10
+      ],
+      [
+        "t",
+        9,
+        10
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim/53"
+    ]
+  },
+  {
+    "row": 7664,
+    "lesson": "L1038",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-329.md",
+      "blob": "b52b681795fff26accfe0842fc2832b1f33d4970",
+      "first_line": 165,
+      "last_line": 175
+    },
+    "proof": "وصل وجهي الموافقة والمخالفة وضبط حدود الآيتين 27 و28 دون تغيير لفظ التلاوة أو الشرح.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1038",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "b734f1ae805ddaf55c499be70a144be4ca62feab"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 7782,
+    "lesson": "L1042",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-330.md",
+      "blob": "8b871e162a1dacf5f648d523a9ec1fb0c7ee41af",
+      "first_line": 402,
+      "last_line": 408
+    },
+    "proof": "أُلحق التمهيد بنص الحديث في أول قسمه، وحُفظ الشرح في الجملة التالية من غير إكمال لفظ غير موجود.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1042",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "870f12dd9e92603837a45c265a9a6eb8d11ae383"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1042",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "870f12dd9e92603837a45c265a9a6eb8d11ae383"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:7290"
+    ]
+  },
+  {
+    "row": 7881,
+    "lesson": "L1045",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-331.md",
+      "blob": "33414b8818e4893bc281e08b84a1dc8096611073",
+      "first_line": 350,
+      "last_line": 356
+    },
+    "proof": "التضعيف متعلق بخبر الإحياء بعينه؛ العنوان لا يعمّم التضعيف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1045",
+        "path": [
+          "sec",
+          3,
+          0
+        ],
+        "source_blob": "86a07ada286c4146427dcfa27c22edccfdde8e2d"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        7
+      ],
+      [
+        "rx",
+        7,
+        7
+      ],
+      [
+        "t",
+        7,
+        7
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:35",
+      "https://sunnah.com/tirmidhi:3513"
+    ]
+  },
+  {
+    "row": 7917,
+    "lesson": "L1047",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-331.md",
+      "blob": "33414b8818e4893bc281e08b84a1dc8096611073",
+      "first_line": 610,
+      "last_line": 618
+    },
+    "proof": "مرجع واحد معروف للآية مع مرساتين دقيقتين لكل وقوع مستقل؛ أُبقيت الإعادة، وكلمة «قدرة» سليمة أصلًا في المصدر الحالي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1047",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "2868621efb334f1689b2f856d6f34b9ac7002f6c"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        8,
+        8
+      ],
+      [
+        "rx",
+        8,
+        8
+      ],
+      [
+        "t",
+        8,
+        8
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 8100,
+    "lesson": "L1053",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-333.md",
+      "blob": "695f81fdf3d349ac623b4f59cf322984fc0b0020",
+      "first_line": 150,
+      "last_line": 158
+    },
+    "proof": "إضافة الشاهد الموجود لمقصد الدرس مع بقاء مدخل آية الأحزاب.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1053",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "779991763f1effe3f257b596cc8c0dbb8fd34774"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        2
+      ],
+      [
+        "rx",
+        1,
+        2
+      ],
+      [
+        "t",
+        1,
+        2
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 8175,
+    "lesson": "L1058",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-334.md",
+      "blob": "8d9acf3fdaaccdded7dc1ae6ea6103a4e9f6d2c1",
+      "first_line": 268,
+      "last_line": 278
+    },
+    "proof": "جمع ابتداء السعي والشاهد في أول مبحث الصفا مع إثبات ترتيب الرواية بالحاشية لا في كلام الشيخ.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1058",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "e9fcbb2053ddc4e481b4b8abd52c2e22e1a415dc"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1058",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "e9fcbb2053ddc4e481b4b8abd52c2e22e1a415dc"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        6,
+        7
+      ],
+      [
+        "rx",
+        6,
+        7
+      ],
+      [
+        "t",
+        6,
+        7
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:1218a"
+    ]
+  },
+  {
+    "row": 8222,
+    "lesson": "L1059",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-334.md",
+      "blob": "8d9acf3fdaaccdded7dc1ae6ea6103a4e9f6d2c1",
+      "first_line": 607,
+      "last_line": 615
+    },
+    "proof": "المرساة عند فقرة فقه «لو» (6/2)، وُثّق لفظ الحديث ووُضع التعليل خارج الاقتباس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1059",
+        "path": [
+          "cards",
+          3,
+          "q"
+        ],
+        "source_blob": "d6002f01e519b29a895c4cc4b84d8cccf16eb650"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1059",
+        "path": [
+          "cards",
+          3,
+          "a"
+        ],
+        "source_blob": "d6002f01e519b29a895c4cc4b84d8cccf16eb650"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1059",
+        "path": [
+          "cards",
+          3,
+          "sec"
+        ],
+        "source_blob": "d6002f01e519b29a895c4cc4b84d8cccf16eb650"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1059",
+        "path": [
+          "cards",
+          3,
+          "p"
+        ],
+        "source_blob": "d6002f01e519b29a895c4cc4b84d8cccf16eb650"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1059",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "0418ca11d7cf579ba737cba86e9be5dc6d5bb618"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:2664"
+    ]
+  },
+  {
+    "row": 8247,
+    "lesson": "L1060",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-334.md",
+      "blob": "8d9acf3fdaaccdded7dc1ae6ea6103a4e9f6d2c1",
+      "first_line": 790,
+      "last_line": 798
+    },
+    "proof": "ثلاثة مداخل شواهد مطابقة، مع تمييز شرح تخفيف الصلوات عن لفظ صحيح مسلم.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1060",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "73e4e8b9fed0a07035a358f25f51339aa36db25b"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        8
+      ],
+      [
+        "rx",
+        5,
+        8
+      ],
+      [
+        "t",
+        5,
+        8
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:162a"
+    ]
+  },
+  {
+    "row": 8316,
+    "lesson": "L1063",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-335.md",
+      "blob": "7efd139d9c35a297a5b68f5ab032cea9d2971d0b",
+      "first_line": 410,
+      "last_line": 416
+    },
+    "proof": "جُعل تمهيد الحديث مع خبره، وأضيفت إحالة للأصل قبل ابتداء الشرح؛ لا تُنسب صيغة الدرس الحرفية إلى طريق بعينه.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1063",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "d2b90befecb53b61c59f2944c7a674d0a21d9ae8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1063",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "d2b90befecb53b61c59f2944c7a674d0a21d9ae8"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:2752a"
+    ]
+  },
+  {
+    "row": 8448,
+    "lesson": "L1067",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-336.md",
+      "blob": "1fe9bb3c29f020a3c38f89ef07273ef5ea9fe8c9",
+      "first_line": 487,
+      "last_line": 495
+    },
+    "proof": "مطابقة مرساة البطاقة والمقتطف لفقرة الاسمين. التكرار المنطوق في النسخة الحالية لم يُحذف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1067",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "4f4bc3143dc1d4789a6a97aea9c789c1a4e187c8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1067",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "4f4bc3143dc1d4789a6a97aea9c789c1a4e187c8"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1067",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "4f4bc3143dc1d4789a6a97aea9c789c1a4e187c8"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 8631,
+    "lesson": "L1080",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-339.md",
+      "blob": "e7a61e5eab9b8531e28b438293bff3861721bdbe",
+      "first_line": 348,
+      "last_line": 356
+    },
+    "proof": "المقتطف يبدأ بالسؤال المستقل، وتُضبط نهايته عند شاهد الدرس إلى «مِن قَبْلُ»، ويوافقه العنوان.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1080",
+        "path": [
+          "cards",
+          2,
+          "h"
+        ],
+        "source_blob": "ac10523920d99987dd04b3408869d8f5da603a87"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1080",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "ac10523920d99987dd04b3408869d8f5da603a87"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1080",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "ac10523920d99987dd04b3408869d8f5da603a87"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1080",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "ac10523920d99987dd04b3408869d8f5da603a87"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1080",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "e14180b62423c05dcec728dfdd5344c9ee8232f1"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        13,
+        13
+      ],
+      [
+        "rx",
+        13,
+        13
+      ],
+      [
+        "t",
+        13,
+        13
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 8678,
+    "lesson": "L1082",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-340.md",
+      "blob": "870375b4b954b3c7fc865e2edbae20c628c74aa3",
+      "first_line": 258,
+      "last_line": 266
+    },
+    "proof": "أُزيل الربط الشارد بالأنبياء، وميّز العرض الحديث القدسي من البيان الذي يليه.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1082",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "deb5ba0e70ca8aa604ab21eed10744e5f61b95ca"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1082",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "deb5ba0e70ca8aa604ab21eed10744e5f61b95ca"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1082",
+        "path": [
+          "cards",
+          2,
+          "sec"
+        ],
+        "source_blob": "deb5ba0e70ca8aa604ab21eed10744e5f61b95ca"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1082",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "deb5ba0e70ca8aa604ab21eed10744e5f61b95ca"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        24,
+        24
+      ],
+      [
+        "rx",
+        24,
+        24
+      ],
+      [
+        "t",
+        24,
+        24
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:2577a"
+    ]
+  },
+  {
+    "row": 8681,
+    "lesson": "L1083",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-340.md",
+      "blob": "870375b4b954b3c7fc865e2edbae20c628c74aa3",
+      "first_line": 290,
+      "last_line": 296
+    },
+    "proof": "الوقف وحدود القول مصحَّحان في المصدر الحالي؛ بقي تصحيح العنوان.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1083",
+        "path": [
+          "sec",
+          0,
+          0
+        ],
+        "source_blob": "3e6f75a531a3e4b7b6784d570c5aa25f94b5ffce"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        4,
+        4
+      ],
+      [
+        "rx",
+        4,
+        4
+      ],
+      [
+        "t",
+        4,
+        4
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 8838,
+    "lesson": "L1092",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-342.md",
+      "blob": "127c698bcb462d955ce3d2f17a4e00978c8d9ac3",
+      "first_line": 517,
+      "last_line": 525
+    },
+    "proof": "استعادة وصف الأبواب من موضعه وتقييد العزو لأصل المثل لا للشرح؛ بُني الرابط على الفقرة الموثقة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1092",
+        "path": [
+          "cards",
+          1,
+          "q"
+        ],
+        "source_blob": "e7626551b6ebdc6f7cf098e305fd825d3a14b7fa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1092",
+        "path": [
+          "cards",
+          1,
+          "a"
+        ],
+        "source_blob": "e7626551b6ebdc6f7cf098e305fd825d3a14b7fa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1092",
+        "path": [
+          "cards",
+          1,
+          "sec"
+        ],
+        "source_blob": "e7626551b6ebdc6f7cf098e305fd825d3a14b7fa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1092",
+        "path": [
+          "cards",
+          1,
+          "p"
+        ],
+        "source_blob": "e7626551b6ebdc6f7cf098e305fd825d3a14b7fa"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1092",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "57130718ddf5a0f61995d7ea9f9a2352492a2bd2"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        16,
+        16
+      ],
+      [
+        "rx",
+        16,
+        16
+      ],
+      [
+        "t",
+        16,
+        16
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/tirmidhi:2859"
+    ]
+  },
+  {
+    "row": 8871,
+    "lesson": "L1093",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-343.md",
+      "blob": "6a6577933b45cae8e774bbaf58ed64263b747142",
+      "first_line": 127,
+      "last_line": 135
+    },
+    "proof": "ضبط همزة إنّما ووضع عزو الآية خارج القوس، مع حفظ النفي ومرساة الفقرة الحرفية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1093",
+        "path": [
+          "cards",
+          4,
+          "q"
+        ],
+        "source_blob": "d5edc9d9a1d7bb1cd581e5f0ca93c713e754c874"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1093",
+        "path": [
+          "cards",
+          4,
+          "a"
+        ],
+        "source_blob": "d5edc9d9a1d7bb1cd581e5f0ca93c713e754c874"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1093",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "c5096771e6b2f1bba3cd79c6ddf9fd573dd8f026"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        11,
+        11
+      ],
+      [
+        "rx",
+        11,
+        11
+      ],
+      [
+        "t",
+        11,
+        11
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 9143,
+    "lesson": "L1107",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-346.md",
+      "blob": "58bd6b0bde2fd22dd0da0aa15ab7c98209719c96",
+      "first_line": 328,
+      "last_line": 336
+    },
+    "proof": "استعادة مرجع حذف المتعلَّق في أول الكلام من الفقرة السابقة، وربط البطاقة ومقتطفها بجملة تعريف التكبير.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1107",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "ef8c4fd6fbfdd05a545d4afd0aaf3150c13a3221"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1107",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "ef8c4fd6fbfdd05a545d4afd0aaf3150c13a3221"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1107",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "ef8c4fd6fbfdd05a545d4afd0aaf3150c13a3221"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1107",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "f8b4bdf494ed15156100c61e8f310905027286db"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        15,
+        15
+      ],
+      [
+        "rx",
+        15,
+        15
+      ],
+      [
+        "t",
+        15,
+        15
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 9217,
+    "lesson": "L1111",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-347.md",
+      "blob": "972f01d3e0f2b2a4392a6a2c15d1941c57b91bb3",
+      "first_line": 353,
+      "last_line": 361
+    },
+    "proof": "ترميز العبارة كما في الدرس وإلحاق أصلها في مسلم؛ نُقلت المرساة إلى الفقرة الحادية عشرة دون تغيير الصيغة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1111",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "35b393e5c3c46207d73190dd3b6c272fe5e614aa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1111",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "35b393e5c3c46207d73190dd3b6c272fe5e614aa"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1111",
+        "path": [
+          "cards",
+          2,
+          "p"
+        ],
+        "source_blob": "35b393e5c3c46207d73190dd3b6c272fe5e614aa"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1111",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "87129d3427281cea28dd475bb4d15228bffbd732"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        17,
+        17
+      ],
+      [
+        "rx",
+        17,
+        17
+      ],
+      [
+        "t",
+        17,
+        17
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:2003a"
+    ]
+  },
+  {
+    "row": 10310,
+    "lesson": "L1169",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-360.md",
+      "blob": "1b18849e3fc2c82e6bc278ea13aa3fb0fbe40064",
+      "first_line": 429,
+      "last_line": 437
+    },
+    "proof": "جمعت ثلاث إحالات للمصدر نفسه، ونُقلت المرساة من شرح اللسان إلى لفظ الحديث في صدر الدرس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1169",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "93afada9388f36ce6c975b1a30f056e1ec74b8c4"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        5
+      ],
+      [
+        "rx",
+        7,
+        5
+      ],
+      [
+        "t",
+        7,
+        5
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:6474"
+    ]
+  },
+  {
+    "row": 11145,
+    "lesson": "L1225",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-374.md",
+      "blob": "6c3b3ba3f727ad723146078271f37f8e1265bb8d",
+      "first_line": 176,
+      "last_line": 184
+    },
+    "proof": "استعادة سؤال المستفتي وجواب الإمام مالك من نفس الفقرة، وإظهار البيت منفصلًا؛ عُيّن المشتق 11077 من نصه لا من معرّفه التاريخي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1225",
+        "path": [
+          "cards",
+          2,
+          "q"
+        ],
+        "source_blob": "e98fa26cde228f220ca4f976075c0abed0a8612b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1225",
+        "path": [
+          "cards",
+          2,
+          "a"
+        ],
+        "source_blob": "e98fa26cde228f220ca4f976075c0abed0a8612b"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1225",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "5c211fd7626bace7fc7c9df25f42a9855af1318e"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 11363,
+    "lesson": "L1258",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-383.md",
+      "blob": "4f323f2a614d4775726c04449fab2ef2b0427c4e",
+      "first_line": 33,
+      "last_line": 44
+    },
+    "proof": "أغلق الشاهد الأول عند «بينهم» تبعًا لمرساة الحاشية، ووُسم الشاهد المكرر من نفس الآية وفق الرسم؛ لم يتغير القسم التالي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1258",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "aa77e2d2432782092fb13c4a619ce5277757fd84"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        6,
+        6
+      ],
+      [
+        "rx",
+        6,
+        6
+      ],
+      [
+        "t",
+        6,
+        6
+      ]
+    ],
+    "references": [
+      "https://quran.com/4/65"
+    ]
+  },
+  {
+    "row": 11449,
+    "lesson": "L1271",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-386.md",
+      "blob": "d9ee0c0f0d4359a1b72e776e09df924e3b703e7b",
+      "first_line": 84,
+      "last_line": 95
+    },
+    "proof": "نُقلت العلامة إلى صدر الشاهد الموجود وحدّدت نهاية عبارته دون حذف الكلام أو إضافة لفظ غير موجود.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1271",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "dabc89d40ce31b8ded5dd768c14ada52b1eec99f"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1271",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "dabc89d40ce31b8ded5dd768c14ada52b1eec99f"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:2887"
+    ]
+  },
+  {
+    "row": 11651,
+    "lesson": "L1306",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-395.md",
+      "blob": "a131884aa8a06d150bd61c8bdcff53d639bd6ad6",
+      "first_line": 17,
+      "last_line": 28
+    },
+    "proof": "تمييز صياغة الشيخ للسؤال من لفظ الطريق المروي، وتنظيف تكرار فعل القول في المشتق؛ شُرحت الروايتان بالحاشية وبقيت ألفاظ المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1306",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "f293959f503bddc30c4f18f974d529be38807af2"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1306",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "7985c15d77d40a8474191e8d02197ed8ca2c14b9"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/tirmidhi:858",
+      "https://dorar.net/h/J3qnVmpj/osoul"
+    ]
+  },
+  {
+    "row": 11653,
+    "lesson": "L1306",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-395.md",
+      "blob": "a131884aa8a06d150bd61c8bdcff53d639bd6ad6",
+      "first_line": 33,
+      "last_line": 42
+    },
+    "proof": "ضبط مرساة قول معاوية عند نهاية كلامه، وفصل طريق الترمذي عن طريق أحمد في الحاشية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1306",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "f293959f503bddc30c4f18f974d529be38807af2"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/tirmidhi:858",
+      "https://dorar.net/h/J3qnVmpj/osoul"
+    ]
+  },
+  {
+    "row": 12064,
+    "lesson": "L1359",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-408.md",
+      "blob": "6a07a91d9a6f2be05f93c427600430698cfc8867",
+      "first_line": 172,
+      "last_line": 179
+    },
+    "proof": "الفهرسة عند أربعة انتقالات مثبتة، مع حفظ ترتيب كلمات المتن وألفاظها.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1359",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "21db70b36732a2a02554eb6e1e2af6d23f3fab46"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        58,
+        58
+      ],
+      [
+        "rx",
+        58,
+        58
+      ],
+      [
+        "t",
+        58,
+        58
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 12298,
+    "lesson": "L1376",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-412.md",
+      "blob": "cdf554f2bbcd0add09357e1bbb7c052dff04172a",
+      "first_line": 207,
+      "last_line": 214
+    },
+    "proof": "عناوين داخلية عند انتقالات العبادة، والتكبّر الظاهر، والمال، من غير تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1376",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "b7840566af29b111421306465e0c1b918f613ce6"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        14
+      ],
+      [
+        "rx",
+        14,
+        14
+      ],
+      [
+        "t",
+        14,
+        14
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 12428,
+    "lesson": "L1386",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-415.md",
+      "blob": "ddbed40c1ef906a15ddf08c9d696f74f9bb1b810",
+      "first_line": 83,
+      "last_line": 91
+    },
+    "proof": "ثُبّتَت مرساة إصباح الجنب، وصُنِّفت البطاقة فقهًا، وأُلحق التخريج بلفظ الرواية في البطاقة؛ المقتطف 3973 لا يورد الرواية فلم نلحق عزوها به.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1386",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "8971f37905555a5ec81a76c2fa5fd745efe86af6"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:1926",
+      "https://sunnah.com/muslim:1109a"
+    ]
+  },
+  {
+    "row": 12620,
+    "lesson": "L1405",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-419-live.md",
+      "blob": "a28054b0bc60537c3b5ad822cebc48c2f05b6383",
+      "first_line": 161,
+      "last_line": 169
+    },
+    "proof": "وصل صدر الاستشهاد الثاني بصيغته الموجودة في الاستشهاد الأول؛ لم تُضَفْ تلاوة أو تُحذف الإعادة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1405",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "073377bbe2df9c83c564afd64f6fef1df3c86e8d"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        33,
+        33
+      ],
+      [
+        "rx",
+        33,
+        33
+      ],
+      [
+        "t",
+        33,
+        33
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 12632,
+    "lesson": "L1401",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-419.md",
+      "blob": "94a01af881accbfdd0e75a5f3ecdc91b88af82db",
+      "first_line": 47,
+      "last_line": 55
+    },
+    "proof": "ربط الخلاصة بفقرة العلاج بالقرآن، وتمييزها من الاقتباس الحرفي ومطابقة الرسم الفعلي للآية.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1401",
+        "path": [
+          "cards",
+          0,
+          "q"
+        ],
+        "source_blob": "3ca064d6a652313774dfa3f779dc06e2176072af"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1401",
+        "path": [
+          "cards",
+          0,
+          "a"
+        ],
+        "source_blob": "3ca064d6a652313774dfa3f779dc06e2176072af"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1401",
+        "path": [
+          "cards",
+          0,
+          "sec"
+        ],
+        "source_blob": "3ca064d6a652313774dfa3f779dc06e2176072af"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1401",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "3ca064d6a652313774dfa3f779dc06e2176072af"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        44,
+        44
+      ],
+      [
+        "rx",
+        44,
+        44
+      ],
+      [
+        "t",
+        44,
+        44
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 12681,
+    "lesson": "L1407",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-420.md",
+      "blob": "edd9c04e39bb2f1ba9976fea1cac2d155555552a",
+      "first_line": 125,
+      "last_line": 133
+    },
+    "proof": "أُصلحت المراسي المبتورة للأحزاب والفرقان، وربط شاهد الرعد بآخر القدر المقروء؛ بقي نص جميع المراجع كما هو.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1407",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "6bb2f19706db295577dedffd2f8593958328b0f0"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        41,
+        41
+      ],
+      [
+        "rx",
+        41,
+        41
+      ],
+      [
+        "t",
+        41,
+        41
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 13028,
+    "lesson": "L1433",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-427.md",
+      "blob": "6359bb15322925c2dc96e85346309fc4d269935e",
+      "first_line": 38,
+      "last_line": 48
+    },
+    "proof": "وُصل السؤال بجوابه دون حذف تكرار قد يكون مقصودًا، ونُقل العنوان إلى الوصية ووثقت الحاشية؛ سطر الهامش بعد السلام غير باقٍ في المصدر.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1433",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "cf4157b81c4bd0da851263841f8f3c17f10ef7be"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1433",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "cf4157b81c4bd0da851263841f8f3c17f10ef7be"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1433",
+        "path": [
+          "cards",
+          0,
+          "p"
+        ],
+        "source_blob": "cf4157b81c4bd0da851263841f8f3c17f10ef7be"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        15,
+        15
+      ],
+      [
+        "rx",
+        15,
+        15
+      ],
+      [
+        "t",
+        15,
+        15
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:38"
+    ]
+  },
+  {
+    "row": 13693,
+    "lesson": "L1452",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-431.md",
+      "blob": "2af9bdff2f390ae7dc7d8977519d221d15cb211c",
+      "first_line": 345,
+      "last_line": 356
+    },
+    "proof": "أربعة مراسٍ مطابقة حرفيًا. مرجع الآية الكاملة لا يوهم بأن كاملها قُرئ في موضع واحد؛ لم يُضف شيء إلى المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1452",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "3cf1bb0998b256ed820e1b30c15e44a34b9308c9"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        19,
+        19
+      ],
+      [
+        "rx",
+        19,
+        19
+      ],
+      [
+        "t",
+        19,
+        19
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 14753,
+    "lesson": "L1485",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-439-live.md",
+      "blob": "085df93b4a44c3b1a924edff5c0fbfd00da197a2",
+      "first_line": 523,
+      "last_line": 529
+    },
+    "proof": "الفقرة المحددة كانت مفصولة بالفعل؛ وحّدنا العرض في ورودها الآخر المتصل، حيث ظلّت الآيتان في قوس واحد. لم يتداخل مع حد القسمين المصحح في 14754.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1485",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "3b9e4938d29b6723d0ba4126d20c8d2057782f38"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": [
+      "https://quran.com/52/3-4"
+    ]
+  },
+  {
+    "row": 14842,
+    "lesson": "L1489",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-440-live.md",
+      "blob": "01c9a7ea970011d8869e145bf60c9cea995d3e30",
+      "first_line": 497,
+      "last_line": 505
+    },
+    "proof": "استُبعدت نسخة آية هود 122 القصيرة غير المرتبطة؛ بقي شاهد 121–122 كاملًا ومرساته بلا تعديل في المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1489",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "f6fe627e88c08a0e621a5228074a8441407d51bc"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        14,
+        13
+      ],
+      [
+        "rx",
+        14,
+        13
+      ],
+      [
+        "t",
+        14,
+        13
+      ]
+    ],
+    "references": [
+      "https://quran.com/11/121-122"
+    ]
+  },
+  {
+    "row": 17382,
+    "lesson": "L1587",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-465-live.md",
+      "blob": "856bf0c59125983ff2940feb6f1db03fcbc31d52",
+      "first_line": 102,
+      "last_line": 118
+    },
+    "proof": "قُدِّم عنوان الخصال إلى استهلال القول وعنوان العبادة إلى أول شأنه فيها، بعد وصل الشاهد في أصل 17385؛ بقي النص بالحرف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1587",
+        "path": [
+          "sec",
+          2,
+          1
+        ],
+        "source_blob": "9763d4dc89428136360cb599b4bca6a088f2337b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1587",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "9763d4dc89428136360cb599b4bca6a088f2337b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1587",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "9763d4dc89428136360cb599b4bca6a088f2337b"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        15,
+        15
+      ],
+      [
+        "rx",
+        15,
+        15
+      ],
+      [
+        "t",
+        15,
+        15
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 17385,
+    "lesson": "L1587",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-465-live.md",
+      "blob": "856bf0c59125983ff2940feb6f1db03fcbc31d52",
+      "first_line": 137,
+      "last_line": 147
+    },
+    "proof": "وصل اللفظ المنشور في مطلع القسم التالي بالشاهد، بالرسم المثبت في حاشية الدرس نفسها دون إكمال غائب.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1587",
+        "path": [
+          "sec",
+          3,
+          1
+        ],
+        "source_blob": "9763d4dc89428136360cb599b4bca6a088f2337b"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1587",
+        "path": [
+          "sec",
+          4,
+          1
+        ],
+        "source_blob": "9763d4dc89428136360cb599b4bca6a088f2337b"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        15,
+        15
+      ],
+      [
+        "rx",
+        15,
+        15
+      ],
+      [
+        "t",
+        15,
+        15
+      ]
+    ],
+    "references": [
+      "https://quran.com/50/19"
+    ]
+  },
+  {
+    "row": 18322,
+    "lesson": "L1643",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-479-live.md",
+      "blob": "767c5ddde50015c680724b061fc93691a3635d91",
+      "first_line": 282,
+      "last_line": 290
+    },
+    "proof": "أُصلحت مرساة القصص الشاردة (0/7) وفُصل اختلاف طريق الحديث في العرض دون تغيير متن الدرس.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1643",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "383e346bb1452eaae54f2ccb6a8d0d5fef601741"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1643",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "325482a396e9078ddbcf828d317c477e18475fd0"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        9,
+        9
+      ],
+      [
+        "rx",
+        9,
+        9
+      ],
+      [
+        "t",
+        9,
+        9
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:304",
+      "https://sunnah.com/bukhari:29"
+    ]
+  },
+  {
+    "row": 18353,
+    "lesson": "L1646",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-479-live.md",
+      "blob": "767c5ddde50015c680724b061fc93691a3635d91",
+      "first_line": 597,
+      "last_line": 609
+    },
+    "proof": "حُفظت الجملة كلها بقسم التجهيز، ومُيّز نص الحاشية الكامل من صدر الاقتباس دون تغيير المتن.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1646",
+        "path": [
+          "sec",
+          0,
+          1
+        ],
+        "source_blob": "a9b650c8c8d5c0969415802b06f46e361a029c4c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1646",
+        "path": [
+          "sec",
+          1,
+          1
+        ],
+        "source_blob": "a9b650c8c8d5c0969415802b06f46e361a029c4c"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1646",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "a9b650c8c8d5c0969415802b06f46e361a029c4c"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": [
+      "https://quran.com/4/5"
+    ]
+  },
+  {
+    "row": 18575,
+    "lesson": "L1655",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-482-live.md",
+      "blob": "79549a750cbecfd803d30c1be487c7d25cc23999",
+      "first_line": 116,
+      "last_line": 120
+    },
+    "proof": "عُرف قائل الأثر من مقدّمة مسلم، وارتبطت الفائدة بفقرة الأثر بدل صدر الدرس، ولم يُوسَم كلام ابن المبارك حديثًا مرفوعًا.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1655",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "4c13050699629dafb65eadc653d5b0178c1d5599"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1655",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "a638c2215924b178429d553718a1c3d9a2556a14"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        5,
+        5
+      ],
+      [
+        "rx",
+        5,
+        5
+      ],
+      [
+        "t",
+        5,
+        5
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim/introduction/31"
+    ]
+  },
+  {
+    "row": 18916,
+    "lesson": "L1666",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-484-live.md",
+      "blob": "cd3e69191432082b4a7770457f531501435d9444",
+      "first_line": 1283,
+      "last_line": 1293
+    },
+    "proof": "أعيد وضع حدود عناوين الرحمن والحصر والهداية والفوائد عند بداية كل موضوع، مع الحفاظ على ترتيب كل كلمة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1666",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "c685579a347df15b8694c0426a821d06fe6cc0c5"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        22,
+        22
+      ],
+      [
+        "rx",
+        22,
+        22
+      ],
+      [
+        "t",
+        22,
+        22
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 20824,
+    "lesson": "L1763",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-508.md",
+      "blob": "bf49c3f46163b23e20987129ab6b7bbd1be2c564",
+      "first_line": 335,
+      "last_line": 346
+    },
+    "proof": "وصل الشاهد عند حدّ القسم دون استكمال غير موجود، وحُفظ تكراره التام في الشرح وبقيت الإحالة إلى الشاهد المنفرد.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1763",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "d1443ade5f1dfbd59e35ca8166386dc5dad1c907"
+      },
+      {
+        "layer": "l",
+        "lesson": "L1763",
+        "path": [
+          "notes"
+        ],
+        "source_blob": "d1443ade5f1dfbd59e35ca8166386dc5dad1c907"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        31,
+        31
+      ],
+      [
+        "rx",
+        31,
+        31
+      ],
+      [
+        "t",
+        31,
+        31
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 20853,
+    "lesson": "L1763",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-508.md",
+      "blob": "bf49c3f46163b23e20987129ab6b7bbd1be2c564",
+      "first_line": 574,
+      "last_line": 584
+    },
+    "proof": "المرساة عند الأثر داخل فقرة المقدمة بدل فقرة الطليعة، وُفصل الأثر عن كلام الشارح وطوبق المقتطف 10225 بالحرف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1763",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "d1443ade5f1dfbd59e35ca8166386dc5dad1c907"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1763",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "c3ae83194e69ef92baddca7301e1b0dbf56e166f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        31,
+        31
+      ],
+      [
+        "rx",
+        31,
+        31
+      ],
+      [
+        "t",
+        31,
+        31
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 20854,
+    "lesson": "L1763",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-508.md",
+      "blob": "bf49c3f46163b23e20987129ab6b7bbd1be2c564",
+      "first_line": 585,
+      "last_line": 595
+    },
+    "proof": "بدأ مقتطف الفائدة من الشاهد الذي يتناوله، وربط بالفقرة الثانية؛ بقي كلام التعليل في المتن كاملًا، ووُسمت الفائدة تحليلًا لا اقتباسًا قرآنيًا محضًا.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1763",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "d1443ade5f1dfbd59e35ca8166386dc5dad1c907"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1763",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "c3ae83194e69ef92baddca7301e1b0dbf56e166f"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        31,
+        31
+      ],
+      [
+        "rx",
+        31,
+        31
+      ],
+      [
+        "t",
+        31,
+        31
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 21598,
+    "lesson": "L1805",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-518.md",
+      "blob": "79aea9a046782f7080aa4fc2ea4257582a41ce60",
+      "first_line": 441,
+      "last_line": 448
+    },
+    "proof": "ربط مقتطف الحديث بإعادته الفعلية (0/3)، وأُبرز أنه مقتطف بصيغتين في الدرس دون إكمال الخصال بعبارة لا يحملها المقتطف.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1805",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "985f71b4b0467e63a5eedeb9ff47a0c9d775d721"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L1805",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "b06a36f31d946b7bee83707a1c5c39c73dfdbd1c"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        7,
+        7
+      ],
+      [
+        "rx",
+        7,
+        7
+      ],
+      [
+        "t",
+        7,
+        7
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/muslim:1676a"
+    ]
+  },
+  {
+    "row": 25638,
+    "lesson": "L2028",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-570.md",
+      "blob": "4236cc32af82f0b431d76a172d00a4ab2751c57a",
+      "first_line": 1413,
+      "last_line": 1436
+    },
+    "proof": "ربط البطاقة بموضع موعظة أهل الإيمان، ووسم جزأي الآية مقتطفين دون إكمال أو إعادة صياغة.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2028",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "55bbf038d3070b02b7ab50fcdfb139e048877f65"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        32,
+        32
+      ],
+      [
+        "rx",
+        32,
+        32
+      ],
+      [
+        "t",
+        32,
+        32
+      ]
+    ],
+    "references": [
+      "https://quran.com/62/8"
+    ]
+  },
+  {
+    "row": 29542,
+    "lesson": "L2498",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-627.md",
+      "blob": "d11b085f3372aae8dc3ca0405c74daf3b35e5449",
+      "first_line": 875,
+      "last_line": 886
+    },
+    "proof": "وُصل الشرح «فلا طاعةً لغيري عليكم» ولم يُمس الاقتباس. التكرار المدون في التقرير غير موجود في المصدر الحالي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2498",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "134bd5343b222fec21728f2e3447e6ca8d454eeb"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 29543,
+    "lesson": "L2498",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-627.md",
+      "blob": "d11b085f3372aae8dc3ca0405c74daf3b35e5449",
+      "first_line": 889,
+      "last_line": 905
+    },
+    "proof": "فصل الانتقال إلى خطاب موسى عند بداية جملته, ووسم المقطع السابق بما يتضمنه من الاحتجاج على البعث؛ لا تغيير للمتن أو ترتيب الكلام.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2498",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "134bd5343b222fec21728f2e3447e6ca8d454eeb"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        3,
+        3
+      ],
+      [
+        "rx",
+        3,
+        3
+      ],
+      [
+        "t",
+        3,
+        3
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 32396,
+    "lesson": "L2609",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-655.md",
+      "blob": "49084844317cec5a5d25533d50094a1051af60fc",
+      "first_line": 227,
+      "last_line": 232
+    },
+    "proof": "وُسمت البطاقة والمشتق خلاصة، وثبتت مرساتهما على أول المقصد؛ لم تتغير العبارة ولا حالة الإخفاء.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2609",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "c45de4836b48380161e0b635a11475068a494fc1"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        2,
+        2
+      ],
+      [
+        "rx",
+        2,
+        2
+      ],
+      [
+        "t",
+        2,
+        2
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 34295,
+    "lesson": "L2667",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-669.md",
+      "blob": "cef9d804e7eb17683e108f2ea413662636feab25",
+      "first_line": 510,
+      "last_line": 515
+    },
+    "proof": "تصحيح نص الشهادة وإيتاء الزكاة وفصل جزء حديث الأركان عن شاهد البقرة في كل طبقة، مع مرساة موجودة حرفيًا.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2667",
+        "path": [
+          "cards"
+        ],
+        "source_blob": "f2e59b273dc8251c68309d7a1d2882472347f5dd"
+      },
+      {
+        "layer": "ls",
+        "lesson": "L2667",
+        "path": [
+          "fw"
+        ],
+        "source_blob": "7c11fc432077bc62ea16b5fe3ff987e6050b0961"
+      }
+    ],
+    "derived_files": [
+      "publish/assets/js/lp-fw-data.js"
+    ],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ],
+    "references": [
+      "https://sunnah.com/bukhari:8",
+      "https://quran.com/2/183"
+    ]
+  },
+  {
+    "row": 36382,
+    "lesson": "L2654",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-R038.md",
+      "blob": "a6f1697b2c5d1265e9784961311dc56dd8eeac6c",
+      "first_line": 20,
+      "last_line": 21
+    },
+    "proof": "وصل النقاط والفواصل التي قطعت الجمل في المواضع الخمسة دون استبدال لفظ، مع إبقاء كلمات الدعاء كما هي.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2654",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "d8be5a273120214f2c379af343f9e4a2f9714b1b"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        1,
+        1
+      ],
+      [
+        "rx",
+        1,
+        1
+      ],
+      [
+        "t",
+        1,
+        1
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 36399,
+    "lesson": "L2653",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-R039.md",
+      "blob": "2212dea9f43e666c8a241e18ce09ac9d059a1ff8",
+      "first_line": 19,
+      "last_line": 20
+    },
+    "proof": "وصل المواضع الستة المحددة ونقل صدر العبارتين والقصة إلى الأقسام الموافقة، وأثبت تطابق جميع الألفاظ قبل وبعد.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L2653",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "0b0310b3bae6e68e6a127add6eb074fc7e3ade13"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        0,
+        0
+      ],
+      [
+        "rx",
+        0,
+        0
+      ],
+      [
+        "t",
+        0,
+        0
+      ]
+    ],
+    "references": []
+  },
+  {
+    "row": 37783,
+    "lesson": "L1491",
+    "kind": "guarded_structural_edit",
+    "evidence": {
+      "path": "batch-R971.md",
+      "blob": "4e098a95cc553a50f1909c65cc84ff07483de349",
+      "first_line": 46,
+      "last_line": 56
+    },
+    "proof": "فصل خاتمة الغاشية عن السؤالين بحسب أوّلهما الفعلي، دون حذف إعادة لفظ أو تعديل أجوبة الشيخ.",
+    "fields": [
+      {
+        "layer": "l",
+        "lesson": "L1491",
+        "path": [
+          "sec"
+        ],
+        "source_blob": "52d763e2d11cd70ce60461ccf947e242669488ea"
+      }
+    ],
+    "derived_files": [],
+    "renderer_modes": [
+      [
+        "default",
+        28,
+        28
+      ],
+      [
+        "rx",
+        28,
+        28
+      ],
+      [
+        "t",
+        28,
+        28
+      ]
+    ],
+    "references": []
+  }
+]

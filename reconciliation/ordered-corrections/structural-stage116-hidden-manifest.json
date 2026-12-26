@@ -1,0 +1,57 @@
+{
+  "stage": 116,
+  "base": "e51ef5061ac53e69da06f292551d1a196c744efc",
+  "codec": "per-row base64 gzip JSON with sha256 of uncompressed bytes",
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/structural-stage116-hidden-part-1.json",
+      "rows": [
+        23344,
+        23155,
+        25728,
+        28833,
+        34955
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/structural-stage116-hidden-part-2.json",
+      "rows": [
+        10006,
+        10007,
+        25061,
+        25809,
+        23427,
+        23428
+      ]
+    }
+  ],
+  "rows": [
+    23344,
+    23155,
+    25728,
+    28833,
+    34955,
+    10006,
+    10007,
+    25061,
+    25809,
+    23427,
+    23428
+  ],
+  "validation": {
+    "rows": 11,
+    "plans": 11,
+    "verified_against_main": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true
+  },
+  "shared_operations": {
+    "23428": 23427
+  },
+  "queue_delta": {
+    "closed": 11,
+    "open": 5133
+  },
+  "site_applied": false
+}

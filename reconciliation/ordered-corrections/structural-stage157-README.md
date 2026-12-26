@@ -1,0 +1,2 @@
+# Stage 157 — review only
+100 distinct original active rows (81 guarded edits, 19 evidence-proven retain/already-resolved). Queue 5,277 resolved or excluded, 2,999 active. Historical overlay 342 fields and 107 derived replacements; separate exact-current rebase 341 fields and 120 derived replacements. Forward/inverse and three renderer modes checked. Hidden/approved visibility preserved; no website deployment or merge.

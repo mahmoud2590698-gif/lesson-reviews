@@ -1,0 +1,470 @@
+{
+  "round": "pending-review",
+  "batch": 45,
+  "base_review_head": "23db5f3dd1309fd44f2176f01357e1b5f8f70d5c",
+  "observed_utc": "2026-12-16T01:40:31.232004+00:00",
+  "first_original_row": 1709,
+  "last_original_row": 1729,
+  "reviewed": 21,
+  "closed": 14,
+  "partial": 5,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 5,
+  "site_applied": 0,
+  "next_original_row": 1730,
+  "evidence_by_lesson": {
+    "L155": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L155/",
+        "sha256": "94fe0c11c13870c3f0f44638329fca1ca48f23b74a744f42689804cac36a7a39"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L155.json",
+        "sha256": "baa41151f0ccee4109c1178a58e7af178b40fc1d130e9f58a63f904866dec21d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L155.json",
+        "sha256": "bee1d80375723a6de327bceccc1c8e215609985115215deeb6ac759a1e64f06a"
+      }
+    },
+    "L156": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L156/",
+        "sha256": "b8d542bc651b834bc7524d75de72c7cca7c422486835464505c73e29afe90e55"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L156.json",
+        "sha256": "d0d0ecc8cd445231852924cc7301558aa8a27abd3fea502ea6255bc3838f48f3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L156.json",
+        "sha256": "c2bf7ad031d3df29aab0f633abba86c5aee5152be370e5b2bfc96cbeb4b77ceb"
+      }
+    },
+    "L158": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L158/",
+        "sha256": "bbda9fb9ea0bd6f5e99deef642d317dfff5ecbb6028b40b5d2ca6b27eed19600"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L158.json",
+        "sha256": "922409c17f794c3a2282264fc807faa5e472779e26c7def036663c2fe90115ed"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L158.json",
+        "sha256": "abcba3cc90cb961789b31a98e901c35e828092ded44de0ee04aac5642044f751"
+      }
+    },
+    "L159": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L159/",
+        "sha256": "e88d04950733f5f99aae147f7668ffec397374f6def07d6ca990fdf8a24da3e9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L159.json",
+        "sha256": "fb20e25291ee11e8aea3854aa0a12b361eced43fb20954d7954e34cc3f27c1c4"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L159.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L160": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L160/",
+        "sha256": "489924e46fea5bc54b4f391559ed258223bd108d1f9b1c642cec9780f3d5fa92"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L160.json",
+        "sha256": "d2b76eb9dd4c5e463d594ef0734d88e9424509526613c9994e54da863958db6c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L160.json",
+        "sha256": "a533516266c876beb6ac584de9b3328225b8df1b6f687d77e7584cf79f7dce18"
+      }
+    },
+    "L157": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L157/",
+        "sha256": "b34b8b852be54d28a8a985f6b2ae017f09e9ebdc7d84d458322e3b04b470d936"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L157.json",
+        "sha256": "b24cc7160222849d87120911ac4a2ea78b4ebdce2ed3c2001b36fb7d6fea5d00"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L157.json",
+        "sha256": "2d61bbabbde39fb5fab1f60aa7361c05b5c132ea5ff628d04acc7fb4028a78a2"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1709,
+      "row_id": "batch-114.md:6884d0d412c6:18",
+      "lesson": "L155",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L106)–[س107](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L107) الوقف بعد «اختاره لنبوته» ثم بدء «ووصفه بأن ظن أن ربه يعجز…» يجعل الاعتراض يبدو تقريرًا. [الطبري](<https://quran-tafsir.net/tabary/sura21-aya87.html?utm_source=chatgpt.com>) **يرفض** هذا المعنى، ويرجّح أن المراد عدم التضييق عليه. تُوصل الحجة في اقتباس واحد واضح، ولا تُقتطع الجملة منفردة.\n",
+      "status": "partial",
+      "decision": "في sec[5] لا يزال تكرار «وقد اختاره لنبوته» والقطع يفصلان الاعتراض عن حجته. يُعرض نص الطبري بوحدة مستقلة تدل على رفض المعنى، دون حذف التكرار من كلام الشيخ بلا سماع.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/tabary/sura21-aya87.html"
+      ],
+      "evidence_lessons": [
+        "L155"
+      ]
+    },
+    {
+      "original_row": 1710,
+      "row_id": "batch-114.md:6884d0d412c6:19",
+      "lesson": "L155",
+      "original_location": "الحاشية [39]",
+      "report": "2. [س110](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L110) حديث **«ثلاثة لا تجاوز صلاتهم آذانهم»** من [الترمذي 360](https://sunnah.com/tirmidhi:360)، كما في الحاشية [39]. المراجع الملحقة به في المتن تخص الجملة السابقة «إذا أبق العبد لم تقبل له صلاة»، وهي رواية أخرى في [مسلم](https://sunnah.com/muslim:70).\n",
+      "status": "closed_no_new_edit",
+      "decision": "HTML sec-6 يفصل الإحالتين الآن: 230 إلى حديث جرير عن الإباق، و360 عقب «ثلاثة لا تجاوز…» وحاشيته 39. مسألة «وأمرأة» ليست جزءا من إعادة العزو.",
+      "comparison_refs": [
+        "https://sunnah.com/muslim:70",
+        "https://sunnah.com/tirmidhi:360"
+      ],
+      "evidence_lessons": [
+        "L155"
+      ]
+    },
+    {
+      "original_row": 1711,
+      "row_id": "batch-114.md:6884d0d412c6:20",
+      "lesson": "L155",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **اتصلح:** [س77](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L77) فرّق بين «آنِفًا» على وزن فاعل و«أَنِفًا» على وزن **كَتِف**؛ النسخة السابقة جعلتهما على وزن واحد. وجه القصر ثابت عن البزّي بخلف عنه. [شرح طيبة النشر](<https://www.jamharah.net/showthread.php?nojs=1&amp;p=177101&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يميز الوزن في قراءة المد «فاعل» والقصر «كَتِف» في الموضع المبلغ عنه؛ لا تغيير جديد.",
+      "comparison_refs": [
+        "https://quran.com/47/16",
+        "https://www.jamharah.net/showthread.php?nojs=1&p=177101"
+      ],
+      "evidence_lessons": [
+        "L155"
+      ]
+    },
+    {
+      "original_row": 1712,
+      "row_id": "batch-114.md:6884d0d412c6:21",
+      "lesson": "L155",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س97](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L97) و[س115](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L155/index.html#L115) يطبعان **«أبقى»** في شرح مادة **«أبق»**. دي كلمة من مادة تانية ومعناها مختلف، والخطأ يقع في درس قائم على الفروق بين الألفاظ.\n\n",
+      "status": "closed_new_confirmed",
+      "decision": "«أبقى» في شرح المادة تصحيف في sec[4] وsec[7]؛ سياق «هذا الفعل أبق» وشاهد الصافات يثبتان القاف دون ياء. الموضعان مستقلان عن أي استعمال للفعل أبقى بمعنى ترك أو أدام.",
+      "comparison_refs": [
+        "https://quran.com/37/140"
+      ],
+      "evidence_lessons": [
+        "L155"
+      ],
+      "proposals": [
+        {
+          "scope": "L155 sec[4][1]",
+          "before": "قوله أبقى العبد كسمع وضرب، ومنع",
+          "after": "قوله أَبَقَ العبد كسمع وضرب، ومنع",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L155 sec[7][1]",
+          "before": "وأيضًا أبقى تدل على الخروج والمغادرة والسفر",
+          "after": "وأيضًا أَبَقَ تدل على الخروج والمغادرة والسفر",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1713,
+      "row_id": "batch-114.md:6884d0d412c6:24",
+      "lesson": "L156",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** [س69](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L69)–[س70](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L70) و[س76](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L76) و[س80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L80) استُعيد فيها لفظ **«الأيامى»** بدل «الأيام». العنوان والشرح يتناولان من لا زوج له، كما في [النور: 32](https://quran.com/24/32)، لا معنى الأيام.\n",
+      "status": "closed_no_new_edit",
+      "decision": "المواضع المعنية في النص الرسمي تستعمل «الأيامى»؛ لا استبدال لكلمة الأيام في غير هذا السياق.",
+      "comparison_refs": [
+        "https://quran.com/24/32"
+      ],
+      "evidence_lessons": [
+        "L156"
+      ]
+    },
+    {
+      "original_row": 1714,
+      "row_id": "batch-114.md:6884d0d412c6:25",
+      "lesson": "L156",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س112](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L112) «هل الإمام المتبع أم أن الإمام هو المتبع؟» تطبع طرفَي السؤال بالشكل نفسه. الفرق المقصود بين **المُتَّبَع** و**المُتَّبِع**. [نقل الطبري عن مجاهد](<https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya74.html?utm_source=chatgpt.com>) يذكر الجانبين: الاقتداء بمن سبق والإمامة لمن يأتي بعد.\n",
+      "status": "partial",
+      "decision": "السؤال الأخير في sec[7] يطبع اللفظين بلا ضبط. المقصود المقابلة بين الاقتداء بمن سبق وكون الإمام قدوةً لمن يأتي بعد، لكن لا يفرض ترتيب الضبط داخل كلام الشيخ من النقل عن مجاهد وحده.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya74.html"
+      ],
+      "evidence_lessons": [
+        "L156"
+      ]
+    },
+    {
+      "original_row": 1715,
+      "row_id": "batch-114.md:6884d0d412c6:26",
+      "lesson": "L156",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. المقتطف **553** يعرّف الأمة بأنها جماعة **من الناس** ويقف عند ذلك، بينما [س110](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L110) يوسّع التعريف صراحةً ليشمل غير الناس. فالاقتباس صحيح في مرحلته من الشرح، لكنه ليس التعريف الجامع النهائي. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L156.json) · [الأنعام: 38](https://quran.com/6/38)\n",
+      "status": "structural",
+      "decision": "مقتطف 553 يقول «المعنى الجامع» ثم يقصره على جماعة من الناس. يقيّد وصف الانتقاء بأنه في سياق الناس أو يوسّع حد الانتقاء من الموضع الذي يشرح العموم، دون تزوير الاقتباس.",
+      "comparison_refs": [
+        "https://quran.com/6/38"
+      ],
+      "evidence_lessons": [
+        "L156"
+      ]
+    },
+    {
+      "original_row": 1716,
+      "row_id": "batch-114.md:6884d0d412c6:27",
+      "lesson": "L156",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س74](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L156/index.html#L74) «الرجل الخلي عن المراد» و«فرضته زوجه بوفاة» تشوّشان تعريف الأيم. نفس السطر يوضح المقصود: الرجل الذي لا زوجة له، ومن صوره وفاة الزوجة. أما استعادة الألفاظ المنطوقة فتحتاج التسجيل.\n\nدي إعادة مقابلة؛ الإجمالي ثابت عند **291 صفحة مختلفة**. التالي **L157–L160**. ",
+      "status": "listening",
+      "decision": "في فقرة تعريف الأيم لا تزال «الخلي عن المراد» و«فرضته زوجه بوفاة». السياق يثبت المعنى العام ولا يثبت اللفظ، فيبقيان للسماع.",
+      "comparison_refs": [
+        "https://quran.com/24/32"
+      ],
+      "evidence_lessons": [
+        "L156"
+      ]
+    },
+    {
+      "original_row": 1717,
+      "row_id": "batch-115.md:5b3cfa06ef45:1/P3-3",
+      "lesson": "L158 / L159 / L160",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية قبل النشر:** في **L158** العبارة بتقول «القراءة بالضم» وتعرض **آزَرَ** بالفتح. وفي **L159** شرح قراءات «أُفّ» اتحسّن، لكن الخلاصة بعدها لسه مش بتميّز القراءات الثلاث. وفي **L160** ثبت إصلاح «لا» الساقطة من كلام الشافعي، وده تصحيح بيرجع المعنى لأصله.\n",
+      "status": "non_executable_context",
+      "decision": "ملخص: في L158 ما زال الفتح في مثال الضم، وفي L159 الأوجه الثلاثة مميزة الآن في خلاصة المتن، وفي L160 نفي الإحاطة في نقل الشافعي ثابت. لا يحسب ثلاثة قرارات جديدة.",
+      "comparison_refs": [
+        "https://quran.com/6/74",
+        "https://ar.wikisource.org/wiki/رسالة_الشافعي"
+      ],
+      "evidence_lessons": [
+        "L158",
+        "L159",
+        "L160"
+      ]
+    },
+    {
+      "original_row": 1718,
+      "row_id": "batch-115.md:5b3cfa06ef45:6",
+      "lesson": "L157",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L157/index.html#L75)–[س76](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L157/index.html#L76) اتصلحت «أبب، أرب، أوب»، لكن ما زال فيه تكرار «ثم أوبا»، وتحوّلت **ألت، أمت، أثث، أجج، أدد** إلى «ألتا، أمتا، أثثا، أججا، أددا». الحاشيتان [2] و[3] تحفظان أسماء المواد، و[نص أبي حيان](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>) يثبت ترتيبها. الحرف الأخير هو محل الشرح، فالألف الزائدة بتضيع المثال.\n",
+      "status": "partial",
+      "decision": "تُعيّن مواد الكتاب «ألت، أمت، أثث، أجج، أدد» بالحاشيتين 2 و3 وبالمصدر؛ يبقى «ثم أوبا» في التفريغ ولا يحذف لمجرد تشابه الصوت. تُفصل أسماء المواد تحريريا عن نطق الشيخ.",
+      "comparison_refs": [
+        "https://www.islamarchive.cc/ketab_content/1736/p-45"
+      ],
+      "evidence_lessons": [
+        "L157"
+      ]
+    },
+    {
+      "original_row": 1719,
+      "row_id": "batch-115.md:5b3cfa06ef45:7",
+      "lesson": "L157",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س92](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L157/index.html#L92) «أببأ الأب» دمج عنوان المادة بكلمتها؛ المصدر يفصلهما: مادة **أبب**، ثم **الأَبُّ**. ضبط الشدة هنا يفرق بين المرعى و«الأب» بمعنى الوالد. [تحفة الأريب](<https://khzanah.com/books/13304/text/ar/1?utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "الفصل «أبب: الأب» ظاهر في متن الموقع؛ قاعدة إصلاح الدمج سبق أن سُلّمت. notes[37][1] ما زالت فيها الصيغة القديمة كمرساة؛ لا تُعامل على أنها متن أو تكرر قاعدة الاستبدال.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "evidence_lessons": [
+        "L157"
+      ]
+    },
+    {
+      "original_row": 1720,
+      "row_id": "batch-115.md:5b3cfa06ef45:8",
+      "lesson": "L157",
+      "original_location": "الحاشية [19]",
+      "report": "3. **اتصلح:** [س105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L157/index.html#L105) صار «المرعى المتهيئ للرعي **والجَزّ**» بدل «والجزء» في [س108](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L157/index.html#L108)، ووافق الحاشية [19]. المقصود قطع النبات، لا جزء من المرعى.\n",
+      "status": "closed_no_new_edit",
+      "decision": "لفظ «والجز» قائم في المتن وفي الحاشية 19، ولا أثر لـ«والجزء» في الموضع المقصود.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "evidence_lessons": [
+        "L157"
+      ]
+    },
+    {
+      "original_row": 1721,
+      "row_id": "batch-115.md:5b3cfa06ef45:9",
+      "lesson": "L157",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س118](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L157/index.html#L118) يقول «أوّاب صيغة مبالغة على وزن أفعال». الوزن **فَعَّال**، زي «رجّاع» اللي السطر نفسه يفسرها به. الخطأ في تسمية الوزن، مش في معنى «كثير الرجوع».\n\n",
+      "status": "closed_new_confirmed",
+      "decision": "«أَوَّاب» بمنزلة «رَجَّاع» على فَعَّال، لا أفعال. التصحيح لاسم الوزن في هذا الموضع وحده.",
+      "comparison_refs": [
+        "https://quran.com/38/30"
+      ],
+      "evidence_lessons": [
+        "L157"
+      ],
+      "proposals": [
+        {
+          "scope": "L157 sec[7][1]",
+          "before": "وعندنا أواب صيغة مبالغة على وزن أفعال، فأواب رجاع",
+          "after": "وعندنا أواب صيغة مبالغة على وزن فَعَّال، فأواب رجاع",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1722,
+      "row_id": "batch-115.md:5b3cfa06ef45:12",
+      "lesson": "L158",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س86](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L86) بعد «القراءة بالضم» يظهر **آزَرَ** بالفتح، ثم يكرر الفتح للجمهور. [س87](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L87) يطبع قراءة يعقوب صح **آزَرُ**. يُظهر الوجهان بوضوح في موضع المقابلة بدل الاعتماد على الفقرة التالية لإزالة الالتباس. [مجمع البيان، الأنعام: 74](<https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=74&amp;LanguageID=1&amp;MadhabNo=4&amp;QuranAyat_Home=1&amp;SoraNo=6&amp;TafsirNo=3&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_new_confirmed",
+      "decision": "أول المثال بعد التصريح بالضم يصحح إلى «آزَرُ»، ويبقى الفتح في المثال المنسوب للجمهور. شرح النداء في الفقرة التالية يثبت ترتيب المثالين.",
+      "comparison_refs": [
+        "https://www.greattafsirs.com/Tafsir_Library.aspx?AyahNo=74&LanguageID=1&MadhabNo=4&QuranAyat_Home=1&SoraNo=6&TafsirNo=3"
+      ],
+      "evidence_lessons": [
+        "L158"
+      ],
+      "proposals": [
+        {
+          "scope": "L158 sec[3][1]",
+          "before": "وهي القراءة بالضم وإذ قال إبراهيم لأبيه آزَرَ،",
+          "after": "وهي القراءة بالضم وإذ قال إبراهيم لأبيه آزَرُ،",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1723,
+      "row_id": "batch-115.md:5b3cfa06ef45:13",
+      "lesson": "L158",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س76](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L76)–[س78](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L78) استعاد «يؤزر» بدل «يؤذر»، لكن صيغة الوزن **«يُفْعِل»** ما زالت مطبوعة «ويفعل» بلا ضبط، و«ورد من بأبين… يأتي الماء الثاني» تشوّش حجة الألوسي عن البابين الصرفيين. [روح المعاني، الفتح: 29](<https://quran-tafsir.net/alusy/sura48-aya29.html?utm_source=chatgpt.com>)\n",
+      "status": "partial",
+      "decision": "حجة الألوسي تميّز يُفْعِلُ مضارع أَفْعَلَ ويُفَاعِلُ مضارع فَاعَلَ؛ يثبت ضبط المثاليْن في حاشية، أما تعيين كلام الشيخ في «بأبين» وما حوله فسماع.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/alusy/sura48-aya29.html"
+      ],
+      "evidence_lessons": [
+        "L158"
+      ]
+    },
+    {
+      "original_row": 1724,
+      "row_id": "batch-115.md:5b3cfa06ef45:14",
+      "lesson": "L158",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س93](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L93) «والحديث في البخاري قال أما التاريخ…» تلحم شاهد الحديث بالكلام اللاحق عن يوسابيوس، فتُلبس نسبة الكلام على القارئ. يُقفل نقل [البخاري 3350](https://sunnah.com/bukhari:3350) قبل بدء الاستشهاد التاريخي.\n",
+      "status": "structural",
+      "decision": "يفصل الكلام التاريخي عن حديث البخاري بعلامة نهاية النقل. تبقى عبارة «قال» في التفريغ؛ لا يعاد إسناد كلام المؤرخ إلى البخاري ولا يقطع من الأصل.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3350"
+      ],
+      "evidence_lessons": [
+        "L158"
+      ]
+    },
+    {
+      "original_row": 1725,
+      "row_id": "batch-115.md:5b3cfa06ef45:15",
+      "lesson": "L158",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح في المتن:** [س116](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L116) استعاد ﴿تَؤُزُّهُمْ أَزًّا﴾ بدل «تأزهم أزة» في [س118](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L158/index.html#L118). لكن عنوان المادة في [س113](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L158/index.html#L113) ما زال «أززة». [مريم: 83](https://quran.com/19/83)\n\n",
+      "status": "partial",
+      "decision": "المتن يورد «تؤزهم أزًّا» صحيحًا في الشاهد، لكن «أززة» باقية في وصف المادة قبل الآية. يثبت الاسم في عنوان تحريري مستقل، ولا ينقح الملفوظ المتكرر دون سماع.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1",
+        "https://quran.com/19/83"
+      ],
+      "evidence_lessons": [
+        "L158"
+      ]
+    },
+    {
+      "original_row": 1726,
+      "row_id": "batch-115.md:5b3cfa06ef45:18",
+      "lesson": "L159",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س69](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L69) يقفل اقتباس أبي حيان بعد «أحزنونا»، ويترك «وهو مجاز في حق الله تعالى» خارجه. الجملة جزء من [نص أبي حيان](<https://www.islamarchive.cc/ketab_content/1736/p-56?utm_source=chatgpt.com>) وهي القيد اللي يمنع فهم العبارة على ظاهرها. [س77](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L77) يشرح القيد بالفعل.\n",
+      "status": "closed_no_new_edit",
+      "decision": "HTML sec-0 يضم «وهو مجاز في حق الله تعالى» قبل إغلاق اقتباس أبي حيان؛ لا تعديل للمتن.",
+      "comparison_refs": [
+        "https://www.islamarchive.cc/ketab_content/1736/p-56"
+      ],
+      "evidence_lessons": [
+        "L159"
+      ]
+    },
+    {
+      "original_row": 1727,
+      "row_id": "batch-115.md:5b3cfa06ef45:19",
+      "lesson": "L159",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح:** [س78](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L78) أزال الوقف بعد «لم يقل أحد من المفسرين». في [س85](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L159/index.html#L85) كان الوقف يفصل النفي عما بعده، فيوهم أن الشيخ يقرر «إن الأسف بمعنى الحزن» بدل أن ينفي حمله على الحزن مع إبقاء الإسناد على ظاهره.\n",
+      "status": "structural",
+      "decision": "الوقف زال في HTML المتن، لكن وصف «تفسير آسفونا بالغضب» الظاهر أعلى الصفحة يبقي النقطة بعد «لم يقل أحد من المفسرين». يعاد توليد الوصف من المتن المصلح فقط.",
+      "comparison_refs": [
+        "https://quran.com/43/55"
+      ],
+      "evidence_lessons": [
+        "L159"
+      ]
+    },
+    {
+      "original_row": 1728,
+      "row_id": "batch-115.md:5b3cfa06ef45:20",
+      "lesson": "L159",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L102) استعاد **أُفَّ** بالفتح، لكن [س103](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L103) يلخّص «أف أفي أفا»، فيخلط رسم اللغات المذكورة في [س101](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L101) بأوجه القراءة. الأوجه الثلاثة: **أُفَّ، أُفِّ، أُفٍّ**. [نقل النشر لابن الجزري](<https://www.jamharah.net/showthread.php?p=176209&amp;utm_source=chatgpt.com>)\n",
+      "status": "closed_no_new_edit",
+      "decision": "الخلاصة نفسها تعرض «أُفَّ»، و«أُفٍّ»، و«أُفِّ» صراحة في المتن، وتفصلها عن اللغات الأخرى. لا تعاد قاعدة لتصحيح هذا السطر.",
+      "comparison_refs": [
+        "https://www.jamharah.net/showthread.php?p=176209"
+      ],
+      "evidence_lessons": [
+        "L159"
+      ]
+    },
+    {
+      "original_row": 1729,
+      "row_id": "batch-115.md:5b3cfa06ef45:21",
+      "lesson": "L159",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س107](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L107) بعد شاهد الأحقاف «أُفٍّ لكما» يطبع تفسير أبي حيان «أتضجر لأجلكم». هنا الخطاب للوالدين بالتثنية، بخلاف «أُفٍّ لكم» لقوم إبراهيم قبلها. [س100](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L159/index.html#L100) يحفظ التفسير المثنّى في موضعه.\n\n",
+      "status": "closed_new_confirmed",
+      "decision": "ينقل عن أبي حيان بعد شاهد الأحقاف في sec[6]؛ أصل الكتاب والتثنية في الآية يثبتان «لأجلكما». لا تعمم المثنى على موضع الأنبياء.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1",
+        "https://quran.com/46/17",
+        "https://quran.com/21/67"
+      ],
+      "evidence_lessons": [
+        "L159"
+      ],
+      "proposals": [
+        {
+          "scope": "L159 sec[6][1]",
+          "before": "قال هنا أبو حيان أي: أتضجر لأجلكم",
+          "after": "قال هنا أبو حيان أي: أتضجر لأجلكما",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    }
+  ]
+}

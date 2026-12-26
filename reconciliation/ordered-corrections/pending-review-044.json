@@ -1,0 +1,405 @@
+{
+  "round": "pending-review",
+  "batch": 44,
+  "base_review_head": "a2e7942a0fd445943f09d91c7ad2c3c5f1b22f9c",
+  "observed_utc": "2026-12-16T01:12:12.151074+00:00",
+  "first_original_row": 1690,
+  "last_original_row": 1708,
+  "reviewed": 18,
+  "closed": 11,
+  "partial": 5,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 1709,
+  "evidence_by_lesson": {
+    "L150": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L150/",
+        "sha256": "1dedfdfc9a2aea6839c6e85159c041ddf2c8a02fa7ee32088fced10d188b78d2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L150.json",
+        "sha256": "325df63299333da385ae9901ed4432a70dbeffd54b1722c321b47d4f3e512a33"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L150.json",
+        "sha256": "dfbf49964f2d6836a9ef831a4dd800849012b66c9dbe0e91e7efe0f166c35ba6"
+      }
+    },
+    "L151": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L151/",
+        "sha256": "90681c60534cc7e4242cd8b853a1e07780103d0845657af8e83a98db73c9f3b6"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L151.json",
+        "sha256": "3af400b16087e14b16b240bf3e74cc7c1a4b4f9200e5f8f723a1d43a5571dbcd"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L151.json",
+        "sha256": "ea1abcc8ba3fa521eec4ed04e070f4d55a6dd2d2895f188e7510b34c0db08d4f"
+      }
+    },
+    "L152": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L152/",
+        "sha256": "ea7afa4a62fcfd2d8dbab7248aec4acf3045e916bfdf55fa5930b545addfe536"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L152.json",
+        "sha256": "eeadca285b85b513f8c54674a805e41093de3c12418ecef9336af3c292793183"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L152.json",
+        "sha256": "dec1b17586de2a7c8988cb9ef9c099ffb3df3bd23314bc6f171f613e51d3cd0c"
+      }
+    },
+    "L155": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L155/",
+        "sha256": "392f1096668c65f594c84487f27bcd420e9731f6b4d949cef202e02bde46eb3e"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L155.json",
+        "sha256": "baa41151f0ccee4109c1178a58e7af178b40fc1d130e9f58a63f904866dec21d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L155.json",
+        "sha256": "bee1d80375723a6de327bceccc1c8e215609985115215deeb6ac759a1e64f06a"
+      }
+    },
+    "L153": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L153/",
+        "sha256": "05d4d1f27a0d1953b07cb3486127479a1412289012767a863618ab926b85b062"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L153.json",
+        "sha256": "8b51ddadbdcad24902c03442b41a270ad699dbbdac4d6cd568ca8f75cbb5f0f7"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L153.json",
+        "sha256": "df6101cb4c6e61c885490402d7e849d52e5ea89a28dd840f7bfde73aa83d12a4"
+      }
+    },
+    "L154": {
+      "page": {
+        "url": "https://drmohamedhamed.com/lesson/L154/",
+        "sha256": "1b93dfbabe98967d6223111899a00296527d67d6c33442b1a1e0c8b0f3d17cda"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L154.json",
+        "sha256": "4fac2536c3d58c522c409f4224d8373984931b197828a601d0c1418f8b069e1c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L154.json",
+        "sha256": "af727cc05e353d97eb5fc04ef6b8a55408fb1f160244212636ea01ca838d0e57"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1690,
+      "row_id": "batch-113.md:085fcf6f4f87:14",
+      "lesson": "L150",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. المقتطف **532** ينتهي في منتصف [التوبة: 124](https://quran.com/9/124) عند «أيكم»، قبل «فأما الذين آمنوا فزادتهم إيمانًا»، وهو أصل الاستدلال. المتن كامل في [س86](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L150/index.html#L86)؛ الخلل في المقتطف وحده. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L150.json)\n",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 532 في البيانات الرسمية يعرض التوبة 124 كاملة حتى «وهم يستبشرون»، وكذلك المتن. لا رقعة جديدة.",
+      "comparison_refs": [
+        "https://quran.com/9/124"
+      ],
+      "evidence_lessons": [
+        "L150"
+      ]
+    },
+    {
+      "original_row": 1691,
+      "row_id": "batch-113.md:085fcf6f4f87:15",
+      "lesson": "L150",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س91](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L150/index.html#L91) المقابلة الصرفية مطبوعة «قرب وبين قرب» و«يقرب أم… يقرب» بلا ضبط يميّز الأوجه. [س93](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L150/index.html#L93) يذكر قاعدة الفرق ويضبط مثالًا منها. هنا الضبط جزء من المعلومة، مش تحسين شكلي.\n\n",
+      "status": "partial",
+      "decision": "المقابلة في sec[3] باقية بلا ضبط في تمهيدها، وشرحها اللاحق يميّز فتح الراء وضمها. القاعدة المحلية عند مثال ككرم/كسمع مثبتة في TXT السابق؛ لا تسلّم مرة ثانية ولا تعمم على باقي التصريفات الملتبسة.",
+      "comparison_refs": [
+        "https://ayatq.com/shamela/book/7030/1589"
+      ],
+      "evidence_lessons": [
+        "L150"
+      ]
+    },
+    {
+      "original_row": 1693,
+      "row_id": "batch-113.md:085fcf6f4f87:19",
+      "lesson": "L151",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح في موضع وبقي في آخر:** [س75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L75) صار يميّز **يَخْدَعون** و**يُخادِعون**، لكن [س77](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L77) يعيد **يَخْدَعون** داخل الاعتراض على **يُخادِعون**، فينهدم وجه الاعتراض. [نص الطبري](<https://quran.com/ar/al-baqarah/9/tafsirs/ar-tafsir-al-tabari?utm_source=chatgpt.com>) يوضح أنه يقارن القراءتين، لا الصيغة بنفسها.\n",
+      "status": "partial",
+      "decision": "كلا الوجهين ظاهران في sec[1]، لكن مرة الاعتراض في sec[2] تعرض «وما يخدعون» بعد إثبات «يخادعون» بما يوهم أن صيغة الاعتراض هي صيغة الترجيح. يوضح وجه الطبري في نقل مستقل؛ لا توحّد اختلاف القراءة ولا تبدّل المنطوق بلا سماع.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya9.html"
+      ],
+      "evidence_lessons": [
+        "L151"
+      ]
+    },
+    {
+      "original_row": 1694,
+      "row_id": "batch-113.md:085fcf6f4f87:20",
+      "lesson": "L151",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L105) استعاد «وما يشعرون» بعد ما كان الاقتباس ينقطع عند «وما». لكن الشرح بعده ينتهي «يعلمون أن خداعهم لأنفسهم» من غير نفي. السياق في [س106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L106) يثبت أن الكلام عن **عدم** العلم أو الشعور؛ ده اللي لازم يبقى واضحًا في العبارة المستقلة.\n",
+      "status": "partial",
+      "decision": "البقرة 9 كاملة في sec[6]، والسياق نفسه يشرحها بـ«وما يعلمون» ثم تظهر العبارة المثبتة في آخره. يُحفظ الشرح المقيّد بالنفي في المقتطف؛ إدراج نفي جديد في المتن يتوقف على السماع.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya9.html",
+        "https://quran.com/2/9"
+      ],
+      "evidence_lessons": [
+        "L151"
+      ]
+    },
+    {
+      "original_row": 1695,
+      "row_id": "batch-113.md:085fcf6f4f87:21",
+      "lesson": "L151",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. كلمة «النوم» اتحذفت من [س87](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L87)، لكنها بقيت في [س104](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L104) و[س110](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L151/index.html#L110)، وانتقلت للمقتطف **536**: «يعني: النوم ليس لديهم فطنة». التصحيح ما اكتملش في المتن ولا في المقتطف. [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L151.json)\n\n",
+      "status": "listening",
+      "decision": "«النوم» باقٍ في sec[5] وsec[6] وفي 536. وصف عدم الفطنة يحسم المعنى لا البديل المنطوق؛ لا استبدال حرفيًا ولا اعتماد المقتطف بالصورة الحالية.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya9.html"
+      ],
+      "evidence_lessons": [
+        "L151"
+      ]
+    },
+    {
+      "original_row": 1696,
+      "row_id": "batch-113.md:085fcf6f4f87:24",
+      "lesson": "L152",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س95](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L152/index.html#L95) يطبع «وأنتم تعلمون ﴿أنه لا إله إلا هو﴾ [آل عمران: 18]». الجملة هنا تُكمل **تفسير** «وأنتم تعلمون» في سياق القول المنقول عن خطاب أهل الكتاب. حتى لو توافق اللفظ مع آل عمران، وسمُه وحده يوهم أن الآية هي التي عيّنت المفعول. [البقرة: 22](https://quran.com/2/22) · [آل عمران: 18](https://quran.com/3/18)\n",
+      "status": "closed_no_new_edit",
+      "decision": "العبارة «أنه لا إله إلا هو» داخل شرح خطاب أهل الكتاب بلا وسم قرآني أو عزو لآل عمران في HTML الحالي وفي sec[4].",
+      "comparison_refs": [
+        "https://quran.com/2/22",
+        "https://quran.com/3/18"
+      ],
+      "evidence_lessons": [
+        "L152"
+      ]
+    },
+    {
+      "original_row": 1697,
+      "row_id": "batch-113.md:085fcf6f4f87:25",
+      "lesson": "L152",
+      "original_location": "الحاشية [17]",
+      "report": "2. [س94](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L152/index.html#L94) «لا ترتد أيها المؤمنون» تخاطب المفرد ثم الجمع. نافذة الحاشية [17] تحفظ «لا ترتدوا أيها المؤمنون»؛ المتن لم يتبعها.\n",
+      "status": "closed_new_confirmed",
+      "decision": "تثبت واو الجماعة في نقل وجه ابن فورك عند القرطبي، كما في حاشية الموقع 17. التغيير في العبارة المنقولة وحدها.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/qortoby/sura2-aya22.html"
+      ],
+      "evidence_lessons": [
+        "L152"
+      ],
+      "proposals": [
+        {
+          "scope": "L152 sec[4][1]",
+          "before": "فالمعنى لا ترتد أيها المؤمنون وتجعلوا لله أندادا بعد علمكم",
+          "after": "فالمعنى لا ترتدوا أيها المؤمنون وتجعلوا لله أندادا بعد علمكم",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1698,
+      "row_id": "batch-113.md:085fcf6f4f87:26",
+      "lesson": "L152",
+      "original_location": "الحاشية [30]",
+      "report": "3. [س103](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L152/index.html#L103) «هذه أربعة أوجه أم أو اسمًا» تُسقط الانتقال من إعراب **«مِن»** إلى الكلام عن **«مثل»**. الحاشية [30] تميّز المسألتين، و[ابن عاشور](https://quran-tafsir.net/ashour/sura2-aya23.html) يفصل أوجه الحرف عن تفسير «المثل» المفروض في مقام التحدي.\n",
+      "status": "partial",
+      "decision": "المتن sec[5] يقفز من أربعة أوجه لـ«من» إلى «أم أو اسمًا»؛ الحاشية 30 تشرح الانتقال بالفعل. يعتد بها شرحًا مستقلًا، ولا ينشأ لفظ بديل للجزء الساقط من التفريغ.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/ashour/sura2-aya23.html"
+      ],
+      "evidence_lessons": [
+        "L152"
+      ]
+    },
+    {
+      "original_row": 1699,
+      "row_id": "batch-113.md:085fcf6f4f87:27",
+      "lesson": "L152",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح:** [س106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L152/index.html#L106) حذف تكرار «إن كنتم صادقين» بعد قفل الاقتباس. الآية بقيت كاملة داخل القوس بدل تكرار خاتمتها خارجه كما في [س113](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L152/index.html#L113). [البقرة: 23](https://quran.com/2/23)\n\nدي إعادة مقابلة؛ الإجمالي ثابت عند **291 صفحة مختلفة**. التالي **L153–L156**. ",
+      "status": "closed_no_new_edit",
+      "decision": "البقرة 23 في المتن الحالي كاملة، ولا تكرار لعبارة «إن كنتم صادقين» بعد القوس في الموضع المذكور.",
+      "comparison_refs": [
+        "https://quran.com/2/23"
+      ],
+      "evidence_lessons": [
+        "L152"
+      ]
+    },
+    {
+      "original_row": 1700,
+      "row_id": "batch-114.md:6884d0d412c6:1/P3-3",
+      "lesson": "L155",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر في L155:** تقطيع كلام الطبري قد يوهم أنه ينسب إلى يونس عليه السلام قولًا هو يردّه. وفي نفس الدرس، حديث «ثلاثة لا تجاوز صلاتهم آذانهم» عليه مراجع حديث آخر. دي أخطاء في عرض النص والتخريج، مش حكم على كلام الشيخ في التسجيل.\n",
+      "status": "non_executable_context",
+      "decision": "صف أولويات مركب؛ لا يحسب قرارين أو تصحيحًا. يُفصل ما يتعلق بحدود نقل الطبري عن مطابقة تخريج الحديث في البنود الأصلية التالية.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L155"
+      ]
+    },
+    {
+      "original_row": 1701,
+      "row_id": "batch-114.md:6884d0d412c6:6",
+      "lesson": "L153",
+      "original_location": "الحاشية [19]",
+      "report": "1. **اتصلح جزئيًا:** [س113](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L113) صار ينسب «فمن لم يتبين معنى الألفاظ المفردة…» للفراهي صراحةً، بعدما كان الانتقال من كلام الطبري بلا تسمية في [س117](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L153/index.html#L117). لكن [س114](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L114) لسه يكرر «ضد ما أراد ما أريد». [مفردات الفراهي](<https://thahabi.org/book/6794/read/88?utm_source=chatgpt.com>) والحاشية [19] يثبتان «ضد ما أريد».\n",
+      "status": "closed_new_confirmed",
+      "decision": "صُرّح بعزو النقل للفراهي، ويبقى ازدواج «أراد ما أريد» في sec[6]، والمقابلة بأصل الكتاب وبالحاشية 19 تحسم ضبط النقل.",
+      "comparison_refs": [
+        "https://thahabi.org/book/6794/read/88"
+      ],
+      "evidence_lessons": [
+        "L153"
+      ],
+      "proposals": [
+        {
+          "scope": "L153 sec[6][1]",
+          "before": "فيتوهم من اللفظ ضد ما أراد ما أريد فيذهب إلى خلاف الجهة المقصودة",
+          "after": "فيتوهم من اللفظ ضد ما أريد فيذهب إلى خلاف الجهة المقصودة",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1702,
+      "row_id": "batch-114.md:6884d0d412c6:7",
+      "lesson": "L153",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س120](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L120) شاهد الفراهي اتقصّ إلى «فُصِّلت آياته» وحدها. عزو [فصلت: 44](https://quran.com/41/44) صحيح، لكن السؤال «أأعجمي وعربي» هو اللي يبيّن وجه الاستدلال بالعربية في [نص الفراهي](<https://www.arabic-keyboard.info/books/ar/read-book/%D9%85%D9%81%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%84%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A?utm_source=chatgpt.com>).\n",
+      "status": "structural",
+      "decision": "علامة الآية في sec[7] لا تذكر إلا «فُصِّلَتْ ءَايَٰتُهُۥ». يُستكمل وجه الاستدلال بشاهد فصلت 44 في حاشية مستقلة، ولا يُضم باقي الآية للفظ الشيخ.",
+      "comparison_refs": [
+        "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D9%81%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%84%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A",
+        "https://quran.com/41/44"
+      ],
+      "evidence_lessons": [
+        "L153"
+      ]
+    },
+    {
+      "original_row": 1703,
+      "row_id": "batch-114.md:6884d0d412c6:8",
+      "lesson": "L153",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س119](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L119)–[س120](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L120) نفيُ صحة الروايات عن خفاء بعض الألفاظ على الصحابة هو **قول الفراهي المنقول**. [س121](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L121) يبدأ ردّ الشيخ عليه. من غير تحديد آخر النقل، الفقرتان ممكن يبدوا متناقضتين.\n",
+      "status": "structural",
+      "decision": "آخر فقرة النقل عن الفراهي عند الشاهد من فصلت؛ فقرة «ولكن في الحقيقة…» كلام الشيخ في الرد، لا جزء من الاقتباس. يميز حد النقل في العرض دون تحرير اللفظ.",
+      "comparison_refs": [
+        "https://arabic-keyboard.info/books/ar/read-book/%D9%85%D9%81%D8%B1%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%84%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A",
+        "https://quran.com/41/44"
+      ],
+      "evidence_lessons": [
+        "L153"
+      ]
+    },
+    {
+      "original_row": 1704,
+      "row_id": "batch-114.md:6884d0d412c6:9",
+      "lesson": "L153",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L102)–[س103](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L153/index.html#L103) يشرح الظلمات في الأنعام أولًا بالظلام المعروف، وفي إبراهيم بالكفر، ثم يلحق «وهذا على قول الجمهور في آية الأنعام» بالمثال الثاني من غير بيان الانتقال. المطلوب تمييز القولين في [الأنعام: 1](https://quran.com/6/1)، مش تغيير الشاهد القرآني.\n\n",
+      "status": "structural",
+      "decision": "تبقى الآيتان كما هما. يوسم الفرق بين تفسير الظلمات بالظلام في الأنعام على قول الجمهور واستعمالها للكفر في إبراهيم بملاحظة مستقلة لا تُحسب من كلام الشيخ.",
+      "comparison_refs": [
+        "https://quran.com/6/1",
+        "https://quran.com/14/1"
+      ],
+      "evidence_lessons": [
+        "L153"
+      ]
+    },
+    {
+      "original_row": 1705,
+      "row_id": "batch-114.md:6884d0d412c6:12",
+      "lesson": "L154",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** [س89](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L89)–[س90](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L90) صار الاسم **عبد الله بن عمرو** بدل **ابن عمر**. [ابن كثير](<https://www.islamweb.org/ar/library/index.php?ID=1331&amp;ayano=176&amp;bk_no=49&amp;flag=1&amp;page=bookcontents&amp;surano=26&amp;utm_source=chatgpt.com>) يثبت الاسم وينبّه إلى أن رفع الخبر محل نظر؛ فلا يُعرض خبر الأمتين كحديث ثابت.\n",
+      "status": "closed_no_new_edit",
+      "decision": "عبد الله بن عمرو مثبت في المتن وحاشيتي 29 و31. يبقى تعقيب ابن كثير على رفع الخبر، ولا يوصف بأنه حديث ثابت.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura26-aya176.html"
+      ],
+      "evidence_lessons": [
+        "L154"
+      ]
+    },
+    {
+      "original_row": 1706,
+      "row_id": "batch-114.md:6884d0d412c6:13",
+      "lesson": "L154",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س87](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L87) استعاد **«أصحابُ لَيْكَةَ»** بفتح التاء؛ ده وجه قراءة ثابت، مش خطأ مطبعي. الباقي إن أول عرض في السطر ما زال بالرسم «لْـَٔيْكَةِ» ثم يتبعه «ليكة هكذا»، فيوهم القارئ أنهما وجه واحد. [البدور الزاهرة في القراءات العشر](<https://khzanah.com/books/923/text/ar/101?utm_source=chatgpt.com>)\n",
+      "status": "structural",
+      "decision": "داخل sec[4] الشاهد الأول برسم حفص «لْـَٔيْكَةِ» والثاني «لَيْكَةَ» بلا همز وبفتح التاء. تُفصل التسميتان في العرض بحسب الوجه المقصود، دون توحيد القراءتين أو تعديل الأصل.",
+      "comparison_refs": [
+        "https://khzanah.com/books/923/text/ar/101",
+        "https://quran.com/26/176"
+      ],
+      "evidence_lessons": [
+        "L154"
+      ]
+    },
+    {
+      "original_row": 1707,
+      "row_id": "batch-114.md:6884d0d412c6:14",
+      "lesson": "L154",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س99](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L99) «فذكر النوم» تقطع الكلام عن عقوبة مدين، ثم تأتي بداية شاهد هود خارج القوس. [هود: 94](https://quran.com/11/94) نصها «وأخذت الذين ظلموا الصيحة…»، لا «فأخذتهم» كما يوهم وصل الشرح بالاقتباس. الخلل قديم: [س107](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L154/index.html#L107).\n",
+      "status": "partial",
+      "decision": "يبقى «فذكر النوم» للسماع. شاهد هود 94 في الصفحة يبدأ من «الصيحة» بعد شرح «فأخذتهم»؛ يستقل نص الآية الكامل في الإحالة ولا تُدمج صياغة الشرح فيه.",
+      "comparison_refs": [
+        "https://quran.com/11/94"
+      ],
+      "evidence_lessons": [
+        "L154"
+      ]
+    },
+    {
+      "original_row": 1708,
+      "row_id": "batch-114.md:6884d0d412c6:15",
+      "lesson": "L154",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س6](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L6) عنوان الصفحة مبتور عند «شرح وتقريب تحف»، بينما [س68](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L154/index.html#L68) يذكر الاسم كاملًا: «تحفة الأريب بما في القرآن من الغريب». ده يؤثر في التعرف على السلسلة من العنوان.\n\n",
+      "status": "closed_new_confirmed",
+      "decision": "عنوانا HTML الظاهران title وh1 مبتوران. الاسم الكامل للكتاب موجود في افتتاح المتن وحاشية البيانات؛ يكمل العنوان المولّد وحده دون تغيير التفريغ.",
+      "comparison_refs": [
+        "https://khzanah.com/books/13304/text/ar/1"
+      ],
+      "evidence_lessons": [
+        "L154"
+      ],
+      "proposals": [
+        {
+          "scope": "L154 HTML h1/title",
+          "before": "المجلس التاسع - شرح وتقريب تحف",
+          "after": "المجلس التاسع - شرح وتقريب تحفة الأريب بما في القرآن من الغريب",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    }
+  ]
+}

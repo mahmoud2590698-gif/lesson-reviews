@@ -1,0 +1,479 @@
+{
+  "round": "pending-review",
+  "batch": 86,
+  "base_review_head": "1db94880b72974bb68f831ef7580131151463852",
+  "observed_utc": "2026-12-16T22:11:21.894136+00:00",
+  "first_original_row": 2722,
+  "last_original_row": 2747,
+  "reviewed": 25,
+  "closed": 17,
+  "partial": 4,
+  "listening": 2,
+  "non_executable_context": 2,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 2748,
+  "evidence_by_lesson": {
+    "L394": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L394/",
+        "sha256": "16d37818d65e50a57d8ead540544f8b348bda45fa0c5eeb64456b1c74b49f4cf"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L394.json",
+        "sha256": "19ee07f45767fc30f3d57c9522a0ab9a97ea225067628972a2d44ae637fe2cf3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L394.json",
+        "sha256": "4c0dbadaef973919159386e12c5743582122f053f97a4d4ccf05ef3ebf968b32"
+      }
+    },
+    "L395": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L395/",
+        "sha256": "5e32c220b1b41509f7e4233bd9feb78e74f52823157d080d46b62c69ee8e2015"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L395.json",
+        "sha256": "236b66da553e92d09dea67ff5f00595aee14e5c78d538793b33d54306c185e6b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L395.json",
+        "sha256": "a1a00b63cc9f534a51d238c6a97fae35068a33229713315ce66ada748dc95075"
+      }
+    },
+    "L396": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L396/",
+        "sha256": "505aa961aa5d2fd0cd32c69efbd1b85727944dadca4891268c9875a54ad8e716"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L396.json",
+        "sha256": "7bd8ea1ed3cd57b605014f19712f2008e94bf000ebf4c6740e32be8953d294b0"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L396.json",
+        "sha256": "5c5e7552d940d66fe3899d8c87feb8e1ff82abdf3f8f68ab947923401315fd3d"
+      }
+    },
+    "L397": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L397/",
+        "sha256": "d9ef00d52c368d71559ce6a7777a1408d8f8e002b6e2ce70bc9a27091260f9da"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L397.json",
+        "sha256": "c71e3a10d36287c675109a10862e9752a67f85e94f1ae4610e52bacf42d7c940"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L397.json",
+        "sha256": "89dbde80c60532b8bd013357ebf18290abfc032ffb41417b3aa4cab55b8b74c5"
+      }
+    },
+    "L398": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L398/",
+        "sha256": "cf271ef39d43882262942691cf97aec265e8b77b54ca68e9e33cdbb08fdd67cb"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L398.json",
+        "sha256": "148a8dab0a0c62f4977771eb3470c458a4f960644278269198475d9fd4773c19"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L398.json",
+        "sha256": "fda6e1c61be5bf026cc8d58d3d9d17607ca21fe378fe2413f5d239daf9ec4f4e"
+      }
+    },
+    "L399": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L399/",
+        "sha256": "60e898cba0f589fee5c6145cfbdd73986e4e730faac07dcc5dd95ce1db7a3d26"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L399.json",
+        "sha256": "213f44b7174841b1ba987d36c443111317f3273ff4b1fd236e743b36a48c082c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L399.json",
+        "sha256": "2dc5a9eb3ae218edc0784061c49292c2b41b0e03c5db649d71e5eb7870456635"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2722,
+      "row_id": "batch-173.md:eed33ec7b406:14",
+      "lesson": "L394",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح الإقحام في وصف التمكين.** وصف «طريق التمكين والهداية» ينقل وعد الاستخلاف من النور: ٥٥ إلى «لا يشركون بي شيئًا»، من غير إدخال خاتمة سورة العصر المرصودة قديمًا. [الوصف المنشور](https://drmohamedhamed.com/data/l/L394.json) · [النور: ٥٥](https://quran.com/24/55)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف التمكين ينتهي بنفي الشرك، ولا يظهر دخيل من العصر في البيانات أو العرض.",
+      "evidence_lessons": [
+        "L394"
+      ],
+      "comparison_refs": [
+        "https://quran.com/24/55"
+      ]
+    },
+    {
+      "original_row": 2723,
+      "row_id": "batch-173.md:eed33ec7b406:15",
+      "lesson": "L394",
+      "original_location": "https://drmohamedhamed.com/lesson/L394/#sec-1",
+      "report": "2. **حديث «سبعة يظلهم الله» يضم شرحًا ولفظًا بديلًا في اقتباس واحد.** «وذكر منهم» و«وفي بعض الروايات» كلام تقديم، مش من الحديث. يُفصل عن لفظ البخاري ويُعزى أي لفظ بديل إلى طريقه مستقلًا. [المتن](https://drmohamedhamed.com/lesson/L394/#sec-1) · [البخاري 660](https://sunnah.com/bukhari:660)",
+      "status": "partial",
+      "decision": "حدود الاستهلال والشرح مفصولة حاليًا. تبقى مطابقة وعزو اللفظ المحكي المصدّر بفي بعض الروايات؛ لا ينقل إلى اللفظ الأول ولا يحذف شرح الشيخ.",
+      "evidence_lessons": [
+        "L394"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:660"
+      ]
+    },
+    {
+      "original_row": 2724,
+      "row_id": "batch-173.md:eed33ec7b406:16",
+      "lesson": "L394",
+      "original_location": "https://drmohamedhamed.com/lesson/L394/#sec-4",
+      "report": "3. **«الماء» اتبدّلت إلى «الباب» مرتين.** «فسر الماء بالباب المعروف» و«فالباب إذا كان موجودًا» في فقرة تتكلم عن حاجة الدواب إلى الماء. السياق يحسم أن المقصود **الماء** في الموضعين. [المتن](https://drmohamedhamed.com/lesson/L394/#sec-4) · [النور: ٤٥](https://quran.com/24/45)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يطبع فسر الماء بالماء، وفالماء إذا كان موجودًا. تغلق هاتان الإشارتان دون تعميم على فقرة الاستئذان المختلفة.",
+      "evidence_lessons": [
+        "L394"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2725,
+      "row_id": "batch-173.md:eed33ec7b406:17",
+      "lesson": "L394",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«الزكاة» خارج قوس الشاهد.** أحد الاقتباسات يقف عند «وإيتاء»، وتأتي «الزكاة» خارجه، مع أن الصفحة تورد «وإيتاء الزكاة» متصلةً قبل ذلك. المطلوب إصلاح الإعادة، لا الشاهد السليم. [النور: ٣٧](https://quran.com/24/37)",
+      "status": "closed_no_new_edit",
+      "decision": "وصل إيتاء الزكاة ثابت في الشاهد وفي إعادة العبارة؛ لا يوجد قوس يشطرها في الموضع المعني.",
+      "evidence_lessons": [
+        "L394"
+      ],
+      "comparison_refs": [
+        "https://quran.com/24/37"
+      ]
+    },
+    {
+      "original_row": 2726,
+      "row_id": "batch-173.md:eed33ec7b406:20",
+      "lesson": "L395",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **بطاقة «هول نار الحطمة» تبدأ بـ«لا تطلع».** بعد اقتطاعها من المتن، اختفى الشاهد السابق الذي يبيّن أن النفي متعلق بالاقتصار على ظاهر الجسد، لا ببلوغ الفؤاد. الصياغة المستقلة الواضحة: **«تبلغ الأفئدة، فلا يقتصر أثرها على ظاهر الجسد»**. [البطاقة](https://drmohamedhamed.com/data/l/L395.json) · [الهمزة: ٧](https://quran.com/104/7)",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة 3 تبدأ الآن بشاهد 6–7 الكامل، ثم تقيّد النفي بفحسب وتثبت بلوغ الفؤاد. لا تعاد صياغة كلام الشيخ.",
+      "evidence_lessons": [
+        "L395"
+      ],
+      "comparison_refs": [
+        "https://quran.com/104/6-7"
+      ]
+    },
+    {
+      "original_row": 2727,
+      "row_id": "batch-173.md:eed33ec7b406:21",
+      "lesson": "L395",
+      "original_location": "https://drmohamedhamed.com/lesson/L395/#sec-1",
+      "report": "2. **العنوان «الويل حق لا واد في جهنم» يحوّل الترجيح إلى نفي قاطع.** المتن ينقل قول من فسّره بالوادي ويضعّف الحديث الوارد فيه، ثم يفسّر الويل بالهلاك. عنوان «معنى الويل والحديث الوارد في تفسيره» أوفى بما يقوله القسم. [الموضع](https://drmohamedhamed.com/lesson/L395/#sec-1)",
+      "status": "structural",
+      "decision": "عنوان القسم فقط أصرح من سياق الخلاف؛ الأنسب «معنى الويل والحديث الوارد في تفسيره». ليس تعديل تفريغ.",
+      "evidence_lessons": [
+        "L395"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2728,
+      "row_id": "batch-173.md:eed33ec7b406:22",
+      "lesson": "L395",
+      "original_location": "https://drmohamedhamed.com/lesson/L395/#sec-5",
+      "report": "3. **«الماء» لا يستقيم في مثال وضع عمود للإغلاق.** الكلمة تتكرر مرتين، وبعدها يقول المتن صراحة «فالباب مغلق». «الباب» هو المرجّح من السياق، ويُراجع التسجيل قبل نسبته للشيخ. [المتن](https://drmohamedhamed.com/lesson/L395/#sec-5)",
+      "status": "listening",
+      "decision": "الماء ما زالت مرتين في شرح الإغلاق، والباب ثابت في الجملة اللاحقة. السياق يحسم موضوع المثال ولا يثبت كل لفظ في الموضعين؛ سماع مستقل قبل تغيير التفريغ.",
+      "evidence_lessons": [
+        "L395"
+      ],
+      "comparison_refs": [
+        "https://quran.com/104/8-9"
+      ]
+    },
+    {
+      "original_row": 2729,
+      "row_id": "batch-173.md:eed33ec7b406:23",
+      "lesson": "L395",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «مؤصدة في عمد ممددة» لا يصل للعمد.** يقف عند شرح «مؤصدة»، قبل أن يعرض وجهي «عَمَد» و«عُمُد» الموجودين في المتن. يُكمل الوصف أو يُعنون بما يشرحه فعلًا. [الوصف](https://drmohamedhamed.com/data/l/L395.json) · [الهمزة: ٨–٩](https://quran.com/104/8-9)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المحفوظ يصل إلى عَمَد وعُمُد وبيان ممددة. لا يحسب موضع الماء مرة أخرى هنا.",
+      "evidence_lessons": [
+        "L395"
+      ],
+      "comparison_refs": [
+        "https://quran.com/104/8-9"
+      ]
+    },
+    {
+      "original_row": 2730,
+      "row_id": "batch-173.md:eed33ec7b406:26",
+      "lesson": "L396",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **بطاقة «السبق إلى النعيم» تطبع «والنوم في الآخرين قليلون».** المتن يشرح أن **السابقين في الآخرين قليلون**. ويحمل أول البطاقة كمان «كالشرعط» في سياق تشبيه الجواب بالشرط؛ فالبطاقة محتاجة مقابلة موضعين، لا تنعيم صياغتها فقط. [البطاقة](https://drmohamedhamed.com/data/l/L396.json) · [الواقعة: ١٣–١٤](https://quran.com/56/13-14)",
+      "status": "partial",
+      "decision": "كالشرعط تصحيف حرفي في سياق جملة الشرط وجوابها: كالشرط. واللفظ الآخر «والنوم في الآخرين قليلون» في المتن والبطاقة؛ المرجع يثبت قلة السابقين ولا يثبت هل أعاد الشيخ الاسم أو عدل إلى ضمير، فبقي سماعًا. التصحيح المرسل في المتن فقط.",
+      "evidence_lessons": [
+        "L396"
+      ],
+      "comparison_refs": [
+        "https://quran.com/56/13-14"
+      ],
+      "proposals": [
+        {
+          "scope": "L396 sec[3][1] typo in explanation",
+          "before": "فيأتي الجواب كالشرعط نفسه",
+          "after": "فيأتي الجواب كالشرط نفسه",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2731,
+      "row_id": "batch-173.md:eed33ec7b406:27",
+      "lesson": "L396",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **بطاقة «نعيم الجنة المقيم» لا تعرض النعيم.** نصها عن وقوع القيامة وتفسير «ليس لوقعتها كاذبة». يُعاد تسميتها «تحقق وقوع القيامة» أو يُنتقى لها نص من فقرة النعيم. [البطاقة](https://drmohamedhamed.com/data/l/L396.json)",
+      "status": "structural",
+      "decision": "بطاقة نعيم الجنة المقيم موضوعها حتمية القيامة لا النعيم؛ من المناسب «تحقق وقوع القيامة» في عنوانها وحده.",
+      "evidence_lessons": [
+        "L396"
+      ],
+      "comparison_refs": [
+        "https://quran.com/56/1-2"
+      ]
+    },
+    {
+      "original_row": 2733,
+      "row_id": "batch-173.md:eed33ec7b406:29",
+      "lesson": "L396",
+      "original_location": "https://drmohamedhamed.com/lesson/L396/#sec-7",
+      "report": "4. **«شكركم على نعمة الله» شطر آية «وتجعلون رزقكم أنكم تكذبون».** بعدها اقتباس يضم أول آيات الاحتضار إلى آخر الآية ٨٢. تُعرض ٨٢ كاملة ثم شرحها، وبعدها يبدأ شاهد الاحتضار من ٨٣. [المتن](https://drmohamedhamed.com/lesson/L396/#sec-7) · [الواقعة: ٨٢–٨٥](https://quran.com/56/82-85)\n\n**مراجعة للنسخة الحية فقط، بلا تعديل أو اختبار أو دمج. التالي L397–L400.**\n\nتصحيح: في بند L393 (4) يدل السياق على أن الغرض هو المال، لكنه لا يثبت اللفظ المنطوق بدل «بالأدلة». يُوسم الموضع «سماع» قبل أي استبدال في البطاقة أو المقتطف.",
+      "status": "closed_no_new_edit",
+      "decision": "الآية 82 كاملة، والشرح خارج القوس، ويبدأ الشاهد التالي بالآية 83 مستقلاً. التقرير المختلط في خاتمة الصف لا ينشئ تعديلًا جديدًا في L393.",
+      "evidence_lessons": [
+        "L396"
+      ],
+      "comparison_refs": [
+        "https://quran.com/56/82-85"
+      ]
+    },
+    {
+      "original_row": 2734,
+      "row_id": "batch-174.md:19c8289352eb:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف تقرير المراجعة المكتمل في 9 ديسمبر 2026، وليس إعادة فحص للنسخة الحالية. الحصر في الختام تاريخي: 400 بعد الدفعة 175، ناقص دروسها الأربعة التالية لهذه الدفعة، ولا يُضاف إلى عداد الجولة الحالية. ما أُشير إلى سلامته هنا يخص حالة العرض يوم المراجعة.",
+      "status": "non_executable_context",
+      "decision": "قيد أرشيفي للحصر، ليس موضع استبدال.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2735,
+      "row_id": "batch-174.md:19c8289352eb:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أولوية التصحيح: **في مريم، «رواه الحاكم 4191» دخلت وسط نص آية. وفي عبس، علامات الاقتباس تمتد من حديث الحشر إلى شرح الشيخ ومثاله.**",
+      "status": "non_executable_context",
+      "decision": "فهرس أولويات، لا يطبق على المتن بصفته بندًا مستقلاً؛ يُرد كل حكم إلى صف الدرس المحدد.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2736,
+      "row_id": "batch-174.md:19c8289352eb:8",
+      "lesson": "L397",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح انقلاب النفي في تقدير جواب القسم.** بطاقة «جواب القسم» تطبع الآن **«لَتُبْعَثُنَّ»**، بدل الصيغة المنفية المرصودة سابقًا. وده تقدير ذكره بعض المفسرين، مش لفظ من آيات السورة. [البطاقة](https://drmohamedhamed.com/data/l/L397.json)",
+      "status": "closed_no_new_edit",
+      "decision": "جواب القسم المقدر لَتُبْعَثُنَّ مثبت دون نفي، خارج نص الآية.",
+      "evidence_lessons": [
+        "L397"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2737,
+      "row_id": "batch-174.md:19c8289352eb:9",
+      "lesson": "L397",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح حدّ الحديث وعزو ختام السورة.** «التقوى ها هنا» تُغلق قبل وصف الإشارة إلى الصدر، و«ولا يخاف عقباها» معزوّة الآن إلى **الشمس: ١٥**. [مسلم 2564a](https://sunnah.com/muslim:2564a) · [الشمس: ١٥](https://quran.com/91/15)",
+      "status": "closed_no_new_edit",
+      "decision": "أغلق القول قبل وصف الإشارة وثبت عزو ختام الشمس إلى الآية 15.",
+      "evidence_lessons": [
+        "L397"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2564a",
+        "https://quran.com/91/15"
+      ]
+    },
+    {
+      "original_row": 2738,
+      "row_id": "batch-174.md:19c8289352eb:10",
+      "lesson": "L397",
+      "original_location": "المقتطف 10226",
+      "report": "3. **«حمن طار نفسه» ما زالت في البطاقة والمقتطف.** يأتي بعدها مباشرة «طهّر نفسه من الذنوب»، وهو المعنى المقصود. تُراجع العبارة الأولى على التسجيل، أو يُكتفى بالشرح الواضح بدل نشر اللفظ المكسور. [البطاقة](https://drmohamedhamed.com/data/l/L397.json) · [المقتطف 10226](https://drmohamedhamed.com/data/ls/L397.json)",
+      "status": "listening",
+      "decision": "اللفظ المكسور حمن طار نفسه ما زال في المتن والبطاقة والمقتطف. تفسيره اللاحق مفهوم لكن بداية القول تحتاج سماعًا ولا تحذف بالتخمين.",
+      "evidence_lessons": [
+        "L397"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2739,
+      "row_id": "batch-174.md:19c8289352eb:11",
+      "lesson": "L397",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **عزو وصف «القسم بعظيم» أوسع من النص داخل القوس.** ينقل «قد أفلح من زكاها» وحدها بعزو **٩–١٠**، ثم يذكر معنى الآية العاشرة بعبارة «وقد خاب من دسّى نفسه». يعزو الشاهد إلى ٩ فقط، أو يورد الآية العاشرة بلفظها ويُفصل عنها التفسير. [الوصف](https://drmohamedhamed.com/data/l/L397.json) · [الشمس: ٩–١٠](https://quran.com/91/9-10)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف القسم بعظيم يعزو المنقول إلى 9 وحدها ثم يعرض معنى 10 كلامًا تفسيريًا بلا أقواس الآية.",
+      "evidence_lessons": [
+        "L397"
+      ],
+      "comparison_refs": [
+        "https://quran.com/91/9-10"
+      ]
+    },
+    {
+      "original_row": 2740,
+      "row_id": "batch-174.md:19c8289352eb:14",
+      "lesson": "L398",
+      "original_location": "https://drmohamedhamed.com/lesson/L398/#sec-5",
+      "report": "1. **حديث الحشر اختلط بالمثال التحريري.** العزو دخل بين «ينظر بعضهم» و«إلى بعض»، والاقتباس يمتد بعد جواب النبي ﷺ إلى مثال شخص يفرّ ومعه أحمال. تُفصل ثلاثة أشياء: كلام النبي، سؤال عائشة، ومثال الشيخ بعد الحديث. [المتن](https://drmohamedhamed.com/lesson/L398/#sec-5) · [مسلم 2859a](https://sunnah.com/muslim:2859a)",
+      "status": "closed_no_new_edit",
+      "decision": "الحوار متصل، والعزو بعد نهاية جواب النبي، ومثال الشيخ خارج العلامات؛ لا استبدال آخر.",
+      "evidence_lessons": [
+        "L398"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2859a"
+      ]
+    },
+    {
+      "original_row": 2741,
+      "row_id": "batch-174.md:19c8289352eb:15",
+      "lesson": "L398",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **«الذي يقرأ القرآن أو الماهر بالقرآن» صيغة مركّبة.** لفظ مسلم في هذا الطريق يبدأ بـ**«الماهر بالقرآن مع السفرة الكرام البررة»**، ثم يذكر من يتتعتع فيه. لو أُريد ذكر لفظ آخر، يُعزى بطريقه بدل جمع اللفظين بـ«أو» داخل النقل. [مسلم 798a](https://sunnah.com/muslim:798a)",
+      "status": "partial",
+      "decision": "الدمج بـ«أو» غير موجود الآن. بقيت علامة الغلق بلا افتتاح وعزو 1862 في النسخة الحالية؛ الصيغة تقارب مسلم 798a لكنها ليست مطابقة حرفيًا في شطر المتتعتع. لا يستبدل متن الحديث المسموع بمجرد رقم أو تشابه.",
+      "evidence_lessons": [
+        "L398"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:798a"
+      ]
+    },
+    {
+      "original_row": 2742,
+      "row_id": "batch-174.md:19c8289352eb:16",
+      "lesson": "L398",
+      "original_location": "https://drmohamedhamed.com/lesson/L398/#sec-2",
+      "report": "3. **«بصيغة تقريبية» ظاهرة وسط شواهد عبس.** في فقرة «صحف مكرمة» تتكرر إحالة «٨؛ ١١–١٦ (بصيغة تقريبية)» وسط الشرح، بينما الشاهد المحدد «في صحف مكرمة… كرام بررة» هو **١٣–١٦**. الإحالة الدقيقة تغني عن الملاحظة التحريرية وسط السطر. [المتن](https://drmohamedhamed.com/lesson/L398/#sec-2) · [عبس: ١٣–١٦](https://quran.com/80/13-16)",
+      "status": "partial",
+      "decision": "الملاحظة التقريبية زالت. في شاهد 13–16 موضع كتابة غير مضبوطة مطابق الأصل القرآني في المعنى، وثبت تصحيح رسم «بايدي سفره كرام برره» في نص الشاهد نفسه. بقي أن تميّز الإحالات بين 13–14 و13–16 وتراجع عرضها مستقلاً.",
+      "evidence_lessons": [
+        "L398"
+      ],
+      "comparison_refs": [
+        "https://quran.com/80/13-16"
+      ],
+      "proposals": [
+        {
+          "scope": "L398 sec[1][1] Qur’an 80:13–16",
+          "before": "﴿فِى صُحُفٍ مُّكَرَّمَةٍ مَّرْفُوعَةٍ مُّطَهَّرَةٍۭ بايدي سفره كرام برره﴾",
+          "after": "﴿فِى صُحُفٍۢ مُّكَرَّمَةٍۢ مَّرْفُوعَةٍۢ مُّطَهَّرَةٍۭ بِأَيْدِى سَفَرَةٍۢ كِرَامٍۭ بَرَرَةٍۢ﴾",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2743,
+      "row_id": "batch-174.md:19c8289352eb:17",
+      "lesson": "L398",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «الفرار يوم القيامة» لا يصل إلى الفرار.** ينتهي بشرح «الصاخة»، قبل «يوم يفر المرء من أخيه». العنوان يحتاج وصل الوصف بأول مشهد الفرار، لا الاكتفاء بمقدمته. [الوصف](https://drmohamedhamed.com/data/l/L398.json) · [عبس: ٣٣–٣٦](https://quran.com/80/33-36)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يبلغ الفرار ومن يفر منهم وحتى شأن يغنيه في البيانات، والقص البصري في البطاقة ليس بتر النص المحفوظ.",
+      "evidence_lessons": [
+        "L398"
+      ],
+      "comparison_refs": [
+        "https://quran.com/80/33-37"
+      ]
+    },
+    {
+      "original_row": 2744,
+      "row_id": "batch-174.md:19c8289352eb:20",
+      "lesson": "L399",
+      "original_location": "https://drmohamedhamed.com/lesson/L399/#sec-0",
+      "report": "1. **علامات الحواشي تظهر كأنها «234»** بعد ختم السورة. هي ثلاث إحالات، مش حاشية واحدة برقم ٢٣٤. تُفصل بصريًا مع الحفاظ على الروابط. [موضع الشاهد](https://drmohamedhamed.com/lesson/L399/#sec-0)",
+      "status": "structural",
+      "decision": "العناصر ثلاثة روابط مستقلة 2 و3 و4 داخل عناصر sup متجاورة من غير فاصل؛ يفصل العرض دون تعديل التفريغ.",
+      "evidence_lessons": [
+        "L399"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2745,
+      "row_id": "batch-174.md:19c8289352eb:21",
+      "lesson": "L399",
+      "original_location": "https://drmohamedhamed.com/lesson/L399/#sec-2",
+      "report": "2. **«لم يقل لآلاف قومه» تُفسد المقابلة المقصودة.** العبارة موجودة في المتن، وبطاقة «لام التعليل ولام العاقبة»، والمقتطف **10083**. السياق يقارن تسمية **قريش** بلفظ عام مثل «قومه»، وليس فيه كلام عن **آلاف** الناس. يُراجع اللفظ ثم تُضبط كلمة «إيلاف» في الطبقات الثلاث. [المتن](https://drmohamedhamed.com/lesson/L399/#sec-2) · [المقتطف](https://drmohamedhamed.com/data/ls/L399.json) · [قريش: ١](https://quran.com/106/1)",
+      "status": "closed_no_new_edit",
+      "decision": "لإيلاف قومه موجودة في المتن والبطاقة والمقتطف 10083؛ لا تغيير.",
+      "evidence_lessons": [
+        "L399"
+      ],
+      "comparison_refs": [
+        "https://quran.com/106/1-2"
+      ]
+    },
+    {
+      "original_row": 2746,
+      "row_id": "batch-174.md:19c8289352eb:22",
+      "lesson": "L399",
+      "original_location": "https://drmohamedhamed.com/lesson/L399/#sec-2",
+      "report": "3. **شرح بيت الشعر انفصل عند «تصير إلى أن تكون لمن».** ثم تبدأ فقرة أخرى بـ«لذوي الميراث» وتدخل فورًا في قصة موسى. تُوصل جملة الشرح، ثم يبدأ المثال الثاني مستقلًا: آل فرعون لم يقصدوا العداوة، وإنما كانت تلك العاقبة. [موضع المثالين](https://drmohamedhamed.com/lesson/L399/#sec-2) · [القصص: ٨](https://quran.com/28/8)",
+      "status": "closed_no_new_edit",
+      "decision": "لِمَن؟ لذوي الميراث متصلة في نص القسم ثم يبدأ شاهد موسى بعد نقطة؛ لا تعديل.",
+      "evidence_lessons": [
+        "L399"
+      ],
+      "comparison_refs": [
+        "https://quran.com/28/8"
+      ]
+    },
+    {
+      "original_row": 2747,
+      "row_id": "batch-174.md:19c8289352eb:23",
+      "lesson": "L399",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «كيف صار السفر موضع ألفة» يقف قبل السبب.** ينتهي عند «سفر فيه جماع…»، قبل بيان أمان الطريق والوجهة والعودة بالربح. الجواب موجود في الفقرة نفسها ويكمل معنى الإيلاف. [الوصف](https://drmohamedhamed.com/data/l/L399.json)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المحفوظ يصل إلى الطريق الآمن والوجهة الآمنة والعودة رابحًا؛ نقطة القطع القديمة معاينة قصيرة لا بتر للبيانات.",
+      "evidence_lessons": [
+        "L399"
+      ],
+      "comparison_refs": []
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

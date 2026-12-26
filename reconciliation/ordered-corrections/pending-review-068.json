@@ -1,0 +1,470 @@
+{
+  "round": "pending-review",
+  "batch": 68,
+  "base_review_head": "e84d3a4f99407ea882922599f8fdf1b532606e9a",
+  "observed_utc": "2026-12-16T13:12:35.679954+00:00",
+  "first_original_row": 2253,
+  "last_original_row": 2276,
+  "reviewed": 24,
+  "closed": 17,
+  "partial": 2,
+  "listening": 2,
+  "non_executable_context": 3,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 2277,
+  "evidence_by_lesson": {
+    "L284": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L284/",
+        "sha256": "26a8a15be2fa9ef57bb87177104a081cd7f9a558a7c6ce13e2ef969291bac87a"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L284.json",
+        "sha256": "fddfc726ebdfc28518c1f3420bed3d08d52bdcd17351ea77a6fc9469601eb0f9"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L284.json",
+        "sha256": "6c418e6c236391786057719ff85aab31875ac62d97101e51722032cb9774fc62"
+      }
+    },
+    "L285": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L285/",
+        "sha256": "b64dc79861629b6b4fff262069addb664cbe088ed5721cdb21ecb201057c2a6b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L285.json",
+        "sha256": "3b31ac2a17d79970a834dbe1dfd2bd8853d49cfa4bb0308b365f39bf12957f1d"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L285.json",
+        "sha256": "deedbd87715355d15e371cb95c9db36267f9179434da77ba3b37da49e63f335d"
+      }
+    },
+    "L286": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L286/",
+        "sha256": "05bf02ebc13358d25198ffedd2d52ec3364aa84797c6639d1c6caa6c519878bf"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L286.json",
+        "sha256": "0efbfd322eb4e42cf8d21533045541d9da9e3a36de6c36cf251fd38c338cab24"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L286.json",
+        "sha256": "baadeeea6b2a38264f4f2fbdd63deab6ab028c202833c55008915dd4477352c4"
+      }
+    },
+    "L287": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L287/",
+        "sha256": "e74b888734a556ae6f491724bf7e2f052d800552a618cf2d19df8a33e57da277"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L287.json",
+        "sha256": "b4dbd2c3f838bb8d899e7c43059e720c18fb37ae8c2dd58d3d078a49e37fa307"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L287.json",
+        "sha256": "0c06f2cb96485857fe2f12da0b48b86cff05842d8fcd56a6a8227b514dc15eef"
+      }
+    },
+    "L288": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L288/",
+        "sha256": "d3d19f6a28a71d3d8fc0682f03b710fa672d349226b8e99bbfefb13ffdc14e44"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L288.json",
+        "sha256": "94295e7850e0ff50b0a87b2f807b3f1b35dcd7c8f5259ab5751e5fc8f51d6834"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L288.json",
+        "sha256": "02165578f7ee7edcf1da478b41a6dc5c19864a3e429bd99bf18ce7a241e38d8e"
+      }
+    },
+    "L289": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L289/",
+        "sha256": "c78b80b587a7508cf215ca354bd28eefb78a43a3489299c372ac8806f3ad7a3d"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L289.json",
+        "sha256": "46bbf7f701b2d993deddfdbe68043ae596f5585dd9ac70cd64e34a9944bfbd11"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L289.json",
+        "sha256": "01c44ec99b0ba66cb3255548c16ff88dfc5617828cf7e720d1e0453da44afcb8"
+      }
+    },
+    "L290": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L290/",
+        "sha256": "c1f21efeed9a74baa7cf64ff6e52489230716e48b3dfa9f9a4a355abe6a0abc8"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L290.json",
+        "sha256": "c0e55ad9d8a00e643503cddce7983c21002ec4e3d4550bff0143894e679fc4f3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L290.json",
+        "sha256": "b8cfcdb8dc618c5583398306ff0e6f426ed04e69e35075baf6aa2d5741880deb"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2253,
+      "row_id": "batch-146.md:e12b15261f2e:16",
+      "lesson": "L284",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «تطبيق قاعدة الشر والخير» ينتهي عند «وهذا موجود في هذه الأدعية». فيه التقسيم، لكن **مفيهوش أي تطبيق** من الأمثلة التي تأتي بعده.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن يتجاوز التقسيم إلى مثال الذنوب الواقعة وطلب مغفرتها. القطع الظاهر في المختصر لا يعني غياب التطبيق من الوصف.",
+      "evidence_lessons": [
+        "L284"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/193"
+      ]
+    },
+    {
+      "original_row": 2254,
+      "row_id": "batch-146.md:e12b15261f2e:17",
+      "lesson": "L284",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. الحواشي **[3] و[5] و[6]** تعرض المرجع فقط، بينما نصوص الشواهد موجودة في بيانات النشر. العزو مش مفقود؛ الناقص هو نص الشاهد عند فتح الحاشية.",
+      "status": "closed_no_new_edit",
+      "decision": "مفاتيح ٣ و٥ و٦ في بيانات الحواشي التي تحملها الصفحة فيها نصوص الشواهد مع المراجع، والروابط مربوطة بها في المصدر. لا تغيير في التفريغ؛ لم يُختبر النقر.",
+      "evidence_lessons": [
+        "L284"
+      ],
+      "comparison_refs": [
+        "https://quran.com/3/193-194"
+      ]
+    },
+    {
+      "original_row": 2255,
+      "row_id": "batch-146.md:e12b15261f2e:20",
+      "lesson": "L285",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. المتن يشرح النقب بـ«نقب هذا السد وهدمه ودخوله». **النقب خرق السد، مش هدمه كله**؛ وضمّ الهدم إلى التعريف يضعف دقة المقابلة مع مجرد الصعود عليه. [الكهف: 97](https://quran.com/18/97)",
+      "status": "non_executable_context",
+      "decision": "الشرح المنشور يجمع النقب والهدم والدخول. النقب خرق، لكن العبارة من الشرح، لا من الآية، ولا تُختزل بتصحيح لغوي يغير كلام الشيخ؛ يمكن توضيح المعنى في حاشية.",
+      "evidence_lessons": [
+        "L285"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/97"
+      ]
+    },
+    {
+      "original_row": 2256,
+      "row_id": "batch-146.md:e12b15261f2e:21",
+      "lesson": "L285",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. شرح الصعود والنقب واقع تحت عنوان «تستطع قبل البيان وتسطع بعده». الأنسب أن يبدأ هذا المبحث عند الانتقال إلى قصة موسى والخضر.",
+      "status": "structural",
+      "decision": "العنوان الثاني يسبق تقرير النقب والصعود؛ ينقل حد العنوان إلى الانتقال لموسى والخضر دون نقل المتن.",
+      "evidence_lessons": [
+        "L285"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2257,
+      "row_id": "batch-146.md:e12b15261f2e:22",
+      "lesson": "L285",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف المقطع يثبت «تستطع» و«تسطع» بشكل صحيح، لكنه ينتهي بعد الشاهد الثاني وقبل شرح الفرق. الفرق موجود في المتن. [الكهف: 78](https://quran.com/18/78) · [الكهف: 82](https://quran.com/18/82)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المحفوظ يعرض الشاهدين ثم يبين سبب اختلاف «تستطع» و«تسطع». لا استبدال.",
+      "evidence_lessons": [
+        "L285"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/78",
+        "https://quran.com/18/82"
+      ]
+    },
+    {
+      "original_row": 2258,
+      "row_id": "batch-146.md:e12b15261f2e:23",
+      "lesson": "L285",
+      "original_location": "الحاشية [2]",
+      "report": "4. القائمة تعرض «فما اسطاعوا» و«وما استطاعوا» كشاهدين منفصلين بلا ربط، مع أن الحاشية [2] تحيل إلى الشاهد الجامع. والصفحة لا تعرض أي بطاقة تلخّص الفرق؛ البطاقة الوحيدة في البيانات مخفية وتخص الضحى.",
+      "status": "structural",
+      "decision": "الحاشية ٢ تحمل النص الجامع و٣ تحمل الشطر الثاني؛ يفضل ربط المقارنة بعزو جامع. البطاقة الوحيدة مخفية ومن درس آخر فلا تعتمد.",
+      "evidence_lessons": [
+        "L285"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/97"
+      ]
+    },
+    {
+      "original_row": 2259,
+      "row_id": "batch-146.md:e12b15261f2e:26",
+      "lesson": "L286",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد «كان المتوقع أن يقال»، تلوّن الصفحة «ما ودّعك ربك وما» بلون القرآن، وتترك «قلاك» خارجه. **الجملة الافتراضية كلها تُكتب كنثر**؛ ولفظ الآية وحده يبقى موسومًا: «ما ودّعك ربك وما قلى». [الضحى: 3](https://quran.com/93/3)",
+      "status": "structural",
+      "decision": "نفس الموضع من صف ٢٢٤٦؛ جزء من المثال الافتراضي موسوم قرآنيًا في العرض. يرفع وسم المثال ولا يستبدل «قلاك» في كلام الشرح.",
+      "evidence_lessons": [
+        "L286"
+      ],
+      "comparison_refs": [
+        "https://quran.com/93/3"
+      ]
+    },
+    {
+      "original_row": 2260,
+      "row_id": "batch-146.md:e12b15261f2e:27",
+      "lesson": "L286",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. وصف المقطع يكرر «فالله يقول للرسول… وما قلاك» قبل نفي هذه الصيغة. عبارة «أي: وما أبغضك» في المتن أوضح للتفسير، لأنها لا توهم أن «قلاك» لفظ مقروء.",
+      "status": "structural",
+      "decision": "التركيب الافتراضي موجود في الوصف وهو تابع للمقابلة التي تنفي اللفظ. يعرض مع قرينته كاملة ولا يحول إلى آية أو يُستبدل في التفريغ.",
+      "evidence_lessons": [
+        "L286"
+      ],
+      "comparison_refs": [
+        "https://quran.com/93/3"
+      ]
+    },
+    {
+      "original_row": 2261,
+      "row_id": "batch-146.md:e12b15261f2e:28",
+      "lesson": "L286",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. الوصف المحفوظ ينتهي عند «حذف المفعول»، ولا يصل إلى السر البلاغي الذي يعد به عنوان المقطع: لماذا ذُكرت الكاف في «ودّعك» وحُذفت في «قلى».",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المحفوظ يتجاوز حذف المفعول إلى التفريق بين خطاب التوديع والقلى؛ لا بناءً على حد المعاينة.",
+      "evidence_lessons": [
+        "L286"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2262,
+      "row_id": "batch-146.md:e12b15261f2e:29",
+      "lesson": "L286",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «والضحى» مثبتة في المتن وقائمة الشواهد، لكن بلا رابط. الحاشيتان على الاقتباس المجمع تحيلان إلى الآيتين 2 و3 فقط.\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L287–L290.**",
+      "status": "structural",
+      "decision": "الضحى: ١ مثبتة في البيانات والمتن، لكن خريطة الحاشية الحية تورد ٢ و٣ دون ١؛ يستدرك رابط الأولى فقط.",
+      "evidence_lessons": [
+        "L286"
+      ],
+      "comparison_refs": [
+        "https://quran.com/93/1-3"
+      ]
+    },
+    {
+      "original_row": 2263,
+      "row_id": "batch-147.md:e7686a77d35c:1/P5-5",
+      "lesson": "L288 / L289",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أهم ما يحتاج تدخل: **جملة في L288 توحي بعكس سياقها بسبب «لا ينبغي»، ووصف في L289 يسقط «برحمته» عند إعادة شرح دخول الجنة، وL290 ما زال يعرض دعوى الإثبات العلمي بلا مصدر.** دي نتائج من النص المنشور، مش أحكام على التسجيل.",
+      "status": "non_executable_context",
+      "decision": "ملخص لأولويات عدة دروس، ليس قاعدة مستقلة؛ كل حالة تسجل في موضعها أدناه.",
+      "evidence_lessons": [
+        "L288",
+        "L289"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2264,
+      "row_id": "batch-147.md:e7686a77d35c:8",
+      "lesson": "L287",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح في المتن:** «فذكّر إنما أنت مذكّر». وصف «مهمة التذكير ومآل الحساب» لسه يضع «فذكّر» خارج الاقتباس، ويقطع آخر الشرح عند «تجبر» قبل «هم على الإيمان». [الغاشية: 21](https://quran.com/al-ghashiyah/21)",
+      "status": "closed_no_new_edit",
+      "decision": "فذكّر داخل الاقتباس وفي التفريغ والوصف المحفوظ، والوصف يصل إلى «تجبرهم على الإيمان».",
+      "evidence_lessons": [
+        "L287"
+      ],
+      "comparison_refs": [
+        "https://quran.com/88/21-22"
+      ]
+    },
+    {
+      "original_row": 2265,
+      "row_id": "batch-147.md:e7686a77d35c:9",
+      "lesson": "L287",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. شاهد «وجوه يومئذ خاشعة» في قائمة الحواشي معزوّ إلى **2–7**، مع أن الشاهد وحده هو الآية **2**. واستخدمت القائمة **39 إحالة من 61** تعرض المرجع بلا نص الشاهد.",
+      "status": "closed_no_new_edit",
+      "decision": "خريطة العرض تميز الغاشية:٢ في ١١ و١٢ عن الشاهد الجامع ٢–٧ في ١٦. لا يُستبدل عزو الشاهد الجامع، وعدّ البيانات القديم لا يصف خريطة الحواشي الحالية.",
+      "evidence_lessons": [
+        "L287"
+      ],
+      "comparison_refs": [
+        "https://quran.com/88/2-7"
+      ]
+    },
+    {
+      "original_row": 2266,
+      "row_id": "batch-147.md:e7686a77d35c:10",
+      "lesson": "L287",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. فقرة الجمعة والعيدين تضع «في الأصل… ولفظ الرواية في الدرس…» وسط قراءة الحديث. تُنقل ملاحظة المحقق للحاشية؛ أصل الحديث عن النعمان بن بشير، ويشمل اجتماع العيد والجمعة. [مسلم 878a](https://sunnah.com/muslim:878a)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن لم يعد يقطع السرد بتعليق «في الأصل» في موضع الرواية. حاشية ٩ تعزو القراءة واجتماع العيد والجمعة إلى مسلم عن النعمان.",
+      "evidence_lessons": [
+        "L287"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:878a"
+      ]
+    },
+    {
+      "original_row": 2267,
+      "row_id": "batch-147.md:e7686a77d35c:11",
+      "lesson": "L287",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «نعيم الجنة بلا لغو» يكرر «لسعيها راضية» ثم يقف عند «فهي تسعى». لا يصل إلى الشاهد الذي عليه العنوان: «لا تسمع فيها لاغية».",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف المخزن يتجاوز تكرار المطلع إلى شاهد نفي اللغو وشرحه؛ لا استدراك في التفريغ.",
+      "evidence_lessons": [
+        "L287"
+      ],
+      "comparison_refs": [
+        "https://quran.com/88/11"
+      ]
+    },
+    {
+      "original_row": 2268,
+      "row_id": "batch-147.md:e7686a77d35c:14",
+      "lesson": "L288",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد السؤال «فكيف به مع أهل الإسلام مع أهل دينه»، يقرأ القارئ «لا ينبغي أن يكون أشدّ رحمة وأشد رأفة» كأنه نهي، عكس اتجاه الحجة. **مراجعة التسجيل أولًا**: قد يكون استفهامًا سقطت علامته، فلا أحذف «لا» بالتخمين.",
+      "status": "listening",
+      "decision": "النص الفعلي لا يفصل السؤال قبل «لا ينبغي»، والقراءة الخبرية توهم عكس الحجة. السماع مطلوب لضبط الاستفهام من الخبر؛ لا تحذف لا ولا تضف همزة.",
+      "evidence_lessons": [
+        "L288"
+      ],
+      "comparison_refs": [
+        "https://quran.com/76/8"
+      ]
+    },
+    {
+      "original_row": 2269,
+      "row_id": "batch-147.md:e7686a77d35c:15",
+      "lesson": "L288",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. حديث قراءة فجر الجمعة انقطع بعد «بألم» بملاحظة «في الأصل… مستخرج أبي عوانة»، وبعد الملاحظة يكمل أسماء السورتين. أصل الحديث ثابت؛ المطلوب فصل كلام المحقق عن الحديث. [البخاري 891](https://sunnah.com/bukhari:891)",
+      "status": "partial",
+      "decision": "تعليق المستخرج أصبح في الحاشية ٤، والحديث متصل من حيث غياب التعليق. وسم شاهد السجدة في متن الاقتباس ما زال يقسم اسم السورة المنقول؛ يضبط الوسم فقط دون إعادة بناء كلام الشيخ.",
+      "evidence_lessons": [
+        "L288"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:891"
+      ]
+    },
+    {
+      "original_row": 2270,
+      "row_id": "batch-147.md:e7686a77d35c:16",
+      "lesson": "L288",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «معنى التضمين وحكم النذر» يقف عند حرف «ف» بعد ذكر الري والتلذذ، ولا يصل إلى حكم النذر. ووصف «الصبر والذكر وطاعة الله» يقف عند «يا رسول الله هذا القرآن»، قبل شرح الذكر والطاعة.",
+      "status": "closed_no_new_edit",
+      "decision": "الوصفان المخزنان يصلان إلى حكم النذر المطلق وشرح الذكر وطاعة الله؛ لا قطع مماثل لما نُقل عن النسخة السابقة.",
+      "evidence_lessons": [
+        "L288"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2271,
+      "row_id": "batch-147.md:e7686a77d35c:17",
+      "lesson": "L288",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح في موضعي المتن:** «إن هذه تذكرة» معزوّة للإنسان: 29، و«فاصبر لحكم ربك» للإنسان: 24، بدل العزو السابق للمزمل والقلم. والبطاقة الوحيدة في البيانات مخفية، فلا توجد فوائد ظاهرة على الصفحة.",
+      "status": "closed_no_new_edit",
+      "decision": "العزوان في النص من الإنسان: ٢٩ ومن الإنسان: ٢٤–٢٥ في الاقتباس المتصل، والبطاقة غير ظاهرة.",
+      "evidence_lessons": [
+        "L288"
+      ],
+      "comparison_refs": [
+        "https://quran.com/76/29",
+        "https://quran.com/76/24-25"
+      ]
+    },
+    {
+      "original_row": 2272,
+      "row_id": "batch-147.md:e7686a77d35c:20",
+      "lesson": "L289",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد القراءتين يأتي «وأن يومئذ المؤتمر الذي خلقك منفه». العبارة المنشورة مش مفهومة، والانتقال بعدها إلى الخلق والبعث واضح. يُرجع للتسجيل لاستعادة الجملة، لا لتخمين كلماتها.",
+      "status": "listening",
+      "decision": "«وأن يومئذ المؤتمر الذي خلقك منفه» باقية، وقرينة البعث لا تثبت اللفظ السابق. لا اقتراح قبل السماع.",
+      "evidence_lessons": [
+        "L289"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2273,
+      "row_id": "batch-147.md:e7686a77d35c:21",
+      "lesson": "L289",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح:** المتن يميّز الآن «فَقَدَرْنا» من «فَقَدَّرْنا»، و«كذلك نفعل بالمجرمين» معزوّة إلى المرسلات: 18. حاشية القراءة تعرض المخففة فقط؛ يمكن توثيق المشددة في موضعها المستقل.",
+      "status": "structural",
+      "decision": "القراءتان مميزتان في التفريغ وعزو آية ١٨ صحيح. لا توحيد للقراءتين؛ يوثق الوجه المشدد في مرجع مستقل للعرض.",
+      "evidence_lessons": [
+        "L289"
+      ],
+      "comparison_refs": [
+        "https://quran.com/77/18",
+        "https://quran.com/77/23"
+      ]
+    },
+    {
+      "original_row": 2274,
+      "row_id": "batch-147.md:e7686a77d35c:22",
+      "lesson": "L289",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «الرحمة والعمل ودخول الجنة» يبدأ صحيحًا بـ«أصل دخول الجنة برحمة الله»، ثم يعيدها بصياغة مختلة: «يدخل الله العباد الجنة أعمال»، وينقطع عند «باء الع». الأفضل أن يُحفظ المعنى الواضح من المتن: أصل الدخول بالرحمة، والتفاوت في المنازل بحسب الأعمال.",
+      "status": "partial",
+      "decision": "الوصف المخزن ما زال يسقط «برحمته» في إعادة الجملة وينتهي «باء الع». المتن يثبت الرحمة في الموضع المقابل ثم تتكرر عبارة التفاوت؛ يستكمل الوصف من الموضع الموثق ولا يغيّر التفريغ.",
+      "evidence_lessons": [
+        "L289"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2275,
+      "row_id": "batch-147.md:e7686a77d35c:23",
+      "lesson": "L289",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقة «القسم بالرياح والملائكة» تبدأ «بالرياح ببعض أوصاف الرياح…» من منتصف تقسيم الأقوال، فلا يُعرف صاحب القول الأول ولا حدّه. وبطاقة الأرض فيها خلل نسخي ظاهر: «فـوبعد الموت».",
+      "status": "structural",
+      "decision": "بطاقة القسم تبدأ الآن بسؤال كامل عن القسم لكن حصر الأقوال وسياقها يبدأان قبلها. «فـوبعد» ليست في بطاقة الأرض الآن؛ البطاقة تقول «طب وبعد الموت». لا استبدال في التفريغ.",
+      "evidence_lessons": [
+        "L289"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2276,
+      "row_id": "batch-147.md:e7686a77d35c:26",
+      "lesson": "L290",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. «ثبت في العلم الحديث أن القمر حدث له انشقاق» **ما زالت في المتن بلا مصدر علمي**. الرواية الحديثية شيء، وادعاء إثباتها جيولوجيًا شيء آخر؛ مصدر ناسا عن تكوُّن القمر لا يسند الجملة. [البخاري 4864](https://sunnah.com/bukhari:4864) · [ناسا: تكوّن القمر](<https://science.nasa.gov/moon/formation/?utm_source=chatgpt.com>)",
+      "status": "non_executable_context",
+      "decision": "دعوى الإثبات العلمي باقية في الشرح، والرواية ليست مصدرًا لهذه الدعوى. صفحة ناسا المذكورة عن تكوّن القمر لا تسندها. تُحال إلى تحقق مستقل ولا تستبدل في التفريغ.",
+      "evidence_lessons": [
+        "L290"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4864",
+        "https://science.nasa.gov/moon/formation/"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

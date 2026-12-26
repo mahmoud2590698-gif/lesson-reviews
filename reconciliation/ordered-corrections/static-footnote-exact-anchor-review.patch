@@ -1,0 +1,59 @@
+--- a/tools/regen_lesson_pages.py
++++ b/tools/regen_lesson_pages.py
+@@ -152,6 +152,30 @@
+         head = s[0] if s else ''; body = s[1] if len(s) > 1 else ''
+         secs.append((str(head), '\n'.join(p.strip() for p in str(body).split('\n') if p.strip())))
+     return secs
++
++def exact_stored_anchor(secs, note):
++    # Use the literal stored anchor only if it is unambiguous and belongs to the note's cited words.
++    if len(note) < 2 or not isinstance(note[1], str) or not note[1]: return None
++    a = note[1]
++    m = re.match(r'^\s*(?:آية|حديث|أثر|شعر|قول|كتاب)\s*[:：]\s*«([\s\S]*)»', note[0])
++    if not m: return None
++    def words(t):
++        r = _TASH.sub('', t).translate(str.maketrans({'أ':'ا','إ':'ا','آ':'ا','ٱ':'ا','ى':'ي','ة':'ه','ؤ':'و','ئ':'ي','ء':''}))
++        return ' '.join(re.findall(r'[ء-ي0-9a-zA-Z]+', r))
++    q, aq = words(m.group(1)), words(a)
++    if len(aq.split()) < 2 or not q: return None
++    if ' '+aq+' ' not in ' '+q+' ' and ' '+q+' ' not in ' '+aq+' ': return None
++    hits = []
++    letter = re.compile(r'[\u0621-\u063a\u0641-\u064a\u0671a-zA-Z0-9]')
++    for si, (_, txt, _) in enumerate(secs):
++        for found in re.finditer(re.escape(a), txt):
++            st, en = found.span()
++            if st and letter.match(a[0]) and (letter.match(txt[st-1]) or _TASH.match(txt[st-1])): continue
++            if en < len(txt) and letter.match(a[-1]) and letter.match(txt[en]): continue
++            while en < len(txt) and _TASH.match(txt[en]): en += 1
++            if en < len(txt) and txt[en] in '﴾»': en += 1
++            hits.append((si,en))
++    return hits[0] if len(hits) == 1 else None
+ 
+ def regen(h, d, stats):
+     osecs, onotes, gorder = parse_old(h)
+@@ -209,6 +233,16 @@
+         for m in re.finditer(r'﴿[^﴾]*﴾', text):
+             if not any(m.start() < b and a < m.end() for a, b in qs): ints.append((m.start(), m.end(), 'q'))
+         sec_info.append((head, text, ints))
++    # Existing note records may still carry obsolete locations; repair them before the legacy fallback.
++    stats['anchored_exact_stored'] = 0
++    stats['relocated_exact_stored'] = 0
++    for j, n in enumerate(notes):
++        hit = exact_stored_anchor(sec_info, n)
++        if hit is None: continue
++        previous = anchors.get(j)
++        if previous is None or previous[:2] != hit: stats['relocated_exact_stored'] += 1
++        anchors[j] = hit + (j,)
++        stats['anchored_exact_stored'] += 1
+     stats['anchored_new'] = 0
+     for j, n in enumerate(notes):
+         if j in anchors or j in new2old or len(n) < 2 or not n[1]: continue
+@@ -236,6 +270,8 @@
+         if prev:
+             tgt = max(prev, key=lambda x: anchors[x]); seq.insert(seq.index(tgt) + 1, j)
+         else: seq.insert(0, j)
++    if stats['relocated_exact_stored']:
++        seq = sorted(anchors, key=lambda j: (anchors[j][0], anchors[j][1], j))
+     ids = {j: i + 1 for i, j in enumerate(seq)}
+     stats['anchored_total'] = len(ids)
+     out_secs = []

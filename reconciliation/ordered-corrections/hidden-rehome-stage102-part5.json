@@ -1,0 +1,60 @@
+{
+  "stage": 102,
+  "rows": [
+    {
+      "original_row": 7292,
+      "row_id": "batch-324.md:8219abf4479c:776",
+      "lesson": "L1019",
+      "status": "prepared_hidden_source_and_row_specific_edit",
+      "rehome_keys": [
+        "L1019:1"
+      ],
+      "evidence": "Exact section about three conditions of intercession and its correct witness; excludes unrelated transition to angels, fixes structural boundary.",
+      "source_report": "batch-324.md",
+      "source_lines": [
+        776,
+        784
+      ],
+      "site_applied": false
+    }
+  ],
+  "plans": [
+    {
+      "original_lesson": "L1019",
+      "original_card_index": 1,
+      "original_lesson_blob_sha": "5803e3e2910791986c15c906c5582be6345131b7",
+      "original_card": {
+        "t": "هدي النبي في تربية النشء",
+        "h": "شروط الشفاعة الثلاثة",
+        "q": "وتقدم أن الشفاعة لا تقبل إلا بهذه الشروط الثلاثة أن يأذن الله للشافع وأن يرضى الله عن. الشافع وأن يرضى الله عن المشفوع فيه ﴿وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ﴾ (الأنبياء: 28). ثم قال سبحانه ﴿إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَـٰٓئِكَةُ أَلَّا تَخَافُوا۟ وَلَا تَحْزَنُوا۟ وَأَبْشِرُوا۟ بِٱلْجَنَّةِ ٱلَّتِى كُنتُمْ تُوعَدُونَ﴾ لا يؤمنون بالآخرة ليسمون الملائكة تسمية الأنثى من بلائهم وخللهم أنهم يسمون ملائكة الرحمن تسمية الأنثى ويقولون إن الملائكة بنات الله عياذا بك. اللهم ﴿وَجَعَلُوا۟ ٱلْمَلَـٰٓئِكَةَ ٱلَّذِينَ هُمْ عِبَـٰدُ ٱلرَّحْمَـٰنِ إِنَـٰثًا ۚ أَشَهِدُوا۟ خَلْقَهُمْ ۚ سَتُكْتَبُ شَهَـٰدَتُهُمْ وَيُسْـَٔلُونَ﴾ (الزخرف: 19).",
+        "status": "hidden",
+        "cat": "الخطب والمواعظ",
+        "a": "فإنَّ أصدق الحديث كلام الله عز وجل،",
+        "sec": 0,
+        "p": 0
+      },
+      "target_lesson": "L1513",
+      "target_lesson_blob_sha": "ce2fa300b866dc3e13d5d67fcd993b6746cf6f53",
+      "target_title_html_blob_sha": "f5436d44f7b427ba41ca42bd4f47ee9633c3cb4b",
+      "target_card": {
+        "t": "تفسير سورة النجم جزء6 لفضيلة الشيخ الدكتور محمد حامد",
+        "h": "شروط الشفاعة الثلاثة",
+        "q": "وتقدم أن الشفاعة لا تقبل إلا بهذه الشروط الثلاثة أن يأذن الله للشافع وأن يرضى الله عن الشافع وأن يرضى الله عن المشفوع فيه ﴿وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ﴾ [الأنبياء: 28].",
+        "status": "hidden",
+        "cat": "الخطب والمواعظ",
+        "a": "وتقدم أن الشفاعة لا تقبل إلا بهذه الشروط الثلاثة",
+        "sec": 1,
+        "p": 4
+      },
+      "source_paragraph": "وتقدم أن الشفاعة لا تقبل إلا بهذه الشروط الثلاثة أن يأذن الله للشافع وأن يرضى الله عن الشافع وأن يرضى الله عن المشفوع فيه ﴿وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ﴾ [الأنبياء: 28]. ثم قال سبحانه ﴿إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَٰمُوا۟ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَٰٓئِكَةُ أَلَّا تَخَافُوا۟ وَلَا تَحْزَنُوا۟ وَأَبْشِرُوا۟ بِٱلْجَنَّةِ ٱلَّتِى كُنتُمْ تُوعَدُونَ﴾ [فصلت: 30] لا يؤمنون بالآخرة",
+      "source_match": "Unique matched source; exact original field and exact source span checked against main; row-specific excerpt and title reviewed.",
+      "remaining_editorial_review": "Hidden; no publication. Source attribution and row-specific structural correction prepared. Independent release inspection before approval.",
+      "original_rows": [
+        7292
+      ],
+      "source_literal": "وتقدم أن الشفاعة لا تقبل إلا بهذه الشروط الثلاثة أن يأذن الله للشافع وأن يرضى الله عن الشافع وأن يرضى الله عن المشفوع فيه ﴿وَلَا يَشْفَعُونَ إِلَّا لِمَنِ ٱرْتَضَىٰ﴾ [الأنبياء: 28].",
+      "source_punctuation_repairs": [],
+      "delivery_action": "move_hidden_card_to_target"
+    }
+  ]
+}

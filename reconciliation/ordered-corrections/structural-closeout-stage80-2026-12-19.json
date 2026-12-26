@@ -1,0 +1,1618 @@
+{
+  "stage": 80,
+  "rows": [
+    {
+      "original_row": 26388,
+      "row_id": "batch-582.md:b50eacf90ef9:219",
+      "lesson": "L2073",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2073",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "0eaa8692977c2cb5b9bbfdfce0121a6a357e329d",
+          "old": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+          "new": "وقالوا: إن أصل المادة يدل على الجمع، أصل مادة القرء تدل على معنى الجمع",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2073",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "0eaa8692977c2cb5b9bbfdfce0121a6a357e329d",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2073",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "0eaa8692977c2cb5b9bbfdfce0121a6a357e329d",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 1:1 بمرساة فريدة «وقالوا: إن أصل المادة يدل على الجمع، أصل مادة القرء تدل على معنى الجمع»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-582.md",
+      "source_lines": [
+        219,
+        232
+      ],
+      "source_blob_sha": "11dd5c8de2b1b5199b9a03943d897f479f9faecb",
+      "site_applied": false
+    },
+    {
+      "original_row": 26677,
+      "row_id": "batch-586.md:1d8f9feea477:361",
+      "lesson": "L2330",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2330",
+          "layer": "l",
+          "path": [
+            "cards",
+            5,
+            "a"
+          ],
+          "base_blob_sha": "67788f8a3e9ce1ec4311004adf794d5649e2a2e2",
+          "old": "«اللهم اجعلني من الاقلين اجعلني من الاقل",
+          "new": "وأيضًا من فضائل السورة ( ( لا صلاة لمن لم يقرأ بفاتحة الكتاب ) )",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2330",
+          "layer": "l",
+          "path": [
+            "cards",
+            5,
+            "sec"
+          ],
+          "base_blob_sha": "67788f8a3e9ce1ec4311004adf794d5649e2a2e2",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2330",
+          "layer": "l",
+          "path": [
+            "cards",
+            5,
+            "p"
+          ],
+          "base_blob_sha": "67788f8a3e9ce1ec4311004adf794d5649e2a2e2",
+          "old": 0,
+          "new": 7,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 5 في 3:7 بمرساة فريدة «وأيضًا من فضائل السورة ( ( لا صلاة لمن لم يقرأ بفاتحة الكتاب ) )»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-586.md",
+      "source_lines": [
+        361,
+        374
+      ],
+      "source_blob_sha": "8d72fc9d7a8abcf719ac9d5b0b9add083f17a3cf",
+      "site_applied": false
+    },
+    {
+      "original_row": 27265,
+      "row_id": "batch-596.md:00c527d104e4:447",
+      "lesson": "L2370",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2370",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "07e6af96e0cf72e50e415d7bf36369a7f26abfa8",
+          "old": "بعضهم أمامك أربعة آلاف لا شبهة فيها",
+          "new": "﴿قَالَ رَجُلَانِ مِنَ ٱلَّذِينَ يَخَافُونَ أَنْعَمَ ٱللَّهُ عَلَيْهِمَا ٱدْخُلُوا۟ عَلَيْهِمُ ٱلْبَابَ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2370",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "07e6af96e0cf72e50e415d7bf36369a7f26abfa8",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 0:6 بمرساة فريدة «﴿قَالَ رَجُلَانِ مِنَ ٱلَّذِينَ يَخَافُونَ أَنْعَمَ ٱللَّهُ عَلَيْهِمَا ٱدْخُلُوا۟ عَلَيْهِمُ ٱلْبَابَ»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-596.md",
+      "source_lines": [
+        447,
+        457
+      ],
+      "source_blob_sha": "86b79a96b878a877c63c1b642931a1c07a0b5d96",
+      "site_applied": false
+    },
+    {
+      "original_row": 27432,
+      "row_id": "batch-599.md:6412c0a3fc71:129",
+      "lesson": "L2381",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": "الْحَمْدُ ﴿قُلْ إِنَّ صَلَاتِى وَنُسُكِى وَمَحْيَاىَ وَمَمَاتِى",
+          "new": "قالوا: وءاتوا زكاته يوم الحصاد، والقراءة الأخرى",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": 0,
+          "new": 12,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": "هذه السورة، سورة الملك، ثلاثون آيةً، جاء",
+          "new": "فقوله: ﴿كُلُوا۟ مِن ثَمَرِهِۦٓ﴾ [الأنعام: 141] والأكل مباح",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": 0,
+          "new": 18,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            11,
+            "a"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": "وجوه يومئذ ناضرة إلى ربها ناظرة",
+          "new": "بعض علماء علوم القرآن يورد هذه الآية حينما يتحدثون عن أسباب النزول",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            11,
+            "p"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": 17,
+          "new": 24,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            13,
+            "a"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": "التفت الساق بالساق، قال الساق الشدة، أي: التفت الشدة بالشدة",
+          "new": "فهناك في سورة النحل قال: ﴿وَقَالَ ٱلَّذِينَ أَشْرَكُوا۟﴾ [النحل: 35]، وهنا قال",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2381",
+          "layer": "l",
+          "path": [
+            "cards",
+            13,
+            "p"
+          ],
+          "base_blob_sha": "e2c147565c3d407f0476392aba31992a8891d277",
+          "old": 17,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 0:12 بمرساة فريدة «قالوا: وءاتوا زكاته يوم الحصاد، والقراءة الأخرى»، بطاقة 2 في 0:18 بمرساة فريدة «فقوله: ﴿كُلُوا۟ مِن ثَمَرِهِۦٓ﴾ [الأنعام: 141] والأكل مباح»، بطاقة 11 في 1:24 بمرساة فريدة «بعض علماء علوم القرآن يورد هذه الآية حينما يتحدثون عن أسباب النزول»، بطاقة 13 في 3:2 بمرساة فريدة «فهناك في سورة النحل قال: ﴿وَقَالَ ٱلَّذِينَ أَشْرَكُوا۟﴾ [النحل: 35]، وهنا قال»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-599.md",
+      "source_lines": [
+        129,
+        148
+      ],
+      "source_blob_sha": "7e211ce657fa5f2f1eeb236a2534229447aa34b0",
+      "site_applied": false
+    },
+    {
+      "original_row": 30451,
+      "row_id": "batch-649.md:b7f5c7e34041:153",
+      "lesson": "L2585",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2585",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "09cf15398b30d2f5969a0c8495f7f831135e05c8",
+          "old": "الصلاه ترقق القلب الصلاه تدعوه الي الاحسان تلاقيها تجد هذا الرجل المصلي المخبت المحافظ علي الصلاه تجده ميسرا علي نفسه وعلي الناس بفضل الله سبحانه وتعالي",
+          "new": "الصلاة ترقق القلب. الصلاة تدعوه إلى الإحسان.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2585",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "09cf15398b30d2f5969a0c8495f7f831135e05c8",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 0:1 بمرساة فريدة «الصلاة ترقق القلب. الصلاة تدعوه إلى الإحسان.»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-649.md",
+      "source_lines": [
+        153,
+        168
+      ],
+      "source_blob_sha": "89bee5ee9829d39a77795e9aea347c8e28875c49",
+      "site_applied": false
+    },
+    {
+      "original_row": 33155,
+      "row_id": "batch-662.md:56a386d649a0:189",
+      "lesson": "L2636",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2636",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "34dcb7821dc202348a8304f177e0360c0f8df327",
+          "old": "يفسر الرسول رؤيا ويعبرها. ماذا",
+          "new": "يفسر الرسول رؤيا ويعبرها. ماذا قال؟ نعم الرجل عبد الله لو كان يقوم من الليل.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2636",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "34dcb7821dc202348a8304f177e0360c0f8df327",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2636",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "34dcb7821dc202348a8304f177e0360c0f8df327",
+          "old": 0,
+          "new": 10,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 3:10 بمرساة فريدة «يفسر الرسول رؤيا ويعبرها. ماذا قال؟ نعم الرجل عبد الله لو كان يقوم من الليل.»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-662.md",
+      "source_lines": [
+        189,
+        193
+      ],
+      "source_blob_sha": "28a8aa2eff9b1a8330169d24018a9bf4b3a24597",
+      "site_applied": false
+    },
+    {
+      "original_row": 16208,
+      "row_id": "batch-452-live.md:85ff1e3a596e:633",
+      "lesson": "L1537",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1537",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "e36cd368cc6eb6303786d36f235fff6af74074f3",
+          "old": "وإنَّما قالت أتينا طائعين. وهذا الأسلوب ﴿أَنَّمَا﴾",
+          "new": "وهذا الأسلوب إِنَّمَا يستعمل مع العقلاء لأنَّهما لما تكلمتا فقد أعطيتا صفة العقلاء.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1537",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "p"
+          ],
+          "base_blob_sha": "e36cd368cc6eb6303786d36f235fff6af74074f3",
+          "old": 0,
+          "new": 15,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 4 في 0:15 بمرساة فريدة «وهذا الأسلوب إِنَّمَا يستعمل مع العقلاء لأنَّهما لما تكلمتا فقد أعطيتا صفة العقلاء.»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-452-live.md",
+      "source_lines": [
+        633,
+        643
+      ],
+      "source_blob_sha": "65ddd56a5473037fa270e5ec56f98c47b3ee5416",
+      "site_applied": false
+    },
+    {
+      "original_row": 16717,
+      "row_id": "batch-458-live.md:06a558bdba80:336",
+      "lesson": "L1560",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1560",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "43925c0658a8958f4fbfe505023cd0678bb1bd8d",
+          "old": "التي تدل على أن البعث حق وأن",
+          "new": "فمن أسرار الحج وحِكَمه المصرح بها في القرآن الكريم شهود المنافع",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1560",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "sec"
+          ],
+          "base_blob_sha": "43925c0658a8958f4fbfe505023cd0678bb1bd8d",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1560",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "43925c0658a8958f4fbfe505023cd0678bb1bd8d",
+          "old": 0,
+          "new": 10,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1560",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "43925c0658a8958f4fbfe505023cd0678bb1bd8d",
+          "old": "من أسرار الحج وحِكَمه المصرح بها في القرآن الكريم شهود المنافع ﴿لِّيَشْهَدُوا۟ مَنَـٰفِعَ لَهُمْ﴾ فالأفراد والجماعات والمجتمعات الجميع يشهد منافع لمن وفقه الله.",
+          "new": "من أسرار الحج وحِكَمه المصرح بها في القرآن الكريم شهود المنافع ﴿لِّيَشْهَدُوا۟ مَنَـٰفِعَ لَهُمْ﴾ [الحج: 28] فالأفراد والجماعات والمجتمعات الجميع يشهد منافع لمن وفقه الله.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 3 في 1:10 بمرساة فريدة «فمن أسرار الحج وحِكَمه المصرح بها في القرآن الكريم شهود المنافع»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-458-live.md",
+      "source_lines": [
+        336,
+        344
+      ],
+      "source_blob_sha": "4bef5d028f49c54bf67d88a5bfa9f19c3227cecc",
+      "site_applied": false
+    },
+    {
+      "original_row": 17568,
+      "row_id": "batch-469-live.md:e06e02e9f323:136",
+      "lesson": "L1604",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1604",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "5c8782a60822151b52d9e4a6cda8e122b9fa33f8",
+          "old": "تلت آيات ليس هناك رابع لهذه الآيات",
+          "new": "فصبرنا وابتلينا بالسراء فلم نشكر. أنت ممكن تبتلى بمرض",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1604",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "5c8782a60822151b52d9e4a6cda8e122b9fa33f8",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 2:0 بمرساة فريدة «فصبرنا وابتلينا بالسراء فلم نشكر. أنت ممكن تبتلى بمرض»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-469-live.md",
+      "source_lines": [
+        136,
+        148
+      ],
+      "source_blob_sha": "32d293d9e3c68e7417dbe96306b13c2ee48bbcb9",
+      "site_applied": false
+    },
+    {
+      "original_row": 17749,
+      "row_id": "batch-471-live.md:b99712612d19:820",
+      "lesson": "L1614",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1614",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "dc324d3bd39bd04bf4e6863e8da0e1e78ccd05df",
+          "old": "بل ليس لك، أن تدخل إلا بالإذن.",
+          "new": "«مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ،",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1614",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "dc324d3bd39bd04bf4e6863e8da0e1e78ccd05df",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1614",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "dc324d3bd39bd04bf4e6863e8da0e1e78ccd05df",
+          "old": 0,
+          "new": 25,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 5:25 بمرساة فريدة ««مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ،»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-471-live.md",
+      "source_lines": [
+        820,
+        830
+      ],
+      "source_blob_sha": "032743ca4352e0f0c9c904422a6306b698c9ca9b",
+      "site_applied": false
+    },
+    {
+      "original_row": 18223,
+      "row_id": "batch-477-live.md:5d73932421b9:170",
+      "lesson": "L1636",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1636",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "64ce0a53fc5e0e9f5d5ab1d4d6e1ac1289a70b58",
+          "old": "﴿كِتَـٰبٌ أَنزَلْنَـٰهُ إِلَيْكَ مُبَـٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَـٰتِهِۦ وَلِيَتَذَكَّرَ",
+          "new": "الله أكبر لا إله إلا الله أكبر الله أكبر ولله الحمد الله أكبر الله أكبر الله",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1636",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "64ce0a53fc5e0e9f5d5ab1d4d6e1ac1289a70b58",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 0:1 بمرساة فريدة «الله أكبر لا إله إلا الله أكبر الله أكبر ولله الحمد الله أكبر الله أكبر الله»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-477-live.md",
+      "source_lines": [
+        170,
+        175
+      ],
+      "source_blob_sha": "33ae12013008a7cd7ca5f2a01e660b18da026a5c",
+      "site_applied": false
+    },
+    {
+      "original_row": 9381,
+      "row_id": "batch-349.md:4845282e6d51:316",
+      "lesson": "L1118",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1118",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "580e48f2c0a7574f83656f3fc4dd7653177584c7",
+          "old": "﴿وَخُلِقَ ٱلْإِنسَـٰنُ ضَعِيفًا﴾ (النساء: 28) لا بد",
+          "new": "فقال عليه الصلاة والسلام: «وفراغك قبل شغلك» (من حديث الحاكم في المستدرك 7846).",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1118",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "sec"
+          ],
+          "base_blob_sha": "580e48f2c0a7574f83656f3fc4dd7653177584c7",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 4 في 2:0 بمرساة فريدة «فقال عليه الصلاة والسلام: «وفراغك قبل شغلك» (من حديث الحاكم في المستدرك 7846).»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-349.md",
+      "source_lines": [
+        316,
+        324
+      ],
+      "source_blob_sha": "adab4bcf643491a73080bd15f2ea420a194b86ff",
+      "site_applied": false
+    },
+    {
+      "original_row": 9472,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:172",
+      "lesson": "L1126",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1126",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "5f1c5da301100a1224dc0778687358f4299e7e1c",
+          "old": "وقد قال الله تعالي وٱلفجر وليال عشر وٱلشفع وٱلوتر الفجر 1 3 وعلي قول كثيرين من اهل العلم الليالي العشره هي ليالي العشر من ذي الحجه الليالي العشره العشر من ذي الحجه",
+          "new": "وقد قال الله تعالى ﴿وَٱلْفَجْرِ وَلَيَالٍ عَشْرٍۢ وَٱلشَّفْعِ وَٱلْوَتْرِ﴾ [الفجر: 1-3]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1126",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "5f1c5da301100a1224dc0778687358f4299e7e1c",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 5:2 بمرساة فريدة «وقد قال الله تعالى ﴿وَٱلْفَجْرِ وَلَيَالٍ عَشْرٍۢ وَٱلشَّفْعِ وَٱلْوَتْرِ﴾ [الفجر: 1-3]»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-350.md",
+      "source_lines": [
+        172,
+        180
+      ],
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292",
+      "site_applied": false
+    },
+    {
+      "original_row": 9510,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:454",
+      "lesson": "L1128",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": "مِن أدلة التوحيد: خلق المخلوقات في السماء",
+          "new": "ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 4:3 بمرساة فريدة «ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-350.md",
+      "source_lines": [
+        454,
+        462
+      ],
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292",
+      "site_applied": false
+    },
+    {
+      "original_row": 9511,
+      "row_id": "batch-350.md:4e6e4bbcc2b3:463",
+      "lesson": "L1128",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": "﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ حَقَّ تُقَاتِهِۦ",
+          "new": "إذن هذا بداية كذلك وأنت تدعو الله، يعني: أنت خلاص تدعو الله وحده",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1128",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "957adc7d9f77cc966536fc5c46ffb03a5b2b9112",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 1:1 بمرساة فريدة «إذن هذا بداية كذلك وأنت تدعو الله، يعني: أنت خلاص تدعو الله وحده»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-350.md",
+      "source_lines": [
+        463,
+        471
+      ],
+      "source_blob_sha": "5a47481f61f7d4d603e0c9504d756bd25e83c292",
+      "site_applied": false
+    },
+    {
+      "original_row": 10219,
+      "row_id": "batch-359.md:e819b047ce75:214",
+      "lesson": "L1163",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1163",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "7777225ead2770cab45a299b927e16d34f10f066",
+          "old": "فإنَّ العبد على ضلاله.",
+          "new": "ولذلك في الحديث القدسي الذي أخرجه الإمام مسلم من حديث أبي ذر رضي الله عنه",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 0:4 بمرساة فريدة «ولذلك في الحديث القدسي الذي أخرجه الإمام مسلم من حديث أبي ذر رضي الله عنه»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-359.md",
+      "source_lines": [
+        214,
+        222
+      ],
+      "source_blob_sha": "190bd424d2ed408ddf4674e014a4b0b3620f3ca6",
+      "site_applied": false
+    },
+    {
+      "original_row": 10488,
+      "row_id": "batch-363.md:d8e2e0e6ede3:265",
+      "lesson": "L1179",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1179",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "8e385337e5c2b3276eeda69234932ee61beb80c5",
+          "old": "وقال ﴿وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًۭا وَٱلذَّٰكِرَٰتِ",
+          "new": "وقال ﴿وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًۭا وَٱلذَّٰكِرَٰتِ أَعَدَّ ٱللَّهُ لَهُم مَّغْفِرَةًۭ وَأَجْرًا عَظِيمًۭا﴾",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 2:1 بمرساة فريدة «وقال ﴿وَٱلذَّٰكِرِينَ ٱللَّهَ كَثِيرًۭا وَٱلذَّٰكِرَٰتِ أَعَدَّ ٱللَّهُ لَهُم مَّغْفِرَةًۭ وَأَجْرًا عَظِيمًۭا﴾»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-363.md",
+      "source_lines": [
+        265,
+        273
+      ],
+      "source_blob_sha": "6359965c83d5472bf2086203426ed797a4b82c22",
+      "site_applied": false
+    },
+    {
+      "original_row": 21934,
+      "row_id": "batch-524.md:c616c7001600:920",
+      "lesson": "L1833",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": "الحاسد في حقيقة الأمر يعترض على قسمة",
+          "new": "لكن أثبت الناس في المجادلات، في المناظرات، هم أكثر الناس يقينًا وثباتًا",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 2:3 بمرساة فريدة «لكن أثبت الناس في المجادلات، في المناظرات، هم أكثر الناس يقينًا وثباتًا»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-524.md",
+      "source_lines": [
+        920,
+        933
+      ],
+      "source_blob_sha": "f2b2f1461928519e7d3d4c8859197808f2634e70",
+      "site_applied": false
+    },
+    {
+      "original_row": 23047,
+      "row_id": "batch-541.md:e47896c68179:344",
+      "lesson": "L1905",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1905",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "e6d683aa54b46d84f980276d73885c4200065321",
+          "old": "عمر، عمر المبشر بالجنة الذي شهد المشاهد",
+          "new": "ثبت في الصحيحين أن خالد بن الوليد رضي الله عنه سب عبد الرحمن بن عوفٍ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1905",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "e6d683aa54b46d84f980276d73885c4200065321",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1905",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "e6d683aa54b46d84f980276d73885c4200065321",
+          "old": 0,
+          "new": 9,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 4:9 بمرساة فريدة «ثبت في الصحيحين أن خالد بن الوليد رضي الله عنه سب عبد الرحمن بن عوفٍ»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-541.md",
+      "source_lines": [
+        344,
+        356
+      ],
+      "source_blob_sha": "713fbed917b507b6f181063ab914b612f579a351",
+      "site_applied": false
+    },
+    {
+      "original_row": 24602,
+      "row_id": "batch-560.md:bf4f5e57c6fc:265",
+      "lesson": "L1985",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1985",
+          "layer": "l",
+          "path": [
+            "cards",
+            11,
+            "a"
+          ],
+          "base_blob_sha": "19f7bbf228ae3c1428670fbf3c610a639be1a2e0",
+          "old": "إذًا فيه فرق ما بين، لكن إذا",
+          "new": "ومن المواقف الجليلة في هذا القصص: ما ذكره الله في قصة شعيب عَلَيْهِ السَّلَامُ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1985",
+          "layer": "l",
+          "path": [
+            "cards",
+            11,
+            "sec"
+          ],
+          "base_blob_sha": "19f7bbf228ae3c1428670fbf3c610a639be1a2e0",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1985",
+          "layer": "l",
+          "path": [
+            "cards",
+            11,
+            "p"
+          ],
+          "base_blob_sha": "19f7bbf228ae3c1428670fbf3c610a639be1a2e0",
+          "old": 0,
+          "new": 9,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 11 في 5:9 بمرساة فريدة «ومن المواقف الجليلة في هذا القصص: ما ذكره الله في قصة شعيب عَلَيْهِ السَّلَامُ»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-560.md",
+      "source_lines": [
+        265,
+        278
+      ],
+      "source_blob_sha": "5d3511f08e0c1e2aaee27cd1090f93d69c2a53f6",
+      "site_applied": false
+    },
+    {
+      "original_row": 25185,
+      "row_id": "batch-565.md:98afe013fc34:1327",
+      "lesson": "L2008",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2008",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "61b21dd48693b1c42e4114c7e86a91c81a9a534e",
+          "old": "وفيها. كذلك عظات ونصائح هي. كذلك مسجلة",
+          "new": "السورة المباركة سورة مكية بالاتفاق؛ لذلك فإنها ذكرت لنا الأصول العامة التي تقررها السور المكية",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2008",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "61b21dd48693b1c42e4114c7e86a91c81a9a534e",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2008",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "61b21dd48693b1c42e4114c7e86a91c81a9a534e",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 2:5 بمرساة فريدة «السورة المباركة سورة مكية بالاتفاق؛ لذلك فإنها ذكرت لنا الأصول العامة التي تقررها السور المكية»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-565.md",
+      "source_lines": [
+        1327,
+        1341
+      ],
+      "source_blob_sha": "8c9950a7402f037b667d14db2597c05ea898af50",
+      "site_applied": false
+    },
+    {
+      "original_row": 25665,
+      "row_id": "batch-571.md:1eeee17156b9:217",
+      "lesson": "L2029",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": "﴿كَذَّبَتْ قَوْمُ نُوحٍ ٱلْمُرْسَلِينَ﴾ إذ قال لهم",
+          "new": "السورة الكريمة في بدايتها بعد التسبيح، قسم الله الناس إلى قسمين:",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 1:3 بمرساة فريدة «السورة الكريمة في بدايتها بعد التسبيح، قسم الله الناس إلى قسمين:»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        217,
+        244
+      ],
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a",
+      "site_applied": false
+    },
+    {
+      "original_row": 25666,
+      "row_id": "batch-571.md:1eeee17156b9:245",
+      "lesson": "L2029",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": "وتسير الجبال سيرًا والتأكيد بقوله موراً وبقوله",
+          "new": "﴿يَعْلَمُ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَيَعْلَمُ مَا تُسِرُّونَ وَمَا تُعْلِنُونَ ۚ وَٱللَّهُ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ﴾ [التغابن: 4]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2029",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 2 في 1:4 بمرساة فريدة «﴿يَعْلَمُ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَيَعْلَمُ مَا تُسِرُّونَ وَمَا تُعْلِنُونَ ۚ وَٱللَّهُ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ﴾ [التغابن: 4]»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-571.md",
+      "source_lines": [
+        245,
+        272
+      ],
+      "source_blob_sha": "e842df1cb1f0a61f6da3869362fab3825783af4a",
+      "site_applied": false
+    },
+    {
+      "original_row": 25845,
+      "row_id": "batch-573.md:ad95d005250d:1097",
+      "lesson": "L2039",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2039",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "ee8b084bffb952bac530d46d48bc03190222d0c5",
+          "old": "سنرى ذلك واضحًا جليًا بإذن الله جل",
+          "new": "الحمد لله رب العالمين، وأصلي وأسلم على نبينا محمد وعلى آله وصحبه أجمعين.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 0:0 بمرساة فريدة «الحمد لله رب العالمين، وأصلي وأسلم على نبينا محمد وعلى آله وصحبه أجمعين.»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-573.md",
+      "source_lines": [
+        1097,
+        1120
+      ],
+      "source_blob_sha": "be7c227439823608dfd079c01b0e4121fb7917d8",
+      "site_applied": false
+    },
+    {
+      "original_row": 25920,
+      "row_id": "batch-574.md:89d20f094aa6:1114",
+      "lesson": "L2044",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2044",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "f36f4bd730ec41c6e4ad553f104a695462c6be53",
+          "old": "﴿ولا تقربوا الزنا إنه كان فاحشةً وساء",
+          "new": "لأن إعجاز القرآن في نظمه، وفي أسلوبه، فمن أين يتأتى لأحدٍ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2044",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "f36f4bd730ec41c6e4ad553f104a695462c6be53",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2044",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "f36f4bd730ec41c6e4ad553f104a695462c6be53",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 1 في 3:2 بمرساة فريدة «لأن إعجاز القرآن في نظمه، وفي أسلوبه، فمن أين يتأتى لأحدٍ»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-574.md",
+      "source_lines": [
+        1114,
+        1137
+      ],
+      "source_blob_sha": "f5099fc5f12dd9cd9c40186b8283b625f1ec9daa",
+      "site_applied": false
+    },
+    {
+      "original_row": 26284,
+      "row_id": "batch-580.md:a14e87b61d9e:149",
+      "lesson": "L2065",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2065",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "d7a7bb84eb4adfc412591cf4bf5a5fdb9a1346a9",
+          "old": "أتاه الله من الملك، وصار عزيزاً لمصر؛",
+          "new": "وأذكر بما سبق معنا مرارًا من أن القراءات منها ما يتعلق بالمعنى ويتأثر به المعنى",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2065",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "d7a7bb84eb4adfc412591cf4bf5a5fdb9a1346a9",
+          "old": 0,
+          "new": 9,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "تمت مقابلة نص التقرير والبطاقة والموضع الحقيقي؛ بطاقة 0 في 0:9 بمرساة فريدة «وأذكر بما سبق معنا مرارًا من أن القراءات منها ما يتعلق بالمعنى ويتأثر به المعنى»؛ لا تعديل في النص أو الحالة.",
+      "source_report": "batch-580.md",
+      "source_lines": [
+        149,
+        158
+      ],
+      "source_blob_sha": "e979fa78f200a28fbecf72da7d9a34c2254b7c39",
+      "site_applied": false
+    },
+    {
+      "original_row": 15031,
+      "row_id": "batch-442-live.md:dc78f5098c77:404",
+      "lesson": "L1496",
+      "status": "verified_already_correct",
+      "operations": [],
+      "evidence": "المرساة الحالية تطابق النص في 2:2 حرفيًا وفريدة، وقد تحققنا من مضمون البطاقة، وهو معنى البسملة.",
+      "source_report": "batch-442-live.md",
+      "source_lines": [
+        404,
+        410
+      ],
+      "source_blob_sha": "ff49bc6510deb77e2012932082fabf37ff2d48ad",
+      "site_applied": false
+    },
+    {
+      "original_row": 21241,
+      "row_id": "batch-513.md:6f1ce3194a5b:125",
+      "lesson": "L1782",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1782",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "8ee16c40153e0b8ce6afd0d4bf2bd9dd33ad5375",
+          "old": "حتي لو لم يسلموا فلعل الله ان يخرج من اص",
+          "new": "حتى لو لم يسلموا فلعل الله أن يخرج من أصلابهم من يوحد الله عز وجل",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1782",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "8ee16c40153e0b8ce6afd0d4bf2bd9dd33ad5375",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1782",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "8ee16c40153e0b8ce6afd0d4bf2bd9dd33ad5375",
+          "old": "حتى لو لم يسلموا فلعل الله أن يخرج من أصلابهم من يوحد الله عز وجل وقد كان فخرج من الوليد بن المغيرة خرج خالد بن الوليد سيف الله المسلول وخرج من أبي جهل عكرمة بن أبي جهل رضي الله عنه ورحمة الله فهكذا الأمر كله بيد الله سبحانه وتعالى ﴿إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ﴾",
+          "new": "حتى لو لم يسلموا فلعل الله أن يخرج من أصلابهم من يوحد الله عز وجل وقد كان فخرج من الوليد بن المغيرة خرج خالد بن الوليد سيف الله المسلول وخرج من أبي جهل عكرمة بن أبي جهل رضي الله عنه ورحمة الله فهكذا الأمر كله بيد الله سبحانه وتعالى ﴿إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ﴾ [القصص: 56]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1782",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "440c9f4a6bc029c7e1d5df6c45547c329cd82545",
+          "old": "حتى لو لم يسلموا فلعل الله أن يخرج من أصلابهم من يوحد الله عز وجل وقد كان فخرج من الوليد بن المغيرة خرج خالد بن الوليد سيف الله المسلول وخرج من أبي جهل عكرمة بن أبي جهل رضي الله عنه ورحمة الله فهكذا الأمر كله بيد الله سبحانه وتعالى ﴿إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ﴾",
+          "new": "حتى لو لم يسلموا فلعل الله أن يخرج من أصلابهم من يوحد الله عز وجل وقد كان فخرج من الوليد بن المغيرة خرج خالد بن الوليد سيف الله المسلول وخرج من أبي جهل عكرمة بن أبي جهل رضي الله عنه ورحمة الله فهكذا الأمر كله بيد الله سبحانه وتعالى ﴿إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ﴾ [القصص: 56]",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة فريدة في موضع النص المقصود، وتصحيح العزو أو الكتابة المشتقة فقط حيث طلب التقرير.",
+      "source_report": "batch-513.md",
+      "source_lines": [
+        125,
+        130
+      ],
+      "source_blob_sha": "aea4d6f3a305997f4c3fc2ae6e2ac823e554ad95",
+      "site_applied": false
+    },
+    {
+      "original_row": 21941,
+      "row_id": "batch-524.md:c616c7001600:1018",
+      "lesson": "L1833",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "a"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": "ومما يشهد لذلك ان الخليل ابراهيم ذكر الل",
+          "new": "ومما يشهد لذلك أن الخليل إبراهيم ذكر الله عنه في آخر الآيات:",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "sec"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "p"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "l",
+          "path": [
+            "cards",
+            7,
+            "q"
+          ],
+          "base_blob_sha": "e124cf24b650c6726f057d7b21f74c5ff906233c",
+          "old": "ومما يشهد لذلك أن الخليل إبراهيم ذكر الله عنه في آخر الآيات: ﴿وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ﴾",
+          "new": "ومما يشهد لذلك أن الخليل إبراهيم ذكر الله عنه في آخر الآيات: ﴿وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ﴾ [الأنعام: 83]",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1833",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "t"
+          ],
+          "base_blob_sha": "3ee25c28a154f9a293f3076074c615c367fd3c33",
+          "old": "ومما يشهد لذلك أن الخليل إبراهيم ذكر الله عنه في آخر الآيات: ﴿وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ﴾",
+          "new": "ومما يشهد لذلك أن الخليل إبراهيم ذكر الله عنه في آخر الآيات: ﴿وَتِلْكَ حُجَّتُنَآ ءَاتَيْنَـٰهَآ إِبْرَٰهِيمَ عَلَىٰ قَوْمِهِۦ ۚ نَرْفَعُ دَرَجَـٰتٍ مَّن نَّشَآءُ ۗ إِنَّ رَبَّكَ حَكِيمٌ عَلِيمٌ﴾ [الأنعام: 83]",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة فريدة في موضع النص المقصود، وتصحيح العزو أو الكتابة المشتقة فقط حيث طلب التقرير.",
+      "source_report": "batch-524.md",
+      "source_lines": [
+        1018,
+        1033
+      ],
+      "source_blob_sha": "f2b2f1461928519e7d3d4c8859197808f2634e70",
+      "site_applied": false
+    },
+    {
+      "original_row": 24773,
+      "row_id": "batch-561.md:b345688bacae:796",
+      "lesson": "L1990",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1990",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "e5a1d647992881a202678f3f83a2f9b169dcd4c4",
+          "old": "ثم أيضًا من اعظم الوسائل التي يثبت",
+          "new": "فحينئذٍ تضرع يوسف عَلَيْهِ الصَّلَاةُ وَالسَّلَامُ إلى ربه",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1990",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "sec"
+          ],
+          "base_blob_sha": "e5a1d647992881a202678f3f83a2f9b169dcd4c4",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1990",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "e5a1d647992881a202678f3f83a2f9b169dcd4c4",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1990",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "e5a1d647992881a202678f3f83a2f9b169dcd4c4",
+          "old": "قوله تعالى عن يوسف عليه السلام: ﴿رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَىَّ مِمَّا يَدْعُونَنِىٓ إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّى كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَـٰهِلِينَ﴾: العبد مهما أوتي من العلم والتقوى لا يستغني عن الافتقار إلى الله؛ لأن المعصوم من عصمه الله، والموفق من وفقه الله، والمحفوظ من حفظه الله سبحانه.",
+          "new": "قوله تعالى عن يوسف عليه السلام: ﴿رَبِّ ٱلسِّجْنُ أَحَبُّ إِلَىَّ مِمَّا يَدْعُونَنِىٓ إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّى كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ ٱلْجَـٰهِلِينَ﴾ [يوسف: 33]: العبد مهما أوتي من العلم والتقوى لا يستغني عن الافتقار إلى الله؛ لأن المعصوم من عصمه الله، والموفق من وفقه الله، والمحفوظ من حفظه الله سبحانه.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة فريدة في موضع النص المقصود، وتصحيح العزو أو الكتابة المشتقة فقط حيث طلب التقرير.",
+      "source_report": "batch-561.md",
+      "source_lines": [
+        796,
+        807
+      ],
+      "source_blob_sha": "48db952f31dd78dd59b63f3e40814ddaf2484010",
+      "site_applied": false
+    },
+    {
+      "original_row": 25846,
+      "row_id": "batch-573.md:ad95d005250d:1121",
+      "lesson": "L2039",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2039",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "ee8b084bffb952bac530d46d48bc03190222d0c5",
+          "old": "ونحن في البداية في بداية سورة أن",
+          "new": "هذا يسمى بأسلوب الاقتباس؛ لأن هذه مسألة تُطرح في علوم القرآن الكريم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2039",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "ee8b084bffb952bac530d46d48bc03190222d0c5",
+          "old": 0,
+          "new": 19,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "مرساة فريدة في موضع النص المقصود، وتصحيح العزو أو الكتابة المشتقة فقط حيث طلب التقرير.",
+      "source_report": "batch-573.md",
+      "source_lines": [
+        1121,
+        1144
+      ],
+      "source_blob_sha": "be7c227439823608dfd079c01b0e4121fb7917d8",
+      "site_applied": false
+    }
+  ],
+  "verification": {
+    "baseline": "drmohamedhamed-site/main exact blobs",
+    "rows": 31,
+    "operations": 85,
+    "checks": [
+      "exact field values",
+      "unique literal anchors in actual paragraphs",
+      "card visibility and body/notes unchanged",
+      "one already-correct row confirmed"
+    ],
+    "site_changes": 0
+  },
+  "site_applied": false
+}

@@ -1,0 +1,415 @@
+{
+  "round": "partial-closeout",
+  "batch": "009",
+  "base_review_head": "320511d511ccabf48161951f7b4742087275e7cf",
+  "source_partial_count": 241,
+  "rechecked": 4,
+  "first_pass_remaining": 0,
+  "resolved_ready": 4,
+  "remaining_partial": 33,
+  "site_applied": 0,
+  "not_yet_rechecked": 0,
+  "new_occurrences": 0,
+  "new_scoped_rules": 0,
+  "update_only": true,
+  "rows": [
+    {
+      "original_row": 839,
+      "row_id": "batch-059.md:820f5d5b8a80:24",
+      "lesson": "L59",
+      "previous_batch": "015",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "في L59 cards[10] أبق النص والتخريجين؛ غيّر رابط البطاقة من كلام أبي هريرة إلى قسم «فضل التمسك ولا أزيد ولا أنقص» (sec[1]) عند بدء سؤال النعمان. أضف إحالة منفصلة من البطاقة إلى sec[6] عند الزيادة، ولا تُعرض صيغة مركبة على أنها مطابقة لفقرة واحدة.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L59/": "97a455477bc3f63e708a9f31a0868df6c0c47004a2c6c6edf6d06ff857aec4c3",
+        "https://drmohamedhamed.com/data/l/L59.json": "442ca62cb7c124c48e642a2b6c9a4f4e071e0307351dc1711efc4ba9faa3dbfb",
+        "https://drmohamedhamed.com/data/ls/L59.json": "3c7a885e3d55e9a7af67c93a6000a7e42fc785754ffdeda3af65a3652b5d6b50"
+      },
+      "supersedes_status": "blocked_layer",
+      "anchors": [
+        [
+          "sec[1]",
+          "أتى النبي ﷺ النعمان بن قوقل"
+        ],
+        [
+          "sec[6]",
+          "ولم أزد على ذلك شيئًا"
+        ]
+      ],
+      "refs": [
+        "https://sunnah.com/muslim:15a",
+        "https://sunnah.com/muslim:15b"
+      ]
+    },
+    {
+      "original_row": 911,
+      "row_id": "batch-063.md:7eb61a0341b8:9",
+      "lesson": "L41",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "اربط البخاري 6131 بمشهد المداراة في L41 sec[3] عند انتقال الشرح إلى سؤال عائشة ومقابلة التبسم بالذم. لا تغيّر اللفظ في المتن؛ لا تُربط الإحالة بحديث استفت قلبك في sec[7]. تحقّق من كل رقم مجاور استقلالًا قبل نقله.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L41/": "a8542e7e4a282aae9fa04fd85c07eed7d29d066d96b47bda6cdc8d52b13f40d7",
+        "https://drmohamedhamed.com/data/l/L41.json": "133f14abd9ab9fa03820bdd28bee3e814ad0ad905da765ebc68e038d62df8035",
+        "https://drmohamedhamed.com/data/ls/L41.json": "e4d8d5b1fd5fee2d1ed114e3e49c7c01965411fc88e1d76496dd49a518bcaf08"
+      },
+      "verified_anchor": {
+        "field": "sec[7][1]",
+        "text": "6131",
+        "occurrences": 1
+      },
+      "supersedes_status": "blocked_attribution",
+      "anchors": [
+        [
+          "sec[3]",
+          "كما في حديث عائشة رضي الله عنها المتفق عليه"
+        ]
+      ],
+      "refs": [
+        "https://sunnah.com/bukhari:6131"
+      ]
+    },
+    {
+      "original_row": 960,
+      "row_id": "batch-065.md:863a7dd3e8f8:22",
+      "lesson": "L35",
+      "previous_batch": "016",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "الترمذي 1444 من باب آخر، وموضوعه غير موجود في أقسام الدرس. اعزل هذا الرقم وحده من حاشية الخاتمة في سجل الإحالات المستبعدة، ولا تنقله إلى الحديث المحوري أو تحذف غيره.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L35/": "f3b720f6aee2c169c99075e90957528d9ee436e806bfe8e1812ce03203921944",
+        "https://drmohamedhamed.com/data/l/L35.json": "7a048c8b8a3688bce098eafd4fa0543bc669b7e33944101a208f51d073446c06",
+        "https://drmohamedhamed.com/data/ls/L35.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      },
+      "verified_anchor": {
+        "field": "sec[6][1]",
+        "text": "جامع الترمذي (1444)",
+        "occurrences": 1
+      },
+      "supersedes_status": "blocked_attribution",
+      "anchors": [
+        [
+          "sec[6]",
+          "تخريج: جامع الترمذي (1444)."
+        ]
+      ],
+      "refs": [
+        "https://sunnah.com/tirmidhi:1444"
+      ]
+    },
+    {
+      "original_row": 976,
+      "row_id": "batch-066.md:e8cd2de10477:15",
+      "lesson": "L30",
+      "previous_batch": "017",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "أضف مدخلًا واحدًا في فهرس الشواهد لسؤال جابر في sec[7] عند أول اقتباس يبدأ بالصلاة المكتوبة وصوم رمضان، مع مسلم 15c. اربط المصدر بالشاهد دون تسوية لفظ الشيخ بالمصدر، واترك الإعادة و«صلي زكي» في موضع الشرح.",
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L30/": "07626cd251137bfde9e3326609b6a87b546a0b31d161d8ff4502dbbe8ae4c78f",
+        "https://drmohamedhamed.com/data/l/L30.json": "eb9c9082606f02e4233477dfa769d341386a4f9a5f0eb301fc3d940ab2b983dc",
+        "https://drmohamedhamed.com/data/ls/L30.json": "7cdffe75d86bbbaad204d873ee77f775311f743d33241455552d5bae199f6222"
+      },
+      "supersedes_status": "blocked_layer",
+      "anchors": [
+        [
+          "sec[7]",
+          "إذا صليت الصلوات المكتوبات وصمت رمضان"
+        ]
+      ],
+      "refs": [
+        "https://sunnah.com/muslim:15c"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "full_count": 241,
+    "distinct_original_rows": 241,
+    "remaining_to_recheck": 0,
+    "with_editorial_decision": 208,
+    "remaining_blockers": 33,
+    "counts": {
+      "resolved_ready": 41,
+      "blocked_source": 6,
+      "resolved_reused": 12,
+      "blocked_attribution": 5,
+      "resolved_ready_structural": 36,
+      "blocked_audio": 22,
+      "resolved_live": 4,
+      "resolved_disposition": 106,
+      "resolved_no_edit": 9
+    },
+    "new_text_occurrences_across_001_008": 50,
+    "main_queue_next_original_row": 1048,
+    "batch_files": [
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-001.json",
+        "sha": "5192847a1305a32c66b6a9e39cda420ccb019293"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-002.json",
+        "sha": "29656a46854cec30db0e4c219864f62fc0a75d20"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-003.json",
+        "sha": "fe81ba0233502da0a4562ba316a7e6d500cf8dd0"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-004.json",
+        "sha": "cb31fbb4c79a35d855b017a9e943fc4e021cf7e4"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-005.json",
+        "sha": "a156d9b14c906fc78948db4c0c46f31f3ef2e6f7"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-006.json",
+        "sha": "47218ab96c1ae33d1d1d754638a4244c9f0a6f51"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-007.json",
+        "sha": "4bd63c0c85e31508ef3d64dea41baef375d8ebd7"
+      },
+      {
+        "file": "reconciliation/ordered-corrections/partial-closeout-008.json",
+        "sha": "320511d511ccabf48161951f7b4742087275e7cf"
+      }
+    ],
+    "blocker_index": [
+      {
+        "original_row": 31,
+        "row_id": "batch-006.md:46939c38077e:5",
+        "lesson": "L276",
+        "status": "blocked_source",
+        "decision": "عموم الدعوة ظاهر في البطاقة المعتمدة، والقطع القديم لم يتكرر في وصفها. بطاقتا السنة والعام وشفاعة أسامة غير موجودتين بالقائمة الحالية، وبطاقة تسمية الإسراء مخفية. مرساتها من مجلس يونس: 25 ولا يوجد شرح اسم الإسراء في أقسام هذا المجلس؛ تبقى مستبعدة من النشر في هذا الموضع إلى أن يثبت مصدرها."
+      },
+      {
+        "original_row": 118,
+        "row_id": "batch-017.md:efa3a8853c86:26",
+        "lesson": "L350",
+        "status": "blocked_attribution",
+        "decision": "حديث مسلم 2626 مفصول وينتهي عند «وجه طلق» من غير تكرار «تحقرن». يبقى قول الشيخ «أو طليق كما جاء في بعض الألفاظ» خارج الاقتباس. لم يثبت طريق مسند للفظ البديل في البحث، ولا يُحذف أو تُنفى نسبته قطعًا من غياب نتيجة البحث. يلزم تعيين الطريق قبل اعتماد نسبة اللفظ البديل."
+      },
+      {
+        "original_row": 844,
+        "row_id": "batch-059.md:820f5d5b8a80:31",
+        "lesson": "L60",
+        "status": "blocked_source",
+        "decision": "الاقتراح في الدفعة 017 يغطي وسم شاهد مريم. البطاقة ما زالت مخفية ومرساتها افتتاح التوبة. لم أجد موضع الاقتباس في أقسام L60، فلا تُنشأ مرساة بديلة بالحدس. قرار عملي: عدم إعادة اعتمادها تحت هذا المجلس قبل العثور على المصدر؛ لا تغيير للمتن."
+      },
+      {
+        "original_row": 854,
+        "row_id": "batch-060.md:14a89a2d7147:16",
+        "lesson": "L54",
+        "status": "blocked_source",
+        "decision": "إغلاق قوس الشاهد الثاني له اقتراح مسجل في الدفعة 017. البطاقة مخفية ومرساتها النساء: 136، ولم يثبت شاهد الأنعام: 90 في متن أقسام المجلس. إبقاؤها خارج العرض هنا إلى أن يثبت موضع المصدر، لا تغيير شامل للمراسي."
+      },
+      {
+        "original_row": 6,
+        "row_id": "batch-001.md:5ddbbb0bd1d5:9",
+        "lesson": "L2008",
+        "status": "blocked_audio",
+        "decision": "في L2008 المتاح لا يظهر إقحام الطور: 36 عند الموضع، والمقابلة السابقة للصف وثقت بقية الصفحات. لم أعد التحقق من كل الطبقات للصفحات الثلاث الأخرى في هذا التشغيل. تعيين العبارات الانتقالية في الروم وسبأ والجاثية يبقى مستقلاً ومرتبطًا بالأصل المسموع."
+      },
+      {
+        "original_row": 14,
+        "row_id": "batch-003.md:9465d676496a:3",
+        "lesson": "L2002",
+        "status": "blocked_audio",
+        "decision": "البطاقة المخفية خلت من شاهد يس الدخيل، لكن تفريغ شرح القذف يقول «جلد ثمانين جلدة: يعني يزول عنه الفسق، لكن الحد يقام عليه». السياق يميّز إقامة الحد عن أثر التوبة، ولا يحسم صلة الجملة المنطوقة. سماع sec[2] من «جلد ثمانين» إلى سؤال قبول الشهادة."
+      },
+      {
+        "original_row": 19,
+        "row_id": "batch-004.md:6c7235d41601:3",
+        "lesson": "L1995",
+        "status": "blocked_audio",
+        "decision": "جملة «لكن يقتل مَن لم يقتل» يتلوها مثال الثأر المذموم. يُفهم الذم من السياق؛ إضافة «لا» تقلب المثال الوصفي إلى نهي وتغيّر المنطوق المحتمل. لا تعميم أو تعديل، والإقحام القرآني السابق غير ظاهر في هذا الموضع."
+      },
+      {
+        "original_row": 30,
+        "row_id": "batch-006.md:46939c38077e:4",
+        "lesson": "L2036",
+        "status": "blocked_audio",
+        "decision": "الشاهد المصحح في الصفحة والفائدة؛ بقي «جعلنا الله منهم بمنه وكرمه، يقيدون في الأغلال والقيود، نسأل الله السلامة». السياق لا يحسم أين عاد الكلام إلى الفريق الآخر. يُسمع الانتقال ولا يُلصق وصف الأغلال بأهل الجنة في مقتطف."
+      },
+      {
+        "original_row": 32,
+        "row_id": "batch-006.md:46939c38077e:6",
+        "lesson": "L352",
+        "status": "blocked_audio",
+        "decision": "لا حجرات: 1 في موضع «فأنتم ستقفون جل وعلا». يمكن فهم أصل المعنى؛ لفظ المفقود بين الفعل والتعظيم لا يثبت من السياق. لا تُدرج كلمة باسم الشيخ."
+      },
+      {
+        "original_row": 36,
+        "row_id": "batch-007.md:33f48431f41b:5",
+        "lesson": "L337",
+        "status": "blocked_audio",
+        "decision": "قوس «اغتنم خمسًا قبل خمس» مغلق الآن، لكن «يوم ئذ عبد» باق بعده. لا يُسحب لفظ من حديث آخر أو تُحذف الجملة المشوشة قبل السماع. حاشية الحاكم تقارن أصل الحديث ولا تعالج الانتقال الشفهي."
+      },
+      {
+        "original_row": 46,
+        "row_id": "batch-009.md:71f070796fce:5",
+        "lesson": "L412",
+        "status": "blocked_audio",
+        "decision": "استشهاد الحج: 70 في المتن صحيح، والمقتطف يحتاج فصل «وقال إن ذلك في كتابه» عن نص الآية. تبقى صيغة سؤال «رسول واحد، ولا عن عموم الرسول» رهينة النبرة في الصوت؛ لا تنسب «ولا» للنفي قبل تعيين الاستفهام."
+      },
+      {
+        "original_row": 52,
+        "row_id": "batch-010.md:45d030eb4bcf:6",
+        "lesson": "L373",
+        "status": "blocked_audio",
+        "decision": "«الشرع» مقابل الخير ثبت تصحيفه في الموضعين، واقتراحاه محفوظان بالدفعة 003. الباقي في «آية اشر أريد ه» ليس حرفًا محسومًا بالسياق. تذكر الجن: 10 في حاشية لا بوصفها بقية التفريغ."
+      },
+      {
+        "original_row": 59,
+        "row_id": "batch-012.md:9ce856c3a9b5:3",
+        "lesson": "L311",
+        "status": "blocked_audio",
+        "decision": "الشاهد الدخيل زال، لكن «ليس معناه: من، ومن خلف الله» باقية. الشرح التالي يصرح بأن الضمائر تعود على الإنسان؛ لا يعيّن اللفظ المقطوع قبلها."
+      },
+      {
+        "original_row": 66,
+        "row_id": "batch-013.md:ac56f132cf0c:5",
+        "lesson": "L307",
+        "status": "blocked_audio",
+        "decision": "اقترح وصل ذيل النحل: 67 في طبقة العرض. ذكر طه: 54 في مقتطف آخر لا يُعدّ إقحامًا في المتن بالقياس وحده؛ ولفظ فقرة طعام اليتيم يبقى للسماع، فلا يُقفل الصف كاملًا."
+      },
+      {
+        "original_row": 146,
+        "row_id": "batch-019.md:6a26c58edfc6:18",
+        "lesson": "L293",
+        "status": "blocked_audio",
+        "decision": "العزو لأبي داود 499 موجود. في الكلام بعده «المؤذن اشهده فح»؛ بداية الجمع بين الشهادتين مفهومة ولا تثبت اللفظ المبتور."
+      },
+      {
+        "original_row": 176,
+        "row_id": "batch-021.md:a95e7e0be6d2:12",
+        "lesson": "L2617",
+        "status": "blocked_source",
+        "decision": "بطاقة اجتهاد نوح مخفية تحت درس محمد ولا تُعتمد فيه. اختفى الاقتباسان الدخيلان، لكن صيغة الوجه الآخر تقطع الكلمات قبل «صالح». لا يُضبط الوجه في بطاقة معزولة قبل تعيين مصدرها والتحقق من القراءة المقصودة؛ لا إعادة إظهار."
+      },
+      {
+        "original_row": 358,
+        "row_id": "batch-032.md:a16d6c06bcfe:1/P3-3",
+        "lesson": "L167",
+        "status": "blocked_audio",
+        "decision": "مادة ترتيب السور القديمة ليست بطاقة ظاهرة في L167. المراد الأصلي من تتابع «اسم» و«أعجمي» في L168 ظاهر، لكن تحديد الكلمة الساقطة عند إقحام النحل: 103 يحتاج السماع إن أريد تعديل التفريغ. عالج العرض منفصلًا في الصف 372 دون تكرار من الملخص."
+      },
+      {
+        "original_row": 427,
+        "row_id": "batch-035.md:5ed4574e6009:26",
+        "lesson": "L156",
+        "status": "blocked_attribution",
+        "decision": "جواب «يبعث يوم القيامة أمة وحده» منفصل في النص الحالي، لكن درجة العزو جاءت عن طريق مجاور. يبقى توثيق سند الطريق المحدد قبل تعيين لفظه بالضبط؛ لا ننقل توثيق طريق آخر إليه."
+      },
+      {
+        "original_row": 459,
+        "row_id": "batch-037.md:12c92b5d2aa7:24",
+        "lesson": "L148",
+        "status": "blocked_audio",
+        "decision": "«ولكني على ما أشاء قادر» ثابتة، وملاحظة التحقيق خرجت من الأصل المقتبس. 463 إحالة طبعية محتملة، فيمكن إلحاق رابط مسلم 187 من دون حذفها. لكن انتقال «فهنا قيت» لا يعيّن السياق لفظه، ويُبقى للسماع وحده."
+      },
+      {
+        "original_row": 522,
+        "row_id": "batch-041.md:cb0cdec0ffef:15",
+        "lesson": "L130",
+        "status": "blocked_source",
+        "decision": "المقترح السابق يصحح «المحلس» في العنوان. ثلاث بطاقات ما زالت مخفية ومنها اقتباس يبدأ في وسط كلمة. لا تُعاد للنشر في هذا المجلس؛ استعادة بداية اقتباس الحج المقتطع تحتاج ربطه بموضع مطابق قبل تحرير البطاقة."
+      },
+      {
+        "original_row": 527,
+        "row_id": "batch-041.md:cb0cdec0ffef:24",
+        "lesson": "L132",
+        "status": "blocked_audio",
+        "decision": "اسم المحقق ثابت من بيانات الطبعة وله اقتراح سابق. تكرار «ستمائة» قبل الاستقرار عند 680 جزء من سرد شفهي محتمل؛ لا حذف أو دمج حتى سماع الموضع."
+      },
+      {
+        "original_row": 553,
+        "row_id": "batch-043.md:04bb6924fc6d:12",
+        "lesson": "L122",
+        "status": "blocked_audio",
+        "decision": "نُصّ «المُرسَل» على النبي ﷺ في المتن، لكن آية البقرة 269 بين «الحكمة» و«جوامع الكلم». يمكن فصلها في العرض، أما وصل تشابك كلام الشيخ فيلزم له سماع sec[3]؛ الصف ليس مغلقًا."
+      },
+      {
+        "original_row": 601,
+        "row_id": "batch-046.md:92b3b88e8b78:7",
+        "lesson": "L109",
+        "status": "blocked_attribution",
+        "decision": "المذكرة خرجت من موقعها داخل الاقتباس. عبارة إكمال الترمذي لما وراء «الخيرات» تحتاج فصل نص الطريق المقصود عن استرجاع الشيخ. لا نضيف تتمة لم تثبت في الطريق المعزو."
+      },
+      {
+        "original_row": 717,
+        "row_id": "batch-052.md:55bb3d223e0b:26",
+        "lesson": "L88",
+        "status": "blocked_attribution",
+        "decision": "لفظ الترمذي 2414 مفصول بعلامات، لكن الطريق الآخر وعزو الشق الثاني ما زالا متجاورين. لا ننسب صيغة «رضي الله عنه وأرضى عنه الناس» إلى رقم بعينه قبل تحديد مصدر تلك الرواية؛ يُحفظ الفرق بين الطريقين."
+      },
+      {
+        "original_row": 720,
+        "row_id": "batch-053.md:bd021b8b4585:1/P3-3",
+        "lesson": "L84",
+        "status": "blocked_audio",
+        "decision": "النفي في «رب أعني ولا تعن علي» عاد، والنحل: 35 تحكي مقول المشركين وليست إقحامًا أجنبيًا. الباقي مستقل: «ولا تجعلهم اللهم هب» في دعاء الختام؛ لا يعيّن السياق وحده الكلمة قبل الانتقال للدعاء التالي."
+      },
+      {
+        "original_row": 737,
+        "row_id": "batch-054.md:c258bd27cded:1/P3-3",
+        "lesson": "L78 / L79",
+        "status": "blocked_audio",
+        "decision": "ملخص 742 و747: زالت شظية هود من الفائدة الحالية، لكن «عليكم حدي» باقية عند دخول مشهد حديث L79. ينتقل مانع السماع نفسه إلى 747 دون تكرار عدّ تصحيح من الملخص."
+      },
+      {
+        "original_row": 752,
+        "row_id": "batch-054.md:c258bd27cded:26",
+        "lesson": "L80",
+        "status": "blocked_audio",
+        "decision": "ثبت زوال الإقحام؛ الباقي إعادة «وقنا عذاب النار» في sec[7] بين الدعاء الأول و«اللهم اجعلنا». السياق لا يفرق بين التكرار الشفهي والنسخ التحريري؛ يلزم سماع هذا الانتقال وحده."
+      },
+      {
+        "original_row": 792,
+        "row_id": "batch-057.md:d840b4c169aa:8",
+        "lesson": "L65",
+        "status": "blocked_audio",
+        "decision": "العبارة في النقل الأول صارت متصلة؛ يسمع فقط ما بين إعادة السؤال و«نعم» وبداية شرح العمرة لتعيين حد الإعادة. لا نعيد ترتيب النقل الثاني اعتمادًا على الأول."
+      },
+      {
+        "original_row": 804,
+        "row_id": "batch-057.md:d840b4c169aa:26",
+        "lesson": "L68",
+        "status": "blocked_audio",
+        "decision": "بقي بدء الحوار «له الم أخبر» بعد فصل الشرح. المطلوب سماع بدء الحوار قبل «يعني: كلت وضعفت»؛ السياق يعين وظيفته لا ألفاظه."
+      },
+      {
+        "original_row": 807,
+        "row_id": "batch-058.md:0e45308445bc:6",
+        "lesson": "L61",
+        "status": "blocked_audio",
+        "decision": "خاتمة الاقتباس مستعادة؛ لا يُحذف أو يستبدل تفريغ «أن ابن أبيديث أبي أيوب» إلا بسماع انتقال الشيخ بعد نهاية الحديث، فالاسم وحدود الإسناد غير ثابتة."
+      },
+      {
+        "original_row": 884,
+        "row_id": "batch-061.md:800ffb7cba61:29",
+        "lesson": "L52",
+        "status": "blocked_attribution",
+        "decision": "الحاشية تكفي لتمييز لفظ المصدر عن الموجود بالدرس، لكنها لا تثبت أن القسم داخل القوس من لفظ الشيخ أو من عمل التحرير. لا تسمه نقلًا بالمعنى على جهة القطع إلا بعد إثبات الأصل أو السماع."
+      },
+      {
+        "original_row": 957,
+        "row_id": "batch-065.md:863a7dd3e8f8:17",
+        "lesson": "L34",
+        "status": "blocked_audio",
+        "decision": "بقي اقتطاع الإعادة الثانية بعد «فكذلك إذا وضعها في الحلال وهذا يعني». سماع نهاية الإعادة وحدها أو مراجعة نسخة موثقة؛ لا تُنسَخ القراءة الأولى إلى الثانية."
+      },
+      {
+        "original_row": 1036,
+        "row_id": "batch-069.md:e59a0366fa2e:15",
+        "lesson": "L18",
+        "status": "blocked_source",
+        "decision": "تقسيم الإحسان ظاهر كمسألة تختلف عن تخريج قصة الهرة. لا يغلق الإثراءُ تخريجَ الرواية: يلزم تعيين لفظ القصة والموضع قبل إدخال الشاهد في الفهرس."
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "round": "pending-review",
+  "batch": 27,
+  "base_review_head": "82a03586abcdad28282df1ad7406266ec1921673",
+  "observed_utc": "2026-12-15T16:42:33.726466+00:00",
+  "first_original_row": 1334,
+  "last_original_row": 1351,
+  "reviewed": 16,
+  "closed": 10,
+  "partial": 3,
+  "listening": 2,
+  "non_executable_context": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1352,
+  "evidence_by_lesson": {
+    "L65": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L65/",
+        "sha256": "1655613ac2544fb2b61428ada171178e0dbb3106cd95f271c219daa1b5e116fa"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L65.json",
+        "sha256": "3d714a9aab7e3b1da5928773668ee2d466e3c2d6efeb732f42284262aab5ef65"
+      }
+    },
+    "L66": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L66/",
+        "sha256": "95c0efd0ccbdec1c46ae9575ba68f10f65cbb17982fb3651ca8d35334671b029"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L66.json",
+        "sha256": "6b3d7e618af0295ff50b1bb118aede2bd542cfab1a4ec6668c19e8d88acb2a52"
+      }
+    },
+    "L67": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L67/",
+        "sha256": "be2840b66cfa236fd9fd9f5da4bf582bacea62e6827ed77e01bcdc004a79c165"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L67.json",
+        "sha256": "40eb29955f118aa35e9a1c6053273a476e19f6cd43444ff059f3d78c51ff8912"
+      }
+    },
+    "L68": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L68/",
+        "sha256": "114d1577569005931a3d656044180b717fe6585e3e877878bcdac239aa51807c"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L68.json",
+        "sha256": "9afa1046262d8d4f3c1dfb1e244b368f010cebe5589fef72a0a5521091b45e78"
+      }
+    },
+    "L69": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L69/",
+        "sha256": "a10b702c6797656d1cca6b8d1c11953466da9fcd777255a4efc46927891ebbd2"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L69.json",
+        "sha256": "0a12d32afd113444f37cd23d98ce2ffa8d74bb458eb7ed6657ad10a7d2d2afc0"
+      },
+      "segments": {
+        "url": "https://drmohamedhamed.com/data/ls/L69.json",
+        "sha256": "54dd3f0cc2cae88279650743ff8e5525c08f282eb49134c713ab404d192ad4d4"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1334,
+      "row_id": "batch-092.md:31091b288d48:9",
+      "lesson": "L65",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 97](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L65/index.html#L97): علامة الاقتباس عند «نعم» تترك الشرح «هناك رواية زيادة عند ابن خزيمة وابن حبان» ظاهرًا كأنه من جواب النبي ﷺ. يُغلق الاقتباس بعد الجواب، ثم يُفصل كلام الشارح عن نص الرواية التي يذكرها.",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[6] وفي العرض الرسمي ينتهي الاقتباس عند «نعم»، ويأتي كلام الشارح بعد القفل. لا تعديل.",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1335,
+      "row_id": "batch-092.md:31091b288d48:12",
+      "lesson": "L66",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 84](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L66/index.html#L84): أبو داود **3646** معزوّ إلى «اكتبوا لأبي شاه»، لكنه حديث عبد الله بن عمرو المذكور قبله. قصة أبي شاه عند أبي داود **3649**. ده تبديل مرجع بين حديثين متجاورين، وموجود في النسخة الأسبق. [أبو داود 3646](https://sunnah.com/abudawud:3646) · [أبو داود 3649](https://sunnah.com/abudawud:3649)",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية الظاهرة لقول «اكتبوا لأبي شاه» تعزو إلى أبي داود 3649، لا 3646. لا تعديل.",
+      "evidence_lessons": [
+        "L66"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:3649",
+        "https://sunnah.com/abudawud:3646"
+      ]
+    },
+    {
+      "original_row": 1336,
+      "row_id": "batch-092.md:31091b288d48:13",
+      "lesson": "L66",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [السطر نفسه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L66/index.html#L84): داخل الاقتباس «ما خرج منه إلا حق» بالماضي، بينما لفظ أبي داود في حديث عبد الله بن عمرو «ما يخرج منه إلا حق». يُذكر لفظ المصدر إذا كان المقصود الاقتباس منه، لا تبديل التفريغ بصمت. [أبو داود 3646](https://sunnah.com/abudawud:3646)",
+      "status": "closed_no_new_edit",
+      "decision": "اقتباس sec[3] في المصدر والعرض يطبع «ما يخرج منه إلا حق» بالفعل. لا يُضاف عزو آخر آليًا.",
+      "evidence_lessons": [
+        "L66"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:3646"
+      ]
+    },
+    {
+      "original_row": 1337,
+      "row_id": "batch-092.md:31091b288d48:14",
+      "lesson": "L66",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 82](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L66/index.html#L82): «إذن الرسول أذن في كتابة السنة» ملتصقة بحديث النهي. [سطر 84](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L66/index.html#L84) يصرّح بأن الإذن جاء بعد ذلك في سياق الشرح. الفصل هنا يمنع قراءة الإذن على أنه نتيجة مباشرة من لفظ النهي.",
+      "status": "structural",
+      "decision": "النهي منتهٍ بعلامة اقتباس مستقلة، وعبارة الإذن من الشرح بعدها. عند اقتطاع الشرح تُحفظ جملة أنه أذن بعد ذلك، ولا يعاد صوغ كلام الشيخ.",
+      "evidence_lessons": [
+        "L66"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1338,
+      "row_id": "batch-092.md:31091b288d48:15",
+      "lesson": "L66",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [بطاقة المفاضلة المخفية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L66.json) تقول «أجمع أئمة الحديث»، و[المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L66/index.html#L90) يقول «أكثر العلماء»، ثم يذكر وجود من قدّم مسلمًا. البطاقة وسّعت الدعوى من قول أكثر العلماء إلى إجماع؛ ما تتعتمدش بالصياغة دي.",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة المفاضلة الحالية (cards[1].q) تقول «أكثر العلماء»، متفقة مع sec[4]. لا تُستعاد صيغة الإجماع القديمة.",
+      "evidence_lessons": [
+        "L66"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1339,
+      "row_id": "batch-092.md:31091b288d48:18",
+      "lesson": "L67",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 91](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L67/index.html#L91): الاقتباس يقفل عند «في»، ثم يأتي «المسالعشر الأواخروصيات». النص القرآني هو «وأنتم عاكفون في المساجد». استعادة «المساجد» ثابتة بالمصحف؛ أما الكلام بعدها فيحتاج مقابلة التسجيل. [البقرة: 187](https://quran.com/2/187)",
+      "status": "partial",
+      "decision": "الشاهد القرآني كامل إلى «ٱلْمَسَٰجِدِ» في البيانات والعرض. بعد إغلاقه تظهر «لعشر الأواخروصيات» في sec[3]؛ اتصال الكلمات خلل ثابت، واستعادة العبارة تحتاج سماعًا. لا رقعة.",
+      "evidence_lessons": [
+        "L67"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/187"
+      ]
+    },
+    {
+      "original_row": 1341,
+      "row_id": "batch-092.md:31091b288d48:20",
+      "lesson": "L67",
+      "original_location": "الحاشية [3]",
+      "report": "3. [سطر 78](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L67/index.html#L78): حاشية [2] عند آية هود تفتح بطاقة كتاب «الإلمام في أحاديث الأحكام»، والحاشية [3] التي بعدها هي إحالة الآية الصحيحة. الخلل القديم في ربط [2]، لا في عزو الآية. [نص الحاشيتين في الصفحة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L67/index.html#L130)",
+      "status": "closed_no_new_edit",
+      "decision": "العرض العام يضع [2] عند اسم كتاب الإلمام و[3] عند آية هود، وتطابقهما خريطة الحواشي الحية. وجود عبارة الآية في حقل المطابقة الداخلي لمدخل الكتاب لا يبدل الربط الذي رُصد في العرض.",
+      "evidence_lessons": [
+        "L67"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1342,
+      "row_id": "batch-092.md:31091b288d48:21",
+      "lesson": "L67",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [السطر نفسه](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L67/index.html#L78): إعادة «وإن تولوا» بعد «أي» مطبوعة مرة ثانية بوسم الآية، فلا يظهر المثال النحوي الذي يشرح حذف إحدى التاءين. الآية الأولى سليمة؛ المطلوب فصل المثال الشارح عنها، وعدم إعادة صياغة المثال حرفيًا بالتخمين.",
+      "status": "listening",
+      "decision": "أول شاهد مستقل صحيح؛ بعد «أي: وإن» يبدأ وسم ثانٍ من «تولوا» في sec[1]. لا يُعتمد الوسم الثاني اقتباسًا مستقلًا في المقتطف؛ تحديد مثال الشيخ عن حذف إحدى التاءين يحتاج السماع.",
+      "evidence_lessons": [
+        "L67"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1343,
+      "row_id": "batch-092.md:31091b288d48:24",
+      "lesson": "L68",
+      "original_location": "الحاشية 4",
+      "report": "1. [سطر 70](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L70): المتن يقف في حديث النهي عن تقدّم رمضان قبل استثناء صاحب الصوم المعتاد، بينما [الحاشية 4](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L113) تحفظه. لو هيتنقل المتن مستقلًا فالاستثناء لازم يظهر مع الحكم، لا في الهامش فقط. وكلمة «متفق عليه» لا تتبعها قائمة يغيب عنها البخاري ويتكرر فيها مسلم. [البخاري 1914](https://sunnah.com/bukhari:1914) · [مسلم](https://sunnah.com/muslim:1082a)",
+      "status": "structural",
+      "decision": "العزو في المتن يذكر البخاري 1914 ومسلم 1082. الاستثناء موجود في حاشية [4]؛ عند عرض النهي مستقلًا يُعرض الاستثناء من الرواية معه، دون إقحامه في تفريغ الشيخ.",
+      "evidence_lessons": [
+        "L68"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1914",
+        "https://sunnah.com/muslim:1082a"
+      ]
+    },
+    {
+      "original_row": 1344,
+      "row_id": "batch-092.md:31091b288d48:25",
+      "lesson": "L68",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [سطر 84](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L84): حديث أم سلمة مطبوع بـ«إنهما يوم عيد»، ثم يصوّب التعليقُ المثنى إلى «يوما عيد» ويعيد اللفظ الأول في المتن. يُفصل نص المصدر عن ملاحظة التفريغ؛ التكرار الحالي لا يوضح أي اللفظين معتمد. [بلوغ المرام، كتاب الصيام](<https://sunnah.com/bulugh/5?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "الموضع في sec[3] والعرض يطبع «يوما عيد للمشركين». لم يظهر التردد بين المفرد والمثنى في هذا الموضع؛ لا تعديل.",
+      "evidence_lessons": [
+        "L68"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1345,
+      "row_id": "batch-092.md:31091b288d48:26",
+      "lesson": "L68",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 104](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L104): الاقتباس المفتوح عند «ألم أخبر» يضم عبارة المحرّر «في الأصل — مسلم 2736» وتفسير «كلّت وضعفت»، ثم يدخل في بقية الحوار. نص الرواية، وشرح «نهكت»، وتعليق المحرّر ثلاث حاجات لازم تتفصل.",
+      "status": "partial",
+      "decision": "القفل الحالي عند «ونَهِكَت» قبل «في رواية مسلم يعني: كلت وضعفت»، ولم يظهر التعليق القديم «في الأصل» داخل الاقتباس محل البلاغ. بقيت «له» داخل افتتاح القوس «له الم أخبر»؛ لا يُستبدل لفظ الرواية ولا يُنقل الحرف دون تثبيت الحد.",
+      "evidence_lessons": [
+        "L68"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1346,
+      "row_id": "batch-092.md:31091b288d48:27",
+      "lesson": "L68",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 103](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L103): «لو أن خمسة أيام، أيهما أفضل» سؤال ناقص؛ الطرف الذي تُقارَن به طريقة صوم داود غير مكتمل في السطر. [الفقرة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L68/index.html#L102) تحدد موضوع المقارنة: سرد الدهر مع استثناء الأيام الخمسة مقابل صيام داود. المعنى العام واضح، لكن استعادة السؤال نفسه تحتاج التسجيل.\n\n**الإجمالي ما زال ٢٩١ صفحة مختلفة**؛ دي إعادة مرور. التالي **L69–L72**. لم أعدّل أو أختبر أو أدمج أي شيء.",
+      "status": "listening",
+      "decision": "sec[6] يوضح قبل الموضع طرفي المقارنة، لكن الجملة المضطربة «إذًا لو أنَّ خمسة أيام، أيهما أفضل» لا يثبت لفظها بالسياق. تُترك للسماع.",
+      "evidence_lessons": [
+        "L68"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1347,
+      "row_id": "batch-093.md:a2083f419da9:1/P3-3",
+      "lesson": "L69 / L70 / L72",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "يا محمود، أهم نتيجة: **نفس الآية الدخيلة، يونس: 107، لسه في متن L69، بينما في L72 اتشالت من المتن لكن فضلت في الحاشية.** وفي L70 تعداد الأيام المنهي عن صومها يبدأ صحيحًا، ثم يُسقط ١٣ ذي الحجة عند إعادته.",
+      "status": "non_executable_context",
+      "decision": "تمهيد يكرر بنودًا مستقلة؛ لا يخرج منه تصحيح ولا يُحسب إغلاقًا لما سيأتي في L70/L72.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1348,
+      "row_id": "batch-093.md:a2083f419da9:6",
+      "lesson": "L69",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 96](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L69/index.html#L96): آية [يونس: 107](https://quran.com/10/107) تدخل بعد «فخبّأته حتى» في قصة الحَيْس، قبل تتمة الجملة عن أكل النبي ﷺ منه. الإقحام موجود [في النسخة الأسبق أيضًا](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L69/index.html#L106)؛ موضع الخلل ثابت، واللفظ الشفهي لا يُستعاد بالتخمين.",
+      "status": "partial",
+      "decision": "آية يونس لم تعد موجودة عند الحَيْس في العرض أو sec[4]، لكن الأولى من عبارتي التفسير بقيت ناقصة الفعل، بينما العبارة التالية تصرّح بالأكل. لا يُستخدم الشرح التالي لإعادة بناء الأولى من غير سماع.",
+      "evidence_lessons": [
+        "L69"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/107"
+      ]
+    },
+    {
+      "original_row": 1350,
+      "row_id": "batch-093.md:a2083f419da9:8",
+      "lesson": "L69",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 72](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L69/index.html#L72): «ومال الترمذي والنسائي إلى ترجيح وقفه» تظهر داخل الاقتباس بعد «حفصة تقول قال رسول الله ﷺ». دي عبارة ابن حجر عن اختلاف المحدّثين، لا تتمة الحديث النبوي. [بلوغ المرام](<https://sunnah.com/bulugh/5/7?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "في sec[0] يغلق نص الخبر قبل «رواه الخمسة، ومال الترمذي…»؛ وفي sec[1] يظهر كلام الترجيح خارج القول النبوي وينسبه الشرح لابن حجر. لا تعديل.",
+      "evidence_lessons": [
+        "L69"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bulugh/5/7"
+      ]
+    },
+    {
+      "original_row": 1351,
+      "row_id": "batch-093.md:a2083f419da9:9",
+      "lesson": "L69",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [بطاقة قضاء صوم التطوع](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L69.json) و[المقتطف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L69.json) يقولان «هذه الزيادة غير محفوظة» بعد القصة، لكنهما أسقطا الزيادة المقصودة نفسها: «صوما يومًا مكانه»، وهي موجودة في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L69/index.html#L100). القطع يجعل التضعيف يبدو واقعًا على القصة كلها.",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة الحالية cards[5].q والمقتطف data/ls والعرض تذكر «صوما يومًا مكانه» قبل الحكم على الزيادة. لا تعديل.",
+      "evidence_lessons": [
+        "L69"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

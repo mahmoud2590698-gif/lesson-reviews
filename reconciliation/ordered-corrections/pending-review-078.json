@@ -1,0 +1,509 @@
+{
+  "round": "pending-review",
+  "batch": 78,
+  "base_review_head": "33e865af023a616235f3e40e1f59fc6297e8a67e",
+  "observed_utc": "2026-12-16T18:11:19.168569+00:00",
+  "first_original_row": 2515,
+  "last_original_row": 2539,
+  "reviewed": 25,
+  "closed": 20,
+  "partial": 4,
+  "listening": 1,
+  "non_executable_context": 0,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 2540,
+  "evidence_by_lesson": {
+    "L348": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L348/",
+        "sha256": "dd9a860f85df70c4c21c92213fd65d6ad1ada29950daaba57d071203efcf21e7"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L348.json",
+        "sha256": "b65eddc636d28aa931f97b0262e4427a8d7d9992d4f54439b59478265c6efd2a"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L348.json",
+        "sha256": "196ab0f60e24ee48dc8bc10d346459df09e88d65457470fe7c24bbec29d8dd01"
+      }
+    },
+    "L349": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L349/",
+        "sha256": "694e40acbf61d1f4108f9d309fff8aa098fbb3f23c6c445fe0af34b81dccd6e6"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L349.json",
+        "sha256": "f14df526c7bc6bad4007f01fe9881425a0da26d10e63b868af8b1fb25faecacb"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L349.json",
+        "sha256": "6f99a7104923d10eef21cd689d0ba0d2619b72e9102db53976f8e535c0e29119"
+      }
+    },
+    "L350": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L350/",
+        "sha256": "7b5265ad6ba31493c2b807135f2f2a7cad6ca9909353d1f0068d4a8dc928ff50"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L350.json",
+        "sha256": "8b257824b41a77c3674f265218e37843c7ba37f5358439b1bfb403ff185d37f5"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L350.json",
+        "sha256": "4abf76b9fbcefd50cda6555f3fa92ccb5549d677cdd8f891bdcb6bc2c62d2ae2"
+      }
+    },
+    "L351": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L351/",
+        "sha256": "dc82afd02c0d2407ffbc7a64d0a2db008377f999a7f034a03fe8e070fbb7c8a2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L351.json",
+        "sha256": "0f13bb7ee25aa8acaaef40d736cd0c6b740db866a6a934722e472d1ae4242cce"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L351.json",
+        "sha256": "2feaf96248ea91ac375c9bcf9336590b95090e8c9c54e453b1c49f926b49cd1c"
+      }
+    },
+    "L352": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L352/",
+        "sha256": "ebaa19f6d3b731e42123d078178eac9c45ae829a24dc74abed0bbd35abd17ddf"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L352.json",
+        "sha256": "c39d766741ca87e5e612e385dea03aec93b76d9c6aa08bf04fbb7e449ee94241"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L352.json",
+        "sha256": "72323c8dc5cc5171fe767d326786343c72c326b2449cb40710ab0c0755a482f1"
+      }
+    },
+    "L353": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L353/",
+        "sha256": "37422da68a1e6c3899d038a257aea2d525eb4ae8357caff717e2a861d93895e1"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L353.json",
+        "sha256": "277775ec1e12121b7b87d04acf31f3b8b01f3e16a868879d6761242019a07239"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L353.json",
+        "sha256": "9c31f2caf2fa5c2c917f1eeaef91254ef43789aad6c762214b8eaa412e75e5a3"
+      }
+    },
+    "L355": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L355/",
+        "sha256": "bef283cbbaeeeef1789b7ff9d08fbbb1b291c50defc543400037dde71ab14072"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L355.json",
+        "sha256": "7ec9b0099093a967f1e61878dc7b7e1a18825d0f28694c31d29c7309c91a31cb"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L355.json",
+        "sha256": "eebfd6f25f851dccb069c534ad264d5ffafe7efe3d722161527c399e15e26c46"
+      }
+    },
+    "L356": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L356/",
+        "sha256": "fcf8aa47979aef0f5b0960d70c23e2b62fb4c88e2818a560e4e253a84809abf8"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L356.json",
+        "sha256": "3e68380c3e9759507d131683cc2acc552483dc0477bb216bd7588f90851fd593"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L356.json",
+        "sha256": "6ba7fd79085dd302a96518cefa5da19bd9f488af23e5e890140add0ceabc00e5"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2515,
+      "row_id": "batch-161.md:49a6ab7b9b9e:25",
+      "lesson": "L348",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. المتن يذكر فرعي حديث الغيبة: **إن كان فيه فقد اغتبته، وإن لم يكن فيه فقد بهتّه**. وصف «من الظن إلى الغيبة» يقطع قبل التعريف والفرعين؛ يُفضّل نقل الحديث بهما بدل الوقوف عند الشاهد المبتور. [مسلم 2589](https://sunnah.com/muslim:2589)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف المقطع المنشور في بيانات الدرس يبلغ تعريف الغيبة وفرعيها؛ لا يُنقل منه شيء إلى التفريغ.",
+      "evidence_lessons": [
+        "L348"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2589"
+      ]
+    },
+    {
+      "original_row": 2516,
+      "row_id": "batch-161.md:49a6ab7b9b9e:26",
+      "lesson": "L348",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. قصة عمر والرجلين ثابتة في المتن في **مسجد النبي ﷺ**، ثم يضيف الشرح «عند قبر الرسول… أو في مسجد الرسول». الرواية تثبت المسجد؛ تخصيص موضع القبر لا يُنسب إلى الخبر. [البخاري 470](https://sunnah.com/bukhari:470)",
+      "status": "structural",
+      "decision": "يُقيَّد توثيق القصة بالمسجد كما في الخبر؛ عبارة القبر في شرح الشيخ لا تُحذف ولا تُنسب إلى لفظ الرواية.",
+      "evidence_lessons": [
+        "L348"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:470"
+      ]
+    },
+    {
+      "original_row": 2517,
+      "row_id": "batch-161.md:49a6ab7b9b9e:27",
+      "lesson": "L348",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقة «حفظ اللسان» تجمع الحجرات: 12 والحجرات: 1 بعزوهما الصحيح، لكنها تختم بلفظة **«ورسوله»** معلّقة بعد إغلاق الآية، ثم تقطع جملة «فقبل أن تقدم فعلًا». تُنهى البطاقة عند تمام شاهد الغيبة أو يُستكمل الشرح التالي. [الحجرات: 1](https://quran.com/al-hujurat/1) · [الحجرات: 12](https://quran.com/al-hujurat/12)\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L349–L352.**",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة المعروضة تستكمل جملة قولي القول والفعل؛ «ورسوله» متصلة بالشرح وليست نهاية معلقة.",
+      "evidence_lessons": [
+        "L348"
+      ],
+      "comparison_refs": [
+        "https://quran.com/49/1",
+        "https://quran.com/49/12"
+      ]
+    },
+    {
+      "original_row": 2518,
+      "row_id": "batch-162.md:8188ef60b042:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "استدراك أرشيفي لنص التقرير السابق، لا مراجعة جديدة. الحصر تاريخي بحسب المتابعة التالية التي لم تضف صفحات جديدة.",
+      "status": "disposition",
+      "decision": "استدراك أرشيفي بلا موضع مستقل ولا رقعة.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2519,
+      "row_id": "batch-162.md:8188ef60b042:1/P5-5",
+      "lesson": "L349 / L350",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح: L349 يطبع «مختان» بدل «مختال» في سياق تلاوة آية الحديد، وL352 يخلط بين «متى هذا الوعد» من يونس و«متى هذا الفتح» من السجدة.** وفي المقابل، حديث الحُمُر في L350 رجع إلى موضوعه الصحيح.",
+      "status": "disposition",
+      "decision": "ملخص للبنود التالية، لا تصحيح مستقل ولا يُعاد احتسابه.",
+      "evidence_lessons": [
+        "L349",
+        "L350"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2520,
+      "row_id": "batch-162.md:8188ef60b042:8",
+      "lesson": "L349",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد شاهد القدر، المتن يطبع «والله لا يحب كل **مختان فو الإمام** الإيمان بالقدر». خاتمة الآية **«والله لا يحب كل مختال فخور»**. يُستعاد الجزء القرآني من المصحف، وتُراجع الكلمات التي تليه على التسجيل. [الحديد: 22–23](https://quran.com/al-hadid/22-23)",
+      "status": "partial",
+      "decision": "خاتمة الحديد 23 صارت صحيحة في المتن والبيانات؛ عبارة «الإمام الإيمان بالقدر» بعد القوس تحتاج سماعًا دون تخمين.",
+      "evidence_lessons": [
+        "L349"
+      ],
+      "comparison_refs": [
+        "https://quran.com/57/23"
+      ]
+    },
+    {
+      "original_row": 2521,
+      "row_id": "batch-162.md:8188ef60b042:9",
+      "lesson": "L349",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. بطاقة «المسارعة إلى مغفرة الله» تحمل نفس اضطراب التفريغ: «لا ت آمن لا ت آمن هجوم الموت»، ثم تقطع آية القدر بين كلام عادي ووسم قرآني. دي مش مشكلة المتن وحده؛ يلزم مراجعة البطاقة معه.",
+      "status": "listening",
+      "decision": "اضطراب «لا ت آمن لا ت آمن هجوم الموت» ما زال في المتن والبطاقة. البطاقة تقفل شاهد 22 وتورد شرح 23 جزئيًا؛ يُفصل إصلاح طبقة البطاقة عن تعيين اللفظ بالسماع.",
+      "evidence_lessons": [
+        "L349"
+      ],
+      "comparison_refs": [
+        "https://quran.com/57/22-23"
+      ]
+    },
+    {
+      "original_row": 2522,
+      "row_id": "batch-162.md:8188ef60b042:10",
+      "lesson": "L349",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «حقيقة الدنيا والمسابقة» يورد نصًا من وصف الصديقين والشهداء ثم ينتهي عند «والذين كفروا وكذبوا»، قبل الوصول إلى مثل الدنيا والأمر بالمسابقة اللذين يعد بهما العنوان. [الحديد: 19–21](https://quran.com/57/19-21)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف المقطع في بيانات الدرس يبلغ مثل الدنيا والأمر بالمسابقة؛ القطع القديم غير قائم هناك.",
+      "evidence_lessons": [
+        "L349"
+      ],
+      "comparison_refs": [
+        "https://quran.com/57/19-21"
+      ]
+    },
+    {
+      "original_row": 2523,
+      "row_id": "batch-162.md:8188ef60b042:11",
+      "lesson": "L349",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. افتتاح الحديث عن المكي والمدني يطبع «الجمهور على أنهأسوة مدنية». يُنظّف التفريغ مع إبقاء التفريق الذي يذكره المتن بين **قول الجمهور** وحكاية الاتفاق؛ مش استبدال أحدهما بالآخر.",
+      "status": "closed_no_new_edit",
+      "decision": "نص «الجمهور على أنها سورة مدنية» قائم، وطريق حكاية الاتفاق مستقل عنه.",
+      "evidence_lessons": [
+        "L349"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2524,
+      "row_id": "batch-162.md:8188ef60b042:14",
+      "lesson": "L350",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** المتن يقول إن السؤال كان عن **الحُمُر**، ويورد «ما أُنزل عليّ في الحُمُر شيء إلا هذه الآية الفاذّة الجامعة». لم يعد يصف السؤال بأنه عن زكاة الخيل. [مسلم 987](https://sunnah.com/muslim:987)",
+      "status": "closed_no_new_edit",
+      "decision": "نص الحُمُر والآية الفاذة الجامعة ثابتان في الموضع الحالي.",
+      "evidence_lessons": [
+        "L350"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:987"
+      ]
+    },
+    {
+      "original_row": 2525,
+      "row_id": "batch-162.md:8188ef60b042:15",
+      "lesson": "L350",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في شرح مثقال الذرة المطبوع «ومن عمل **الشرع** ولو كان حقيرًا فإنه يستحق العقوبة». المقابلة مع الخير وشاهد الآية بعدها يدلان على **«الشر»**. الخطأ الحالي يقلب معنى الجملة. [الزلزلة: 7–8](https://quran.com/99/7-8)",
+      "status": "closed_new_confirmed",
+      "decision": "الجملة الأصلية صارت «ومن عمل الشر»؛ استُدرك الخطأ نفسه في جملة المقابلة اللاحقة بالتفريغ وحده، بقرينة تقسيم عامل الخير وعامل الشر ثم شاهد آل عمران، لا تعميم على كلمة الشرع.",
+      "evidence_lessons": [
+        "L350"
+      ],
+      "comparison_refs": [
+        "https://quran.com/99/7-8",
+        "https://quran.com/3/30"
+      ],
+      "proposals": [
+        {
+          "scope": "L350 sec[4][1] (lesson transcript only, later parallel sentence)",
+          "before": "ينقسمون إلى عامل بالخير وعامل بالشرع.",
+          "after": "ينقسمون إلى عامل بالخير وعامل بالشر.",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2526,
+      "row_id": "batch-162.md:8188ef60b042:16",
+      "lesson": "L350",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. «لا تحقرن تحقرن من المعروف شيئًا» فيها تكرار داخل نقل الحديث. يُضبط حديث المعروف بنصه ويظل منفصلًا عن حديث محقّرات الذنوب الذي يليه. [مسلم 2626](https://sunnah.com/muslim:2626)",
+      "status": "closed_no_new_edit",
+      "decision": "اللفظ المعروض لا يكرر تحقرن، وحديث المعروف مستقل عن الكلام التالي.",
+      "evidence_lessons": [
+        "L350"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2626"
+      ]
+    },
+    {
+      "original_row": 2527,
+      "row_id": "batch-162.md:8188ef60b042:17",
+      "lesson": "L350",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «دلالة زلزالها» يقف وسط لفظ الشاهد عند **«زلزا»**، ووصف «حين تخرج الأرض أثقالها» يقف عند **«أثقال»**. المتن يحمل الآيتين تامتين؛ لا حاجة لإعادة بناء الشاهد من الوصف. [الزلزلة: 1–2](https://quran.com/99/1-2)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصفان في بيانات الدرس يتجاوزان موضعي القطع، والمتن يحمل الشاهدين؛ لا استبدال في التفريغ.",
+      "evidence_lessons": [
+        "L350"
+      ],
+      "comparison_refs": [
+        "https://quran.com/99/1-2"
+      ]
+    },
+    {
+      "original_row": 2528,
+      "row_id": "batch-162.md:8188ef60b042:20",
+      "lesson": "L351",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. المتن وبطاقة «إخلاص الدين لله» يقدّمان «ألا لله الدين الخالص» على أنها من **الآية الثانية**. هي في **الثالثة**، وهو الرقم الصحيح بين الأقواس في المتن نفسه. يُوحَّد رقم الشاهد مع الكلام الذي يقدّمه. [الزمر: 2–3](https://quran.com/az-zumar/2-3)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن والبطاقة يقولان الآية الثالثة، مطابقًا للعزو؛ لا إعادة للرقعة.",
+      "evidence_lessons": [
+        "L351"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/2-3"
+      ]
+    },
+    {
+      "original_row": 2529,
+      "row_id": "batch-162.md:8188ef60b042:21",
+      "lesson": "L351",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. البطاقة نفسها تعيد «ألا لله الدين الخالص» بصيغة **«إلا لله الدين الخالص»** خارج الأقواس. إن كان المراد إعادة الآية تُثبت بلفظها، وإن كان المراد الشرح يُعبّر عنه بجملة واضحة.",
+      "status": "partial",
+      "decision": "بقيت إعادة «إلا لله الدين الخالص» في البطاقة لا في التفريغ بهذه الصيغة. يُراجع حد الاقتباس في البطاقة، ولا تُرسَل كاستبدال للتفريغ.",
+      "evidence_lessons": [
+        "L351"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/3"
+      ]
+    },
+    {
+      "original_row": 2530,
+      "row_id": "batch-162.md:8188ef60b042:22",
+      "lesson": "L351",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. بطاقة «المراد بالطاغوت» تنتقل إلى آية المغفرة العامة وتختم بها، **ولا تحمل قيد التوبة** الذي يصرّح به المتن ويستدل عليه بـ«وأنيبوا إلى ربكم». إما تُفصل الفائدتان أو يُستبقى القيد في مقتطف المغفرة. [الزمر: 53–54](https://quran.com/az-zumar/53-54)",
+      "status": "structural",
+      "decision": "بطاقة الطاغوت لا تزال تُلحق شاهد المغفرة العام بلا قيد التوبة؛ تفصل الفائدتان في البطاقة أو يُحفظ القيد إذا نُشر مقتطف المغفرة وحده، دون تغيير المتن.",
+      "evidence_lessons": [
+        "L351"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/53-54"
+      ]
+    },
+    {
+      "original_row": 2531,
+      "row_id": "batch-162.md:8188ef60b042:23",
+      "lesson": "L351",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «خوف ابن المنكدر» يبدأ بالقصة من غير تعيين الآية، وينقطع عند «فأرسلوا إ» قبل جواب ابن المنكدر. المتن يذكر الشاهد الذي أثّر فيه؛ يُقدّم في الوصف حتى يكون مفهومًا وحده. [الزمر: 47](https://quran.com/39/47)",
+      "status": "partial",
+      "decision": "الوصف يتجاوز موضع القطع ويسوق الجواب والشاهد في آخره؛ المطلع «قرأ الآية» ليس له سابق داخل الوصف، فالتقديم خاص بالوصف وليس التفريغ.",
+      "evidence_lessons": [
+        "L351"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/47"
+      ]
+    },
+    {
+      "original_row": 2532,
+      "row_id": "batch-162.md:8188ef60b042:26",
+      "lesson": "L352",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. فقرة فجر الجمعة تقول «فقد ثبت في الصحيح عنه… إنه»، ثم تقفز للشرح من غير أن تورد الخبر الذي قدّمت له. يُستعاد نص قراءة **السجدة والإنسان** أو تُحذف بداية النقل المعلّقة. [البخاري 891](https://sunnah.com/bukhari:891)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن يورد قراءة السجدة والإنسان في فجر الجمعة مع العزو إلى مسلم 879a؛ لا حاجة لإعادة إدخال نص الحديث.",
+      "evidence_lessons": [
+        "L352"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:879a"
+      ]
+    },
+    {
+      "original_row": 2533,
+      "row_id": "batch-162.md:8188ef60b042:27",
+      "lesson": "L352",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في ختام الدرس يبدأ الشاهد الصحيح «متى هذا الفتح»، ثم يدخل مقتطف يونس: 48 وينتهي عند «إن»، ويعود الكلام إلى «متى هذا الفتح». **الوعد** في يونس و**الفتح** في السجدة؛ إن كان المقصود المقارنة، يُفصل الشاهدان ويُتمّ كل منهما. [السجدة: 28](https://quran.com/32/28) · [يونس: 48](https://quran.com/yunus/48)",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهدان كاملان ومنفصلان وبعزو صحيح في المتن؛ يونس 48 شاهد مستقل في السياق ولا يُستبدل بالسجدة.",
+      "evidence_lessons": [
+        "L352"
+      ],
+      "comparison_refs": [
+        "https://quran.com/32/28",
+        "https://quran.com/10/48"
+      ]
+    },
+    {
+      "original_row": 2534,
+      "row_id": "batch-162.md:8188ef60b042:28",
+      "lesson": "L352",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. وصف «استنباط عذاب القبر» ينتهي قبل الاستنباط. المتن يقدّمه استدلالًا **لبعض العلماء** من «مِن العذاب الأدنى»؛ يُحفظ هذا القيد ولا يُعرض الرأي كأنه التفسير الوحيد. [السجدة: 21](https://quran.com/32/21)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يبلغ وجه الاستنباط، ويقدمه بصيغة «فقالوا»، ويختم بالتقييد والعلم عند الله؛ لا تبديل في كلام الشيخ.",
+      "evidence_lessons": [
+        "L352"
+      ],
+      "comparison_refs": [
+        "https://quran.com/32/21"
+      ]
+    },
+    {
+      "original_row": 2535,
+      "row_id": "batch-162.md:8188ef60b042:29",
+      "lesson": "L352",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. فائدة «المراد بيوم الفتح» **10602** تقف داخل الآية عند «الذين كفروا»، ثم تطبع «أيمانهم» بدل **«إيمانهم»** خارج الاقتباس. البطاقة الظاهرة والمتن يحملان اللفظ الصحيح؛ التصحيح مطلوب في الفائدة الموضوعية. [السجدة: 29](https://quran.com/32/29)\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L353–L356.**",
+      "status": "closed_no_new_edit",
+      "decision": "الفائدة 10602 تحمل إيمانهم داخل شاهد السجدة 29 كاملًا في البيانات؛ البطاقة والمتن صحيحان أيضًا.",
+      "evidence_lessons": [
+        "L352"
+      ],
+      "comparison_refs": [
+        "https://quran.com/32/29"
+      ]
+    },
+    {
+      "original_row": 2536,
+      "row_id": "batch-163.md:8ea54cbfc27c:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "استدراك أرشيفي لنص التقرير السابق، وليس مراجعة جديدة. الحصر أدناه تاريخي، ثابت في الدفعة التالية التي لم تضف صفحات جديدة.",
+      "status": "disposition",
+      "decision": "استدراك أرشيفي بلا موضع مستقل ولا رقعة.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2537,
+      "row_id": "batch-163.md:8ea54cbfc27c:1/P5-5",
+      "lesson": "L353 / L355 / L356",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر:** في **L356** دعوى طبية غير صحيحة في الشرح، وفي **L355** صيغة مطبوعة قد تُقرأ نفيًا لما تثبته الآية. وفي **L353** الإقحام القديم في الشعراء: 213 اختفى من المتن الحي، لكن بقيت أخطاء اقتباس في مواضع أخرى.",
+      "status": "disposition",
+      "decision": "ملخص أولوية متعدد الدروس وليس موضعًا مستقلًا؛ لا يعني الحسم لبنود الدروس التالية.",
+      "evidence_lessons": [
+        "L353",
+        "L355",
+        "L356"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2538,
+      "row_id": "batch-163.md:8ea54cbfc27c:8",
+      "lesson": "L353",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **اتصلح:** الشعراء: 213 معروضة كاملة في المتن من غير إقحام القصص: 88 المرصود سابقًا. [الشعراء: 213](https://quran.com/26/213)",
+      "status": "closed_no_new_edit",
+      "decision": "الشعراء 213 كاملة صحيحة في المتن والبيانات، ولا إقحام فيها من القصص.",
+      "evidence_lessons": [
+        "L353"
+      ],
+      "comparison_refs": [
+        "https://quran.com/26/213"
+      ]
+    },
+    {
+      "original_row": 2539,
+      "row_id": "batch-163.md:8ea54cbfc27c:9",
+      "lesson": "L353",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **تكرار داخل اقتباس القرآن:** في «إبراهيم والأدب في المرض» ينتهي الشاهد بـ«فإنهم عدوٌّ لي»، ثم يأتي الشرح «كلهم أعداء»، وبعده يبدأ الشاهد التالي بـ«لي إلا رب العالمين». كلمة **«لي»** تكررت بين الشاهدين، والاستثناء اتفصل عن الجملة. الأفضل عرض الآية 77 كاملة ثم وضع الشرح بعدها. [الشعراء: 77](https://quran.com/26/77)",
+      "status": "partial",
+      "decision": "الشعراء 77 صارت كاملة، و«كلهم أعداء» خارج الشاهد. في الشاهد التالي تكرر صدر 78 وعُزي بدء الشاهد إلى 77؛ يُفصل ضبط مدى العزو عن حذف التكرار، إذ لا يُحذف من التفريغ دون ثبوت أنه ليس إعادة من الشيخ.",
+      "evidence_lessons": [
+        "L353"
+      ],
+      "comparison_refs": [
+        "https://quran.com/26/77-81"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

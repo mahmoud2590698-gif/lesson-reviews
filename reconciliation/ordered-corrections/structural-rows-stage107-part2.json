@@ -1,0 +1,221 @@
+{
+  "stage": 107,
+  "rows": [
+    {
+      "original_row": 12824,
+      "row_id": "batch-424-live.md:f9a5fe7018c9:155",
+      "lesson": "L1425",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1425",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "ty"
+          ],
+          "base_blob_sha": "aff30ddbd57f53e396d05465c87ec984df3c7783",
+          "old": "q",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-424-live.md",
+      "source_lines": [
+        155,
+        165
+      ],
+      "evidence": "Current excerpt already matches corrected إنما and requested witness boundary; category corrected, card excluded from duplicate count.",
+      "site_applied": false
+    },
+    {
+      "original_row": 12572,
+      "row_id": "batch-418-live.md:0d8d24b0f578:70",
+      "lesson": "L1399",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1399",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "ty"
+          ],
+          "base_blob_sha": "29e1430d60de9e8c08a303afc4dff78b92db01d6",
+          "old": "q",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-418-live.md",
+      "source_lines": [
+        70,
+        78
+      ],
+      "evidence": "Both exact current card and excerpt have correct إنما twice. Remaining mixed prose category corrected, no duplicate editing.",
+      "site_applied": false
+    },
+    {
+      "original_row": 12812,
+      "row_id": "batch-424-live.md:f9a5fe7018c9:29",
+      "lesson": "L1422",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1422",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "ccf43df15222f2a1011bcb66d3ba838144cfe692",
+          "old": "وهو معروف بأنه لا يجيد قراءة ولا كتابة، يأتي ليتلو على الناس آيات بينات، وليقول: إنه ﴿رَسُولٌ مِّنْ عِندِ ٱللَّهِ﴾ رب العالمين،",
+          "new": "وهو معروف بأنه لا يجيد قراءة ولا كتابة، يأتي ليتلو على الناس آيات بينات، وليقول: إنه ﴿رَسُولٌۭ مِّنْ عِندِ ٱللَّهِ﴾ [البقرة: 101] رب العالمين.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1422",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "a"
+          ],
+          "base_blob_sha": "ccf43df15222f2a1011bcb66d3ba838144cfe692",
+          "old": "وهو معروف بانه لا يجيد قراءه ولا كتابه ي",
+          "new": "وهو معروف بأنه لا يجيد قراءة ولا كتابة",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1422",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "p"
+          ],
+          "base_blob_sha": "ccf43df15222f2a1011bcb66d3ba838144cfe692",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1422",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "55d8dbb9aa4dbccbcdacae0d4e684100c431ba08",
+          "old": "وهو معروف بأنه لا يجيد قراءة ولا كتابة، يأتي ليتلو على الناس آيات بينات، وليقول: إنه ﴿رَسُولٌ مِّنْ عِندِ ٱللَّهِ﴾ رب العالمين،",
+          "new": "وهو معروف بأنه لا يجيد قراءة ولا كتابة، يأتي ليتلو على الناس آيات بينات، وليقول: إنه ﴿رَسُولٌۭ مِّنْ عِندِ ٱللَّهِ﴾ [البقرة: 101] رب العالمين.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1422",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "ty"
+          ],
+          "base_blob_sha": "55d8dbb9aa4dbccbcdacae0d4e684100c431ba08",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-424-live.md",
+      "source_lines": [
+        29,
+        37
+      ],
+      "evidence": "Exact local prose and Baqarah 101 citation, replace hanging comma with terminal punctuation and category f.",
+      "site_applied": false
+    },
+    {
+      "original_row": 12818,
+      "row_id": "batch-424-live.md:f9a5fe7018c9:95",
+      "lesson": "L1424",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1424",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "75195aa65a1ae3210bf2264e3764d39f43645ab4",
+          "old": "ختام عجيب وختام كريم في القرآن الكريم، كأن الصيام - والله أعلم - ومعه الدعاء، طريق أو طريقان إلى الرشد وإلى الهداية وإلى الفلاح، فهنا عرفنا لماذا الحرص على الصيام،",
+          "new": "﴿لَعَلَّهُمْ يَرْشُدُونَ﴾ [البقرة: 186].\nختام عجيب وختام كريم في القرآن الكريم، كأن الصيام - والله أعلم - ومعه الدعاء، طريق أو طريقان إلى الرشد وإلى الهداية وإلى الفلاح، فهنا عرفنا لماذا الحرص على الصيام.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1424",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "75195aa65a1ae3210bf2264e3764d39f43645ab4",
+          "old": "ختام عجيب وختام كريم في القران الكريم كا",
+          "new": "ختام عجيب وختام كريم في القرآن الكريم",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1424",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "75195aa65a1ae3210bf2264e3764d39f43645ab4",
+          "old": 0,
+          "new": 5,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1424",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "5ce5dcf1b9693559e925270ac236302ee74cba66",
+          "old": "ختام عجيب وختام كريم في القرآن الكريم، كأن الصيام - والله أعلم - ومعه الدعاء، طريق أو طريقان إلى الرشد وإلى الهداية وإلى الفلاح، فهنا عرفنا لماذا الحرص على الصيام،",
+          "new": "﴿لَعَلَّهُمْ يَرْشُدُونَ﴾ [البقرة: 186].\nختام عجيب وختام كريم في القرآن الكريم، كأن الصيام - والله أعلم - ومعه الدعاء، طريق أو طريقان إلى الرشد وإلى الهداية وإلى الفلاح، فهنا عرفنا لماذا الحرص على الصيام.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1424",
+          "layer": "ls",
+          "path": [
+            "fw",
+            0,
+            "ty"
+          ],
+          "base_blob_sha": "5ce5dcf1b9693559e925270ac236302ee74cba66",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-424-live.md",
+      "source_lines": [
+        95,
+        103
+      ],
+      "evidence": "Exact previous source witness and current explanation, retains attribution reservation والله أعلم; category benefit.",
+      "site_applied": false
+    }
+  ]
+}

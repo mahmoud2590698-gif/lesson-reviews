@@ -1,0 +1,183 @@
+{
+  "stage": 112,
+  "encoding": "gzip+base64",
+  "parts": [
+    {
+      "row_ids": [
+        23745,
+        24176
+      ],
+      "sha256": "95c5c11640fee1daf9659fac51a38e98faa9c88cefe780c4b6d86bae5f48ec90",
+      "file": "structural-stage112-scoped-part01.b64"
+    },
+    {
+      "row_ids": [
+        24541,
+        24965
+      ],
+      "sha256": "9c708988baf12e08269ba96ba847a0391d2de6bb67810753dc27a9b1461ed363",
+      "file": "structural-stage112-scoped-part02.b64"
+    },
+    {
+      "row_ids": [
+        24976,
+        24979
+      ],
+      "sha256": "902e8b1a20827f38a50f90916f9eec5d8fe933d6be2dd385e2dc7e3f35cf7c86",
+      "file": "structural-stage112-scoped-part03.b64"
+    },
+    {
+      "row_ids": [
+        25976,
+        23465
+      ],
+      "sha256": "24b78ed25b1752d469a18f539f3313848bcc49779d7b1f3c5824ae5befd33488",
+      "file": "structural-stage112-scoped-part04.b64"
+    },
+    {
+      "row_ids": [
+        23526,
+        22896
+      ],
+      "sha256": "457de3fee0df06e7c07617c8f4ad9b7acf016bbe5c56a5c457c237e25fb355c9",
+      "file": "structural-stage112-scoped-part05.b64"
+    }
+  ],
+  "validation": {
+    "rows": 10,
+    "operations": 51,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "current_main_blobs": [
+    {
+      "f": "l_L1949.wrapped",
+      "sha": "0e0ddd782b7082f94e693956efdae487a067f7b0"
+    },
+    {
+      "f": "ls_L1949.wrapped",
+      "sha": "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    },
+    {
+      "f": "l_L1964.wrapped",
+      "sha": "30831a4aa480ed9acd8a870b0b16f3d98e80e1cb"
+    },
+    {
+      "f": "ls_L1964.wrapped",
+      "sha": "65a5383b2778836c8b8b376893096d578ae72b43"
+    },
+    {
+      "f": "l_L1983.wrapped",
+      "sha": "3e890da7d85f917c3c6f05bf46d8aa3ae793fbbb"
+    },
+    {
+      "f": "ls_L1983.wrapped",
+      "sha": "72f9cec2e439dea54b1562323553c7c3d1871c3f"
+    },
+    {
+      "f": "l_L1999.wrapped",
+      "sha": "c68c8c153b60ae86786ef37d749384077849b9d9"
+    },
+    {
+      "f": "ls_L1999.wrapped",
+      "sha": "a53e52fd047ef6605df910a6b20053f6f27e6757"
+    },
+    {
+      "f": "l_L2000.wrapped",
+      "sha": "2014e3ffa367bf9d0a2a7f77a8df0a8d00703912"
+    },
+    {
+      "f": "ls_L2000.wrapped",
+      "sha": "bc486ad3a1f119434bc8a5332cbe398ec6f58bee"
+    },
+    {
+      "f": "l_L2029.wrapped",
+      "sha": "2db763dc910b5e1f6fd664dd0df84aa1f6d07e49"
+    },
+    {
+      "f": "ls_L2029.wrapped",
+      "sha": "58fd8b08e033a7f17d811924d53a5575fa63d1ed"
+    },
+    {
+      "f": "l_L2030.wrapped",
+      "sha": "f19684d6bf648751958f16017342bddf5ab8d8ed"
+    },
+    {
+      "f": "ls_L2030.wrapped",
+      "sha": "c36cd8ba1cb7b71e7dc6ee27d105fc8da91da877"
+    },
+    {
+      "f": "l_L2047.wrapped",
+      "sha": "f930cf788019623cccb74634e32604b45e21965b"
+    },
+    {
+      "f": "ls_L2047.wrapped",
+      "sha": "415fe563363e288e59bf357d1a6a4373356a4985"
+    },
+    {
+      "f": "l_L2048.wrapped",
+      "sha": "616273b9b6c6f8426d45128f072a87683371cb30"
+    },
+    {
+      "f": "ls_L2048.wrapped",
+      "sha": "6073502302846f34c01ece8fde6497311b240960"
+    },
+    {
+      "f": "l_L2031.wrapped",
+      "sha": "1b2def23a9c79f4039d3bfcfd108008b214370ad"
+    },
+    {
+      "f": "ls_L2031.wrapped",
+      "sha": "5973759e5848e6a23688a2c1824989d25f541c54"
+    },
+    {
+      "f": "l_L1937.wrapped",
+      "sha": "09d0cd20b851a9dcef3edb9bcb97b12bff044d85"
+    },
+    {
+      "f": "ls_L1937.wrapped",
+      "sha": "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    },
+    {
+      "f": "l_L1939.wrapped",
+      "sha": "a487fb58485dfe5d86996ce65d00bdf8088918f1"
+    },
+    {
+      "f": "ls_L1939.wrapped",
+      "sha": "a82c305656e4c2f97e62a319fdc4f547b8646084"
+    },
+    {
+      "f": "l_L1987.wrapped",
+      "sha": "ad98bbbbbe45914abf96ec4635d4045568c6493a"
+    },
+    {
+      "f": "ls_L1987.wrapped",
+      "sha": "cee691df18f2b7bc3f5e8101cc83546c9b5db902"
+    },
+    {
+      "f": "l_L2002.wrapped",
+      "sha": "524aa5d3ff0c626c7615f017f643e1dd9d867b0b"
+    },
+    {
+      "f": "ls_L2002.wrapped",
+      "sha": "1c364ad0d947dcc13fc56d7cbbba6e76bc1ab9f6"
+    },
+    {
+      "f": "l_L1747.wrapped",
+      "sha": "b94ff74fa57adfb33ebc0c4ed959f130d3457824"
+    },
+    {
+      "f": "ls_L1747.wrapped",
+      "sha": "57ea8609519401b36df38f4492279d051d7104fc"
+    },
+    {
+      "f": "l_L1894.wrapped",
+      "sha": "7effc654f3bca8fa0c4d16aa9b1dc13edd3e892b"
+    },
+    {
+      "f": "ls_L1894.wrapped",
+      "sha": "85acd43d675a31600664383dbacd24e980981596"
+    }
+  ]
+}

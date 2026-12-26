@@ -1,0 +1,196 @@
+{
+  "stage": 97,
+  "rows": [
+    {
+      "original_row": 21742,
+      "row_id": "batch-521.md:21c87e56b4ad:279",
+      "lesson": "L1818",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1818",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "128eb2a76a8f9a103ddbc1c638a284f4023591f7",
+          "old": "أما إذا كنت حينما تعلم حكمًا من",
+          "new": "كلما كبر سنك أحببت المال أكثر",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1818",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "128eb2a76a8f9a103ddbc1c638a284f4023591f7",
+          "old": 0,
+          "new": 2,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1818",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "128eb2a76a8f9a103ddbc1c638a284f4023591f7",
+          "old": 0,
+          "new": 6,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1818",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "128eb2a76a8f9a103ddbc1c638a284f4023591f7",
+          "old": "صفات الناصح الصادق الأمين",
+          "new": "حب المال وطول العمر مع كبر السن",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-521.md",
+      "source_lines": [
+        279,
+        286
+      ],
+      "evidence": "Report explicitly asks content-aligned title and exact local section. Both fixed, q and fw unchanged.",
+      "site_applied": false
+    },
+    {
+      "original_row": 22078,
+      "row_id": "batch-526.md:390f3371120d:828",
+      "lesson": "L1840",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1840",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "ty"
+          ],
+          "base_blob_sha": "c3ddba5c82ede7caabff6fe5affbb462e9a8b64c",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-526.md",
+      "source_lines": [
+        828,
+        843
+      ],
+      "evidence": "Exact matching fw is incorrectly h and now f (tafsir benefit); q and verse reference هود:77 remain unchanged.",
+      "site_applied": false
+    },
+    {
+      "original_row": 23250,
+      "row_id": "batch-545.md:2e1fb427d307:289",
+      "lesson": "L1922",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1922",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "h"
+          ],
+          "base_blob_sha": "bf0cc6f1ba19698571eee31f85ec9c8911dbf316",
+          "old": "سؤال أهل العلم",
+          "new": "سؤال عن ماء البحر",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-545.md",
+      "source_lines": [
+        289,
+        304
+      ],
+      "evidence": "Report expressly permits this exact title if question-only extract retained. No addition to the reported narration.",
+      "site_applied": false
+    },
+    {
+      "original_row": 23128,
+      "row_id": "batch-542.md:1009e1d10085:691",
+      "lesson": "L1912",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1912",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "4bd9909b6c0769186596e8e87ad74650351db631",
+          "old": "وهناك رابط بين الايات في اوائل السوره وكذلك فيما يتلوها من ايات واخر السوره المباركه فقد ذكر الله جل وعلا في سوره القصص ما جري لنبي الله موسي عليه السلام وخروجه من مصر واتيانه الرجل الصالح ثم بعد ذلك رجع عليه الصلاه والسلام",
+          "new": "وهناك رابط بين الآيات في أوائل السورة وكذلك فيما يتلوها",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1912",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "4bd9909b6c0769186596e8e87ad74650351db631",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1912",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "4bd9909b6c0769186596e8e87ad74650351db631",
+          "old": "وهناك رابط بين الآيات في أوائل السورة وكذلك فيما يتلوها من آيات وآخر السورة المباركة؛ فقد ذكر الله جل وعلا في سورة القصص ما جرى لنبي الله موسى عليه السلام وخروجه من مصر وإتيانه الرجلَ الصالح، ثم بعد ذلك رجع عليه الصلاة والسلام.",
+          "new": "وهناك رابط بين الآيات في أوائل السورة وكذلك فيما يتلوها من آيات وآخر السورة المباركة؛ فقد ذكر الله جل وعلا في سورة القصص ما جرى لنبي الله موسى عليه السلام وخروجه من مصر وإتيانه الرجلَ الصالح، ثم بعد ذلك رجع عليه الصلاة والسلام. وكذلك فالرسول خرج من بلده، ثم هو في نهاية المطاف ﷺ — أو في السنة الثامنة من الهجرة — رجع النبي ﷺ فاتحًا بفضل الله سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1912",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "f321d10ef2d34d159b12bb3884ccecd8faec5f7a",
+          "old": "وهناك رابط بين الآيات في أوائل السورة وكذلك فيما يتلوها من آيات وآخر السورة المباركة؛ فقد ذكر الله جل وعلا في سورة القصص ما جرى لنبي الله موسى عليه السلام وخروجه من مصر وإتيانه الرجلَ الصالح، ثم بعد ذلك رجع عليه الصلاة والسلام.",
+          "new": "وهناك رابط بين الآيات في أوائل السورة وكذلك فيما يتلوها من آيات وآخر السورة المباركة؛ فقد ذكر الله جل وعلا في سورة القصص ما جرى لنبي الله موسى عليه السلام وخروجه من مصر وإتيانه الرجلَ الصالح، ثم بعد ذلك رجع عليه الصلاة والسلام. وكذلك فالرسول خرج من بلده، ثم هو في نهاية المطاف ﷺ — أو في السنة الثامنة من الهجرة — رجع النبي ﷺ فاتحًا بفضل الله سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-542.md",
+      "source_lines": [
+        691,
+        709
+      ],
+      "evidence": "Exact source excerpt with complete report-specific context and guard. Matching fw follows.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

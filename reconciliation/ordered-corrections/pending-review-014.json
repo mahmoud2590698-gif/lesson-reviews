@@ -1,0 +1,800 @@
+{
+  "round": "pending-review",
+  "batch": "014",
+  "scope": "50 صفًا من قائمة المعلقات بترتيب رقم الصف الأصلي",
+  "first_original_row": 726,
+  "last_original_row": 807,
+  "base_review_head": "eabe2eaf37df40f56137f6c60ff3530bcef1c66a",
+  "observed_utc": "2026-12-15T10:44:03+00:00",
+  "reviewed": 50,
+  "closed": 8,
+  "partial": 26,
+  "still_open": 16,
+  "listening": 9,
+  "new_occurrences": 3,
+  "next_original_row": 808,
+  "evidence_by_lesson": {
+    "L61": {
+      "https://drmohamedhamed.com/lesson/L61/": "7f31f479cd2bac1359c2f2e89312c3772798a7e1d5972274218eb25209c14db8",
+      "https://drmohamedhamed.com/data/l/L61.json": "24e0ceadc764e942ee528377d95c53287e76cdecf589850dd900367d9b4cdaa4",
+      "https://drmohamedhamed.com/data/ls/L61.json": "58a04f8db5d5f58332c3c5dd5c2d7b3b84b14d470705265bc64d2cb0ccaf9737"
+    },
+    "L65": {
+      "https://drmohamedhamed.com/lesson/L65/": "5a18718aac878ee9f0a1d08b14eae23413dec4fa7c7f9679ac78020d64944e60",
+      "https://drmohamedhamed.com/data/l/L65.json": "3d714a9aab7e3b1da5928773668ee2d466e3c2d6efeb732f42284262aab5ef65",
+      "https://drmohamedhamed.com/data/ls/L65.json": "35ff20b966718c226f54988c898719e54af31221255b78382ffd3d50b7ca0b62"
+    },
+    "L66": {
+      "https://drmohamedhamed.com/lesson/L66/": "3c0bd1ddea316d8478b313999d9e3f5ffb19a1e8a5df839c945ea2e2d98624db",
+      "https://drmohamedhamed.com/data/l/L66.json": "6b3d7e618af0295ff50b1bb118aede2bd542cfab1a4ec6668c19e8d88acb2a52",
+      "https://drmohamedhamed.com/data/ls/L66.json": "50a858c4148d8b75ade1af8157c4bca3ca8acf1eb18c036e28001c60c6e2780d"
+    },
+    "L67": {
+      "https://drmohamedhamed.com/lesson/L67/": "14e865f4591410edf20f582953f00857834a4f93e56d5ea2f98574e8d6c6f9a9",
+      "https://drmohamedhamed.com/data/l/L67.json": "40eb29955f118aa35e9a1c6053273a476e19f6cd43444ff059f3d78c51ff8912",
+      "https://drmohamedhamed.com/data/ls/L67.json": "7c13d55c17b5af7a3af0ede4453e7c2834e4ba5de27ab47e0d3e3de7c37dac99"
+    },
+    "L68": {
+      "https://drmohamedhamed.com/lesson/L68/": "2a3d337b7ceda823b07b4c3261dbc458d5bae23ca9d07b27b1725171e8e6fd41",
+      "https://drmohamedhamed.com/data/l/L68.json": "9afa1046262d8d4f3c1dfb1e244b368f010cebe5589fef72a0a5521091b45e78",
+      "https://drmohamedhamed.com/data/ls/L68.json": "f8c4a8d81e5b18d288610c6a81369b38f6726b91bb6eb0c9aaceccf78ec57083"
+    },
+    "L69": {
+      "https://drmohamedhamed.com/lesson/L69/": "b96a3f440b319187c169c6ddc87595ad1779f52447faafa6c5d84b7bf1c01b46",
+      "https://drmohamedhamed.com/data/l/L69.json": "0a12d32afd113444f37cd23d98ce2ffa8d74bb458eb7ed6657ad10a7d2d2afc0",
+      "https://drmohamedhamed.com/data/ls/L69.json": "54dd3f0cc2cae88279650743ff8e5525c08f282eb49134c713ab404d192ad4d4"
+    },
+    "L70": {
+      "https://drmohamedhamed.com/lesson/L70/": "a2150dc37fcc146fac344dcf1430271805f805dc487c0045661d78253b1e79d2",
+      "https://drmohamedhamed.com/data/l/L70.json": "509cd90db95ed8d37908fda75d39b7c1c3d051b0abdf971c473429a33d6f8966",
+      "https://drmohamedhamed.com/data/ls/L70.json": "5486f58cb02b1a9789b6028fd9c8256363272772f5c84c378678d7c32f593116"
+    },
+    "L71": {
+      "https://drmohamedhamed.com/lesson/L71/": "48f3bdde90780e3332b66521e1b103e6607de8432993c78c3c549b789e0f2b7e",
+      "https://drmohamedhamed.com/data/l/L71.json": "fd1c4779503e0787aa3499825c20cb931a2c71e7c0805e8cfe98eb1c45cc38ab",
+      "https://drmohamedhamed.com/data/ls/L71.json": "d29aaaac0ad56a9ca7376c82bb31b2c76f8f5d49d4751bd42107871080a22e51"
+    },
+    "L72": {
+      "https://drmohamedhamed.com/lesson/L72/": "261f59239169d01b60d8b2c9e0fda2ad4192a61ae5f61baf19c4b8730096ef60",
+      "https://drmohamedhamed.com/data/l/L72.json": "6fd18fb2207cc579245338f17799ea6cf2a2e06b7a79a7a9035ef7175b99924f",
+      "https://drmohamedhamed.com/data/ls/L72.json": "4a752fee6fe91aabfd0815e6bc217a1f2b09e2ef8474404f3faaae2d71159b3b"
+    },
+    "L73": {
+      "https://drmohamedhamed.com/lesson/L73/": "4bdfdb46d34a8d4f4465c3391bd3a092a793ebb02029005be88c6b51d7a7a1ad",
+      "https://drmohamedhamed.com/data/l/L73.json": "7ea8a362b42831a0ff2dcda6613adcdae249c5b7b8d02bde4d7c405dd705d0b5",
+      "https://drmohamedhamed.com/data/ls/L73.json": "23cce5f32fcdf630403d21cc47717d0661153a37ce366a5a2f8c0cded44fef88"
+    },
+    "L74": {
+      "https://drmohamedhamed.com/lesson/L74/": "5b1b59f76447e0c175267464eaf130c925eeb0a50a5bcc3d20e4209fff145303",
+      "https://drmohamedhamed.com/data/l/L74.json": "d3cc8a8e00e5bf6bc7607cf052d389161555211ceccb5cfd500a193e9f73b579",
+      "https://drmohamedhamed.com/data/ls/L74.json": "a5c7766edf2ed683113294b69f965e29cc823ff14fc18278341f5d58819de240"
+    },
+    "L75": {
+      "https://drmohamedhamed.com/lesson/L75/": "81392b677263934a7b93a53d88004dfaab811e55ca5e16ef2bec5278fb1c195c",
+      "https://drmohamedhamed.com/data/l/L75.json": "151203b734ec43f44b971b208156f920ec5781b7624dfd3cded836e54eca808e",
+      "https://drmohamedhamed.com/data/ls/L75.json": "8932f9e66f1c735ae1a9f27c994ac80357e0ee31ca0f44c8511fbf5ca2c48970"
+    },
+    "L76": {
+      "https://drmohamedhamed.com/lesson/L76/": "cf0c7af0a9749b5408d659ba3c4fc86b0b684b86b8ed63f75cb25f52db752724",
+      "https://drmohamedhamed.com/data/l/L76.json": "e3dfab66cf96d865cf3ebeeb96fdb209f4072041e32b7c0d1c15fa94b491a420",
+      "https://drmohamedhamed.com/data/ls/L76.json": "8e4c0f72e23b0d785b4e6a743a729b4a989614a89dd96c04f6814cbb73235112"
+    },
+    "L77": {
+      "https://drmohamedhamed.com/lesson/L77/": "1e99fa5e320595b80ee76f50feb7a6b504bfabacc7342b5e6ff334eb1d1263ec",
+      "https://drmohamedhamed.com/data/l/L77.json": "deada0d230461ed200d67a52c358dcd828a3558fb7ec41237e00b8c60c30e167",
+      "https://drmohamedhamed.com/data/ls/L77.json": "6a99bf311a44d353fa240cb8c8a573145cbe702e7f3475a086006abc6acc8495"
+    },
+    "L78": {
+      "https://drmohamedhamed.com/lesson/L78/": "435366dc78483ec47b9e9a654171613a3d74d925530520328717779567ae32a0",
+      "https://drmohamedhamed.com/data/l/L78.json": "1e6072e6dd9bec3c4851f738826716cfa63f5ce9c9391bccda7a056e58b07a27",
+      "https://drmohamedhamed.com/data/ls/L78.json": "1f71a0d003d4bc974f5921ca12bea2e74df9b53f3ce4efd9beea2020bdf77a5c"
+    },
+    "L79": {
+      "https://drmohamedhamed.com/lesson/L79/": "c80c39cc6a4e56c61f80542ae563151ca4fe62d49479ad53ba437aea4be64d3d",
+      "https://drmohamedhamed.com/data/l/L79.json": "6cf4b7f4e9b38ab22857583f630fa441903e6fe7e499d6cd507c14225c920c51",
+      "https://drmohamedhamed.com/data/ls/L79.json": "21b68668e6ea5a02440ae4f7b3c1cd3c22c84d098f52c892555c469ffcf0de90"
+    },
+    "L80": {
+      "https://drmohamedhamed.com/lesson/L80/": "d29d3cb2efaed22d98ad501822d5eeda73a1ece1e69344e64060ab72535a77fb",
+      "https://drmohamedhamed.com/data/l/L80.json": "0135af11592b013d437bd71e1b990431fbf9b4b9ac6e3d41b40f2fb49169f2b4",
+      "https://drmohamedhamed.com/data/ls/L80.json": "d553d165cd52e4ca5941826d58be47ce02db0290ed9a74b651d4a811dcae321d"
+    },
+    "L82": {
+      "https://drmohamedhamed.com/lesson/L82/": "d5e055e0635054cff3a78974363d805596185bb5d2bd32ee772ec99c21436089",
+      "https://drmohamedhamed.com/data/l/L82.json": "0f4d93b20639f1120b22096b38a465072cf44b440bd2c267f4a64383d81d2498",
+      "https://drmohamedhamed.com/data/ls/L82.json": "fd1511d692f4ccdbb612b0d0e3cbb317db3352e66e32d12653f5ebf42f652cd6"
+    },
+    "L83": {
+      "https://drmohamedhamed.com/lesson/L83/": "b5f7d6f1c32c5279091e6913d102d0e91c0fd9fef4ce5888f7726e10f0317503",
+      "https://drmohamedhamed.com/data/l/L83.json": "8ab942464d35d82b3928d40ab0997c8b9e74103903b2cfc67a7c6824c7ad6123",
+      "https://drmohamedhamed.com/data/ls/L83.json": "300cdb395063ee8d93f5b968063df3b9efa004abc904e990a3f5fd6618cbc4b6"
+    },
+    "L84": {
+      "https://drmohamedhamed.com/lesson/L84/": "3cc21b919bd12c90418b470c382ae5b95942d365015524223eae87f0dc8715be",
+      "https://drmohamedhamed.com/data/l/L84.json": "1bc524fd3c26def046fd7e2ee83b00a5dba921e53e5fddbd221a9844379b4efc",
+      "https://drmohamedhamed.com/data/ls/L84.json": "bfe30029118227e8a9277e9a95b29cbce76f87fffb38fa7b3ad1f3bd53bb59cf"
+    }
+  },
+  "rows": [
+    {
+      "original_row": 726,
+      "row_id": "batch-053.md:bd021b8b4585:13",
+      "lesson": "L82",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 13–13",
+      "status": "partial",
+      "decision": "بطاقة «شروط قبول العبادة الشرعية» مخفية، لكن q تعمم الشرطين، خلاف تعداد المتن ثلاثة. يلزم تقييد البطاقة وإصلاح المرساة قبل إظهارها، لا تغيير التعداد المنطوق.",
+      "evidence_lessons": [
+        "L82"
+      ]
+    },
+    {
+      "original_row": 728,
+      "row_id": "batch-053.md:bd021b8b4585:15",
+      "lesson": "L82",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "ثبت «مليون ومئتا ألف» لكل واحدة في سياق الزوجات في L82 وL84. «ألفي ألف ومئتي ألف» في L82 عن أصل الدين، لا نصيب الزوجة. البخاري 3129.",
+      "evidence_lessons": [
+        "L82"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3129"
+      ]
+    },
+    {
+      "original_row": 731,
+      "row_id": "batch-053.md:bd021b8b4585:20",
+      "lesson": "L83",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 20–20",
+      "status": "partial",
+      "decision": "جملة «كما لو كان قائمًا» متصلة في sec.4.1 والمذكرة انتقلت للحاشية؛ العلامة 11 ما زالت بين «كان» و«قائمًا» في الصفحة. المطلوب موضع علامة، لا استبدال ألفاظ.",
+      "evidence_lessons": [
+        "L83"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/nasai:1784"
+      ]
+    },
+    {
+      "original_row": 732,
+      "row_id": "batch-053.md:bd021b8b4585:21",
+      "lesson": "L83",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 21–22",
+      "status": "partial",
+      "decision": "بطاقة المعية موجودة hidden بمرساة «إن العبادة تشمل الحياة كلها» من المتن المحلي؛ الفائدة 3484 لا تظهر في fw الحالية. لا إعادة إظهار قبل ربطها.",
+      "evidence_lessons": [
+        "L83"
+      ]
+    },
+    {
+      "original_row": 733,
+      "row_id": "batch-053.md:bd021b8b4585:24",
+      "lesson": "L84",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 24–24",
+      "status": "closed_no_new_edit",
+      "decision": "النفي مرتان في متن الصفحة وsec.6.1: «ولا تعن علي، وانصرني ولا تنصر علي»، ومذكرة أبي داود 1510 منفصلة. لا تصحيح جديد.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1510"
+      ]
+    },
+    {
+      "original_row": 736,
+      "row_id": "batch-053.md:bd021b8b4585:27",
+      "lesson": "L84",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-053.md، أسطر 27–29",
+      "status": "listening",
+      "decision": "«نريد محمدا ﷺ النوم لو قال» ظاهرة في المتن والبيانات؛ يُسمع المثال كاملًا لفصل كلام حذيفة عن المثال الافتراضي، دون تخمين اللفظ.",
+      "evidence_lessons": [
+        "L84"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1787"
+      ]
+    },
+    {
+      "original_row": 737,
+      "row_id": "batch-054.md:c258bd27cded:1/P3-3",
+      "lesson": "L78 / L79",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 3–3",
+      "status": "partial",
+      "decision": "ملخص للصفين 742 و747: شظية L78 غير موجودة في الفائدة الحالية؛ مطلع حديث L79 ما زال مبتورًا. لا ينتج اقتراحًا مستقلًا.",
+      "evidence_lessons": [
+        "L78",
+        "L79"
+      ]
+    },
+    {
+      "original_row": 738,
+      "row_id": "batch-054.md:c258bd27cded:6",
+      "lesson": "L77",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "العزو المطابق لحديث المكفرات يقطع العبارة في sec.0.1 والصفحة، والرقم 1779 مستخدم أيضًا لحاشية حديث قيام رمضان. اقتراح موضعي لوصل العبارة وتعيين مرجعها بحسب ترقيم عبد الباقي؛ تبقى الحاشية الأخرى مستقلة.",
+      "evidence_lessons": [
+        "L77"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:233c"
+      ],
+      "proposals": [
+        {
+          "scope": "L77:sec[0][1] — عزو مطبوع داخل الفقرة الأولى",
+          "before": "مكفِّرات لما (رواه مسلم (1779)) بينهن إذا اجتُنبت الكبائر",
+          "after": "مكفِّرات لما بينهن إذا اجتُنبت الكبائر (رواه مسلم 233 بمعناه).",
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 740,
+      "row_id": "batch-054.md:c258bd27cded:8",
+      "lesson": "L77",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 8–8",
+      "status": "listening",
+      "decision": "الفقرة تجمع بين «صبح اليوم الحادي والعشرين» و«صبح فجر اليوم العشرين». اختلاف ابتداء الاعتكاف ودخول المعتكف لا يحسم أي لفظ نطق به الشيخ. مقابلة الصوت للوقت المنسوب لكل قول.",
+      "evidence_lessons": [
+        "L77"
+      ]
+    },
+    {
+      "original_row": 741,
+      "row_id": "batch-054.md:c258bd27cded:9",
+      "lesson": "L77",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 9–10",
+      "status": "partial",
+      "decision": "بطاقة «تحصيل التقوى بمناسك الحج» hidden ومرساتها من لعب الحبشة. صفحة الدرس لا تعرضها، لكن الخلل باق في البيانات والنص المصدر في fw. فصل مادة الشكر عن المتن لا يعالج مرساة الحج.",
+      "evidence_lessons": [
+        "L77"
+      ]
+    },
+    {
+      "original_row": 742,
+      "row_id": "batch-054.md:c258bd27cded:12",
+      "lesson": "L78",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 12–12",
+      "status": "partial",
+      "decision": "الآية المقحمة زالت من الفائدة 265؛ fw يبدأ «وأن تُرزق بأولاد صالحين مباركين» بلا شظية هود. مرساة الفائدة ما زالت تحت بطاقة «معصية الله نسيان للنفس» وبدايتها بعد مثال الزوج الصالح.",
+      "evidence_lessons": [
+        "L78"
+      ]
+    },
+    {
+      "original_row": 743,
+      "row_id": "batch-054.md:c258bd27cded:13",
+      "lesson": "L78",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 13–13",
+      "status": "open",
+      "decision": "عرض البقرة: 200–202 ما زال مباشرة بعد «فأنت إذا قلت»، وشرح حسنة الدنيا يأتي بعده. فصل الاستشهاد بالسياق عن الدعاء المطلوب؛ لا حذف كلام قبل مقابلة المصدر.",
+      "evidence_lessons": [
+        "L78"
+      ]
+    },
+    {
+      "original_row": 744,
+      "row_id": "batch-054.md:c258bd27cded:14",
+      "lesson": "L78",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 14–14",
+      "status": "listening",
+      "decision": "«الكاف بمعنى التعليم» باقية وبعدها «لأن الله هدانا». السياق يرجح التعليل لكنه لا يثبت المنطوق، فلا يُستبدل لمجرد الترجيح.",
+      "evidence_lessons": [
+        "L78"
+      ]
+    },
+    {
+      "original_row": 745,
+      "row_id": "batch-054.md:c258bd27cded:15",
+      "lesson": "L78",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 15–16",
+      "status": "partial",
+      "decision": "بطاقتا نسيان النفس ومقاصد إنزال القرآن hidden بمرساتين عن أولاد صالحين وفوات الحج، وبطاقة «مالك يوم الدين» غير ظاهرة بهذا الاسم. لا تعديل للمتن؛ ربط البطاقتين باق.",
+      "evidence_lessons": [
+        "L78"
+      ]
+    },
+    {
+      "original_row": 747,
+      "row_id": "batch-054.md:c258bd27cded:19",
+      "lesson": "L79",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 19–19",
+      "status": "listening",
+      "decision": "ما زال «عليكم حدي فيقولون له» بعد البقرة: 44 في المتن وsec.7.1. البخاري 3267 يثبت أصل المشهد، لا الجزء الذي قاله الشيخ قبل السؤال.",
+      "evidence_lessons": [
+        "L79"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3267"
+      ]
+    },
+    {
+      "original_row": 752,
+      "row_id": "batch-054.md:c258bd27cded:26",
+      "lesson": "L80",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 26–26",
+      "status": "partial",
+      "decision": "اختفت آيات المناسك من الدعاء وعاد «اللهم آتنا في الدنيا حسنة» في المتن، لكن «وقنا عذاب النار» معادة خارج الموضع الموثق؛ لا نحذف تكرار دعاء شفهي بلا سماع.",
+      "evidence_lessons": [
+        "L80"
+      ]
+    },
+    {
+      "original_row": 753,
+      "row_id": "batch-054.md:c258bd27cded:27",
+      "lesson": "L80",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-054.md، أسطر 27–29",
+      "status": "partial",
+      "decision": "بطاقتا العبودية والمحبة hidden، لكن مرساتاهما في نص البر والشهوة المحلي. الإخفاء ليس إصلاحًا لربط الموضع.",
+      "evidence_lessons": [
+        "L80"
+      ]
+    },
+    {
+      "original_row": 754,
+      "row_id": "batch-055.md:d762a394d922:1/P3-3",
+      "lesson": "L76",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 3–3",
+      "status": "partial",
+      "decision": "ملخص تابع لـ768 وموضع السحور في L74. نسبة الجمع بين القضاء والفدية باقية؛ لا شاهد للبقرة: 203 في متن L74 الحالي. لا اقتراح من الملخص.",
+      "evidence_lessons": [
+        "L76"
+      ]
+    },
+    {
+      "original_row": 755,
+      "row_id": "batch-055.md:d762a394d922:6",
+      "lesson": "L73",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "الاقتباس الأول أغلق بعد «وشرابه» ووضع العزو بعده، لكن «في» زائدة في الاقتباس المعزو للبخاري، و«واللفظ له» بعد أبي داود تحتاج فصل الطريقين لا تعديل شرح الشيخ. الاقتراح النصي لهذا الاقتباس الأول فقط.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6057",
+        "https://sunnah.com/abudawud:2362"
+      ],
+      "proposals": [
+        {
+          "scope": "L73:sec[0][1] — الاقتباس الأول فقط دون شرح كلمة يدع",
+          "before": "«من لم يدع قول الزور والعمل به والجهل فليس لله حاجة في أن يدع طعامه وشرابه» (رواه البخاري 6057)",
+          "after": "«من لم يدع قول الزور والعمل به والجهل فليس لله حاجة أن يدع طعامه وشرابه» (رواه البخاري 6057)",
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 756,
+      "row_id": "batch-055.md:d762a394d922:7",
+      "lesson": "L73",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 7–7",
+      "status": "partial",
+      "decision": "فائدة fw تذكر أن الحجامة لا تفسد الصوم بلا الشرط الملتبس، وبطاقة «حكم الحجامة للصائم شرعا» مخفية؛ يلزم فصل سبب الاحتياط عن حكم الصحة في نص البطاقة قبل إظهارها.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "proposals": [
+        {
+          "scope": "L73:cards[1][q] — مضمون البطاقة المخفية فقط، لا إعادة إظهارها",
+          "before": "ذهب جمهور الفقهاء والمحققين إلى أن الحجامة لا تفطر الصائم ولا تفسد صومه ما لم تضعفه؛ محتجين بما ثبت في الصحيح أن النبي ﷺ احتجم وهو صائم، مع استحباب تجنبها إن كانت تورث الإرهاق والمشقة.",
+          "after": "ذهب جمهور الفقهاء والمحققين إلى أن الحجامة لا تفطر الصائم ولا تفسد صومه؛ محتجين بما ثبت في الصحيح أن النبي ﷺ احتجم وهو صائم، مع استحباب تجنبها إن كانت تورث الإرهاق والمشقة.",
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 757,
+      "row_id": "batch-055.md:d762a394d922:8",
+      "lesson": "L73",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 8–8",
+      "status": "closed_no_new_edit",
+      "decision": "متن L73 الحالي يقول «إِنَّمَا هذا يخرج، ولا يولج» ويشرح الفرق مباشرة. لا تصحيح جديد.",
+      "evidence_lessons": [
+        "L73"
+      ]
+    },
+    {
+      "original_row": 758,
+      "row_id": "batch-055.md:d762a394d922:9",
+      "lesson": "L73",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 9–10",
+      "status": "open",
+      "decision": "المتن يفرّق لفظ الإحرام عن الجمع بين الإحرام والصيام، لكن لا يظهر في notes رقم مسلم 1202 أو البخاري 1938. اقتراح إحالة لا استبدال متن.",
+      "evidence_lessons": [
+        "L73"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1202",
+        "https://sunnah.com/bukhari:1938"
+      ]
+    },
+    {
+      "original_row": 761,
+      "row_id": "batch-055.md:d762a394d922:14",
+      "lesson": "L74",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 14–14",
+      "status": "listening",
+      "decision": "بقي البتر «وأيكم أراد أن يواصل فإذا قالوا يجوز إلى» في sec.5.1، ثم بيّن الشرح منتهى الوصال إلى السحر. البخاري 1967، لا يُلحق نص الرواية بتفريغ الشرح بلا سماع.",
+      "evidence_lessons": [
+        "L74"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1967"
+      ]
+    },
+    {
+      "original_row": 762,
+      "row_id": "batch-055.md:d762a394d922:15",
+      "lesson": "L74",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 15–16",
+      "status": "closed_no_new_edit",
+      "decision": "انتهى الاقتباس بعد «نعم سحور المؤمن التمر»، و«أقول له ولو جرعت» في شرح خارج الاقتباس في الصفحة والبيانات.",
+      "evidence_lessons": [
+        "L74"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:2345"
+      ]
+    },
+    {
+      "original_row": 763,
+      "row_id": "batch-055.md:d762a394d922:18",
+      "lesson": "L75",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 18–18",
+      "status": "listening",
+      "decision": "المتن لا يزال يقول «أباها مات. وعليه صيام نذر»؛ وصف الطريق المقصود يحتاج مقابلة التسجيل ومصدر الرواية، لا تغيير جنس المسؤول عنه من التشابه بين الطرق.",
+      "evidence_lessons": [
+        "L75"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1148d"
+      ]
+    },
+    {
+      "original_row": 766,
+      "row_id": "batch-055.md:d762a394d922:21",
+      "lesson": "L75",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 21–21",
+      "status": "partial",
+      "decision": "الاقتباس في q يكتمل بختام الأحقاف: 25، لا ينتهي عند «كَذَ»؛ البطاقة ما زالت hidden ومرساتها من حديث التقرب لا متن الآية. الفائدة 8972 لا تظهر في fw الحالية.",
+      "evidence_lessons": [
+        "L75"
+      ]
+    },
+    {
+      "original_row": 767,
+      "row_id": "batch-055.md:d762a394d922:22",
+      "lesson": "L75",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 22–23",
+      "status": "partial",
+      "decision": "لا ظهور للبطاقة، ولفظ «أولئك العصاة» باقٍ في q لبطاقة فقه صيام السفر المخفية بمرساة عن تفاوت الصلاح. الربط لم يُصلح.",
+      "evidence_lessons": [
+        "L75"
+      ]
+    },
+    {
+      "original_row": 768,
+      "row_id": "batch-055.md:d762a394d922:25",
+      "lesson": "L76",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 25–25",
+      "status": "listening",
+      "decision": "نسبة «عليهما القضاء والفدية معا» لأبي حنيفة باقية؛ اختلافها عن نص المبسوط قرينة للتحقق، وليس توثيقًا للفظ الشيخ. مراجعة الصوت وتمييز تحرير النسبة عن إبدال كلامه.",
+      "evidence_lessons": [
+        "L76"
+      ]
+    },
+    {
+      "original_row": 770,
+      "row_id": "batch-055.md:d762a394d922:27",
+      "lesson": "L76",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-055.md، أسطر 27–27",
+      "status": "listening",
+      "decision": "«لا يعيد إلا إذا كان الفطر لعذر» باقية بعد «وجب عليه أن يستأنف». الوقف على «لا» أو وصلها يبدّل المعنى؛ يحتاج السماع.",
+      "evidence_lessons": [
+        "L76"
+      ]
+    },
+    {
+      "original_row": 775,
+      "row_id": "batch-056.md:8141d4805344:8",
+      "lesson": "L69",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 8–8",
+      "status": "partial",
+      "decision": "بطاقتا تفسير الروايات وتجرد المحدّثين hidden في درس النية، ومرساتاهما من احتساب الأجر ومحل النية. لا تعديل على متن درس النية.",
+      "evidence_lessons": [
+        "L69"
+      ]
+    },
+    {
+      "original_row": 776,
+      "row_id": "batch-056.md:8141d4805344:9",
+      "lesson": "L69",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 9–10",
+      "status": "open",
+      "decision": "حديث «فإني إذا صائم» مثبت في عنوان الدرس والمتن، ولم يظهر في notes كمدخل مستقل يربط الموضعين. المطلوب فهرسة الشاهد لا تغيير نص.",
+      "evidence_lessons": [
+        "L69"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1154b"
+      ]
+    },
+    {
+      "original_row": 780,
+      "row_id": "batch-056.md:8141d4805344:15",
+      "lesson": "L70",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 15–16",
+      "status": "partial",
+      "decision": "البطاقات الخمس محل البلاغ hidden جميعًا، وفائدة 3583 موجودة في fw عن المباعدة سبعين خريفًا. إظهار الفائدة الصحيحة وإصلاح المراسي عمليتان منفصلتان.",
+      "evidence_lessons": [
+        "L70"
+      ]
+    },
+    {
+      "original_row": 783,
+      "row_id": "batch-056.md:8141d4805344:20",
+      "lesson": "L71",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 20–20",
+      "status": "closed_no_new_edit",
+      "decision": "لا وسم للبقرة: 21 أو نفس النداء في سياق المثال الافتراضي في sec.6.1 الحالي؛ لا تعديل جديد.",
+      "evidence_lessons": [
+        "L71"
+      ]
+    },
+    {
+      "original_row": 784,
+      "row_id": "batch-056.md:8141d4805344:21",
+      "lesson": "L71",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 21–22",
+      "status": "open",
+      "decision": "أمر بلال مكرر والاقتباس مستمر إلى التخريج في sec.6.1، مع تصريح المتن بترجيح الإرسال. تثبيت نهاية النقل وفصل تعليق المصدر والمقتطف، بلا حذف تكرار منطوق.",
+      "evidence_lessons": [
+        "L71"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:2340",
+        "https://sunnah.com/abudawud:2342"
+      ]
+    },
+    {
+      "original_row": 786,
+      "row_id": "batch-056.md:8141d4805344:25",
+      "lesson": "L72",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 25–25",
+      "status": "closed_no_new_edit",
+      "decision": "المتن متصل «وليقف بين يدي الله في صورة حسنة»، والفائدة 239 الحالية لا تعرض الآية المقحمة.",
+      "evidence_lessons": [
+        "L72"
+      ]
+    },
+    {
+      "original_row": 788,
+      "row_id": "batch-056.md:8141d4805344:27",
+      "lesson": "L72",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-056.md، أسطر 27–29",
+      "status": "partial",
+      "decision": "ورد التاسع والعشرون في التعداد العام، وبطاقة الأوتار لا تحصر التحري في السابع. في سرد أمثلة التنقّل بقي ذكر الثالث والخامس والسابع. لا يُضاف لفظ للشيخ؛ يمكن بيان أن الأمثلة ليست حصرًا في وصف القسم.",
+      "evidence_lessons": [
+        "L72"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2017"
+      ]
+    },
+    {
+      "original_row": 790,
+      "row_id": "batch-057.md:d840b4c169aa:6",
+      "lesson": "L65",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 6–6",
+      "status": "closed_no_new_edit",
+      "decision": "الشهادة في الموضع الأول متصلة، والعلامة 2 بعد نهاية الأركان؛ الحاشية تحدد مسلم 8 بترقيم عبد الباقي و93 بترقيم الشاملة وتصرح بأنه حديث عمر. لا تبديل آلي للأرقام.",
+      "evidence_lessons": [
+        "L65"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 791,
+      "row_id": "batch-057.md:d840b4c169aa:7",
+      "lesson": "L65",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 7–7",
+      "status": "listening",
+      "decision": "الأمثلة لا تبيّن في النص اختلاف النطق الذي يشرحه الكلام، ولا يجوز توليد ضبط المثال المرفوض من التخمين.",
+      "evidence_lessons": [
+        "L65"
+      ]
+    },
+    {
+      "original_row": 792,
+      "row_id": "batch-057.md:d840b4c169aa:8",
+      "lesson": "L65",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 8–8",
+      "status": "partial",
+      "decision": "سؤال «فإذا فعلت هذا فأنا مسلم» متصل، وحده مغلق قبل العزو في sec.6.1. ما زالت الإعادة بجوار «نعم» والانتقال إلى شرح العمرة تحتاج ضبط حدود نقل بالسماع.",
+      "evidence_lessons": [
+        "L65"
+      ]
+    },
+    {
+      "original_row": 793,
+      "row_id": "batch-057.md:d840b4c169aa:9",
+      "lesson": "L65",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 9–10",
+      "status": "partial",
+      "decision": "فائدة إقامة الصلاة 216 في fw ومرساة الصلاة موجودة في البيانات، وبطاقة حفظ السنة ما زالت hidden بمرساة في تعريف الصيام. لا تغيير في المتن.",
+      "evidence_lessons": [
+        "L65"
+      ]
+    },
+    {
+      "original_row": 795,
+      "row_id": "batch-057.md:d840b4c169aa:13",
+      "lesson": "L66",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 13–13",
+      "status": "open",
+      "decision": "«إذن الرسول ﷺ أذن في كتابة السنة» تأتي عقب النهي بلا فصل بيّن في sec.3.1؛ السياق اللاحق يذكر الشاهد المستقل. المطلوب فصل تحريري لا تغيير لفظ «أذن».",
+      "evidence_lessons": [
+        "L66"
+      ]
+    },
+    {
+      "original_row": 796,
+      "row_id": "batch-057.md:d840b4c169aa:14",
+      "lesson": "L66",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 14–14",
+      "status": "partial",
+      "decision": "الحاشيتان موجودتان الآن، وحاشية 2 تُعرّف «اكتبوا لأبي شاه» برقم مسلم 1355 مع البخاري وأبي داود؛ الرابط المباشر للرواية ليس جزءًا من المشهد المثبت. لا تغيير في كلام الشيخ.",
+      "evidence_lessons": [
+        "L66"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1355a"
+      ]
+    },
+    {
+      "original_row": 797,
+      "row_id": "batch-057.md:d840b4c169aa:15",
+      "lesson": "L66",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 15–16",
+      "status": "partial",
+      "decision": "بطاقة اشتراط نية التعبد بالصيام مخفية في L66، ومرساة قسمها عن تبويب صحيح مسلم؛ لم يُصلح وجه الربط.",
+      "evidence_lessons": [
+        "L66"
+      ]
+    },
+    {
+      "original_row": 799,
+      "row_id": "batch-057.md:d840b4c169aa:19",
+      "lesson": "L67",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 19–19",
+      "status": "open",
+      "decision": "«أي: وإن» يليها جزء كبير من هود: 3 داخل قوس جديد. يُفصل شرح حذف التاء عن إعادة الشاهد بعد التحقق من حدود الكلام.",
+      "evidence_lessons": [
+        "L67"
+      ]
+    },
+    {
+      "original_row": 801,
+      "row_id": "batch-057.md:d840b4c169aa:21",
+      "lesson": "L67",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 21–22",
+      "status": "partial",
+      "decision": "بطاقة فضل عرفة مخفية؛ قيد «لغير الحاج» صار صريحًا فيها، وقيد الصغائر غير ظاهر مع تقرير تكفير ذنوب السنتين. لا تعدُّ معالجة قيد واحد حسمًا.",
+      "evidence_lessons": [
+        "L67"
+      ]
+    },
+    {
+      "original_row": 802,
+      "row_id": "batch-057.md:d840b4c169aa:24",
+      "lesson": "L68",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 24–24",
+      "status": "partial",
+      "decision": "بطاقة «اقتران النية بأول العمل» hidden وتقول «لا يجوز أن تتأخر النية» بلا تقييد. المرجع في بطاقة مستقلة يجب أن يميز صيام الفرض من التطوع بدل تغيير النص المنطوق.",
+      "evidence_lessons": [
+        "L68"
+      ]
+    },
+    {
+      "original_row": 803,
+      "row_id": "batch-057.md:d840b4c169aa:25",
+      "lesson": "L68",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 25–25",
+      "status": "closed_no_new_edit",
+      "decision": "«إنهما يوما عيد للمشركين» مطبوعة بالمثنى في المتن والبيانات. لا تصحيح جديد.",
+      "evidence_lessons": [
+        "L68"
+      ]
+    },
+    {
+      "original_row": 804,
+      "row_id": "batch-057.md:d840b4c169aa:26",
+      "lesson": "L68",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 26–26",
+      "status": "partial",
+      "decision": "الشرح «يعني: كلت وضعفت» الآن خارج القوس، لكن بدايته «له الم أخبر» باقية. موضع البداية للسماع قبل تغيير صياغة الحوار.",
+      "evidence_lessons": [
+        "L68"
+      ]
+    },
+    {
+      "original_row": 805,
+      "row_id": "batch-057.md:d840b4c169aa:27",
+      "lesson": "L68",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-057.md، أسطر 27–29",
+      "status": "open",
+      "decision": "حديثا الدهر مثبتان في المتن، لكن نصوص notes لا تسجل اللفظين في قيدين مستقلين. المطلوب فهرسة لا تغيير متن.",
+      "evidence_lessons": [
+        "L68"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1977",
+        "https://sunnah.com/muslim:1162"
+      ]
+    },
+    {
+      "original_row": 807,
+      "row_id": "batch-058.md:0e45308445bc:6",
+      "lesson": "L61",
+      "original_location": "",
+      "report": "الأصول-الخاصة/batch-058.md، أسطر 6–6",
+      "status": "partial",
+      "decision": "خاتمة «إن تمسك بما أُمر به دخل الجنة» استعيدت في الاقتباس، لكن «أن ابن أبيديث أبي أيوب» باقية بعده. هذا الباقي للسماع، لا إكمال اصطناعي.",
+      "evidence_lessons": [
+        "L61"
+      ]
+    }
+  ]
+}

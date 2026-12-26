@@ -1,0 +1,398 @@
+{
+  "round": "pending-review",
+  "batch": 40,
+  "base_review_head": "0066d33bc45fcf92622458e44a8e59ff067d10fe",
+  "observed_utc": "2026-12-15T23:13:09.730215+00:00",
+  "first_original_row": 1603,
+  "last_original_row": 1623,
+  "reviewed": 18,
+  "closed": 13,
+  "partial": 4,
+  "listening": 0,
+  "non_executable_context": 1,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 1624,
+  "evidence_by_lesson": {
+    "L130": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L130/",
+        "sha256": "a775a448d30f28b20441368bc4d982453637ae56effdd9572429325057a17c59"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L130.json",
+        "sha256": "74f1a0ebe84898634236097d1ad49f396b3573b04bd649f033a4d61bede11f22"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L130.json",
+        "sha256": "71ea605b2f2616e647b268a31298e9c28da5ee05cbb44c1afc09f5c0d670af26"
+      }
+    },
+    "L131": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L131/",
+        "sha256": "bdfc6bedabffe74382cb710c8ee369b08db562a63772a911db03ffb7cfb76d4a"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L131.json",
+        "sha256": "6d45c09b3c300b516d3a6c328b32d5907dd1c535d4f52a89a996bd7816e017cf"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L131.json",
+        "sha256": "c388f9f325977d2ee2ec03ce83b313d1d53472bf73a0cd8278f95b1b43d4af67"
+      }
+    },
+    "L132": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L132/",
+        "sha256": "a132512b12883928b20ed1c26684c14b8c3a1da266c89869141c36e39921e6c7"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L132.json",
+        "sha256": "2b04e457c7de6fb914d00e05d3e498d34fd62e39cf87601418e63cdbb1a3281a"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L132.json",
+        "sha256": "aa453dc543a7d9947a928782fea50576e2858b5e86a8c709c903520eca011a76"
+      }
+    },
+    "L133": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L133/",
+        "sha256": "2ec44a6784ed4e3933cb5134941d2f536c0eafd4aa1ff101525812ad20b35221"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L133.json",
+        "sha256": "7b50948fe09639496081e13751735f8641a12ec637eea7e3d51b47963e272a84"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L133.json",
+        "sha256": "2e63ec4e0f91815fc7372eb6304982a5b59ef662a35d877dcb05d79f894b1b68"
+      }
+    },
+    "L134": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L134/",
+        "sha256": "b4ecf31e19ca94f14f339c1e3727c348472adbe56d842a502782b57f11dabf24"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L134.json",
+        "sha256": "8e51bd3aec043e5c83f6af9c30c6e90228882c9db867eceae8e53d463d8dca17"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L134.json",
+        "sha256": "af39e65eba9948f0beac1147787cede1ce614f2d6cbac1a15630dba04f325457"
+      }
+    },
+    "L136": {
+      "lesson": {
+        "url": "https://drmohamedhamed.com/lesson/L136/",
+        "sha256": "7f11d94039310aa37dbb671365ab79595c488323c3f44f6a3d4afc6911a2bcf9"
+      },
+      "l": {
+        "url": "https://drmohamedhamed.com/data/l/L136.json",
+        "sha256": "2090dc1ed02fcf4ffa3cdbf16de39d861b0593fbad7a399e214485cac20516e3"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L136.json",
+        "sha256": "1292ab88bd02aea787b08d05278d2f53c07a37add4fcac26727bc70cb6444844"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1603,
+      "row_id": "batch-108.md:3cbb589f04b5:12",
+      "lesson": "L130",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س69](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L69) بعد «فقال الله سبحانه لنبيه» تظهر [المنافقون: 8](https://quran.com/63/8) كاملة، ثم «من بعده» ثم شاهد التواضع المقصود من [الحجر: 88](https://quran.com/15/88). الشاهد الصحيح موجود بالفعل وحاشيته [4] في موضعه.",
+      "status": "partial",
+      "decision": "الآية الدخيلة (المنافقون 8) ثابتة في sec[1] والمتن، قبل «من بعده»، بينما شاهد الحجر 88 حاضر بحاشية 4. تُعزل الآية عن الشاهد المقصود؛ يبقى وصل كلام الشيخ حولها للسماع ولا تُحذف «من بعده» بالتخمين.",
+      "comparison_refs": [
+        "https://quran.com/63/8",
+        "https://quran.com/15/88"
+      ],
+      "evidence_lessons": [
+        "L130"
+      ]
+    },
+    {
+      "original_row": 1604,
+      "row_id": "batch-108.md:3cbb589f04b5:13",
+      "lesson": "L130",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س78](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L78) في قصة أويس، [مسلم 2542a](https://sunnah.com/muslim:2542a) يقول «فليستغفر لكم»: أي اطلبوا من أويس أن يستغفر **لكم**. يُفصل تعليق «في الأصل» عن كلام الدرس ويُضبط الاقتباس نفسه.",
+      "status": "partial",
+      "decision": "متن قصة أويس يعرض «فليستغفر له»، ثم يدرج «في الأصل» واللفظ الصحيح «فليستغفر لكم» في السطر نفسه. يُنقل تعليق المحرر إلى حاشية مسندة لمسلم 2542a (6490 في ترقيم الموقع)، مع توضيح أن أويسًا هو المستغفِر؛ لا يُبدل المنطوق إلا بدليل.",
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2542a"
+      ],
+      "evidence_lessons": [
+        "L130"
+      ]
+    },
+    {
+      "original_row": 1605,
+      "row_id": "batch-108.md:3cbb589f04b5:14",
+      "lesson": "L130",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L80) رقم [الترمذي 1900](https://sunnah.com/tirmidhi:1900) ملحق بـ«رغم أنف امرئ»، مع أنه يخص الحديث السابق «الوالد أوسط أبواب الجنة». حديث «رغم أنف» ثابت في [مسلم 2551a](https://sunnah.com/muslim:2551a)، وفيه قيد **«عند الكبر»** الغائب من المتن.",
+      "status": "structural",
+      "decision": "الترمذي 1900 ملصق في الصفحة بحديث «رغم أنف امرئ»، وهو للحديث السابق «الوالد أوسط أبواب الجنة». افصل عزوي الحديثين، وأثبت صيغة مسلم وقيد «عند الكبر» في الحاشية لا بالإدراج في كلام الشيخ.",
+      "comparison_refs": [
+        "https://dorar.net/h/vC2dfFAd?osoul=1",
+        "https://sunnah.com/muslim:2551a"
+      ],
+      "evidence_lessons": [
+        "L130"
+      ]
+    },
+    {
+      "original_row": 1606,
+      "row_id": "batch-108.md:3cbb589f04b5:15",
+      "lesson": "L130",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س81](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L81) و[س83](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L83) «صغيرًا» خارج علامتي الاقتباس في المرتين، مع أنها من [الإسراء: 24](https://quran.com/17/24). الاقتباس الكامل صحيح في [س80](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L80). وفي [س82](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L130/index.html#L82) عنوان «شرط بر الكبر» أقوى من الشرح نفسه اللي يقول «غالبًا».",
+      "status": "closed_new_confirmed",
+      "decision": "موضعا «صغيرًا» خارج القوس ثابتان في المتن؛ يُوصل كل منهما باقتباسه دون لمس شرح «كنت صغيرًا». العنوان التحريري sec[6][0] يوهم اشتراطًا مطلقًا بينما المتن يقيّد النتيجة بالغالب؛ يصحح العنوان وحده بالزوج أدناه.",
+      "comparison_refs": [
+        "https://quran.com/17/24"
+      ],
+      "evidence_lessons": [
+        "L130"
+      ],
+      "proposals": [
+        {
+          "scope": "L130 sec[6][0] عنوان القسم فقط",
+          "before": "التربية في الصغر شرط بر الكبر",
+          "after": "أثر التربية في الصغر في برّ الأولاد عند الكبر",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1607,
+      "row_id": "batch-108.md:3cbb589f04b5:18",
+      "lesson": "L131",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س63](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L131/index.html#L63) الحاشية تقول إن [الدارمي 3358](<https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=9&amp;mainId=107713&amp;utm_source=chatgpt.com>) يرويه «بلفظ الدرس نفسه»، لكن المصدر يبدأ «إن هذا القرآن مأدبة الله»، والمتن يبدأ «القرآن مأدبة الله». النسبة لابن مسعود سليمة هنا؛ دعوى التطابق الحرفي هي الخطأ.",
+      "status": "closed_new_confirmed",
+      "decision": "الحاشية الظاهرة 3 وnotes[2][0] تدعي التطابق. الدارمي يصدّر الأثر بـ«إن هذا»، بخلاف التفريغ هنا؛ يُغيّر وصف التطابق في الحاشية فقط ويُحفظ الوقف على ابن مسعود.",
+      "comparison_refs": [
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=9&mainId=107713"
+      ],
+      "evidence_lessons": [
+        "L131"
+      ],
+      "proposals": [
+        {
+          "scope": "L131 notes[2][0] / الحاشية 3، جملة التخريج فقط",
+          "before": "تخريجه: الدارمي 3358 موقوفًا على ابن مسعود بلفظ الدرس نفسه، وعبد الرزاق 6017 بنحوه.",
+          "after": "تخريجه: الدارمي 3358 موقوفًا على ابن مسعود بنحوه، وعبد الرزاق 6017 بنحوه.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1608,
+      "row_id": "batch-108.md:3cbb589f04b5:19",
+      "lesson": "L131",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س65](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L131/index.html#L65) حاشية الجملة تجمع القاعدة الفقهية بسياق قصة أبي بكر، بينما عزو القصة منفصل في [س68](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L131/index.html#L68) بلا إشارة بجوارها. المقابلة نفسها سليمة: «فيتقصف» في [البخاري 2297](https://sunnah.com/bukhari:2297)، و«فيقف» في [البخاري 476](https://sunnah.com/bukhari:476). لا تُستبدل إحداهما بالأخرى.",
+      "status": "structural",
+      "decision": "الحاشية 6 الآن للقاعدة وحدها؛ المقابلة بين «فيتقصف» و«فيقف» مستقلة في هامش نهاية المتن. المتبقي ربط هامش القصة بموضع احتشاد نساء المشركين وأبنائهم؛ لا توحيد ألفاظ الروايات.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2297",
+        "https://sunnah.com/bukhari:476"
+      ],
+      "evidence_lessons": [
+        "L131"
+      ]
+    },
+    {
+      "original_row": 1609,
+      "row_id": "batch-108.md:3cbb589f04b5:20",
+      "lesson": "L131",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. المقتطف **467** يبدأ «صحيح القرآن الكريم مأدبة الله»؛ «صحيح» تعقيب على الأثر السابق، وليس جزءًا من العبارة المستقلة. والمقتطف **468** يقف عند «منعُه عطاء» ويحذف المثال الذي يبيّن المقصود في [س64](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L131/index.html#L64). [ملف المقتطفات](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L131.json)",
+      "status": "structural",
+      "decision": "467 يبدأ بـ«صحيح» وهي تعقيب سبقه الأثر؛ يبدأ المقتطف المستقل بعد التعقيب من جملة «القرآن الكريم مأدبة الله» أو يضم ما قبله. و468 يستكمل من متن الدرس بعد «منعه عطاء» إلى تمام مثال المنع من بعض الطاعات والخير البديل، لا يُغيّر الأصل.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L131"
+      ]
+    },
+    {
+      "original_row": 1610,
+      "row_id": "batch-108.md:3cbb589f04b5:21",
+      "lesson": "L131",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [ملف الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L131.json) يحفظ ثلاث بطاقات مخفية: اختصار الجلالين، وقيام الثوري، ونعيم الجنة. ولا واحدة تقابل متن المقدمة؛ الأولى موضوعها في L132. ده خلل في الربط داخل البيانات، مش بطاقات ظاهرة للقارئ.",
+      "status": "disposition",
+      "decision": "البطاقات الثلاث موجودة ومخفية؛ لا تُظهرها على مرساة L131. تُراجع إسناداتها مستقلًا؛ ارتباط موضوع الجلالين بـL132 لا يثبت أن نص البطاقة مقتبس حرفيًا أو أن مرساتها البديلة صحيحة.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L131"
+      ]
+    },
+    {
+      "original_row": 1611,
+      "row_id": "batch-108.md:3cbb589f04b5:24",
+      "lesson": "L132",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [س124](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L132/index.html#L124) في أبيات السيوطي «لما أدّيت مع عجزي وضع في». في [خاتمة السيوطي](<https://ablibrary.net/book_content/b/6036/398?lang=ar&amp;utm_source=chatgpt.com>): «لما أبديت مع عجزي وضعفي». نفس الخاتمة تميّز تاريخ الفراغ من التأليف عن التبييض؛ ما يتجمعوش تحت تاريخ واحد.",
+      "status": "closed_new_confirmed",
+      "decision": "الشطر المصحَّف ظاهر في sec[7][1] والمتن. التصويب نقل موثق من أصل خاتمة السيوطي، لا دعوى سماع. وهما تاريخان منفصلان إن أُدرجا في التعريف: التأليف 10 شوال 870 والتبييض 6 صفر 871؛ لا تُضاف التواريخ إلى التفريغ.",
+      "comparison_refs": [
+        "https://ablibrary.net/book_content/b/6036/398?lang=ar"
+      ],
+      "evidence_lessons": [
+        "L132"
+      ],
+      "proposals": [
+        {
+          "scope": "L132 sec[7][1] شطر بيت السيوطي المنقول فقط",
+          "before": "لما أدَّيت مع عجزي وضع في",
+          "after": "لما أبديت مع عجزي وضعفي",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1614,
+      "row_id": "batch-108.md:3cbb589f04b5:27",
+      "lesson": "L132",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **اتصلح:** [س100](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L132/index.html#L100) عزو الشاهد المركّب أصبح **الشعراء: 8–9** بدل [8 وحدها في النسخة السابقة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L132/index.html#L108). لكنه لم يُدرج في فهرس الشواهد [س128](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L132/index.html#L128)، رغم ظهوره صحيحًا في المتن. [الشعراء: 9](https://quran.com/26/9)",
+      "status": "structural",
+      "decision": "المتن وsec[4] يعزوان الشاهد إلى الشعراء 8–9، ولا يظهر إدراج مقابل له في قائمة شواهد HTML. يُفهرس الشاهد كوحدة 8–9 مع إبقاء العزو الحالي.",
+      "comparison_refs": [
+        "https://quran.com/26/8-9"
+      ],
+      "evidence_lessons": [
+        "L132"
+      ]
+    },
+    {
+      "original_row": 1615,
+      "row_id": "batch-109.md:37933a76348b:1/P3-3",
+      "lesson": "L136",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر:** في **L136** المتن يستشهد بآية في **أهل الجنة** لإثبات التأبيد في **النار**. الحاشية تنبّه للخطأ، لكن العزو الخاطئ ما زال ظاهرًا في السطر نفسه. وهو موجود قبل التصحيح الأخير.",
+      "status": "non_executable_context",
+      "decision": "هذه أولوية ملخَّصة؛ القرار التنفيذي إن لزم في صف L136 المفصل 1628. لا تُحسب مرتين ولا يُعتمد وصف النسخة القديمة على أنه حالة النشر الحالي.",
+      "comparison_refs": [],
+      "evidence_lessons": [
+        "L136"
+      ]
+    },
+    {
+      "original_row": 1617,
+      "row_id": "batch-109.md:37933a76348b:7",
+      "lesson": "L133",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **اتصلح في موضعين:** [س99](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L99) و[س101](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L101) استعادا «ومن الناس من يقول» من [البقرة: 8](https://quran.com/2/8) بدل إقحام [التوبة: 49](https://quran.com/9/49). الإصلاح ده مستقل عن إقحام المنافقون اللي لسه باقي.",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهدان في sec[4] والمتن الآن من البقرة 8، لا التوبة 49. هذا الإغلاق لا يشمل أي إقحام آخر في الدرس.",
+      "comparison_refs": [
+        "https://quran.com/2/8"
+      ],
+      "evidence_lessons": [
+        "L133"
+      ]
+    },
+    {
+      "original_row": 1618,
+      "row_id": "batch-109.md:37933a76348b:8",
+      "lesson": "L133",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L105) المقارنة ما زالت تطبع «وما يخدعون» للقراءتين، مع أن الكلام مبني على اختلافهما. [س106](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L106) و[س110](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L110) صارا يفرّقان بين **يَخْدَعون** و**يُخادِعون**؛ المطلوب توحيد السطر الأول معهما، ومقابلة ترتيب عرض القراءتين بالنسخة التي يشرحها. ونقل ابن عاشور في [س111](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L111) له أصل في [التحرير والتنوير](https://quran-tafsir.net/ashour/sura2-aya9.html)، فلا يُغيَّر كلامه عند نقل اعتراض الدرس عليه.",
+      "status": "partial",
+      "decision": "تماثل الرسم في sec[5] والمتن مثبت. يُميَّز «يُخَادِعُونَ» عند تسمية نافع وابن كثير وأبي عمرو عن «يَخْدَعُونَ» لعاصم. لكن مواضع «التي بدأ بها» و«وفي قراءة» تحتاج تثبيت طبعة الجلالين الذي يشرحه الشيخ قبل تغيير ترتيب العرض؛ لا استبدال عام.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya9.html"
+      ],
+      "evidence_lessons": [
+        "L133"
+      ]
+    },
+    {
+      "original_row": 1619,
+      "row_id": "batch-109.md:37933a76348b:9",
+      "lesson": "L133",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س68](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L68) «كفروا» خرجت من قوس الآية مرتين في أول الكلام على العام والخاص. الاقتباس الكامل سليم في [س67](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L133/index.html#L67). [البقرة: 6](https://quran.com/2/6)",
+      "status": "closed_no_new_edit",
+      "decision": "مرتا «إن الذين كفروا» في افتتاح مناقشة العام والخاص داخل قوس الآية في sec[1] والمتن الحالي. لا تغيير.",
+      "comparison_refs": [
+        "https://quran.com/2/6"
+      ],
+      "evidence_lessons": [
+        "L133"
+      ]
+    },
+    {
+      "original_row": 1620,
+      "row_id": "batch-109.md:37933a76348b:12",
+      "lesson": "L134",
+      "original_location": "الحاشية [7]",
+      "report": "1. **اتصلح في المتن فقط:** [س88](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L88) يعرض [الروم: 46](https://quran.com/30/46) كاملة، لكن الحاشية [7] في [س111](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L111) تقف عند «وليذيقكم من رحمته» وتحذف «ولعلكم تشكرون»، وهي أصل الاستدلال هنا على عطف «لعل» على جمل التعليل.",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية المرئية 7 وبيانات نافذتها في HTML تتضمنان تمام الروم 46 إلى «ولعلكم تشكرون»؛ بيانات الدرس تتضمنه أيضًا في notes[10]. اختلاف عدد الفهارس الداخلية لا يعني نقصًا معروضًا.",
+      "comparison_refs": [
+        "https://quran.com/30/46"
+      ],
+      "evidence_lessons": [
+        "L134"
+      ]
+    },
+    {
+      "original_row": 1621,
+      "row_id": "batch-109.md:37933a76348b:13",
+      "lesson": "L134",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [س100](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L100)–[س102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L102) اقتباس ابن عاشور يتقطّع داخل عبارتين متصلتين: «إن تم ما عُلِّق عليه» و«تعطيل هذا المعنى الالتزامي». المطلوب فصل النقل الحرفي عن شرح الشيخ عند الرجوع إلى [نص ابن عاشور](<https://quran-tafsir.net/ashour/sura2-aya21.html?utm_source=chatgpt.com>)، لا عرضهما كأنهما نص واحد.",
+      "status": "partial",
+      "decision": "في HTML تنتهي علامة النقل الأولى عند «حيز الإمكان» وتترك «إن تم ما عُلّق عليه»، وتبدأ العلامة التالية داخل «تعطيل هذا المعنى الالتزامي». تُضبط حدود نقل ابن عاشور بمقابلة المصدر، مع إبقاء إعادة الشيخ وتوضيحه خارج الاقتباس؛ لا إعادة صياغة للتفريغ.",
+      "comparison_refs": [
+        "https://quran-tafsir.net/ashour/sura2-aya21.html"
+      ],
+      "evidence_lessons": [
+        "L134"
+      ]
+    },
+    {
+      "original_row": 1622,
+      "row_id": "batch-109.md:37933a76348b:14",
+      "lesson": "L134",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [س105](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L105) اقتباس السيوطي يُسقط «خلق» بعد «الذي جعل»، فيضيع اللفظ اللي عليه مدار الشرح: هل «جعل» هنا بمعنى الخلق أم التصيير؟ المتن يستعيد هذا الاختيار في [س107](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L107). [الجلالين، البقرة: 22](<https://quranpedia.net/tafsir/al-baqara/22/al-jalalayn?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "اقتباس الجلالين في sec[4] والمتن يعرض «خلق» صراحة بعد «الذي جعل» وقبل «لكم الأرض فراشًا»، ثم يفصّل الشيخ الخلق والتصيير. السقط المبلغ عنه لم يعد قائمًا.",
+      "comparison_refs": [
+        "https://quranpedia.net/tafsir/al-baqara/22/al-jalalayn"
+      ],
+      "evidence_lessons": [
+        "L134"
+      ]
+    },
+    {
+      "original_row": 1623,
+      "row_id": "batch-109.md:37933a76348b:15",
+      "lesson": "L134",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [س73](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L73) اقْتُطعت «فقولا له» في قوس، و«قولًا لينًا» في قوس آخر، ودخل بينهما «أي: لفرعون». [س111](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L134/index.html#L111) يفهرسهما كشاهدين رغم أنهما من [طه: 44](https://quran.com/20/44). لو هيتعرض الشاهد مستقلًا، يثبت متصلًا ويُفصل التفسير عنه.",
+      "status": "structural",
+      "decision": "المتن يوصل طه 44 ويجعل «أي: لفرعون» بعد القوس. قائمة الشواهد لا تزال تقسم الآية إلى «فقولا له» وبقيتها؛ يوحّد الفهرس ويربطه بتمام الآية من غير تغيير الشرح.",
+      "comparison_refs": [
+        "https://quran.com/20/44"
+      ],
+      "evidence_lessons": [
+        "L134"
+      ]
+    }
+  ]
+}

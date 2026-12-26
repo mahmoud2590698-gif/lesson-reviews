@@ -1,0 +1,451 @@
+{
+  "pass_no": 14,
+  "part": "b",
+  "status": "partial",
+  "first_row": 4898,
+  "last_screened_row": 4929,
+  "next_row": 4930,
+  "pair_count": 6,
+  "cumulative_pair_count": 11,
+  "applied": false,
+  "rows": [
+    {
+      "row": 4898,
+      "id": "pending-295.md:1103b9733bc5:3/P3-7",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L3-L7",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "إقرارات فحص تاريخية، ليست اقتراح استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4899,
+      "id": "pending-295.md:1103b9733bc5:9/P9-16",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L9-L16",
+      "lesson": "L901 / L902 / L903",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "ملخص عمليات الجولة 295. لا يعاد تطبيق أي عملية بمجرد ورودها هنا؛ الحسم من بندها الأصلي وحالته الحية.",
+      "proposals": []
+    },
+    {
+      "row": 4900,
+      "id": "pending-295.md:1103b9733bc5:18/P18-21",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L18-L21",
+      "lesson": "L902",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "سجل إضافة حاشية تاريخية، لا يُعاد تطبيقه من صف الملخص.",
+      "proposals": []
+    },
+    {
+      "row": 4901,
+      "id": "pending-295.md:1103b9733bc5:18/P23-23",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L23-L23",
+      "lesson": "L900 / L902",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "قرار عدم إضافة حاشية، وليس استبدالًا.",
+      "proposals": []
+    },
+    {
+      "row": 4902,
+      "id": "pending-295.md:1103b9733bc5:25",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L25-L37",
+      "lesson": "L900 / L901 / L902 / L903",
+      "state": "مسجل بلا استبدال",
+      "evidence": "مواضع السماع الواردة في جدول الجولة 295 (L900–L903) تبقى معلّقة؛ لا يخرج منها لفظ بديل.",
+      "proposals": []
+    },
+    {
+      "row": 4903,
+      "id": "pending-295.md:1103b9733bc5:39",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L39-L39",
+      "lesson": "L900",
+      "state": "مسجل بلا استبدال",
+      "evidence": "تخريج الحاكم 7371 لم يُحسم من هذا الصف، ولا يُعتمد العزو قبل التحقق.",
+      "proposals": []
+    },
+    {
+      "row": 4904,
+      "id": "pending-295.md:1103b9733bc5:40",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L40-L41",
+      "lesson": "L901",
+      "state": "مسجل بلا استبدال",
+      "evidence": "مطابقة لفظ حديث العلم في L901 غير محسومة من هذا الصف؛ لا تبديل للمتن.",
+      "proposals": []
+    },
+    {
+      "row": 4905,
+      "id": "pending-295.md:1103b9733bc5:42/P42-55",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L42-L55",
+      "lesson": "L900 / L901 / L902 / L903",
+      "state": "مسجل بلا استبدال",
+      "evidence": "جرد بطاقات/قرارات عرض. لا يُولّد استبدالًا دون مطابقة كل بطاقة بمصدرها.",
+      "proposals": []
+    },
+    {
+      "row": 4906,
+      "id": "pending-295.md:1103b9733bc5:42/P57-57",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L57-L57",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "قاعدة جرد، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4907,
+      "id": "pending-295.md:1103b9733bc5:59/P59-62",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L59-L62",
+      "lesson": "L900 / L901 / L903",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "جرد ربط داخلي، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4908,
+      "id": "pending-295.md:1103b9733bc5:64/P64-67",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L64-L67",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "فهرس مراجع، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4909,
+      "id": "pending-295.md:1103b9733bc5:70",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L70-L71",
+      "lesson": "L902",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "ملاحظة قياس تاريخية، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4910,
+      "id": "pending-295.md:1103b9733bc5:72/P72-74",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L72-L74",
+      "lesson": "L900 / L901",
+      "state": "مسجل بلا استبدال",
+      "evidence": "سماع لشطر الضراء L900؛ وحاشية دعاء L901 تحتاج تحديد موضعها قبل اقتراح إضافة.",
+      "proposals": []
+    },
+    {
+      "row": 4911,
+      "id": "pending-295.md:1103b9733bc5:76/P76-79",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L76-L79",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "عدادات تاريخية، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4912,
+      "id": "pending-295.md:1103b9733bc5:82",
+      "report": "pending-295.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-295.md#L82-L82",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "وصفة مطابقة تاريخية، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4913,
+      "id": "batch-296.md:d9ba25abb12b:1/P3-3",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L3-L3",
+      "lesson": "",
+      "state": "سجل تاريخي / ليس استبدالًا",
+      "evidence": "مقدمة تقرير الدفعة 296، لا استبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4914,
+      "id": "batch-296.md:d9ba25abb12b:7",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L7-L13",
+      "lesson": "L904",
+      "state": "الخلل المحدد غير قائم بصورته القديمة",
+      "evidence": "الخلل الرئيس اتحسم في العرض والبيانات: «من يشاء» داخل الحديث، وآية الحكمة مستقلة. إذا أريد إثبات هل تلا الشيخ الآية أصلًا فده سماع، لا حذف.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L904/",
+      "data": "https://drmohamedhamed.com/data/l/L904.json"
+    },
+    {
+      "row": 4915,
+      "id": "batch-296.md:d9ba25abb12b:14",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L14-L20",
+      "lesson": "L904",
+      "state": "اقتراح موثّق",
+      "evidence": "إزالة المقابلة المكررة والمبتورة من وسط شرح الذكر؛ يُحفظ التخريج في محل الحاشية لا بين التحميد والتكبير.",
+      "proposals": [
+        {
+          "old": "تسبحون الله جل وعلا وتحمدونه وتكبرونه دبر كل صلاة ثلاثًا وثلاثين تسبحون الله ثلاثًا وثلاثين وتحمدونه ثلاثًا وثلاثين في الأصل — رواه مسلم 1347: «تُسَبِّحُونَ وَتُكَبِّرُونَ وَتَحْمَدُونَ دُبُرَ كُلِّ صَلاَةٍ ثَلاَثًا وَثَلاَثِين», ولفظ الرواية في الدرس: «تسبحون الله جل وعلا وتحمدونه وتكبرونه دبر كل صلاة ثلاثًا وثلاثين تسبحون الله ثلاثًا وثلاثين وتحمدونه ثلاثًا وث» وتكبرونه ثلاثًا وثلاثين دبر كل صلاة",
+          "new": "تسبحون الله جل وعلا وتحمدونه وتكبرونه دبر كل صلاة ثلاثًا وثلاثين تسبحون الله ثلاثًا وثلاثين وتحمدونه ثلاثًا وثلاثين وتكبرونه ثلاثًا وثلاثين دبر كل صلاة",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "section": "التنافس في الخيرات وهمم السلف",
+          "live": "https://drmohamedhamed.com/lesson/L904/",
+          "data": "https://drmohamedhamed.com/data/l/L904.json",
+          "refs": [
+            "https://sunnah.com/muslim:595a"
+          ],
+          "why": "إزالة المقابلة المكررة والمبتورة من وسط شرح الذكر؛ يُحفظ التخريج في محل الحاشية لا بين التحميد والتكبير."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L904/",
+      "data": "https://drmohamedhamed.com/data/l/L904.json"
+    },
+    {
+      "row": 4916,
+      "id": "batch-296.md:d9ba25abb12b:21",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L21-L27",
+      "lesson": "L904",
+      "state": "اقتراح موثّق مع بقية معلّقة",
+      "evidence": "فصل جواب ربيعة عن الشرح بنقطة فقط. لفظ التفريغ المضطرب وعزو الجملة اللاحقة يظلان للمراجعة منفصلين.",
+      "proposals": [
+        {
+          "old": "أعني على نفسك بكثرة السجود إذا أردت أن تكون رفيقًا للنبي",
+          "new": "أعني على نفسك بكثرة السجود. إذا أردت أن تكون رفيقًا للنبي",
+          "layer": "المتن",
+          "location": "sec[3][1]",
+          "section": "قصة ربيعة وسؤاله مرافقة النبي",
+          "live": "https://drmohamedhamed.com/lesson/L904/",
+          "data": "https://drmohamedhamed.com/data/l/L904.json",
+          "refs": [
+            "https://sunnah.com/muslim:489",
+            "https://sunnah.com/muslim:488"
+          ],
+          "why": "فصل جواب ربيعة عن الشرح بنقطة فقط. لفظ التفريغ المضطرب وعزو الجملة اللاحقة يظلان للمراجعة منفصلين."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L904/",
+      "data": "https://drmohamedhamed.com/data/l/L904.json"
+    },
+    {
+      "row": 4917,
+      "id": "batch-296.md:d9ba25abb12b:28",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L28-L34",
+      "lesson": "L904",
+      "state": "مسجل بلا استبدال",
+      "evidence": "جمع المعنى بين روايتين. لا تبديل للأمثلة المنطوقة؛ يلزم فصل الشرح أو توثيق حدود النقل بعد السماع.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L904/",
+      "data": "https://drmohamedhamed.com/data/l/L904.json"
+    },
+    {
+      "row": 4918,
+      "id": "batch-296.md:d9ba25abb12b:37",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L37-L44",
+      "lesson": "L905",
+      "state": "اقتراح موثّق",
+      "evidence": "العنوان التحريري وحده؛ وصف حنظلة لحاله لا يثبت حكمًا عامًا على الوسوسة.",
+      "proposals": [
+        {
+          "old": "عدّ الوسوسة نفاقًا عند الصحابة",
+          "new": "محاسبة النفس وتفاوت حال الإيمان: حديث حنظلة",
+          "layer": "العنوان",
+          "location": "sec[2][0]",
+          "section": "عدّ الوسوسة نفاقًا عند الصحابة",
+          "live": "https://drmohamedhamed.com/lesson/L905/",
+          "data": "https://drmohamedhamed.com/data/l/L905.json",
+          "refs": [
+            "https://sunnah.com/muslim:2750a"
+          ],
+          "why": "العنوان التحريري وحده؛ وصف حنظلة لحاله لا يثبت حكمًا عامًا على الوسوسة."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L905/",
+      "data": "https://drmohamedhamed.com/data/l/L905.json"
+    },
+    {
+      "row": 4919,
+      "id": "batch-296.md:d9ba25abb12b:45",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L45-L52",
+      "lesson": "L905",
+      "state": "مسجل بلا استبدال",
+      "evidence": "خروج الشرح من الاقتباس مثبت في العرض والبيانات، لا يعاد التصحيح البنيوي. عزو النص المركب للطرق المذكورة وتعيين المنطوق بالضبط معلّقان.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L905/",
+      "data": "https://drmohamedhamed.com/data/l/L905.json"
+    },
+    {
+      "row": 4920,
+      "id": "batch-296.md:d9ba25abb12b:53",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L53-L60",
+      "lesson": "L905",
+      "state": "اقتراح موثّق مع بقية معلّقة",
+      "evidence": "تصحيح الحاشية المبتورة وفصل اللفظين، مع بقاء مرساتها والمتن والحاشية الأخرى دون تغيير.",
+      "proposals": [
+        {
+          "old": "مرجع: وفي الأصل: «لَا أَسْأَلُ عَنْهُ أَحَدًا غَيْرَك؛ قَالَ: قُلْ: آمَنْت بِاَللَّهِ ثُمَّ اسْتَقِمْ (رواه مسلم 159). [رَوَاهُ» — أخرجه الأربعون النووية (رقم 21)، لم تُسجَّل درجة في النسخة المستخدمة.",
+          "new": "مرجع: حديث سفيان بن عبد الله الثقفي. جاء جواب النبي ﷺ بلفظ «قُلْ آمَنْتُ بِاللَّهِ فَاسْتَقِمْ» في صحيح مسلم (38)، وبلفظ «قُلْ: آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ» في الحديث الحادي والعشرين من الأربعين النووية.",
+          "layer": "الحاشية",
+          "location": "notes[14][0]",
+          "section": "حاشية الاستقامة",
+          "live": "https://drmohamedhamed.com/lesson/L905/",
+          "data": "https://drmohamedhamed.com/data/l/L905.json",
+          "refs": [
+            "https://sunnah.com/muslim:38",
+            "https://sunnah.com/nawawi40:21"
+          ],
+          "why": "تصحيح الحاشية المبتورة وفصل اللفظين، مع بقاء مرساتها والمتن والحاشية الأخرى دون تغيير."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L905/",
+      "data": "https://drmohamedhamed.com/data/l/L905.json"
+    },
+    {
+      "row": 4921,
+      "id": "batch-296.md:d9ba25abb12b:61",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L61-L67",
+      "lesson": "L905",
+      "state": "الخلل المحدد غير قائم بصورته القديمة",
+      "evidence": "البيانات تقطع الفقرة قبل «لا يشعر بتقصيره»، والعرض يفصلها؛ لا استبدال. أي كلام ساقط محتمل يظل سماعًا.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L905/",
+      "data": "https://drmohamedhamed.com/data/l/L905.json"
+    },
+    {
+      "row": 4922,
+      "id": "batch-296.md:d9ba25abb12b:70",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L70-L76",
+      "lesson": "L906",
+      "state": "مسجل بلا استبدال",
+      "evidence": "سماع ضبط «ستُغلَبون»؛ لا تغيير للآية.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L906/",
+      "data": "https://drmohamedhamed.com/data/l/L906.json"
+    },
+    {
+      "row": 4923,
+      "id": "batch-296.md:d9ba25abb12b:77",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L77-L83",
+      "lesson": "L906",
+      "state": "الخلل المحدد غير قائم بصورته القديمة",
+      "evidence": "الآيتان منفصلتان بالفعل بعزوي 5 و6، والثانية في العرض والبيانات كاملة. لا تعدّل رسم «بعدما» لمجرد اختلاف النقل.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L906/",
+      "data": "https://drmohamedhamed.com/data/l/L906.json"
+    },
+    {
+      "row": 4924,
+      "id": "batch-296.md:d9ba25abb12b:84",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L84-L90",
+      "lesson": "L906",
+      "state": "مسجل بلا استبدال",
+      "evidence": "الحاشية حاضرة، لكن لفظ المتن المضطرب ما زال يحتاج سماعًا؛ لا يُنقل لفظ البخاري إلى المتن.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L906/",
+      "data": "https://drmohamedhamed.com/data/l/L906.json"
+    },
+    {
+      "row": 4925,
+      "id": "batch-296.md:d9ba25abb12b:91",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L91-L98",
+      "lesson": "L906",
+      "state": "مسجل بلا استبدال",
+      "evidence": "وحدة الخطبة الثانية موجودة داخل القسم في العرض والبيانات؛ المطلوب فصل بنيوي للعنوان لا استبدال عام.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L906/",
+      "data": "https://drmohamedhamed.com/data/l/L906.json"
+    },
+    {
+      "row": 4926,
+      "id": "batch-296.md:d9ba25abb12b:101",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L101-L108",
+      "lesson": "L907",
+      "state": "اقتراح موثّق",
+      "evidence": "نقل التخريج إلى خاتمة الحديث وإزالة المقابلة التحريرية التي تكرر كلام الشرح داخل جملته؛ لا إعادة صياغة لكلام الشيخ.",
+      "proposals": [
+        {
+          "old": "وهو شهر ترفع فيه الأعمال إلى رب العالمين فأحب أن يرفع عملي وأنا صائم ولذا ذهب بعض العلماء إلى أن شهر شعبان يمثل رفع الأعمال السنوي فكأن ختام السنة شعبان وبداية في الأصل — النسائي 2357: «‏ قَالَ ‏ \"‏ ذَلِكَ شَهْرٌ يَغْفُلُ النَّاسُ عَنْهُ بَيْنَ رَجَبٍ وَرَمَضَانَ وَهُوَ شَهْرٌ تُرْفَعُ فِيهِ الأَعْمَالُ إِلَى رَبِّ الْعَالَمِينَ فَأُحِبُّ أَنْ يُرْفَعَ عَمَلِي وَأَنَا صَائِمٌ ‏\"‏ ‏.» (رواه مسلم 1443)، ولفظ الرواية في الدرس: «وهو شهر ترفع فيه الأعمال إلى رب العالمين فأحب أن يرفع عملي وأنا صائم ولذا ذهب بعض العلماء إلى أن شهر شعبان يمثل رفع الأعمال السنوي فكأن ختام السنة شعبان وبداية سنة جديدة برمضان فالشهر شهر ختامي وفيه ترفع الأعمال فاستدرك ما فاتك في الشهور السابقة سيطوى أو ستطوى صحائف عام فماذا قدمت وماذا» سنة جديدة برمضان فالشهر شهر ختامي",
+          "new": "وهو شهر ترفع فيه الأعمال إلى رب العالمين فأحب أن يرفع عملي وأنا صائم (رواه النسائي 2357). ولذا ذهب بعض العلماء إلى أن شهر شعبان يمثل رفع الأعمال السنوي فكأن ختام السنة شعبان وبداية سنة جديدة برمضان فالشهر شهر ختامي",
+          "layer": "المتن",
+          "location": "sec[2][1]",
+          "section": "أجر الصيام وثوابه العظيم",
+          "live": "https://drmohamedhamed.com/lesson/L907/",
+          "data": "https://drmohamedhamed.com/data/l/L907.json",
+          "refs": [
+            "https://sunnah.com/nasai:2357"
+          ],
+          "why": "نقل التخريج إلى خاتمة الحديث وإزالة المقابلة التحريرية التي تكرر كلام الشرح داخل جملته؛ لا إعادة صياغة لكلام الشيخ."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L907/",
+      "data": "https://drmohamedhamed.com/data/l/L907.json"
+    },
+    {
+      "row": 4927,
+      "id": "batch-296.md:d9ba25abb12b:109",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L109-L115",
+      "lesson": "L907",
+      "state": "مسجل بلا استبدال",
+      "evidence": "«الآخر» والتخريج بعد «فكن» ثابتان الآن. الاقتباس لا يزال يضم التقديم وجملة «قال صلى الله عليه وسلم»؛ إعادة حدود الاقتباس موقوفة على فصل المنطوق عن التحريري.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L907/",
+      "data": "https://drmohamedhamed.com/data/l/L907.json"
+    },
+    {
+      "row": 4928,
+      "id": "batch-296.md:d9ba25abb12b:116",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L116-L122",
+      "lesson": "L907",
+      "state": "اقتراح موثّق",
+      "evidence": "إزالة المقابلة المكررة فقط. تبقى رواية الدرس كما هي، ويبقى وجه الجمع منسوبًا إلى بعض المحققين.",
+      "proposals": [
+        {
+          "old": "«أفضل الصيام بعد رمضان صيام شهر الله المحرم» في الأصل — مسلم 2756: «أَفْضَلُ الصِّيَامِ بَعْدَ شَهْرِ رَمَضَانَ صِيَامُ شَهْرِ اللَّهِ الْمُحَرَّمِ», ولفظ الرواية في الدرس: «أفضل الصيام بعد رمضان صيام شهر الله المحرم». فقالوا أفضل الصيام بعد شهر رمضان صيام شهر شعبان باعتبارها بمثابة الراتبة التي تسبق الشهر.",
+          "new": "«أفضل الصيام بعد رمضان صيام شهر الله المحرم» (صحيح مسلم 1163ب). فقالوا أفضل الصيام بعد شهر رمضان صيام شهر شعبان باعتبارها بمثابة الراتبة التي تسبق الشهر.",
+          "layer": "المتن",
+          "location": "sec[1][1]",
+          "section": "صيام شعبان عند المحققين",
+          "live": "https://drmohamedhamed.com/lesson/L907/",
+          "data": "https://drmohamedhamed.com/data/l/L907.json",
+          "refs": [
+            "https://sunnah.com/muslim:1163b"
+          ],
+          "why": "إزالة المقابلة المكررة فقط. تبقى رواية الدرس كما هي، ويبقى وجه الجمع منسوبًا إلى بعض المحققين."
+        }
+      ],
+      "live": "https://drmohamedhamed.com/lesson/L907/",
+      "data": "https://drmohamedhamed.com/data/l/L907.json"
+    },
+    {
+      "row": 4929,
+      "id": "batch-296.md:d9ba25abb12b:123",
+      "report": "batch-296.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-296.md#L123-L130",
+      "lesson": "L907",
+      "state": "مسجل بلا استبدال",
+      "evidence": "البطاقة لا تزال مخفية في البيانات ولا تُعامل كمتن منشور. لا تغيير لدرسها أو عزوها قبل تحديد مصدر البطاقة.",
+      "proposals": [],
+      "live": "https://drmohamedhamed.com/lesson/L907/",
+      "data": "https://drmohamedhamed.com/data/l/L907.json"
+    }
+  ]
+}

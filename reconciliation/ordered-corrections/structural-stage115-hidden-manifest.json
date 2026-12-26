@@ -1,0 +1,211 @@
+{
+  "stage": 115,
+  "encoding": "gzip+base64",
+  "rows": [
+    {
+      "original_row": 19484,
+      "sha256": "66648e42e5c11c2db7ecbc3b9a3df2acfd7648096a9a30f00d4f890a679adaeb",
+      "file": "structural-stage115-row19484.b64"
+    },
+    {
+      "original_row": 19730,
+      "sha256": "988b78679752630afb9ccca6fa70da9adad59ce8844e248860ec40015509424f",
+      "file": "structural-stage115-row19730.b64"
+    },
+    {
+      "original_row": 20610,
+      "sha256": "0a59f71678a68e8d91c4ab2dec1efd104837a4272af7d3d6cd23cfddb9b7ee38",
+      "file": "structural-stage115-row20610.b64"
+    },
+    {
+      "original_row": 21454,
+      "sha256": "617007de32965e5fd848ee22ee3e64e4d32a2b80fa276739a1f390f71340105a",
+      "file": "structural-stage115-row21454.b64"
+    },
+    {
+      "original_row": 23124,
+      "sha256": "5364700f22338967d573c2ef86a703edb02e1e9690b800749c7c85b63eeb67f8",
+      "file": "structural-stage115-row23124.b64"
+    },
+    {
+      "original_row": 23187,
+      "sha256": "b85d27899fac2867444fc597de96fa04691ae49b1993ffc147e0c5ad57223b31",
+      "file": "structural-stage115-row23187.b64"
+    },
+    {
+      "original_row": 23506,
+      "sha256": "cb64014af12a37b9820c42f302375400fba3b2e8499dcdbd36d07b5851af22fc",
+      "file": "structural-stage115-row23506.b64"
+    },
+    {
+      "original_row": 23820,
+      "sha256": "8dfa71742fc84411d515f0253787a3b56b02a62f1c98d41178c22f04956c3e05",
+      "file": "structural-stage115-row23820.b64"
+    },
+    {
+      "original_row": 24217,
+      "sha256": "f38dc6a7869dc89a7fa837239afccbf6d854b1303a1fbe61b2b1341fabe5d2dd",
+      "file": "structural-stage115-row24217.b64"
+    },
+    {
+      "original_row": 18215,
+      "sha256": "5ee15f0fe505574badf10bb31b207329cb252f7f25f5a61e4d74ec4ccc58ddbf",
+      "file": "structural-stage115-row18215.b64"
+    }
+  ],
+  "validation": {
+    "rows": 10,
+    "plans": 10,
+    "verified_against_main": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true
+  },
+  "guard": "Validate against composed snapshot; indexed edits precede validated removals; descending indices per lesson; keep all cards hidden.",
+  "main_blobs": [
+    [
+      "L1691.wrapped",
+      "b3beea6e99f7cb63bfc3fb0c22b9a0955b2e1a75"
+    ],
+    [
+      "L2458.wrapped",
+      "7451a7c3ef53a832af84885ace6b0ac48320d284"
+    ],
+    [
+      "L2458.title",
+      "c1abb97da6909919734cc77c0e7ba899b1f6090a"
+    ],
+    [
+      "L1702.wrapped",
+      "4e7fd38024d9baccdb42677560bf0989df17440b"
+    ],
+    [
+      "L197.wrapped",
+      "98d907b59a84254e7ec35a7b5df121b18198973b"
+    ],
+    [
+      "L197.title",
+      "f7e7ba7cc2039b6098995db82e1e4044147d264c"
+    ],
+    [
+      "L1748.wrapped",
+      "750891b08b573914a7229c77dd62c14eabf64292"
+    ],
+    [
+      "L2395.wrapped",
+      "74583831912377809d5c29d41832cff5980c3501"
+    ],
+    [
+      "L2395.title",
+      "8b8a0380f15829fc6dcd6c84c4ef3a36e0049f69"
+    ],
+    [
+      "L1797.wrapped",
+      "5388d2a7b8c3bb8c6532f6f75b6c275abec27dc6"
+    ],
+    [
+      "L922.wrapped",
+      "77916dcd10d09e191c07df18f25b4ff7128defda"
+    ],
+    [
+      "L922.title",
+      "97a1f2071d54483a0c8225372500816024a3e799"
+    ],
+    [
+      "L1887.wrapped",
+      "b22966427105be08c27c447aa6902b8e2ad73ac6"
+    ],
+    [
+      "L701.wrapped",
+      "da86499f175194dcec3e2f01b542e5ecca778bc0"
+    ],
+    [
+      "L701.title",
+      "482d4590f7bd76d48ea3341ab1de274f7950abda"
+    ],
+    [
+      "L1911.wrapped",
+      "55200ac8008338e8f4338da1d10fe8304a8d1057"
+    ],
+    [
+      "L1792.wrapped",
+      "403d171327485a6bda6dcbf955b903b26cdfa623"
+    ],
+    [
+      "L1792.title",
+      "630556160949d6871d5b823dad6e448ee8aba568"
+    ],
+    [
+      "L1917.wrapped",
+      "82254b75ccab0a5fcd8599c3c0935b0d058f9a2b"
+    ],
+    [
+      "L2425.wrapped",
+      "faa7d82f239511ee0f6fe9e86dea7a9cf548e398"
+    ],
+    [
+      "L2425.title",
+      "7ce76677a8f0211afd6be37a40265cb57cbf79fe"
+    ],
+    [
+      "L1938.wrapped",
+      "f5219d0a2b2fd7d3876725076d1b5b26d70e6c64"
+    ],
+    [
+      "L1522.wrapped",
+      "593c943d3574a73e41f0c5401b13f8bc94cf8050"
+    ],
+    [
+      "L1522.title",
+      "dc15d862878c967cd2628e561681031bea68d6d7"
+    ],
+    [
+      "L1951.wrapped",
+      "bbd49d1ef8b4e78e2451eeef204e871d64d712eb"
+    ],
+    [
+      "L2463.wrapped",
+      "a1bcc796e84329909a3f701bfd4d50e2b024e921"
+    ],
+    [
+      "L2463.title",
+      "67770d44592d2f50aad359a2da42ed797b011ee7"
+    ],
+    [
+      "L1966.wrapped",
+      "562c33fe49431b801b603fa916a7a00c30d4e1ee"
+    ],
+    [
+      "L1489.wrapped",
+      "2f832063ceb71a6da9d3853a19f48c71308f9cab"
+    ],
+    [
+      "L1489.title",
+      "aca53f921defebcd65aa215310f950eff142ea2a"
+    ],
+    [
+      "L1630.wrapped",
+      "b863ae8ec8910fd94be3c327b9f78c7c854cfef0"
+    ],
+    [
+      "L2348.wrapped",
+      "739d2a93c91ee7416cf855940edd7c61237f6581"
+    ],
+    [
+      "L2348.title",
+      "ec62f6aed79ebbfd8829d78ad0f6e70476b744f7"
+    ],
+    [
+      "L1635.wrapped",
+      "b80fc573789c5d64cf2cc6e562c730a998f4fc3f"
+    ],
+    [
+      "L2347.wrapped",
+      "52c13f492f3bc0789fea6e6937bdc0ca9fed7117"
+    ],
+    [
+      "L2347.title",
+      "dca425055bf56f1712ba58ac7932733ce2cbf624"
+    ]
+  ]
+}

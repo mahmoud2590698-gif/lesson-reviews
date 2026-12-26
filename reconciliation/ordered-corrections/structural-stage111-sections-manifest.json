@@ -1,0 +1,177 @@
+{
+  "stage": 111,
+  "encoding": "gzip+base64",
+  "rows": [
+    {
+      "original_row": 14118,
+      "sha256": "e330aa9e4e8531aa3d89380eef792197caea6f32b1bd8c6f1f2f48b46d2882fc",
+      "parts": [
+        "structural-stage111-row14118-part01.b64",
+        "structural-stage111-row14118-part02.b64"
+      ]
+    },
+    {
+      "original_row": 14130,
+      "sha256": "a85893ec8f3c03546667bedf5e6eb5794380ee836d5da40974f1589074bbac8b",
+      "parts": [
+        "structural-stage111-row14130-part01.b64",
+        "structural-stage111-row14130-part02.b64",
+        "structural-stage111-row14130-part03.b64"
+      ]
+    },
+    {
+      "original_row": 14160,
+      "sha256": "5ebec54e208a1e7a074f47df5ff5b3c9bdfb0687e1af4abde4e96683d0b09672",
+      "parts": [
+        "structural-stage111-row14160-part01.b64"
+      ]
+    },
+    {
+      "original_row": 17065,
+      "sha256": "7ce31b81edfb49b7de431e870708340ecc29a5e213b4b8931eebf50103a9276e",
+      "parts": [
+        "structural-stage111-row17065-part01.b64"
+      ]
+    },
+    {
+      "original_row": 17159,
+      "sha256": "bfeb664e12e1b2c43ea5db1b0bf02b5db2361d1b13937fa8217240fe8e4b0c58",
+      "parts": [
+        "structural-stage111-row17159-part01.b64",
+        "structural-stage111-row17159-part02.b64",
+        "structural-stage111-row17159-part03.b64",
+        "structural-stage111-row17159-part04.b64"
+      ]
+    },
+    {
+      "original_row": 17335,
+      "sha256": "82fa1399abc366c0df2b711b50791c60b67a9af6f23b85b043ef0d02ecda9de9",
+      "parts": [
+        "structural-stage111-row17335-part01.b64",
+        "structural-stage111-row17335-part02.b64"
+      ]
+    },
+    {
+      "original_row": 18442,
+      "sha256": "77855b7e8b33d734ba11be5595b12d33404552a38166fa348150b562d0fa976c",
+      "parts": [
+        "structural-stage111-row18442-part01.b64"
+      ]
+    },
+    {
+      "original_row": 17264,
+      "sha256": "fcb71609d3b9f72a79d82a4f5d5fd2c3d90ffde7420f85671246d543c4ab645c",
+      "parts": [
+        "structural-stage111-row17264-part01.b64"
+      ]
+    },
+    {
+      "original_row": 17211,
+      "sha256": "9dacdc339ac7de1f7bb0cf92aa215cc670e6ce3da21928258e33e6b47d9ee714",
+      "parts": [
+        "structural-stage111-row17211-part01.b64",
+        "structural-stage111-row17211-part02.b64",
+        "structural-stage111-row17211-part03.b64",
+        "structural-stage111-row17211-part04.b64"
+      ]
+    }
+  ],
+  "validation": {
+    "rows": 9,
+    "operations": 14,
+    "exact_main_guards": true,
+    "source_preserved": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "current_main_blobs": [
+    [
+      "l_L1462.wrapped",
+      "26b945e3985d994f0619cf2d51d2115b7d29e006"
+    ],
+    [
+      "ls_L1462.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ],
+    [
+      "l_L1580.wrapped",
+      "e6bc73d3cfba2196b5db72b0b6eb9af4dfc68767"
+    ],
+    [
+      "ls_L1580.wrapped",
+      "ed87a937455d3f7bf403afcb85d762d1e1c70f7c"
+    ],
+    [
+      "l_L1582.wrapped",
+      "d648ca4bb8b484ebcaef09a13ba50e723dd800aa"
+    ],
+    [
+      "ls_L1582.wrapped",
+      "65c979f46b2a825c354c2c18643a4a3e0c244c60"
+    ],
+    [
+      "l_L1585.wrapped",
+      "90d4480e83ce9cc81a5dd82431e836b1ba603b56"
+    ],
+    [
+      "ls_L1585.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ],
+    [
+      "l_L1650.wrapped",
+      "6d8ae165869de29218e09a0b6ddb40c806778259"
+    ],
+    [
+      "ls_L1650.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ],
+    [
+      "l_L1666.wrapped",
+      "8e3a86494763c1bfd19fff8058efa8a24016a7dd"
+    ],
+    [
+      "ls_L1666.wrapped",
+      "644b1e616c899cfb1724c73dd88a6752484ff589"
+    ],
+    [
+      "l_L2694.wrapped",
+      "fbd976a348427edfb2f5cbc0aa45b61885fd380e"
+    ],
+    [
+      "ls_L2694.wrapped",
+      "eff74671192cc0f1c53bef97514292cf9f57914f"
+    ],
+    [
+      "l_L1577.wrapped",
+      "5a7576f92193e9c94cd84c6a8aa8f03c2e0950ad"
+    ],
+    [
+      "ls_L1577.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ],
+    [
+      "l_L1579.wrapped",
+      "1d09cdb1ca00cee260cc353389637f6760e6e644"
+    ],
+    [
+      "ls_L1579.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ],
+    [
+      "l_L1461.wrapped",
+      "1ac44896efd22407fcfecf1d6a260a0f145f2f4c"
+    ],
+    [
+      "ls_L1461.wrapped",
+      "d0e3ef0fd6602b05183d15536cf26c272f5a83dc"
+    ],
+    [
+      "l_L1463.wrapped",
+      "f16a37e75a9754dcd8c38c478d4bc9565c883420"
+    ],
+    [
+      "ls_L1463.wrapped",
+      "332be906d381b0ab4999bd545140ed8dcccf8f37"
+    ]
+  ]
+}

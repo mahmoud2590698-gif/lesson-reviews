@@ -1,0 +1,217 @@
+{
+  "stage": 103,
+  "rows": [
+    {
+      "original_row": 18331,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-18331-1.b64",
+          "commit": "d0eebc424ea104b8f21d323c0a612680367ee51a",
+          "sha": "3182f86c39bed5083fa5e1ab4b4379cf3dfb3370"
+        }
+      ],
+      "content_sha256": "126aace2058f803de0aa0295b2fc3ae84834c48788fa385848d01ab73ca20671",
+      "decoded_bytes": 585,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 4925,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-4925-1.b64",
+          "commit": "00432112a4709afcb2a24da9d7aaf0dbf0fd5f2b",
+          "sha": "b850064f68319eedd4f5dedbf95796b800a32b3a"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-4925-2.b64",
+          "commit": "5f8d1480290a63369dc5a2c5f638db27146ce315",
+          "sha": "21176137666e051a0a191fd0517bca611e8fd757"
+        }
+      ],
+      "content_sha256": "2676d7d72414a19d56ec58dffd31d18dd31940b239521b7445a0691c68b7128b",
+      "decoded_bytes": 68615,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 6112,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-6112-1.b64",
+          "commit": "3029b0d88feff6fd73c3fe24103afead754963b6",
+          "sha": "e18beb236d7f2234dfb09eb058ae966a37451bf6"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-6112-2.b64",
+          "commit": "5ae4cd46d2a7ed12b868a5c3060d403b8789a322",
+          "sha": "26c5a61d3f6069dec613e0a9f3662f5203b47f4d"
+        }
+      ],
+      "content_sha256": "bf857f22b3cecc1ad7a78661bd5de4e34973993507e900160207106c90250698",
+      "decoded_bytes": 75138,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 7587,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-7587-1.b64",
+          "commit": "09c559bb617af7ac290e6e07cae9ee8f17658057",
+          "sha": "f3de28482a7fbc4970a457221c427dab16372be4"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-7587-2.b64",
+          "commit": "49a36fa27127c040eaf161c76cad84c8b59032ac",
+          "sha": "57ccc1333265b3d29c7d838cf0b08652c3a5000e"
+        }
+      ],
+      "content_sha256": "f54f6e34d6d7f33725eddb0a04a28b8e7aa05e3ff9f2772ed89ad6094649f9f0",
+      "decoded_bytes": 70907,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 8189,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-8189-1.b64",
+          "commit": "aa683fa1311881c668e57e5e48264c82525a93e0",
+          "sha": "0c7c44930b426d4ac5725522f09b39764d2d9266"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-8189-2.b64",
+          "commit": "45a46eb3854884d88ff4a437d8f2c377b0cb2f96",
+          "sha": "acbf925d9df2d47db0e52d7d5f9d7398e03d2eb1"
+        }
+      ],
+      "content_sha256": "3ca9db94e39276983fa3f41e3826e483730e2bc19a70b438a72b150f8be3ad9e",
+      "decoded_bytes": 68667,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 10682,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-10682-1.b64",
+          "commit": "fcce219dd487031c1cf3450c10798040858521dd",
+          "sha": "f9ff0ed7ec342d8470f4270dc3f0c514b9ced741"
+        }
+      ],
+      "content_sha256": "65c08949cafd327693a55b2372020cd20a556212db49f0588c27c7f9d0905a17",
+      "decoded_bytes": 37770,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 32638,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-32638-1.b64",
+          "commit": "4f87fe0d372af68589e37e225e96b6d7368ab473",
+          "sha": "fd536ee0e9cf285feb57136b86d998628de6de5f"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-32638-2.b64",
+          "commit": "6b9c7578ccc1a5b0432d98af97e6ddc1ca49c389",
+          "sha": "65c1d93ce1276313d697c513ccb547eb8f8223c2"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-32638-3.b64",
+          "commit": "8c2d0085f6d67d39156d0afc1cc1cc50f11d5f39",
+          "sha": "0780ebf3133b3abc8133951ed70080763512fce7"
+        }
+      ],
+      "content_sha256": "e78a828dade8150885a16373539d99054c0e5c4d8c036727b859d997ff6a45b1",
+      "decoded_bytes": 107672,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 16796,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-16796-1.b64",
+          "commit": "788224ed748d9bd35810eebbcd03872409b0754f",
+          "sha": "47d11fc3c1efd8a9f4e71c9bdfaa781e7b0815f3"
+        }
+      ],
+      "content_sha256": "9bfa2fd07f18c05a746fe3bca2ac0c18e24b2db12fc7df73770780ca1581a5ac",
+      "decoded_bytes": 54620,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 16975,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-16975-1.b64",
+          "commit": "1a763aea2f25c62953473024df0667c5da330d06",
+          "sha": "802b0187409f9b4b6a9ea86c4ab719adcbcc1ec8"
+        }
+      ],
+      "content_sha256": "0f6392f815e067fa66e5642eeee1d004871668ade2e327f7795884edd5e74637",
+      "decoded_bytes": 48188,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 17917,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-17917-1.b64",
+          "commit": "b9920267246998d889f83cb0018ed85bb7783bdc",
+          "sha": "7746fa6fb667d58ecbd0224e6b0cdd74e65a2278"
+        },
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-17917-2.b64",
+          "commit": "08522d86f0639be84c0584438787374b557311e0",
+          "sha": "5a6f74687d08f9d9a7f9f94efa623f4e977e1afd"
+        }
+      ],
+      "content_sha256": "2044045384e090a0e049f8085dc7500134c47b20f0cebf984526048881a64da9",
+      "decoded_bytes": 74223,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 6616,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-6616-1.b64",
+          "commit": "1d83f0417466abc5122a7a8df0a3f70ff24c4fa2",
+          "sha": "25a7e7c3e96d8ce4da04b1333b38b8ea3cdc191f"
+        }
+      ],
+      "content_sha256": "364f2db4299345986620b7c3d5e746c33ff42a02c121ec291e013a97dd08496d",
+      "decoded_bytes": 43997,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 17451,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-17451-1.b64",
+          "commit": "48d887b9f2d6f19b63cd10c4ad54b3457fa73383",
+          "sha": "e812e6d150cc2c36cfac4afac50238432421937b"
+        }
+      ],
+      "content_sha256": "f9602e5fe5ea888687663fcbb39d73a21a64583fdf47ca179336ac41b6d30019",
+      "decoded_bytes": 23376,
+      "encoding": "base64 gzip UTF-8 JSON"
+    },
+    {
+      "original_row": 17040,
+      "parts": [
+        {
+          "path": "reconciliation/ordered-corrections/structural-sections-stage103-s103-17040-1.b64",
+          "commit": "3c4aadba69e034e132a6e8524e9de4199ab79b56",
+          "sha": "f6237b6ea053d3a402a4e507eb601e71f21324b3"
+        }
+      ],
+      "content_sha256": "b4b3ec47a3aac92f4590aa72120eaf1668153a79e9857ae0943d17f35474052c",
+      "decoded_bytes": 47544,
+      "encoding": "base64 gzip UTF-8 JSON"
+    }
+  ],
+  "validation": {
+    "rows": 13,
+    "operations": 17,
+    "exact_main_guards": true,
+    "source_preserved": true,
+    "simulation_passed": true,
+    "site_applied": false
+  }
+}

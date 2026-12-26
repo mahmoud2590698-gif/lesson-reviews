@@ -1,0 +1,1092 @@
+{
+  "old_historical_and_564fad": "CHECK audit-fw-lp159\ncurrent LP overlay 6cc4be4f8b48ebd120f9511708d5832e8d50b0a1 prior historical incompatible 14 latest exact assets 16\nEXPLICIT INDEPENDENT historical 21335 FW2484\nEXPLICIT INDEPENDENT historical 21335 LP2484\nEXPLICIT INDEPENDENT current 21335 FW2484\nEXPLICIT INDEPENDENT current 21335 LP2484\nCHECK audit-local-mirror159\ncurrent LP overlay 6cc4be4f8b48ebd120f9511708d5832e8d50b0a1 prior historical incompatible 14 latest exact assets 16\nhistorical flags 0\ncurrent flags 0\nCHECK audit-fw-proofs159\ncurrent LP overlay 6cc4be4f8b48ebd120f9511708d5832e8d50b0a1 prior historical incompatible 14 latest exact assets 16\nCHECK audit-fw-mf159\ncurrent LP overlay 6cc4be4f8b48ebd120f9511708d5832e8d50b0a1 prior historical incompatible 14 latest exact assets 16\n",
+  "new_b860": {
+    "rows": 100,
+    "matches": [
+      [
+        "11208",
+        "FW",
+        1,
+        4094,
+        "same final content"
+      ],
+      [
+        "11208",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4094
+        ],
+        4094,
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "11270",
+        "FW",
+        1,
+        11111,
+        "same final content"
+      ],
+      [
+        "11270",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11111
+        ],
+        11111,
+        "same final content"
+      ],
+      [
+        "11270",
+        "FW",
+        0,
+        3978,
+        "same final content"
+      ],
+      [
+        "11270",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          3978
+        ],
+        3978,
+        "same final content"
+      ],
+      [
+        "11846",
+        "FW",
+        1,
+        4092,
+        "same final content"
+      ],
+      [
+        "11846",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4092
+        ],
+        4092,
+        "same final content"
+      ],
+      [
+        "12485",
+        "FW",
+        1,
+        3288,
+        "same final content"
+      ],
+      [
+        "12485",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          3288
+        ],
+        3288,
+        "same final content"
+      ],
+      [
+        "11306",
+        "FW",
+        0,
+        32,
+        "same final content"
+      ],
+      [
+        "11306",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          32
+        ],
+        32,
+        "same final content"
+      ],
+      [
+        "11337",
+        "FW",
+        0,
+        4056,
+        "same final content"
+      ],
+      [
+        "11337",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4056
+        ],
+        4056,
+        "same final content"
+      ],
+      [
+        "11647",
+        "FW",
+        0,
+        4057,
+        "same final content"
+      ],
+      [
+        "11647",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4057
+        ],
+        4057,
+        "same final content"
+      ],
+      [
+        "11814",
+        "FW",
+        0,
+        4096,
+        "same final content"
+      ],
+      [
+        "11814",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4096
+        ],
+        4096,
+        "same final content"
+      ],
+      [
+        "11749",
+        "FW",
+        0,
+        4192,
+        "same final content"
+      ],
+      [
+        "11749",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4192
+        ],
+        4192,
+        "same final content"
+      ],
+      [
+        "24358",
+        "FW",
+        0,
+        2561,
+        "same final content"
+      ],
+      [
+        "24358",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2561
+        ],
+        2561,
+        "same final content"
+      ],
+      [
+        "24412",
+        "FW",
+        0,
+        2566,
+        "same final content"
+      ],
+      [
+        "34741",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11804
+        ],
+        11804,
+        "same final content"
+      ],
+      [
+        "34549",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11189
+        ],
+        11189,
+        "same final content"
+      ],
+      [
+        "32240",
+        "FW",
+        0,
+        11788,
+        "same final content"
+      ],
+      [
+        "32240",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11788
+        ],
+        11788,
+        "same final content"
+      ],
+      [
+        "33722",
+        "FW",
+        0,
+        11420,
+        "same final content"
+      ],
+      [
+        "33722",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11420
+        ],
+        11420,
+        "same final content"
+      ],
+      [
+        "11813",
+        "FW",
+        0,
+        4096,
+        "explicit scoped FW edit"
+      ],
+      [
+        "11813",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4096
+        ],
+        4096,
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "11813",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11575
+        ],
+        11575,
+        "same final content"
+      ],
+      [
+        "11813",
+        "FW",
+        0,
+        4096,
+        "same final content"
+      ],
+      [
+        "11813",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4096
+        ],
+        4096,
+        "same final content"
+      ],
+      [
+        "32251",
+        "FW",
+        0,
+        11752,
+        "same final content"
+      ],
+      [
+        "32251",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11752
+        ],
+        11752,
+        "same final content"
+      ],
+      [
+        "9144",
+        "FW",
+        1,
+        10103,
+        "same final content"
+      ],
+      [
+        "9144",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          10103
+        ],
+        10103,
+        "same final content"
+      ],
+      [
+        "36898",
+        "FW",
+        1,
+        10127,
+        "same final content"
+      ],
+      [
+        "36898",
+        "LS-MF",
+        37,
+        "mf_L2351_s3_cfuruq_236",
+        "same final content"
+      ],
+      [
+        "36898",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          10127
+        ],
+        10127,
+        "same final content"
+      ],
+      [
+        "36898",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "furuq",
+          43
+        ],
+        "mf_L2351_s3_cfuruq_236",
+        "same final content"
+      ],
+      [
+        "18096",
+        "FW",
+        1,
+        5091,
+        "same final content"
+      ],
+      [
+        "18096",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          5091
+        ],
+        5091,
+        "same final content"
+      ],
+      [
+        "11713",
+        "FW",
+        1,
+        11112,
+        "same final content"
+      ],
+      [
+        "11713",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11112
+        ],
+        11112,
+        "same final content"
+      ],
+      [
+        "11929",
+        "FW",
+        0,
+        9843,
+        "same final content"
+      ],
+      [
+        "11929",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          9843
+        ],
+        9843,
+        "same final content"
+      ],
+      [
+        "34937",
+        "FW",
+        0,
+        11379,
+        "same final content"
+      ],
+      [
+        "34937",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11379
+        ],
+        11379,
+        "same final content"
+      ],
+      [
+        "21682",
+        "FW",
+        0,
+        2330,
+        "same final content"
+      ],
+      [
+        "21682",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2330
+        ],
+        2330,
+        "same final content"
+      ],
+      [
+        "21318",
+        "FW",
+        0,
+        2488,
+        "same final content"
+      ],
+      [
+        "21318",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2488
+        ],
+        2488,
+        "same final content"
+      ],
+      [
+        "21383",
+        "FW",
+        2,
+        6185,
+        "same final content"
+      ],
+      [
+        "21383",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          6185
+        ],
+        6185,
+        "same final content"
+      ],
+      [
+        "24389",
+        "FW",
+        0,
+        2564,
+        "same final content"
+      ],
+      [
+        "24389",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2564
+        ],
+        2564,
+        "same final content"
+      ],
+      [
+        "32818",
+        "FW",
+        0,
+        11101,
+        "same final content"
+      ],
+      [
+        "32818",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11101
+        ],
+        11101,
+        "same final content"
+      ],
+      [
+        "17719",
+        "FW",
+        1,
+        3792,
+        "same final content"
+      ],
+      [
+        "17719",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          3792
+        ],
+        3792,
+        "same final content"
+      ],
+      [
+        "30297",
+        "FW",
+        0,
+        11299,
+        "same final content"
+      ],
+      [
+        "30297",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11299
+        ],
+        11299,
+        "same final content"
+      ],
+      [
+        "25554",
+        "FW",
+        1,
+        10275,
+        "same final content"
+      ],
+      [
+        "25554",
+        "publish/assets/js/lamha-mahawir-data.js",
+        [
+          "groups",
+          5,
+          "items",
+          242
+        ],
+        "lamha_L2024_s0_t2_mahawir",
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "25554",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          10275
+        ],
+        10275,
+        "same final content"
+      ],
+      [
+        "25847",
+        "FW",
+        2,
+        5206,
+        "same final content"
+      ],
+      [
+        "25847",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          5206
+        ],
+        5206,
+        "same final content"
+      ],
+      [
+        "28712",
+        "FW",
+        0,
+        10363,
+        "same final content"
+      ],
+      [
+        "28712",
+        "LS-MF",
+        21,
+        "mf_L2453_s0_clataef_16",
+        "same final content"
+      ],
+      [
+        "28712",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          10363
+        ],
+        10363,
+        "same final content"
+      ],
+      [
+        "28712",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "lataef",
+          1
+        ],
+        "mf_L2453_s0_clataef_16",
+        "same final content"
+      ],
+      [
+        "28712",
+        "FW",
+        0,
+        10363,
+        "same final content"
+      ],
+      [
+        "28712",
+        "LS-MF",
+        21,
+        "mf_L2453_s0_clataef_16",
+        "same final content"
+      ],
+      [
+        "28712",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          10363
+        ],
+        10363,
+        "same final content"
+      ],
+      [
+        "28712",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "lataef",
+          1
+        ],
+        "mf_L2453_s0_clataef_16",
+        "same final content"
+      ],
+      [
+        "27573",
+        "FW",
+        3,
+        5481,
+        "same final content"
+      ],
+      [
+        "27573",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          5481
+        ],
+        5481,
+        "same final content"
+      ],
+      [
+        "27573",
+        "LS-MF",
+        7,
+        "mf_L2390_s1_cmaqasid_341",
+        "same final content"
+      ],
+      [
+        "27573",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "maqasid",
+          86
+        ],
+        "mf_L2390_s1_cmaqasid_341",
+        "same final content"
+      ],
+      [
+        "27573",
+        "publish/assets/js/mukhtasar-mahawir-data.js",
+        [
+          "groups",
+          0,
+          "items",
+          274
+        ],
+        "mf_L2390_s1_t0_mahawir",
+        "same final content"
+      ],
+      [
+        "27573",
+        "publish/data/mukhtasar_fawaid.json",
+        [
+          "items",
+          "maqasid",
+          70
+        ],
+        "mf_L2390_s1_cmaqasid_341",
+        "same final content"
+      ],
+      [
+        "27461",
+        "FW",
+        1,
+        9998,
+        "same final content"
+      ],
+      [
+        "27461",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          9998
+        ],
+        9998,
+        "same final content"
+      ],
+      [
+        "13308",
+        "FW",
+        1,
+        4794,
+        "same final content"
+      ],
+      [
+        "13308",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4794
+        ],
+        4794,
+        "same final content"
+      ],
+      [
+        "24253",
+        "FW",
+        1,
+        2556,
+        "same final content"
+      ],
+      [
+        "24253",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2556
+        ],
+        2556,
+        "same final content"
+      ],
+      [
+        "11148",
+        "FW",
+        0,
+        28,
+        "same final content"
+      ],
+      [
+        "11148",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          28
+        ],
+        28,
+        "same final content"
+      ],
+      [
+        "21700",
+        "FW",
+        0,
+        6395,
+        "same final content"
+      ],
+      [
+        "21700",
+        "FW",
+        1,
+        6477,
+        "explicit scoped FW edit"
+      ],
+      [
+        "21700",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          6395
+        ],
+        6395,
+        "same final content"
+      ],
+      [
+        "21700",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          6477
+        ],
+        6477,
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "21700",
+        "FW",
+        0,
+        6395,
+        "explicit scoped FW edit"
+      ],
+      [
+        "21700",
+        "FW",
+        1,
+        6477,
+        "same final content"
+      ],
+      [
+        "21700",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          6395
+        ],
+        6395,
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "21700",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          6477
+        ],
+        6477,
+        "same final content"
+      ],
+      [
+        "11423",
+        "FW",
+        0,
+        4073,
+        "explicit scoped FW edit"
+      ],
+      [
+        "11423",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4073
+        ],
+        4073,
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "11423",
+        "FW",
+        0,
+        4073,
+        "same final content"
+      ],
+      [
+        "11423",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          4073
+        ],
+        4073,
+        "same final content"
+      ],
+      [
+        "30244",
+        "FW",
+        0,
+        11734,
+        "same final content"
+      ],
+      [
+        "30244",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11734
+        ],
+        11734,
+        "same final content"
+      ],
+      [
+        "25315",
+        "LS-MF",
+        5,
+        "lamha_L2013_s0_c11_munasabat",
+        "same final content"
+      ],
+      [
+        "25315",
+        "publish/assets/js/lamha-fawaid-data.js",
+        [
+          "items",
+          "munasabat",
+          56
+        ],
+        "lamha_L2013_s0_c11_munasabat",
+        "same final content"
+      ],
+      [
+        "25315",
+        "publish/data/lamha_fawaid.json",
+        [
+          "items",
+          "munasabat",
+          56
+        ],
+        "lamha_L2013_s0_c11_munasabat",
+        "same final content"
+      ],
+      [
+        "11455",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          11536
+        ],
+        11536,
+        "same final content"
+      ],
+      [
+        "23317",
+        "FW",
+        0,
+        2492,
+        "same final content"
+      ],
+      [
+        "23317",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2492
+        ],
+        2492,
+        "same final content"
+      ],
+      [
+        "26315",
+        "FW",
+        0,
+        7420,
+        "same final content"
+      ],
+      [
+        "26315",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          7420
+        ],
+        7420,
+        "same final content"
+      ],
+      [
+        "26315",
+        "FW",
+        0,
+        7420,
+        "same final content"
+      ],
+      [
+        "26315",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          7420
+        ],
+        7420,
+        "same final content"
+      ],
+      [
+        "21335",
+        "FW",
+        0,
+        2288,
+        "same final content"
+      ],
+      [
+        "21335",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2288
+        ],
+        2288,
+        "same final content"
+      ],
+      [
+        "36939",
+        "LS-MF",
+        26,
+        "mf_L1666_s2_cmunasabat_97",
+        "explicit scoped LS edit"
+      ],
+      [
+        "36939",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "munasabat",
+          49
+        ],
+        "mf_L1666_s2_cmunasabat_97",
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "36939",
+        "publish/data/mukhtasar_fawaid.json",
+        [
+          "items",
+          "munasabat",
+          47
+        ],
+        "mf_L1666_s2_cmunasabat_97",
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "36939",
+        "LS-MF",
+        21,
+        "mf_L1666_s2_t0_mahawir",
+        "explicit scoped LS edit"
+      ],
+      [
+        "36939",
+        "LS-MF",
+        30,
+        "mf_L1666_s2_cadillah_137",
+        "same final content"
+      ],
+      [
+        "36939",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "maqasid",
+          569
+        ],
+        "mf_L1666_s2_t0_mahawir",
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "36939",
+        "publish/assets/js/mukhtasar-fawaid-data.js",
+        [
+          "items",
+          "adillah",
+          62
+        ],
+        "mf_L1666_s2_cadillah_137",
+        "same final content"
+      ],
+      [
+        "36939",
+        "publish/assets/js/mukhtasar-mahawir-data.js",
+        [
+          "groups",
+          5,
+          "items",
+          15
+        ],
+        "mf_L1666_s2_t0_mahawir",
+        "explicit path-scoped derived edit"
+      ],
+      [
+        "36939",
+        "publish/assets/js/mukhtasar-mahawir-data.js",
+        [
+          "groups",
+          5,
+          "items",
+          16
+        ],
+        "mf_L1666_s2_t1_mahawir",
+        "same final content"
+      ],
+      [
+        "36939",
+        "publish/data/mukhtasar_fawaid.json",
+        [
+          "items",
+          "maqasid",
+          523
+        ],
+        "mf_L1666_s2_t0_mahawir",
+        "explicit path-scoped derived edit"
+      ]
+    ],
+    "retains": [
+      [
+        "21335",
+        "L1790",
+        "FW",
+        1,
+        2484,
+        "independent short support benefit verified"
+      ],
+      [
+        "21335",
+        "L1790",
+        "publish/assets/js/lp-fw-data.js",
+        [
+          2484
+        ],
+        2484,
+        "independent short support benefit verified"
+      ]
+    ],
+    "flags": []
+  }
+}

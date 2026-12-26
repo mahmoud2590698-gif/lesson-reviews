@@ -1,0 +1,475 @@
+{
+  "round": "pending-review",
+  "batch": 81,
+  "base_review_head": "9756bf5cf9788b8746d19588013c18a694e22c18",
+  "observed_utc": "2026-12-16T19:42:48.503664+00:00",
+  "first_original_row": 2593,
+  "last_original_row": 2617,
+  "reviewed": 25,
+  "closed": 18,
+  "partial": 4,
+  "listening": 3,
+  "non_executable_context": 0,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 2618,
+  "evidence_by_lesson": {
+    "L365": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L365/",
+        "sha256": "691417a4f6ef301113976215e72d6f87c92a1c22163d36b080c2fe98c946e3f6"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L365.json",
+        "sha256": "446119ecfeb3bd6f3b97ebed2821e0d33016a30b148f523445aa576ab0895cc3"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L365.json",
+        "sha256": "42dc6c8d0f48b33065e9e758f95300accbf4eb1c918cd0b24fd7c43e431d4bfb"
+      }
+    },
+    "L366": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L366/",
+        "sha256": "2daf8930a46f8f6da10cafc9ca0351f2eb1b815654eb6113c3030de67778ff19"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L366.json",
+        "sha256": "0d4ee0a150323afb45fd09d2ee19eab3381477cf80f1661a6cfe8a0eaf360ddf"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L366.json",
+        "sha256": "2b53ed34897f68f18315e04583884aa05efa955716ee1ecb895ac155d23d9a60"
+      }
+    },
+    "L367": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L367/",
+        "sha256": "326a0820ebc5c9877f54b84f06bced4a2e9240f085b995b607526c0b8df61e76"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L367.json",
+        "sha256": "207ea082a88c54f44c1d8ff87c9491a5c3a84d42c97c699486d69b9397e93aae"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L367.json",
+        "sha256": "d3aaecc15b640e49e9bc31c0576c6794daf1dd2f9279288d8cdcfc671386c03d"
+      }
+    },
+    "L368": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L368/",
+        "sha256": "193948fded05e30b1cd78bbaf2168b80d9a67016f0103ed4e8601d81d9f7b1f9"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L368.json",
+        "sha256": "1406628f9b990948f29d7ccfbebc11839ff9ffb647782350b6c5ee4157cb0c63"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L368.json",
+        "sha256": "aa7be476cbf2f383c74079a37a47dc5d95ef02c894c556439128cdccd45740d9"
+      }
+    },
+    "L369": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L369/",
+        "sha256": "d938b8f7dc86c74811ca0755587d8cbc2433969be10374f8702904d23cddad2d"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L369.json",
+        "sha256": "21676a9910952a6df2e25f17a71d4baf752d14da8130ddd6465c1dc4645622ed"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L369.json",
+        "sha256": "9a9cc910f0d48e4bd440be53bf9d84da3edd26f1dc228716462cf92bacd8aee8"
+      }
+    },
+    "L370": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L370/",
+        "sha256": "143472c82d2617d2714542a1e5e40ed794f3ee35f97d8146c865e387d0f52bc0"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L370.json",
+        "sha256": "7d5b83fe2e1aeb537f16d7d8a7fc3cb3edd52c566d1a72761a3699e2ba182cbb"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L370.json",
+        "sha256": "28c49bfd660462bdd4ed38888ad0623061f2230e24884d0301037c543dbebf5d"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2593,
+      "row_id": "batch-166.md:afecd468a69d:9",
+      "lesson": "L365",
+      "original_location": "https://drmohamedhamed.com/lesson/L365/#sec-2",
+      "report": "2. **الإقحام القديم اختفى من موضعه.** شاهد فرعون في «الجزاء من جنس العمل» ينتهي الآن عند «تجري من تحتي»، من غير إدخال الحشر: ١٦–١٧ المرصود سابقًا. وبعد القوس يبدأ شرح الغرق منفصلًا. [الموضع الحي](https://drmohamedhamed.com/lesson/L365/#sec-2) · [الزخرف: ٥١](https://quran.com/43/51)",
+      "status": "closed_no_new_edit",
+      "decision": "شاهد الزخرف ينتهي عند «من تحتي» ويليه شرح الغرق خارج القوس. لا إقحام في الموضع الحالي.",
+      "evidence_lessons": [
+        "L365"
+      ],
+      "comparison_refs": [
+        "https://quran.com/43/51"
+      ]
+    },
+    {
+      "original_row": 2594,
+      "row_id": "batch-166.md:afecd468a69d:10",
+      "lesson": "L365",
+      "original_location": "https://drmohamedhamed.com/lesson/L365/#sec-1",
+      "report": "3. **وصف «معنى الرؤية في ألم تر» يقف عند «تأتي أحيانًا بمعنى».** الجواب في المتن واضح: «ألم تعلم»، أي رؤية علمية لا مشاهدة بالعين. ده لفظ قصير يكمل المقصود من عنوان المقطع. [الوصف](https://drmohamedhamed.com/data/l/L365.json) · [موضع الشرح](https://drmohamedhamed.com/lesson/L365/#sec-1)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف في بيانات الدرس يذكر الرؤية العلمية ويصل إلى «ألم تعلم».",
+      "evidence_lessons": [
+        "L365"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2595,
+      "row_id": "batch-166.md:afecd468a69d:11",
+      "lesson": "L365",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **بطاقة «إرهاصات النبوة وأبرهة» تقطع خلاصة سبب النزول.** تنتهي عند «لذلك هؤلاء لا يقولون»، ونفس القطع في المقتطف **10224**. المتن بعدها يبين لماذا لا يسمّي أصحاب هذا الاصطلاح الحادثة السابقة للوحي سبب نزول مباشرًا. [البطاقة](https://drmohamedhamed.com/data/l/L365.json) · [المقتطف](https://drmohamedhamed.com/data/ls/L365.json)",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة والفائدة 10224 تستكملان قيد زمن الوحي وخلاصة الفرق بين سبب النزول وموضوع السورة.",
+      "evidence_lessons": [
+        "L365"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2596,
+      "row_id": "batch-166.md:afecd468a69d:14",
+      "lesson": "L366",
+      "original_location": "https://drmohamedhamed.com/lesson/L366/#sec-3",
+      "report": "1. **اللون اتنسب إلى الكلمة الغلط.** المتن يقول «المنفوش يدل على معنى التلوين». في تفسير الطبري، **العِهن** هو الصوف الملوّن، و**المنفوش** وصف لحال الصوف. الفصل مهم هنا لأن الفقرة تشرح دلالة كل لفظ. [المتن](https://drmohamedhamed.com/lesson/L366/#sec-3) · [الطبري، القارعة: ٥](https://quran.com/101:5/tafsirs/ar-tafsir-al-tabari)",
+      "status": "partial",
+      "decision": "التفسير المعزو يفرّق بين العهن، الصوف المصبوغ، ووصف النفش. المتن لا يزال ينسب التلوين إلى المنفوش؛ يُضبط في حاشية تفسيرية، ويُسمع الموضع قبل تبديل الكلمة في كلام الشيخ.",
+      "evidence_lessons": [
+        "L366"
+      ],
+      "comparison_refs": [
+        "https://quran.com/101/5"
+      ]
+    },
+    {
+      "original_row": 2597,
+      "row_id": "batch-166.md:afecd468a69d:15",
+      "lesson": "L366",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **«سودٌ» رجعت، لكن الحاشية قطعت الضبط.** في المتن تظهر «سود[١٥]ٌ»، بينما الحاشية تعرض الكلمة متصلة صحيحة. يُنقل الرقم بعد قوس الشاهد؛ ما نرجعش نعدّها كلمة ساقطة. [فاطر: ٢٧](https://quran.com/35/27)",
+      "status": "closed_no_new_edit",
+      "decision": "«سُودٌ» متصلة في التفريغ، وعلامة 15 تظهر بعد قفل الشاهد في النسخة الحالية؛ لا استبدال.",
+      "evidence_lessons": [
+        "L366"
+      ],
+      "comparison_refs": [
+        "https://quran.com/35/27"
+      ]
+    },
+    {
+      "original_row": 2598,
+      "row_id": "batch-166.md:afecd468a69d:16",
+      "lesson": "L366",
+      "original_location": "https://drmohamedhamed.com/lesson/L366/#sec-4",
+      "report": "3. **وجها «فأمّه هاوية» محتاجان فصلًا.** الصفحة تعرض الأم بمعنى المرجع والمأوى، ثم تنتقل إلى السقوط على أمّ الرأس، لكن التفريغ بينهما يطبع «رأسه بالمكان العالي اللي فيه هو اللي ساقط». تُفصل الأقوال، وتُراجع الجملة المكسورة على التسجيل بدل تخمينها. [موضع الشرح](https://drmohamedhamed.com/lesson/L366/#sec-4) · [القارعة: ٩–١١](https://quran.com/101/9-11)",
+      "status": "listening",
+      "decision": "الوجهان مذكوران، لكن الجملة الرابطة عند الوجه الثاني ما زالت مضطربة. لا إعادة صياغة مكان لفظ الشيخ قبل السماع.",
+      "evidence_lessons": [
+        "L366"
+      ],
+      "comparison_refs": [
+        "https://quran.com/101/9-11"
+      ]
+    },
+    {
+      "original_row": 2599,
+      "row_id": "batch-166.md:afecd468a69d:17",
+      "lesson": "L366",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **«من الجبال إلى ثقل الموازين» لا يصل للموازين في وصفه.** النص المحفوظ ينتهي عند «فلما يجعل» في كلام ألوان الجبال. موضع الانتقال متاح في القسم التالي، ويصلح لإكمال الوصف أو تضييق عنوانه. [الوصف](https://drmohamedhamed.com/data/l/L366.json)",
+      "status": "closed_no_new_edit",
+      "decision": "وصف المقطع يبلغ ثقل الموازين والعيشة الراضية؛ الانتقال المفقود صار ظاهرًا في البيانات.",
+      "evidence_lessons": [
+        "L366"
+      ],
+      "comparison_refs": [
+        "https://quran.com/101/6-7"
+      ]
+    },
+    {
+      "original_row": 2600,
+      "row_id": "batch-166.md:afecd468a69d:20",
+      "lesson": "L367",
+      "original_location": "https://drmohamedhamed.com/lesson/L367/#sec-5",
+      "report": "1. **عنوان القسم فصل سؤال عائشة عن الجواب.** «ما أقول فيها» آخر فقرة، ثم عنوان «تنزل الملائكة وسلام»، ثم «قال: قولي…». في L368 السؤال والدعاء متصلان، وده أوضح للقارئ. [موضع الفصل](https://drmohamedhamed.com/lesson/L367/#sec-5)",
+      "status": "closed_no_new_edit",
+      "decision": "السؤال والجواب الآن في القسم 4 نفسه، قبل عنوان تنزل الملائكة.",
+      "evidence_lessons": [
+        "L367"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2601,
+      "row_id": "batch-166.md:afecd468a69d:21",
+      "lesson": "L367",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **«في غير رمضان في رمضان أصلًا» صياغة متناقضة.** موجودة في المتن وانتقلت حرفيًا إلى وصف «موضع ليلة القدر». الجملة التالية تبيّن أن المقصود عرض قول خارج رمضان ثم تضعيفه، فده خلل تفريغ لا خلاف جديد. [الوصف](https://drmohamedhamed.com/data/l/L367.json)",
+      "status": "listening",
+      "decision": "تكرار القيد المتناقض باقٍ في المتن والوصف. السياق يثبت أن القول الضعيف خارج رمضان، لكنه لا يثبت اللفظ عند التردد أو التكرار؛ لا يُحذف شيء من التفريغ بالتخمين.",
+      "evidence_lessons": [
+        "L367"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2602,
+      "row_id": "batch-166.md:afecd468a69d:22",
+      "lesson": "L367",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **رقما الحاشيتين يبدوان رقمًا واحدًا «1516»** بعد «مطلع الفجر». الروابط نفسها منفصلة وتعود للآيتين ٤ و٥، فالمطلوب فصل العلامتين بصريًا، لا إسقاط أحد المرجعين. [القدر: ٤–٥](https://quran.com/97/4-5)",
+      "status": "structural",
+      "decision": "HTML يعرض 15 و16 ملتصقتين بصريًا بعد الشاهد؛ التفريغ لا يحمل الرقم المركب، لذلك الحل بفصل العلامتين في العرض دون حذف الإحالتين.",
+      "evidence_lessons": [
+        "L367"
+      ],
+      "comparison_refs": [
+        "https://quran.com/97/4-5"
+      ]
+    },
+    {
+      "original_row": 2603,
+      "row_id": "batch-166.md:afecd468a69d:23",
+      "lesson": "L367",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **عنوان «معاني القدر» بصيغة الجمع، والوصف يعرض أول معنى فقط.** يتوقف وسط الجملة بعد الشرف والعظمة، قبل التقدير وبقية الأوجه. بطاقة L368 المقابلة تحفظ المعاني المتعددة؛ ما ينفعش نعتبر الوصف الحالي ملخصًا كاملًا. [L367](https://drmohamedhamed.com/data/l/L367.json) · [L368](https://drmohamedhamed.com/data/l/L368.json)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يعرض أكثر من معنى ويبلغ معنى التضييق؛ ليس مقتصرًا على الشرف والعظمة.",
+      "evidence_lessons": [
+        "L367"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2604,
+      "row_id": "batch-166.md:afecd468a69d:26",
+      "lesson": "L368",
+      "original_location": "https://drmohamedhamed.com/lesson/L368/#sec-4",
+      "report": "1. **المتن فقد جواب «فكيف الجمع؟».** L367 تكمل: «فقالوا إذًا هي متنقلة»، أما L368 فتنتقل مباشرة إلى الآيات. والمفارقة إن **بطاقة «ليلة القدر مستمرة» في L368 نفسها** تذكر ترجيح التنقّل. إذًا الجواب مش غائب عن الصفحة كلها، لكنه ناقص من المتن عند السؤال. [المتن](https://drmohamedhamed.com/lesson/L368/#sec-4) · [البطاقة](https://drmohamedhamed.com/data/l/L368.json)",
+      "status": "partial",
+      "decision": "المتن نفسه يرجّح التنقّل قبل السؤال، وبعد السؤال لا توجد إجابة مستقلة في L368. لا تنقل جملة L367 إلى تسجيل آخر. استُدرك فقط فصل النقطتين داخل «أنَّها» في مقدمة المعنى، بلا زيادة في الكلام.",
+      "evidence_lessons": [
+        "L368"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L368 sec[4][1] only, punctuation inside word",
+          "before": "والراجح أنَّ: ها مستمرة",
+          "after": "والراجح أنَّها مستمرة",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2605,
+      "row_id": "batch-166.md:afecd468a69d:27",
+      "lesson": "L368",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **حديث اجتهاد النبي ﷺ في العشر فقد عزوه.** الجملة موجودة هنا بلا حدود اقتباس أو مرجع ملازم، بينما L367 تضعها بين علامتي نقل وتعزوها للبخاري. الأفضل الحفاظ على عزوها مع فصل ما بعد الحديث. [البخاري 2024](https://sunnah.com/bukhari:2024)",
+      "status": "partial",
+      "decision": "عزو البخاري 2024 رجع، لكن النص يتلو وصف دخول العشر بجملة الاجتهاد، التي لها شاهد مسلم 1175. يضبط الفصل في التخريج دون تغيير ألفاظ الشرح.",
+      "evidence_lessons": [
+        "L368"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2024",
+        "https://sunnah.com/muslim:1175"
+      ]
+    },
+    {
+      "original_row": 2606,
+      "row_id": "batch-166.md:afecd468a69d:28",
+      "lesson": "L368",
+      "original_location": "المقتطف 10615",
+      "report": "3. **«كليلة الثالث» ظلت مبهمة في المتن والبطاقة والمقتطف 10615.** لا يتضح من العبارة أي ليلة أو رواية يقصدها الكلام، فلا تتحول بالتخمين إلى تاريخ محدد. يُراجع التسجيل ثم يُثبت لفظ الرواية؛ أصل التماسها في الوتر ثابت. [المقتطف](https://drmohamedhamed.com/data/ls/L368.json) · [البخاري 2017](https://sunnah.com/bukhari:2017)",
+      "status": "listening",
+      "decision": "بقيت «كليلة الثالث» في المتن والبطاقة والفائدة 10615، ولا يعيّن السياق ليلة بعينها. يحتاج سماعًا.",
+      "evidence_lessons": [
+        "L368"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:2017"
+      ]
+    },
+    {
+      "original_row": 2607,
+      "row_id": "batch-166.md:afecd468a69d:29",
+      "lesson": "L368",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «بركة أهل القرآن» يقسم آية القدر.** القوس يُغلق عند «خيرٌ من»، ثم تأتي «ألف شهر» خارجه، مع أن الآية كاملة في المتن. [الوصف](https://drmohamedhamed.com/data/l/L368.json) · [القدر: ٣](https://quran.com/97/3)\n\nصفحتا القدر مرتبطتان بمعرّفي فيديو مختلفين، فالتشابه بين النصين مش دليل كافي على تكرار التسجيل أو إن واحدة أحدث من التانية. **مراجعة فقط، بلا تعديل أو اختبار أو دمج. التالي L369–L372.**",
+      "status": "closed_no_new_edit",
+      "decision": "وصف بركة أهل القرآن يحمل الآية الثالثة كاملة داخل القوس؛ لا تعديل للتفريغ.",
+      "evidence_lessons": [
+        "L368"
+      ],
+      "comparison_refs": [
+        "https://quran.com/97/3"
+      ]
+    },
+    {
+      "original_row": 2608,
+      "row_id": "batch-167.md:e41eba88acdb:1/P3-3",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف التقرير التحريري وقت المقابلة الأولى. الحصر في آخر الملف تاريخي، لا يغيّر عداد الجولة الحالية. المواضع غير المحسومة لا تُصحّح دون سماع.",
+      "status": "disposition",
+      "decision": "أرشيف تاريخي بلا موضع تنفيذ مستقل.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2609,
+      "row_id": "batch-167.md:e41eba88acdb:1/P5-5",
+      "lesson": "",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أولوية التصحيح: **خاتمة قصة أصحاب البستان معزوّة جزئيًا للعنـكبوت بدل القلم، وقصة نزول السكينة في الكهف تجمع بين روايتين من غير تمييز.**",
+      "status": "disposition",
+      "decision": "ملخص أولويات؛ لا يُحتسب تغييرًا أو إغلاقًا إضافيًا لبنود القلم والكهف.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2610,
+      "row_id": "batch-167.md:e41eba88acdb:8",
+      "lesson": "L369",
+      "original_location": "https://drmohamedhamed.com/lesson/L369/#sec-3",
+      "report": "1. **عزو خاطئ في ختام قصة البستان.** بعد «كذلك العذاب» يخرج «ولعذاب الآخرة أكبر» من قوس الآية، ثم يعزو «لو كانوا يعلمون» إلى العنكبوت: ٦٤. العبارة ترد هناك فعلًا، لكن في هذا السياق هي ختام **القلم: ٣٣**. يُوصل آخر الآية بأولها ويُصحّح العزو. [المتن](https://drmohamedhamed.com/lesson/L369/#sec-3) · [القلم: ٣٣](https://quran.com/68/33)",
+      "status": "closed_no_new_edit",
+      "decision": "الشاهد موصول إلى خاتمة القلم 33 تحت مدى 31–33، ولا عزو للعنكبوت في هذا الشاهد.",
+      "evidence_lessons": [
+        "L369"
+      ],
+      "comparison_refs": [
+        "https://quran.com/68/33"
+      ]
+    },
+    {
+      "original_row": 2611,
+      "row_id": "batch-167.md:e41eba88acdb:9",
+      "lesson": "L369",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. **عنوان القسم يثبت وجهًا واحدًا من وجهين.** «بستان بلا استثناء للمساكين» يوحي بأن «ولا يستثنون» لا تحتمل إلا منع حق المساكين؛ المتن يذكر أيضًا أنهم لم يقولوا «إن شاء الله». عنوان محايد مثل «أصحاب البستان ومعنى ولا يستثنون» أوفى بالشرح. [القلم: ١٧–٢٤](https://quran.com/68/17-24)",
+      "status": "structural",
+      "decision": "العنوان ما زال يختار وجه المساكين بينما الشرح يعرض الوجهين. اقتراح عنوان محايد يخص العنوان ولا يخرج كقاعدة للتفريغ.",
+      "evidence_lessons": [
+        "L369"
+      ],
+      "comparison_refs": [
+        "https://quran.com/68/17-24"
+      ]
+    },
+    {
+      "original_row": 2612,
+      "row_id": "batch-167.md:e41eba88acdb:10",
+      "lesson": "L369",
+      "original_location": "https://drmohamedhamed.com/lesson/L369/#sec-5",
+      "report": "3. **فاصل الفقرة كسر معنى خروج يونس.** تنتهي فقرة عند «كيف يخرج دون.» وتبدأ التالية «إذن من الله». القراءة المتصلة «دون إذنٍ من الله» تزيل الالتباس، ولا تحتاج تغيير مضمون الشرح. [الموضع](https://drmohamedhamed.com/lesson/L369/#sec-5)",
+      "status": "closed_no_new_edit",
+      "decision": "«دون إذنٍ من الله» متصلة في التفريغ والموقع، ولا فاصلة بعد «دون».",
+      "evidence_lessons": [
+        "L369"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2613,
+      "row_id": "batch-167.md:e41eba88acdb:11",
+      "lesson": "L369",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **نقل آخر السورة غير منضبط في الإعادة.** الصفحة تكتب في الشرح «ويقولون أنه لمجنون»، والآية «ويقولون **إنه** لمجنون». لو المقصود نقل الآية، تُعاد باللفظ الصحيح ويُفصل عنها تعليق «وقد نفاه الله عنه». [القلم: ٥١](https://quran.com/68/51)",
+      "status": "closed_new_confirmed",
+      "decision": "الإعادة في التفريغ تشير إلى قولهم في القلم 51؛ يُفصل القول بعلامة ويُكسر همز «إنه» في هذا الموضع، مع إبقاء تعليق الشيخ مستقلًا وعدم تغيير الشاهد الآخر.",
+      "evidence_lessons": [
+        "L369"
+      ],
+      "comparison_refs": [
+        "https://quran.com/68/51"
+      ],
+      "proposals": [
+        {
+          "scope": "L369 sec[6][1], local quotation of Q68:51",
+          "before": "قال ويقولون أنه لمجنون. وقد نفاه الله عنه",
+          "after": "قال: ﴿وَيَقُولُونَ إِنَّهُۥ لَمَجْنُونٌ﴾. وقد نفاه الله عنه",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2614,
+      "row_id": "batch-167.md:e41eba88acdb:14",
+      "lesson": "L370",
+      "original_location": "https://drmohamedhamed.com/lesson/L370/#sec-4",
+      "report": "1. **اتصلح حدّ الشرح في الموضع القديم.** «أنتم باقون على ما أنتم عليه» تظهر الآن شرحًا خارج القوس القرآني، لا نصًا من السورة. ونفس الفصل ظاهر في بطاقة «لا أعبد ما تعبدون». [الموضع الحي](https://drmohamedhamed.com/lesson/L370/#sec-4) · [سورة الكافرون](https://quran.com/109)",
+      "status": "closed_no_new_edit",
+      "decision": "«أنتم باقون على ما أنتم عليه» في طبقة الشرح في المتن والبطاقة، ولا تُوسم آية.",
+      "evidence_lessons": [
+        "L370"
+      ],
+      "comparison_refs": [
+        "https://quran.com/109"
+      ]
+    },
+    {
+      "original_row": 2615,
+      "row_id": "batch-167.md:e41eba88acdb:15",
+      "lesson": "L370",
+      "original_location": "https://drmohamedhamed.com/lesson/L370/#sec-2",
+      "report": "2. **حديث النوم ما زال يخلط الألفاظ بالشرح.** الاقتباس الأول يجمع «إذا أويت إلى فراشك»، و«وفي لفظ»، و«اللي هي آية» داخل نفس علامتي النقل. رواية أبي داود المعروضة بعدها تصل الأمر بقراءة السورة بالنوم على خاتمتها. تتفصل الروايات، وتطلع عبارة الشرح من الاقتباس. [المتن](https://drmohamedhamed.com/lesson/L370/#sec-2) · [أبو داود 5055](https://sunnah.com/abudawud:5055)",
+      "status": "partial",
+      "decision": "أول الروايات وكلام «وفي لفظ» و«اللي هي آية» صارت خارج الاقتباس المتصل. بقيت قفلة شاردة بعد «براءة من الشرك» في إعادة النقل الأولى؛ ذِكر أبي داود المستقل صحيح. يراجع حد الاقتباس في الموضع دون حذف تعليق الشيخ.",
+      "evidence_lessons": [
+        "L370"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:5055"
+      ]
+    },
+    {
+      "original_row": 2616,
+      "row_id": "batch-167.md:e41eba88acdb:16",
+      "lesson": "L370",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. **بطاقة «النفي في لا أعبد» تنقطع وسط كلمة.** آخرها «على تو»، ونفس النهاية في المقتطف **10091**. المتن يكمل «على توحيد الله»، وهي خلاصة البطاقة، مش تفصيل زائد. [البطاقة](https://drmohamedhamed.com/data/l/L370.json) · [المقتطف](https://drmohamedhamed.com/data/ls/L370.json)",
+      "status": "closed_no_new_edit",
+      "decision": "البطاقة والفائدة 10091 تكملان «على توحيد الله». ازدواج «أنا» في اقتباس آخر داخل البطاقة مسألة عرض منفصلة ولا يمس التفريغ.",
+      "evidence_lessons": [
+        "L370"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2617,
+      "row_id": "batch-167.md:e41eba88acdb:17",
+      "lesson": "L370",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. **وصف «المفاصلة لا تسقط الحساب» يقطع دليل الحساب.** ينتهي عند ﴿إنا أعتدنا﴾ وحدها، بينما المتن يورد الوعيد الذي يبيّن وجه الاستدلال. يُستكمل الشاهد إلى «أحاط بهم سرادقها». [الوصف](https://drmohamedhamed.com/data/l/L370.json) · [الكهف: ٢٩](https://quran.com/18/29)",
+      "status": "closed_no_new_edit",
+      "decision": "الوصف يكمل الشاهد حتى «أحاط بهم سرادقها»؛ لا تغيير للتفريغ.",
+      "evidence_lessons": [
+        "L370"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/29"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

@@ -1,0 +1,344 @@
+{
+  "round": "partial-closeout",
+  "batch": "002",
+  "base_review_head": "5192847a1305a32c66b6a9e39cda420ccb019293",
+  "observed_utc": "2026-12-15T11:43:05+00:00",
+  "source_partial_count": 241,
+  "rechecked": 12,
+  "resolved_ready": 12,
+  "site_applied": 0,
+  "remaining_partial": 221,
+  "not_yet_rechecked": 217,
+  "status_counts": {
+    "resolved_reused": 1,
+    "resolved_ready": 8,
+    "resolved_ready_structural": 3
+  },
+  "new_occurrences": 10,
+  "new_scoped_rules": 10,
+  "sequential_checkpoint_unchanged": 1048,
+  "rows": [
+    {
+      "original_row": 70,
+      "row_id": "batch-014.md:afd776f6b143:7",
+      "lesson": "L299",
+      "previous_batch": "004",
+      "previous_status": "partial",
+      "status": "resolved_reused",
+      "decision": "مقابلة حرفية: «إلا هو» في أصل الشرح والبطاقة، وتسقط في الفائدة fw[3] والمقتطف mf[2] مع السياق نفسه. الزوجان موجودان في الدفعة 004 ويطابقان الموضعين مرة لكل منهما. اعتماد اقتراح الحقلين دون إعادة تصديره.",
+      "comparison_refs": [
+        "https://quran.com/2/255"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L299/": "e79789ab997eea49cd1a1d7e7b1d3bc788f644140284cc18ffb7acfffcb6cc6f",
+        "https://drmohamedhamed.com/data/l/L299.json": "35426932c37fceb589263f5cb2e8b6a138dcc1c5f220dceb44538d876bc96e88",
+        "https://drmohamedhamed.com/data/ls/L299.json": "ce1b51f4ae420ee576f860822b375489992113557bb4d247ffcfcc64f5547ecc"
+      },
+      "retains_earlier_rules": true
+    },
+    {
+      "original_row": 73,
+      "row_id": "batch-014.md:afd776f6b143:13",
+      "lesson": "L300",
+      "previous_batch": "004",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "قبل الموضع مباشرة يشرح الشيخ الإضرار الصادر من الأم والإضرار الواقع عليها. الطبري يورد وجهي المعنى في البقرة: 233. نبيّن الفرق في ملاحظة تفسيرية قصيرة لا تضبط التكرارين وكأن الصوت يعيّن ترتيب النطق، ولا تستبدل قراءة بأخرى.",
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya233.html"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L300/": "0a0c32c23403928fe8ec0c0b5f8088209a9ebf4b843bcd1c5ab46bd37c8b0c35",
+        "https://drmohamedhamed.com/data/l/L300.json": "6870a66236b9e55c8609279c5426f5dcecd523705cf81b24666707f674f4b695",
+        "https://drmohamedhamed.com/data/ls/L300.json": "ab94cc74478e4aa00fc4f8913c02ca9922c7873e371acc37db437821c17de8f4"
+      },
+      "proposals": [
+        {
+          "scope": "L300 sec[4][1]",
+          "before": "لا تَضُرّ ولا تُضَرّ لا تضارر، ولا تضارر،",
+          "after": "لا تَضُرّ ولا تُضَرّ، لا تضارر، ولا تضارر. [أي في الوجهين: لا تُلحِق الضرر، ولا يُلحَق بها الضرر.]",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 91,
+      "row_id": "batch-016.md:6b023017cf85:6",
+      "lesson": "L392",
+      "previous_batch": "004",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "الوصف وحده يطبع «لا أشهد بالله أنه لكاذب أنه لمن الكاذبين»، بينما المتن والبطاقة والمقتطفان فيهما جميعًا «لا، أشهد بالله أنه لمن الكاذبين». النور 8–9 والسياق قبل الوصف يؤكدان أنها تُثبت الشهادة؛ نعيد ربط الوصف بالصيغة المحلية ولا نقول إننا سمعنا اللفظ.",
+      "comparison_refs": [
+        "https://quran.com/24/8-9"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L392/": "86b5c6501a8b9eb150e1c7d7b24c00e74ea00e9e62bf89a6dd899d6d186852fa",
+        "https://drmohamedhamed.com/data/l/L392.json": "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "https://drmohamedhamed.com/data/ls/L392.json": "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      },
+      "proposals": [
+        {
+          "scope": "L392 reels[0][1]",
+          "before": "تقول لا أشهد بالله أنه لكاذب أنه لمن الكاذبين",
+          "after": "تقول: لا، أشهد بالله أنه لمن الكاذبين",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 94,
+      "row_id": "batch-016.md:6b023017cf85:9",
+      "lesson": "L392",
+      "previous_batch": "004",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "تركيب «كما قال أبو يوسف» في المتن ليس اللفظ المطابق لطريق البخاري 4690، ولا يقتضي ذلك تبديل إعراب ما نطق به الشيخ؛ «أبو» صحيح بعد «قال» في الصياغة المنقولة بالمعنى. تمييز النقل في ملاحظة تحريرية عند الاقتباس الأول فقط. تُترك إعادة الشيخ ولا يضم شرحها للاقتباس.",
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4690",
+        "https://quran.com/12/18"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L392/": "86b5c6501a8b9eb150e1c7d7b24c00e74ea00e9e62bf89a6dd899d6d186852fa",
+        "https://drmohamedhamed.com/data/l/L392.json": "09bcb6062df006bda077fa240bcca3aefd482c10c94c2fe07e6bd5e8b12ffe85",
+        "https://drmohamedhamed.com/data/ls/L392.json": "6ca1ee14bf68586804c18ad305f9654b178a0d7639bad3e46c008e67b8ee5a3b"
+      },
+      "proposals": [
+        {
+          "scope": "L392 sec[4][1]",
+          "before": "و«قالت والله ما أجد ما أقول لكم إلا كما قال ابو يوسف»",
+          "after": "و«قالت والله ما أجد ما أقول لكم إلا كما قال ابو يوسف» [نقل بالمعنى؛ يُراجَع اللفظ في البخاري 4690].",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 191,
+      "row_id": "batch-022.md:a022d96e6c29:8",
+      "lesson": "L316",
+      "previous_batch": "006",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "بطاقة «الخلود إلى الدنيا» الآن توصل شاهد 169 حتى «الحق». شاهد عنوانها ثابت في متن القسم الخامس: «ولكنه أخلد إلى الأرض واتبع هواه». يُضاف مرجع منفصل للبطاقة من نفس المتن، لا يغيّر نص الشيخ أو زمن المقطع ولا يدمج الآيتين.",
+      "comparison_refs": [
+        "https://quran.com/7/169",
+        "https://quran.com/7/176"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L316/": "c7b136f94cbb0f2981fe1e4b92516160b730190e507b7ad379d682668f139489",
+        "https://drmohamedhamed.com/data/l/L316.json": "3d842bcf72193f798f8f3a27c2137e334ea56159e65e16ac7316279b5b0d386c",
+        "https://drmohamedhamed.com/data/ls/L316.json": "0a30b1713b0fed895d3c903202da50a2c40427424d9f3f55320a7398e5e8d98a"
+      },
+      "proposals": [
+        {
+          "scope": "L316 cards[1][q]",
+          "before": "أَلَمْ يُؤْخَذْ عَلَيْهِم مِّيثَـٰقُ ٱلْكِتَـٰبِ أَن لَّا يَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ﴾",
+          "after": "أَلَمْ يُؤْخَذْ عَلَيْهِم مِّيثَـٰقُ ٱلْكِتَـٰبِ أَن لَّا يَقُولُوا۟ عَلَى ٱللَّهِ إِلَّا ٱلْحَقَّ﴾ [الأعراف: 169].\nشاهد عنوان الفائدة: ﴿وَلَٰكِنَّهُۥٓ أَخْلَدَ إِلَى ٱلْأَرْضِ وَٱتَّبَعَ هَوَىٰهُ﴾ [الأعراف: 176]",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 250,
+      "row_id": "batch-025.md:78147b26d698:20",
+      "lesson": "L326",
+      "previous_batch": "007",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "دعاء الأحد الصمد موجود بلفظه خارج تخريج الحديث، لكن قوسان قرآنيان ورقم الإخلاص تقطع نهاية الدعاء. وصّل نص الدعاء كما هو، واجعل الإشارة للإخلاص بعد التخريج وموصوفة بإشارة الآية لا لفظًا من الحديث. لا تعديل للفظ الدعاء.",
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1493",
+        "https://quran.com/112/3-4"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L326/": "df8ec1e7bd495f7f5fe59ce29c7e7c735cf67241980625c5fac661c4c93bd6bf",
+        "https://drmohamedhamed.com/data/l/L326.json": "59effe1c44c37838c830aa265c5288551b522f4e6968723819812c5ac2c8b02a",
+        "https://drmohamedhamed.com/data/ls/L326.json": "82f7fe5ded80a6aa1451c0d5b759488f3cadf8edd050b77ccdb5f131cc178525"
+      },
+      "proposals": [
+        {
+          "scope": "L326 sec[4][1]",
+          "before": "الأحد الصمد الذي ﴿﴿لَمْ يَلِدْ وَلَمْ يُولَدْ ولم يكن له كفوا أحد﴾ [الإخلاص: 3-4]،» (رواه أبو داود 1493 والترمذي 3475).",
+          "after": "الأحد الصمد الذي لَمْ يَلِدْ وَلَمْ يُولَدْ ولم يكن له كفوا أحد» (رواه أبو داود 1493 والترمذي 3475). [وفي الدعاء إشارة إلى الإخلاص: 3–4.]",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 257,
+      "row_id": "batch-026.md:10ce30ae1659:6",
+      "lesson": "L410",
+      "previous_batch": "007",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "اللفظ الأول من الأنبياء 35 متصل حتى «فتنة»، ثم يتخلله شرح ثم تعود خاتمة الآية فالاقتراح يوسم الجزأين الموجودين ويعزو كليهما دون جمع الشرح في القوس أو تقديم آخر الآية على كلام الشيخ.",
+      "comparison_refs": [
+        "https://quran.com/21/35"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L410/": "76a99b8b9c362d8c16d90925bb75d07dcc921bfddbcc931e1c153edf45ddeb48",
+        "https://drmohamedhamed.com/data/l/L410.json": "ffb08b9e7ad438e3144ffea15c23b1c28e7efdd8c73acbaad208b80acc05a54b",
+        "https://drmohamedhamed.com/data/ls/L410.json": "1733609c5892432ee50aefdaa3a9ba88767d9d915baccde624ec813a18f42773"
+      },
+      "proposals": [
+        {
+          "scope": "L410 sec[5][1]",
+          "before": "كل نفس ذائقة الموت ونبلوكم بالشر والخير فتنة لذلك الابتلاء بالجانبين",
+          "after": "﴿كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ ۗ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً﴾ [الأنبياء: 35]. لذلك الابتلاء بالجانبين",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L410 sec[5][1]",
+          "before": "ويبتلى بالعطاء والينا ترجعون",
+          "after": "ويبتلى بالعطاء. ﴿وَإِلَيْنَا تُرْجَعُونَ﴾ [الأنبياء: 35].",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 687,
+      "row_id": "batch-051.md:f6c3d889fb5d:8",
+      "lesson": "L89",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "رُبطت علامة 11 في HTML بمنتصف «نسأل الله»، وnote 11 تخص نص ضرب الصراط. الجملة كاملة في البيانات؛ لا عطب لفظي. المطلوب تحريك مرساة الحاشية إلى ما بعد تمام الاقتباس الأول في حديث النواس، لا تغيير نص أو رقم الحاشية.",
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:2859"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L89/": "263991d0c977927244368891895669457dbc73820c45f8973bc5f89681b969bb",
+        "https://drmohamedhamed.com/data/l/L89.json": "37ec1d972c3e0ec1ee46a826fe05d6397451af00e43253f341398f068f9dcd6b",
+        "https://drmohamedhamed.com/data/ls/L89.json": "5e7d3a3c9881fc365c30d5780b537217d503ec666b4ee69e1fa5f7f264b42d4c"
+      },
+      "structured_proposal": {
+        "current_marker": 11,
+        "current_anchor": "نسأل [11] الله",
+        "target_anchor": "انتهاء أول اقتباس لحديث النواس بعد «وَلَا تَتَعَرَّجُوا» وقبل العزو المطبوع",
+        "field": "الصفحة؛ قسم .sec[3]؛ نقل مرساة العرض دون تعديل النص"
+      }
+    },
+    {
+      "original_row": 691,
+      "row_id": "batch-051.md:f6c3d889fb5d:14",
+      "lesson": "L90",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "ترتيب الأسماء الآخر مثبت في حاشية 20 نفسها باسم البيهقي، ولفظ مسلم 770 يوافق ترتيب جبريل ثم ميكائيل ثم إسرافيل. أضف مرجع مسلم إلى جانب البيهقي في بيان لفظ المصدر. لا تُبدّل صيغة الدرس التي تميّزها الحاشية صراحة.",
+      "comparison_refs": [
+        "https://sunnah.com/muslim:770"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L90/": "78cb604b3909a0d5177e770eea7eff3843792b1306372a1705fe50baee555bec",
+        "https://drmohamedhamed.com/data/l/L90.json": "e9f1e38e8a73ae52d52fe8fa3618fb194d89c7b658cc6a6a31a65c7dd049d4f0",
+        "https://drmohamedhamed.com/data/ls/L90.json": "4c0fff4daaa844b966514aebdddc2b11f6a422aa183569e6dc0d632454bd092e"
+      },
+      "proposals": [
+        {
+          "scope": "L90 notes[35][0]",
+          "before": "في الأصل — البيهقي 4730:",
+          "after": "في الأصل — بهذا الترتيب في مسلم 770 والبيهقي 4730:",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 721,
+      "row_id": "batch-053.md:bd021b8b4585:6",
+      "lesson": "L81",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "نص الترمذي ينتهي عند «يغضب عليه»، وما بعده بيت شعر. تُعاد علامة الوقف بحيث تتصل «قاله النبي ﷺ» بالنقل السابق لا بالبيت، ويُعرّف الشعر من غير نسبة شاعر. وصف المقطع يقف عند «قاله النبي» قبل البيت؛ تُغلق العبارة عند انتهاء الحديث في الوصف لتفادي القطع.",
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3373"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L81/": "e11626e1dbb33f12ca50d67a12b109c797d7de2cd51ae72e0c1d06537a65de04",
+        "https://drmohamedhamed.com/data/l/L81.json": "0330f9f8ee1494e3ce8b578b61637869f1c3e04969165dade15c2e74712b92b4",
+        "https://drmohamedhamed.com/data/ls/L81.json": "ef4ffa8b9703133502c2c150e4fd0f3bbc56a93ac1ef1d877a3de71975e76f3a"
+      },
+      "proposals": [
+        {
+          "scope": "L81 sec[7][1]",
+          "before": "«مَن لم يسأل الله يغضب عليه» (رواه الترمذي 3373). قاله النبي ﷺ: «لا تسألن بني آدم حاجةً»،",
+          "after": "«مَن لم يسأل الله يغضب عليه» (رواه الترمذي 3373)، قاله النبي ﷺ. ومن الشعر: «لا تسألن بني آدم حاجةً»،",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L81 reels[2][1]",
+          "before": "«من لم يسأل الله يغضب عليه». قاله النبي ",
+          "after": "«من لم يسأل الله يغضب عليه». قاله النبي ﷺ.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 725,
+      "row_id": "batch-053.md:bd021b8b4585:12",
+      "lesson": "L82",
+      "previous_batch": "013",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "إقحام آل عمران زال، والشاهدان لا يزالان معروضين مجزأين حول تعليق الشيخ. سجل الشواهد يحتفظ بالمزمل: 9 كاملة، أما الملك: 29 فالحاشية الحالية لا تحمل إلا الصدر؛ الحل في العرض: تعليم الأول والثاني بوصفهما صدرَي شاهد، وإظهار الآية كاملة في حاشية مرجع كل موضع، دون إدراجها في كلام الشيخ أو إعادة ترتيب ألفاظ الشرح.",
+      "comparison_refs": [
+        "https://quran.com/67/29",
+        "https://quran.com/73/9"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L82/": "992daaeb963df40c98f7540d1966463d3da4cda4b83dacf787df39d5a9eb0d63",
+        "https://drmohamedhamed.com/data/l/L82.json": "0f4d93b20639f1120b22096b38a465072cf44b440bd2c267f4a64383d81d2498",
+        "https://drmohamedhamed.com/data/ls/L82.json": "fd1511d692f4ccdbb612b0d0e3cbb317db3352e66e32d12653f5ebf42f652cd6"
+      },
+      "structured_proposal": {
+        "targets": [
+          {
+            "ref": "الملك: 29",
+            "current_opening": "قُلْ هُوَ ٱلرَّحْمَٰنُ",
+            "canonical_ref": "https://quran.com/67/29",
+            "complete_reference_text": "قُلْ هُوَ الرَّحْمَٰنُ آمَنَّا بِهِ وَعَلَيْهِ تَوَكَّلْنَا فَسَتَعْلَمُونَ مَنْ هُوَ فِي ضَلَالٍ مُبِينٍ"
+          },
+          {
+            "ref": "المزمل: 9",
+            "current_opening": "رَّبُّ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ لَآ إِلَٰهَ إِلَّا هُوَ",
+            "canonical_ref": "https://quran.com/73/9",
+            "complete_reference_text": "رَبُّ الْمَشْرِقِ وَالْمَغْرِبِ لَا إِلَٰهَ إِلَّا هُوَ فَاتَّخِذْهُ وَكِيلًا"
+          }
+        ],
+        "field": "وسم حدود الشاهد وحاشيته؛ sec[6]"
+      }
+    },
+    {
+      "original_row": 796,
+      "row_id": "batch-057.md:d840b4c169aa:14",
+      "lesson": "L66",
+      "previous_batch": "014",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "الحاشيتان حاضرتان فعلًا، وحاشية أبي شاه تورد مسلم 1355 والبخاري وأبا داود. أُثبت رابط الرواية المباشرة 1355a لهذه الحاشية وحدها؛ محتوى التخريج ورقم العلامة لا يحتاجان تغييرًا.",
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1355a"
+      ],
+      "evidence": {
+        "https://drmohamedhamed.com/lesson/L66/": "0177a0529a841c4f5c87c2d65f28bf3080837061d8754ab14745163ad1b2e55b",
+        "https://drmohamedhamed.com/data/l/L66.json": "6b3d7e618af0295ff50b1bb118aede2bd542cfab1a4ec6668c19e8d88acb2a52",
+        "https://drmohamedhamed.com/data/ls/L66.json": "50a858c4148d8b75ade1af8157c4bca3ca8acf1eb18c036e28001c60c6e2780d"
+      },
+      "structured_proposal": {
+        "field": "L66 notes[1]؛ رابط التوثيق فقط",
+        "verified_link": "https://sunnah.com/muslim:1355a"
+      }
+    }
+  ]
+}

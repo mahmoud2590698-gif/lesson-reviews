@@ -1,0 +1,22 @@
+{
+  "round": "pending-review-erratum",
+  "supersedes": {
+    "ref": "6c91c159fbbfdbd4c5c3f6446e57c4a7639e20c9",
+    "batch": 54,
+    "original_row": 1912,
+    "row_id": "batch-126.md:4eca8c973fb0:13",
+    "lesson": "L203",
+    "scope": "cards[2].q"
+  },
+  "status": "listening",
+  "decision": "يُسحب مقترح إضافة «أم» من قائمة التنفيذ. البطاقة تتبع موضع التفريغ الذي يحتمل أن أصله كلام شرح وُسم كآية، ولم يثبت أنها شاهد قرآني مستقل. يلزم سماع الموضع من «فمن براهين البعث» إلى «قال الله سبحانه وتعالى» قبل تقرير حد الاقتباس. لا تعديل للبطاقة أو المتن الآن.",
+  "exclude_superseded_proposal_from_txt": true,
+  "archive_eligible": false,
+  "next_cursor_unchanged": true,
+  "site_applied": 0,
+  "evidence": [
+    "https://quran.com/52/36",
+    "https://drmohamedhamed.com/lesson/L203/",
+    "https://www.youtube.com/watch?v=OvOYR242Xfk"
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "stage": 87,
+  "parts": [
+    {
+      "file": "hidden-detach-stage87-part01.json",
+      "commit": "217f905a80e5b903cf590c8a161c9a66dc919794",
+      "blob_sha": "6828c5afe9fc8713b094b2f229f779501e2bec68"
+    },
+    {
+      "file": "hidden-detach-stage87-part02.json",
+      "commit": "c4b3f10166c4d7fb4712ba21dfb32e9b7fe82e2b",
+      "blob_sha": "96091656df8ed53607cf5d347bdf0550dc673c2c"
+    },
+    {
+      "file": "hidden-detach-stage87-part03.json",
+      "commit": "09b195f7c752dbf8f7a77077a83648afce275ded",
+      "blob_sha": "d2f47c2149951000e181c7e0c6492d1ee71786b1"
+    },
+    {
+      "file": "hidden-detach-stage87-part04.json",
+      "commit": "4dd4b4b8b52204f0dafaa7c50a3df2ed76c5a1a9",
+      "blob_sha": "65ea70ef4194c5a931aca8afa756ae6a2c952b36"
+    },
+    {
+      "file": "hidden-detach-stage87-part05.json",
+      "commit": "09e09db87d91b557aa8126eccf6094cd1b6557bc",
+      "blob_sha": "4b65aa03acdb3ca320efccd98e1df06834b21b9e"
+    },
+    {
+      "file": "hidden-detach-stage87-part06.json",
+      "commit": "52b6396890a591e8bf49d04bc24370fe62c3b236",
+      "blob_sha": "14f300ace302f568743b5bac2ed04c603544c4b7"
+    }
+  ],
+  "validation": {
+    "rows": 38,
+    "archived_hidden_cards": 36,
+    "verified_main": true,
+    "approved_cards_unchanged": true,
+    "body_notes_reels_unchanged": true,
+    "held": {},
+    "site_applied": false
+  },
+  "rows": [
+    {
+      "original_row": 12836,
+      "row_id": "batch-424.md:49d053155b25:85",
+      "lesson": "L1420",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-424.md",
+      "source_lines": [
+        85,
+        90
+      ],
+      "cards": [
+        {
+          "key": "L1420:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "79965a097470ba5e69335b77101ba4d01425af6c"
+    },
+    {
+      "original_row": 12844,
+      "row_id": "batch-424.md:49d053155b25:142",
+      "lesson": "L1421",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-424.md",
+      "source_lines": [
+        142,
+        147
+      ],
+      "cards": [
+        {
+          "key": "L1421:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "79965a097470ba5e69335b77101ba4d01425af6c"
+    },
+    {
+      "original_row": 12850,
+      "row_id": "batch-424.md:49d053155b25:186",
+      "lesson": "L1422",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-424.md",
+      "source_lines": [
+        186,
+        196
+      ],
+      "cards": [
+        {
+          "key": "L1422:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "79965a097470ba5e69335b77101ba4d01425af6c"
+    },
+    {
+      "original_row": 12859,
+      "row_id": "batch-424.md:49d053155b25:258",
+      "lesson": "L1423",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-424.md",
+      "source_lines": [
+        258,
+        263
+      ],
+      "cards": [
+        {
+          "key": "L1423:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "79965a097470ba5e69335b77101ba4d01425af6c"
+    },
+    {
+      "original_row": 12882,
+      "row_id": "batch-425.md:185a1b288bed:38",
+      "lesson": "L1424",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-425.md",
+      "source_lines": [
+        38,
+        44
+      ],
+      "cards": [
+        {
+          "key": "L1424:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7855b5659bbb34fa8e7c4b3d5aa86d8669eb6d24"
+    },
+    {
+      "original_row": 12940,
+      "row_id": "batch-425.md:185a1b288bed:472",
+      "lesson": "L1427",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-425.md",
+      "source_lines": [
+        472,
+        477
+      ],
+      "cards": [
+        {
+          "key": "L1427:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "7855b5659bbb34fa8e7c4b3d5aa86d8669eb6d24"
+    },
+    {
+      "original_row": 12965,
+      "row_id": "batch-426.md:506ad64daa89:94",
+      "lesson": "L1428",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-426.md",
+      "source_lines": [
+        94,
+        100
+      ],
+      "cards": [
+        {
+          "key": "L1428:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6823b9793f7839db28ba5a1179a8149e869c4519"
+    },
+    {
+      "original_row": 13034,
+      "row_id": "batch-427.md:882a61f520ad:103",
+      "lesson": "L1433",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-427.md",
+      "source_lines": [
+        103,
+        111
+      ],
+      "cards": [
+        {
+          "key": "L1433:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6359bb15322925c2dc96e85346309fc4d269935e"
+    },
+    {
+      "original_row": 13061,
+      "row_id": "batch-427.md:882a61f520ad:324",
+      "lesson": "L1435",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-427.md",
+      "source_lines": [
+        324,
+        330
+      ],
+      "cards": [
+        {
+          "key": "L1435:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "6359bb15322925c2dc96e85346309fc4d269935e"
+    },
+    {
+      "original_row": 13120,
+      "row_id": "batch-428-live.md:1e1272718e80:264",
+      "lesson": "L1440",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428-live.md",
+      "source_lines": [
+        264,
+        269
+      ],
+      "cards": [
+        {
+          "key": "L1440:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "482281fb694d04b7bddaf5252c076b58cc89055a"
+    },
+    {
+      "original_row": 13146,
+      "row_id": "batch-428-live.md:1e1272718e80:429",
+      "lesson": "L1441",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428-live.md",
+      "source_lines": [
+        429,
+        434
+      ],
+      "cards": [
+        {
+          "key": "L1441:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "482281fb694d04b7bddaf5252c076b58cc89055a"
+    },
+    {
+      "original_row": 13148,
+      "row_id": "batch-428-live.md:1e1272718e80:441",
+      "lesson": "L1441",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428-live.md",
+      "source_lines": [
+        441,
+        446
+      ],
+      "cards": [
+        {
+          "key": "L1441:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "482281fb694d04b7bddaf5252c076b58cc89055a"
+    },
+    {
+      "original_row": 13149,
+      "row_id": "batch-428-live.md:1e1272718e80:447",
+      "lesson": "L1441",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428-live.md",
+      "source_lines": [
+        447,
+        452
+      ],
+      "cards": [
+        {
+          "key": "L1441:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "482281fb694d04b7bddaf5252c076b58cc89055a"
+    },
+    {
+      "original_row": 13205,
+      "row_id": "batch-428.md:f2e746677b72:243",
+      "lesson": "L1438",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428.md",
+      "source_lines": [
+        243,
+        250
+      ],
+      "cards": [
+        {
+          "key": "L1438:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "dcb0736c3bce02ece1c8cc19b7e8f6a88d4d6d88"
+    },
+    {
+      "original_row": 13206,
+      "row_id": "batch-428.md:f2e746677b72:251",
+      "lesson": "L1438",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428.md",
+      "source_lines": [
+        251,
+        258
+      ],
+      "cards": [
+        {
+          "key": "L1438:4",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "dcb0736c3bce02ece1c8cc19b7e8f6a88d4d6d88"
+    },
+    {
+      "original_row": 13244,
+      "row_id": "batch-428.md:f2e746677b72:497",
+      "lesson": "L1440",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-428.md",
+      "source_lines": [
+        497,
+        502
+      ],
+      "cards": [
+        {
+          "key": "L1440:1",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L1540",
+          "prior_row_ids": [
+            13119
+          ]
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "dcb0736c3bce02ece1c8cc19b7e8f6a88d4d6d88"
+    },
+    {
+      "original_row": 13303,
+      "row_id": "batch-429-live.md:2015ad4ee2b2:322",
+      "lesson": "L1444",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-429-live.md",
+      "source_lines": [
+        322,
+        327
+      ],
+      "cards": [
+        {
+          "key": "L1444:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1abf77ed08f56fdb766df9b79a140012c6fe4c42"
+    },
+    {
+      "original_row": 13336,
+      "row_id": "batch-429-live.md:2015ad4ee2b2:535",
+      "lesson": "L1446",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-429-live.md",
+      "source_lines": [
+        535,
+        542
+      ],
+      "cards": [
+        {
+          "key": "L1446:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1abf77ed08f56fdb766df9b79a140012c6fe4c42"
+    },
+    {
+      "original_row": 13550,
+      "row_id": "batch-430.md:20411c723b49:291",
+      "lesson": "L1447",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-430.md",
+      "source_lines": [
+        291,
+        295
+      ],
+      "cards": [
+        {
+          "key": "L1447:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 13551,
+      "row_id": "batch-430.md:20411c723b49:296",
+      "lesson": "L1447",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-430.md",
+      "source_lines": [
+        296,
+        302
+      ],
+      "cards": [
+        {
+          "key": "L1447:1",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L2020",
+          "prior_row_ids": [
+            13454
+          ]
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 13560,
+      "row_id": "batch-430.md:20411c723b49:348",
+      "lesson": "L1448",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-430.md",
+      "source_lines": [
+        348,
+        352
+      ],
+      "cards": [
+        {
+          "key": "L1448:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 13562,
+      "row_id": "batch-430.md:20411c723b49:358",
+      "lesson": "L1448",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-430.md",
+      "source_lines": [
+        358,
+        365
+      ],
+      "cards": [
+        {
+          "key": "L1448:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "ce7a5a79bf1b192b09616e2fbedb5a4370e472f2"
+    },
+    {
+      "original_row": 13643,
+      "row_id": "batch-431.md:fb969b8c2745:71",
+      "lesson": "L1449",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        71,
+        75
+      ],
+      "cards": [
+        {
+          "key": "L1449:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13663,
+      "row_id": "batch-431.md:fb969b8c2745:179",
+      "lesson": "L1450",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        179,
+        186
+      ],
+      "cards": [
+        {
+          "key": "L1450:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13675,
+      "row_id": "batch-431.md:fb969b8c2745:247",
+      "lesson": "L1451",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        247,
+        251
+      ],
+      "cards": [
+        {
+          "key": "L1451:1",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13676,
+      "row_id": "batch-431.md:fb969b8c2745:252",
+      "lesson": "L1451",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        252,
+        259
+      ],
+      "cards": [
+        {
+          "key": "L1451:2",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L2415",
+          "prior_row_ids": [
+            13577
+          ]
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13697,
+      "row_id": "batch-431.md:fb969b8c2745:365",
+      "lesson": "L1452",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-431.md",
+      "source_lines": [
+        365,
+        373
+      ],
+      "cards": [
+        {
+          "key": "L1452:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c"
+    },
+    {
+      "original_row": 13791,
+      "row_id": "batch-432.md:a7f599708fda:86",
+      "lesson": "L1453",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        86,
+        90
+      ],
+      "cards": [
+        {
+          "key": "L1453:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 13833,
+      "row_id": "batch-432.md:a7f599708fda:323",
+      "lesson": "L1455",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        323,
+        327
+      ],
+      "cards": [
+        {
+          "key": "L1455:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 13860,
+      "row_id": "batch-432.md:a7f599708fda:466",
+      "lesson": "L1456",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-432.md",
+      "source_lines": [
+        466,
+        474
+      ],
+      "cards": [
+        {
+          "key": "L1456:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff"
+    },
+    {
+      "original_row": 13957,
+      "row_id": "batch-433.md:311928445edb:183",
+      "lesson": "L1457",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        183,
+        191
+      ],
+      "cards": [
+        {
+          "key": "L1457:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        },
+        {
+          "key": "L1457:4",
+          "disposition": "detach_hidden_card_to_review_archive"
+        },
+        {
+          "key": "L1457:5",
+          "disposition": "detach_hidden_card_to_review_archive"
+        },
+        {
+          "key": "L1457:6",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L610",
+          "prior_row_ids": [
+            13756
+          ]
+        },
+        {
+          "key": "L1457:7",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 13985,
+      "row_id": "batch-433.md:311928445edb:412",
+      "lesson": "L1458",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-433.md",
+      "source_lines": [
+        412,
+        419
+      ],
+      "cards": [
+        {
+          "key": "L1458:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "98a8b64c4ef5dce415fa72caf72b8ed6fed9cc88"
+    },
+    {
+      "original_row": 14143,
+      "row_id": "batch-434.md:15a290c83016:361",
+      "lesson": "L1462",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        361,
+        370
+      ],
+      "cards": [
+        {
+          "key": "L1462:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 14163,
+      "row_id": "batch-434.md:15a290c83016:531",
+      "lesson": "L1463",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        531,
+        537
+      ],
+      "cards": [
+        {
+          "key": "L1463:0",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L1631",
+          "prior_row_ids": [
+            14047
+          ]
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 14164,
+      "row_id": "batch-434.md:15a290c83016:538",
+      "lesson": "L1463",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        538,
+        544
+      ],
+      "cards": [
+        {
+          "key": "L1463:1",
+          "disposition": "covered_by_prior_guarded_rehome",
+          "target_lesson": "L1632",
+          "prior_row_ids": [
+            14164
+          ]
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 14165,
+      "row_id": "batch-434.md:15a290c83016:545",
+      "lesson": "L1463",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        545,
+        554
+      ],
+      "cards": [
+        {
+          "key": "L1463:2",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 14187,
+      "row_id": "batch-434.md:15a290c83016:729",
+      "lesson": "L1464",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-434.md",
+      "source_lines": [
+        729,
+        735
+      ],
+      "cards": [
+        {
+          "key": "L1464:0",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "c785a969b5127d59037861c747dfec8e006caf3a"
+    },
+    {
+      "original_row": 13315,
+      "row_id": "batch-429-live.md:2015ad4ee2b2:398",
+      "lesson": "L1445",
+      "status": "prepared_explicit_detachment_or_already_covered",
+      "evidence": "Original report explicitly allows removal from wrong lesson as alternative to rehoming; verified unchanged hidden card identity and absence of its distinctive text from current main body. Exact original retained in review archive, no source invented, no publication. Any previous prepared rehome is referenced without doubling its operation.",
+      "source_report": "batch-429-live.md",
+      "source_lines": [
+        398,
+        403
+      ],
+      "cards": [
+        {
+          "key": "L1445:3",
+          "disposition": "detach_hidden_card_to_review_archive"
+        }
+      ],
+      "site_applied": false,
+      "source_blob_sha": "1abf77ed08f56fdb766df9b79a140012c6fe4c42"
+    }
+  ],
+  "integration_policy": "Combine original-index removals with earlier guarded rehomes; archive full hidden record; no production changes. This closes only the explicit detachment alternative, does not assert provenance for archived items.",
+  "site_applied": false
+}

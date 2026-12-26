@@ -1,0 +1,1342 @@
+{
+  "pass_no": 18,
+  "status": "partial_not_delivered",
+  "first_row": 6850,
+  "last_screened_row": 6970,
+  "next_row": 6971,
+  "pair_count": 8,
+  "delivery_ready": false,
+  "applied": false,
+  "previous_ledger": "pass-018-b-ledger.json",
+  "previous_part_pair_count": 11,
+  "rows": [
+    {
+      "row": 6850,
+      "id": "batch-321.md:e618b71c2079:1/P3-3",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6851,
+      "id": "batch-321.md:e618b71c2079:1/P5-5",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6852,
+      "id": "batch-321.md:e618b71c2079:11",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L11-L17",
+      "lesson": "L1004",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6853,
+      "id": "batch-321.md:e618b71c2079:18",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L18-L24",
+      "lesson": "L1004",
+      "topic": "الفقرة 2",
+      "state": "معلّق: لا مطابقة كاملة مع المرساة في النسخة الحالية؛ يلزم توثيق الموضع",
+      "proposals": []
+    },
+    {
+      "row": 6854,
+      "id": "batch-321.md:e618b71c2079:25",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L25-L31",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6855,
+      "id": "batch-321.md:e618b71c2079:32",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L32-L38",
+      "lesson": "L1004",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6856,
+      "id": "batch-321.md:e618b71c2079:39",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L39-L45",
+      "lesson": "L1004",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6857,
+      "id": "batch-321.md:e618b71c2079:46",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L46-L52",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6858,
+      "id": "batch-321.md:e618b71c2079:53",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L53-L59",
+      "lesson": "L1004",
+      "topic": "الفقرة 4",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6859,
+      "id": "batch-321.md:e618b71c2079:60",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L60-L66",
+      "lesson": "L1004",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6860,
+      "id": "batch-321.md:e618b71c2079:67",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L67-L73",
+      "lesson": "L1004",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6861,
+      "id": "batch-321.md:e618b71c2079:74",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L74-L80",
+      "lesson": "L1004",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6862,
+      "id": "batch-321.md:e618b71c2079:81",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L81-L87",
+      "lesson": "L1004",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6863,
+      "id": "batch-321.md:e618b71c2079:88",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L88-L94",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6864,
+      "id": "batch-321.md:e618b71c2079:95",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L95-L101",
+      "lesson": "L1004",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6865,
+      "id": "batch-321.md:e618b71c2079:102",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L102-L108",
+      "lesson": "L1004",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6866,
+      "id": "batch-321.md:e618b71c2079:109",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L109-L115",
+      "lesson": "L1004",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6867,
+      "id": "batch-321.md:e618b71c2079:116",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L116-L122",
+      "lesson": "L1004",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6868,
+      "id": "batch-321.md:e618b71c2079:123",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L123-L129",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6869,
+      "id": "batch-321.md:e618b71c2079:130",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L130-L136",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6870,
+      "id": "batch-321.md:e618b71c2079:137",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L137-L143",
+      "lesson": "L1004",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6871,
+      "id": "batch-321.md:e618b71c2079:144",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L144-L150",
+      "lesson": "L1004",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6872,
+      "id": "batch-321.md:e618b71c2079:151",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L151-L157",
+      "lesson": "L1004",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6873,
+      "id": "batch-321.md:e618b71c2079:158",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L158-L164",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6873,
+          "lesson": "L1004",
+          "old": "من حقوق النبي علي امته كثرة السلام عليه صلى الله عليه وسلم",
+          "new": "من حقوق النبي على أمته كثرة السلام عليه صلى الله عليه وسلم",
+          "layer": "عنوان الصفحة",
+          "location": "عنوان صفحة الدرس",
+          "live": "https://drmohamedhamed.com/lesson/L1004/",
+          "data": "https://drmohamedhamed.com/data/l/L1004.json",
+          "refs": [],
+          "why": "رسم حرف الجر وهمزة «أمّة» في عنوان الصفحة"
+        }
+      ]
+    },
+    {
+      "row": 6874,
+      "id": "batch-321.md:e618b71c2079:165",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L165-L173",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6875,
+      "id": "batch-321.md:e618b71c2079:174",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L174-L185",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6876,
+      "id": "batch-321.md:e618b71c2079:190",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L190-L196",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6877,
+      "id": "batch-321.md:e618b71c2079:197",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L197-L203",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6878,
+      "id": "batch-321.md:e618b71c2079:204",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L204-L210",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6879,
+      "id": "batch-321.md:e618b71c2079:211",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L211-L217",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6880,
+      "id": "batch-321.md:e618b71c2079:218",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L218-L224",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "تصحيفا «ترجمه» و«أبو داود» مصححان؛ ربط رقم التخريج منفصل",
+      "proposals": []
+    },
+    {
+      "row": 6881,
+      "id": "batch-321.md:e618b71c2079:225",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L225-L231",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6882,
+      "id": "batch-321.md:e618b71c2079:232",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L232-L238",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6883,
+      "id": "batch-321.md:e618b71c2079:239",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L239-L245",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6884,
+      "id": "batch-321.md:e618b71c2079:246",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L246-L252",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6885,
+      "id": "batch-321.md:e618b71c2079:253",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L253-L259",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6886,
+      "id": "batch-321.md:e618b71c2079:260",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L260-L266",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6887,
+      "id": "batch-321.md:e618b71c2079:267",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L267-L273",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6888,
+      "id": "batch-321.md:e618b71c2079:274",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L274-L280",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6889,
+      "id": "batch-321.md:e618b71c2079:281",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L281-L287",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6890,
+      "id": "batch-321.md:e618b71c2079:288",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L288-L294",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6891,
+      "id": "batch-321.md:e618b71c2079:295",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L295-L301",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6892,
+      "id": "batch-321.md:e618b71c2079:302",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L302-L308",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6892,
+          "lesson": "L1005",
+          "old": "وَٱتَّقُوا۟ ٱللَّهَ﴾ [الحجرات: 1].\n﴿إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌۭ﴾ [الحجرات: 1]",
+          "new": "وَٱتَّقُوا۟ ٱللَّهَ إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌۭ﴾ [الحجرات: 1].",
+          "layer": "متن",
+          "location": "حديث لا والذي نفسي بيده، sec[3]، الفقرة 2",
+          "live": "https://drmohamedhamed.com/lesson/L1005/",
+          "data": "https://drmohamedhamed.com/data/l/L1005.json",
+          "refs": [
+            "https://quran.com/49/1"
+          ],
+          "why": "وصل خاتمة الآية الموجودة فعليًا بعد تصحيح العزو، دون حذف كلمة"
+        }
+      ]
+    },
+    {
+      "row": 6893,
+      "id": "batch-321.md:e618b71c2079:309",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L309-L315",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6894,
+      "id": "batch-321.md:e618b71c2079:316",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L316-L322",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6895,
+      "id": "batch-321.md:e618b71c2079:323",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L323-L329",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6896,
+      "id": "batch-321.md:e618b71c2079:330",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L330-L336",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6897,
+      "id": "batch-321.md:e618b71c2079:337",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L337-L343",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6898,
+      "id": "batch-321.md:e618b71c2079:344",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L344-L350",
+      "lesson": "L1005",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6899,
+      "id": "batch-321.md:e618b71c2079:351",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L351-L357",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6899,
+          "lesson": "L1005",
+          "old": "مَا يُوحَىٰٓ﴾ [الأنعام: 50] إليه",
+          "new": "مَا يُوحَىٰٓ إِلَىَّ﴾ [الأنعام: 50]",
+          "layer": "متن",
+          "location": "أذى الناس ومشكلاتهم، sec[5]، الفقرة 2",
+          "live": "https://drmohamedhamed.com/lesson/L1005/",
+          "data": "https://drmohamedhamed.com/data/l/L1005.json",
+          "refs": [
+            "https://quran.com/6/50"
+          ],
+          "why": "ضم تتمة الشاهد المطبوع حسب المصحف وتصحيح ضمير المتكلم في الاقتباس"
+        }
+      ]
+    },
+    {
+      "row": 6900,
+      "id": "batch-321.md:e618b71c2079:358",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L358-L364",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6900,
+          "lesson": "L1005",
+          "old": "قل لا أملك لنفسي نفعُه، ﴿وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُ﴾ [الأعراف: 188]",
+          "new": "﴿قُل لَّآ أَمْلِكُ لِنَفْسِى نَفْعًۭا وَلَا ضَرًّا إِلَّا مَا شَآءَ ٱللَّهُ﴾ [الأعراف: 188]",
+          "layer": "متن",
+          "location": "أذى الناس ومشكلاتهم، sec[5]، الفقرة 2",
+          "live": "https://drmohamedhamed.com/lesson/L1005/",
+          "data": "https://drmohamedhamed.com/data/l/L1005.json",
+          "refs": [
+            "https://quran.com/7/188"
+          ],
+          "why": "ضبط حدود الشاهد وإثبات «نفعًا» من الآية"
+        }
+      ]
+    },
+    {
+      "row": 6901,
+      "id": "batch-321.md:e618b71c2079:365",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L365-L371",
+      "lesson": "L1005",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6901,
+          "lesson": "L1005",
+          "old": "﴿إِلَّا مَنِ ٱرْتَضَىٰ مِن﴾ [الجن: 27] الرسول ﴿فَإِنَّهُۥ يَسْلُكُ مِنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ رَصَدًۭا﴾ [الجن: 27]",
+          "new": "﴿إِلَّا مَنِ ٱرْتَضَىٰ مِن رَّسُولٍۢ فَإِنَّهُۥ يَسْلُكُ مِنۢ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِۦ رَصَدًۭا﴾ [الجن: 27]",
+          "layer": "متن",
+          "location": "أذى الناس ومشكلاتهم، sec[5]، الفقرة 2",
+          "live": "https://drmohamedhamed.com/lesson/L1005/",
+          "data": "https://drmohamedhamed.com/data/l/L1005.json",
+          "refs": [
+            "https://quran.com/72/27"
+          ],
+          "why": "وصل طرفي الآية وإثبات «مِن رَّسُولٍ» داخل الشاهد"
+        }
+      ]
+    },
+    {
+      "row": 6902,
+      "id": "batch-321.md:e618b71c2079:372",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L372-L378",
+      "lesson": "L1005",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6903,
+      "id": "batch-321.md:e618b71c2079:379",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L379-L385",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6904,
+      "id": "batch-321.md:e618b71c2079:386",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L386-L392",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6905,
+      "id": "batch-321.md:e618b71c2079:393",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L393-L399",
+      "lesson": "L1005",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6906,
+      "id": "batch-321.md:e618b71c2079:400",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L400-L406",
+      "lesson": "L1005",
+      "topic": "",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6906,
+          "lesson": "L1005",
+          "old": "من حقوق النبي علي امته",
+          "new": "من حقوق النبي على أمته",
+          "layer": "عنوان الصفحة",
+          "location": "عنوان صفحة الدرس",
+          "live": "https://drmohamedhamed.com/lesson/L1005/",
+          "data": "https://drmohamedhamed.com/data/l/L1005.json",
+          "refs": [],
+          "why": "تصحيح عنوان الصفحة"
+        }
+      ]
+    },
+    {
+      "row": 6907,
+      "id": "batch-321.md:e618b71c2079:407",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L407-L415",
+      "lesson": "L1005",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6908,
+      "id": "batch-321.md:e618b71c2079:416",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L416-L424",
+      "lesson": "L1005",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6909,
+      "id": "batch-321.md:e618b71c2079:429",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L429-L435",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6910,
+      "id": "batch-321.md:e618b71c2079:436",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L436-L442",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6911,
+      "id": "batch-321.md:e618b71c2079:443",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L443-L449",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6912,
+      "id": "batch-321.md:e618b71c2079:450",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L450-L456",
+      "lesson": "L1006",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6913,
+      "id": "batch-321.md:e618b71c2079:457",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L457-L463",
+      "lesson": "L1006",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6914,
+      "id": "batch-321.md:e618b71c2079:464",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L464-L470",
+      "lesson": "L1006",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6915,
+      "id": "batch-321.md:e618b71c2079:471",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L471-L477",
+      "lesson": "L1006",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6916,
+      "id": "batch-321.md:e618b71c2079:478",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L478-L484",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6917,
+      "id": "batch-321.md:e618b71c2079:485",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L485-L491",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6918,
+      "id": "batch-321.md:e618b71c2079:492",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L492-L498",
+      "lesson": "L1006",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6919,
+      "id": "batch-321.md:e618b71c2079:499",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L499-L505",
+      "lesson": "L1006",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6920,
+      "id": "batch-321.md:e618b71c2079:506",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L506-L512",
+      "lesson": "L1006",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6921,
+      "id": "batch-321.md:e618b71c2079:513",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L513-L519",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6922,
+      "id": "batch-321.md:e618b71c2079:520",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L520-L526",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6923,
+      "id": "batch-321.md:e618b71c2079:527",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L527-L533",
+      "lesson": "L1006",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6924,
+      "id": "batch-321.md:e618b71c2079:534",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L534-L540",
+      "lesson": "L1006",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6925,
+      "id": "batch-321.md:e618b71c2079:541",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L541-L547",
+      "lesson": "L1006",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6926,
+      "id": "batch-321.md:e618b71c2079:548",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L548-L554",
+      "lesson": "L1006",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6927,
+      "id": "batch-321.md:e618b71c2079:555",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L555-L561",
+      "lesson": "L1006",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6928,
+      "id": "batch-321.md:e618b71c2079:562",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L562-L568",
+      "lesson": "L1006",
+      "topic": "الفقرة 5",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6929,
+      "id": "batch-321.md:e618b71c2079:569",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L569-L577",
+      "lesson": "L1006",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6930,
+      "id": "batch-321.md:e618b71c2079:578",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L578-L586",
+      "lesson": "L1006",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6931,
+      "id": "batch-321.md:e618b71c2079:587",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L587-L596",
+      "lesson": "L1006",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6932,
+      "id": "batch-321.md:e618b71c2079:601",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L601-L607",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6933,
+      "id": "batch-321.md:e618b71c2079:608",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L608-L614",
+      "lesson": "L1007",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6934,
+      "id": "batch-321.md:e618b71c2079:615",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L615-L621",
+      "lesson": "L1007",
+      "topic": "الفقرة 4",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6935,
+      "id": "batch-321.md:e618b71c2079:622",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L622-L628",
+      "lesson": "L1007",
+      "topic": "الفقرة 5 | المقتطف الأول",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6936,
+      "id": "batch-321.md:e618b71c2079:629",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L629-L635",
+      "lesson": "L1007",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6937,
+      "id": "batch-321.md:e618b71c2079:636",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L636-L642",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6938,
+      "id": "batch-321.md:e618b71c2079:643",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L643-L649",
+      "lesson": "L1007",
+      "topic": "الفقرة 3",
+      "state": "معلّق: لا مطابقة كاملة مع المرساة في النسخة الحالية؛ يلزم توثيق الموضع",
+      "proposals": []
+    },
+    {
+      "row": 6939,
+      "id": "batch-321.md:e618b71c2079:650",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L650-L656",
+      "lesson": "L1007",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6939,
+          "lesson": "L1007",
+          "old": "فقال: في حق كل واحد منهم ﴿إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ﴾ [الصافات: 81]",
+          "new": "فقال: في حق كل واحد منهم ﴿إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ﴾ [الصافات: 81، 111، 132]",
+          "layer": "متن",
+          "location": "صفات المؤمنين في القرآن، sec[1]، الفقرة 4",
+          "live": "https://drmohamedhamed.com/lesson/L1007/",
+          "data": "https://drmohamedhamed.com/data/l/L1007.json",
+          "refs": [
+            "https://quran.com/37/81",
+            "https://quran.com/37/111",
+            "https://quran.com/37/132"
+          ],
+          "why": "توثيق المواضع الثلاثة التي يعمّها الكلام، من غير تغيير الشاهد"
+        }
+      ]
+    },
+    {
+      "row": 6940,
+      "id": "batch-321.md:e618b71c2079:657",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L657-L663",
+      "lesson": "L1007",
+      "topic": "الفقرة 5",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6941,
+      "id": "batch-321.md:e618b71c2079:664",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L664-L670",
+      "lesson": "L1007",
+      "topic": "الفقرة 6",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6942,
+      "id": "batch-321.md:e618b71c2079:671",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L671-L677",
+      "lesson": "L1007",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6943,
+      "id": "batch-321.md:e618b71c2079:678",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L678-L684",
+      "lesson": "L1007",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6944,
+      "id": "batch-321.md:e618b71c2079:685",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L685-L691",
+      "lesson": "L1007",
+      "topic": "الفقرة 4",
+      "state": "التصحيح النصي المحدد موجود بالفعل في البيانات الحية؛ لا يُحسب مقترحًا",
+      "proposals": []
+    },
+    {
+      "row": 6945,
+      "id": "batch-321.md:e618b71c2079:692",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L692-L698",
+      "lesson": "L1007",
+      "topic": "الفقرة 5",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6946,
+      "id": "batch-321.md:e618b71c2079:699",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L699-L705",
+      "lesson": "L1007",
+      "topic": "الفقرة 6",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6947,
+      "id": "batch-321.md:e618b71c2079:706",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L706-L712",
+      "lesson": "L1007",
+      "topic": "الفقرة 1",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6948,
+      "id": "batch-321.md:e618b71c2079:713",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L713-L719",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6949,
+      "id": "batch-321.md:e618b71c2079:720",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L720-L726",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6950,
+      "id": "batch-321.md:e618b71c2079:727",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L727-L733",
+      "lesson": "L1007",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6951,
+      "id": "batch-321.md:e618b71c2079:734",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L734-L740",
+      "lesson": "L1007",
+      "topic": "الفقرة 6",
+      "state": "معلّق: لا مطابقة كاملة مع المرساة في النسخة الحالية؛ يلزم توثيق الموضع",
+      "proposals": []
+    },
+    {
+      "row": 6952,
+      "id": "batch-321.md:e618b71c2079:741",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L741-L747",
+      "lesson": "L1007",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6953,
+      "id": "batch-321.md:e618b71c2079:748",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L748-L754",
+      "lesson": "L1007",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6953,
+          "lesson": "L1007",
+          "old": "يَحِيفَ ٱللَّهُ عَلَيْهِمْ وَرَسُولُهُۥ﴾ [النور: 47-50].\nبل أولئك هم الظالمون ﴿",
+          "new": "يَحِيفَ ٱللَّهُ عَلَيْهِمْ وَرَسُولُهُۥ ۚ بَلْ أُو۟لَٰٓئِكَ هُمُ ٱلظَّٰلِمُونَ﴾ [النور: 47-50].\n﴿",
+          "layer": "متن",
+          "location": "التحذير من ترك النهي، sec[4]، الفقرة 1",
+          "live": "https://drmohamedhamed.com/lesson/L1007/",
+          "data": "https://drmohamedhamed.com/data/l/L1007.json",
+          "refs": [
+            "https://quran.com/24/50"
+          ],
+          "why": "إلحاق التتمة الظاهرة في النص بالآية 50، دون إدخال الآية التالية في الاقتباس الأول"
+        }
+      ]
+    },
+    {
+      "row": 6954,
+      "id": "batch-321.md:e618b71c2079:755",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L755-L761",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6955,
+      "id": "batch-321.md:e618b71c2079:762",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L762-L768",
+      "lesson": "L1007",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يلزم سماع أو إثبات حدود النقل",
+      "proposals": []
+    },
+    {
+      "row": 6956,
+      "id": "batch-321.md:e618b71c2079:769",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L769-L775",
+      "lesson": "L1007",
+      "topic": "الفقرة 3",
+      "state": "معلّق: النص ظاهر؛ يلزم تحقق إضافي من العزو أو حدود النص",
+      "proposals": []
+    },
+    {
+      "row": 6957,
+      "id": "batch-321.md:e618b71c2079:776",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L776-L784",
+      "lesson": "L1007",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6958,
+      "id": "batch-321.md:e618b71c2079:785",
+      "report": "batch-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-321.md#L785-L793",
+      "lesson": "L1007",
+      "topic": "",
+      "state": "معلّق: يلزم تعيين أصل البطاقة قبل الاقتراح أو النقل",
+      "proposals": []
+    },
+    {
+      "row": 6959,
+      "id": "pending-321.md:a55d80b26288:1/P3-3",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L3-L3",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6960,
+      "id": "pending-321.md:a55d80b26288:1/P5-5",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6961,
+      "id": "pending-321.md:a55d80b26288:7",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L7-L9",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6962,
+      "id": "pending-321.md:a55d80b26288:10",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L10-L10",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6963,
+      "id": "pending-321.md:a55d80b26288:11",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L11-L11",
+      "lesson": "L1005",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6964,
+      "id": "pending-321.md:a55d80b26288:12",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L12-L14",
+      "lesson": "L1006 / L1007",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6965,
+      "id": "pending-321.md:a55d80b26288:15",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L15-L16",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6966,
+      "id": "pending-321.md:a55d80b26288:17",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L17-L17",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6967,
+      "id": "pending-321.md:a55d80b26288:18",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L18-L19",
+      "lesson": "L1005 / L1007",
+      "topic": "sec[0] | sec[5]",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6968,
+      "id": "pending-321.md:a55d80b26288:20",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L20-L21",
+      "lesson": "L1004 / L1005 / L1006",
+      "topic": "sec[3] | notes[5] | notes[2]",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6969,
+      "id": "pending-321.md:a55d80b26288:22/P24-25",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L24-L25",
+      "lesson": "L1004",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6970,
+      "id": "pending-321.md:a55d80b26288:26/P26-26",
+      "report": "pending-321.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-321.md#L26-L26",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو تلخيص للقرارات المدرجة؛ ليس قاعدة استبدال مستقلة",
+      "proposals": []
+    }
+  ]
+}

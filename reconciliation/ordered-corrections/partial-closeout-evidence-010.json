@@ -1,0 +1,35 @@
+{
+  "round": "partial-closeout-evidence",
+  "batch": 10,
+  "base_review_head": "ed6c5214eac525e862acc6e799b74c02a33ac45e",
+  "sequential_checkpoint_unchanged": 2593,
+  "site_applied": 0,
+  "new_scoped_rules": [],
+  "rows": [
+    {
+      "original_row": 118,
+      "row_id": "batch-017.md:efa3a8853c86:26",
+      "lesson": "L350",
+      "status": "closed_no_new_edit",
+      "decision": "المتن الحالي يغلق اقتباس مسلم 2626 عند «وجه طلق»، ويُبقي «أو طليق كما جاء في بعض الألفاظ» خارجه. النووي يذكر «طليق» من الأوجه المروية لهذا الموضع؛ هذا يكفي لإبقاء عبارة الشيخ، لا لإسناد الوجه إلى طريق مستقل بعينه. لا تعديل نصي.",
+      "comparison_refs": [
+        "https://drmohamedhamed.com/lesson/L350/",
+        "https://sunnah.com/muslim:2626",
+        "https://islamweb.com/ar/library/content/53/7715/index.php"
+      ]
+    },
+    {
+      "original_row": 601,
+      "row_id": "batch-046.md:92b3b88e8b78:7",
+      "lesson": "L109",
+      "status": "structural",
+      "decision": "رواية الترمذي 3175 تبلغ «وهم لها سابقون». الحسم توثيقي خاص بحاشية الطريق، وهو نفس القرار المسجل في الدفعة 035 للصف 1515؛ لا تعديل جديد مستقل ولا إضافة إلى قول الشيخ.",
+      "related_original_row": 1515,
+      "comparison_refs": [
+        "https://drmohamedhamed.com/lesson/L109/",
+        "https://sunnah.com/tirmidhi:3175",
+        "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/ed6c5214eac525e862acc6e799b74c02a33ac45e/reconciliation/ordered-corrections/pending-review-035.json"
+      ]
+    }
+  ]
+}

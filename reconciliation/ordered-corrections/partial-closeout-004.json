@@ -1,0 +1,855 @@
+{
+  "round": "partial-closeout",
+  "batch": "004",
+  "base_review_head": "fe81ba0233502da0a4562ba316a7e6d500cf8dd0",
+  "observed_utc": "2026-12-15T12:13:29+00:00",
+  "source_partial_count": 241,
+  "rechecked": 32,
+  "resolved_ready": 30,
+  "site_applied": 0,
+  "remaining_partial": 167,
+  "not_yet_rechecked": 149,
+  "status_counts": {
+    "resolved_ready_structural": 2,
+    "resolved_live": 2,
+    "resolved_disposition": 14,
+    "resolved_reused": 2,
+    "blocked_audio": 1,
+    "resolved_ready": 10,
+    "blocked_attribution": 1
+  },
+  "new_occurrences": 13,
+  "new_scoped_rules": 13,
+  "sequential_checkpoint_unchanged": 1048,
+  "rows": [
+    {
+      "original_row": 314,
+      "row_id": "batch-029.md:ef0a4553d53f:14",
+      "lesson": "L178",
+      "previous_batch": "007",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "حاشيتا المائدة: 11 وفاطر: 3 تعرفان السورة والرقم لكن القارئ لا يرى الجزء الذي ساقه المتن. تُستبدل معاينة كل حاشية بمقطع الآية المقروء والمؤيد من المصحف، ولا يستبدل نص الدرس.",
+      "evidence": {
+        "L178": {
+          "https://drmohamedhamed.com/lesson/L178/": "3959cba29dcc848ed2cf697bed9c437238286f1157169084c450b9cbee748658",
+          "https://drmohamedhamed.com/data/l/L178.json": "b5bc68c47f13fc3b0f7a430906b4b796fa305970bbae161bbda27584959e1c54",
+          "https://drmohamedhamed.com/data/ls/L178.json": "57027f74deff7e45d1640e87767498dc16a0e28413bb9b383f5f50d1a721ad5e"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/5/11",
+        "https://quran.com/35/3"
+      ],
+      "proposals": [
+        {
+          "scope": "L178 notes[1][0]",
+          "before": "(المائدة: 11)",
+          "after": "﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ﴾ (المائدة: 11)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L178 notes[2][0]",
+          "before": "(فاطر: 3)",
+          "after": "﴿يَـٰٓأَيُّهَا ٱلنَّاسُ ٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ﴾ (فاطر: 3)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 319,
+      "row_id": "batch-029.md:ef0a4553d53f:21",
+      "lesson": "L179",
+      "previous_batch": "007",
+      "previous_status": "partial",
+      "status": "resolved_live",
+      "decision": "بطاقة «رطوبة اللسان بذكر الله» المعتمدة في L179 تبدأ صراحةً بأن من أعرض عن الصلاة والزكاة مقصّر. الحديث وعزوه ثابتان، والوصفان الآخران عن ثناء الله على الذاكرين وحياة القلب لا ينقلان هذا الحديث مجردًا. القيد موجود في البطاقة التي طلبها التقرير فلا نعيد إضافته.",
+      "evidence": {
+        "L179": {
+          "https://drmohamedhamed.com/lesson/L179/": "e603e1abb2493987b34b06a9a7b8d54eeeb355dc86ba4634c78364cacc4fb7b0",
+          "https://drmohamedhamed.com/data/l/L179.json": "71d13274362425cfd73879a1e81128f8216eab13f1a1fe33f2086c2ca9cfe030",
+          "https://drmohamedhamed.com/data/ls/L179.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+        }
+      },
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3375"
+      ]
+    },
+    {
+      "original_row": 325,
+      "row_id": "batch-030.md:aaedca07303e:6",
+      "lesson": "L173",
+      "previous_batch": "007",
+      "previous_status": "partial",
+      "status": "resolved_live",
+      "decision": "بطاقة تقديم محبة الله مخفية ونصها الحالي لا يحتوي اقتباس الجن: 23 الذي كان يقطع التوبة: 24. الحسم للّفظ المقحَم، ولا يُفهم منه إعادة اعتماد هذه البطاقة.",
+      "evidence": {
+        "L173": {
+          "https://drmohamedhamed.com/lesson/L173/": "92173ab48f392ff91949d6afb656f667e4f7d3f6a7c901a3525a67996701117f",
+          "https://drmohamedhamed.com/data/l/L173.json": "28019b208a4ac0bb022b6934517ca1adc8990156d407813b455675af59034356",
+          "https://drmohamedhamed.com/data/ls/L173.json": "d8e1e98d57a643bf957b02d0664faf47fa6e7c6d0079683af08d7a18ba2a49f1"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/9/24"
+      ],
+      "hidden_cards_protected": [
+        "تقديم محبة الله"
+      ]
+    },
+    {
+      "original_row": 338,
+      "row_id": "batch-030.md:aaedca07303e:25",
+      "lesson": "L176",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة «بيان السنة للقرآن الكريم» مخفية ومرساتها في وجوب الصلاة، لا في موضع شاهد النحل: 44. تُستبعد من قائمة فوائد هذا المجلس ما دام رابط المصدر المحلي غير مثبت.",
+      "evidence": {
+        "L176": {
+          "https://drmohamedhamed.com/lesson/L176/": "7ca5e512aedfee34ff7fdfeb34854bfe5b9d6e20e60cbd894c2a3ecf507d454f",
+          "https://drmohamedhamed.com/data/l/L176.json": "7f4d2a21e94a6e1df59b3c0ebaa4fa5bcbf7dac57544ff742f0f71b5a9244509",
+          "https://drmohamedhamed.com/data/ls/L176.json": "d6499191a8e815b283223a5c1c74cafc14151b5ef275452167d63e31bdff625e"
+        }
+      },
+      "hidden_cards_protected": [
+        "بيان السنة للقرآن الكريم"
+      ]
+    },
+    {
+      "original_row": 341,
+      "row_id": "batch-031.md:ad38e58dd04a:1/P3-3",
+      "lesson": "L171",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_reused",
+      "decision": "ملخص تابع: ضبط المد ثبت في القراءة الأخرى، والجن: 23 غير ظاهرة في موضع قراءة البقرة. بقايا «ورسوله» لها قرار مستقل في 351؛ لا يُحسب الملخص تصحيحًا ثانيًا.",
+      "evidence": {
+        "L171": {
+          "https://drmohamedhamed.com/lesson/L171/": "e2246e674f13088f0f031da2880b8166a3050af6bc39e5b3615ed32f85d44109",
+          "https://drmohamedhamed.com/data/l/L171.json": "5b1c51790908126d1bf37153409ac49657c7b542356ca4356589c1b9858ec722",
+          "https://drmohamedhamed.com/data/ls/L171.json": "90c4ac95bdd7f489e843874c5d0f265df1c20851a29dea7ce9deb42f4de625dc"
+        }
+      },
+      "cross_reference_rows": [
+        350,
+        351
+      ]
+    },
+    {
+      "original_row": 345,
+      "row_id": "batch-031.md:ad38e58dd04a:9",
+      "lesson": "L169",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الأثر لا تظهر هنا، وبطاقة «الفرق بين الأجر والجزاء» مخفية. لا إظهار لها في المجلس غير المطابق؛ تبقى الفوائد المعتمدة للمتن الحالي.",
+      "evidence": {
+        "L169": {
+          "https://drmohamedhamed.com/lesson/L169/": "816e5a23d8e4eabebf3be61503c005e3801d718ae57ee2a02576a856ff7c0a46",
+          "https://drmohamedhamed.com/data/l/L169.json": "24273539cacd3580e3cd5299dd3a667855a8801e7f518a03ed87b51b38f74c58",
+          "https://drmohamedhamed.com/data/ls/L169.json": "4803210364814a46d9a7e7a84200e513875881c9c590d568ad25a59d39ff0143"
+        }
+      },
+      "hidden_cards_protected": [
+        "الفرق بين الأجر والجزاء"
+      ]
+    },
+    {
+      "original_row": 348,
+      "row_id": "batch-031.md:ad38e58dd04a:14",
+      "lesson": "L170",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«وأذنت لربها» ليست في قائمة L170 الحالية، و«فقه يوسف في السؤال» مخفية تحت مرساة مادة أمر. لا توضع كفائدة لهذا الموضع.",
+      "evidence": {
+        "L170": {
+          "https://drmohamedhamed.com/lesson/L170/": "538feb5bbbd6433b641596af14e1635721f399a61a8377618669635a3bb0ea29",
+          "https://drmohamedhamed.com/data/l/L170.json": "7c9d459cad55733c4c88a7205a6e5b12c26a59a4fb01967f3eaadc2654a3f6bd",
+          "https://drmohamedhamed.com/data/ls/L170.json": "52e2723e9380dd1875fd49b16797a1c9d45657838f45656b15aa3c6207984d3b"
+        },
+        "L171": {
+          "https://drmohamedhamed.com/lesson/L171/": "e2246e674f13088f0f031da2880b8166a3050af6bc39e5b3615ed32f85d44109",
+          "https://drmohamedhamed.com/data/l/L171.json": "5b1c51790908126d1bf37153409ac49657c7b542356ca4356589c1b9858ec722",
+          "https://drmohamedhamed.com/data/ls/L171.json": "90c4ac95bdd7f489e843874c5d0f265df1c20851a29dea7ce9deb42f4de625dc"
+        }
+      },
+      "hidden_cards_protected": [
+        "فقه يوسف في السؤال"
+      ]
+    },
+    {
+      "original_row": 351,
+      "row_id": "batch-031.md:ad38e58dd04a:19",
+      "lesson": "L171",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready_structural",
+      "decision": "شاهد البقرة محفوظ قبل عزوه. بقيت «ورسوله» منفردة بعد الشاهد؛ تُفصل بصريًا بوصفها إعادة خارج حد التلاوة، من غير حذف إعادة قد تكون منطوقة.",
+      "evidence": {
+        "L171": {
+          "https://drmohamedhamed.com/lesson/L171/": "e2246e674f13088f0f031da2880b8166a3050af6bc39e5b3615ed32f85d44109",
+          "https://drmohamedhamed.com/data/l/L171.json": "5b1c51790908126d1bf37153409ac49657c7b542356ca4356589c1b9858ec722",
+          "https://drmohamedhamed.com/data/ls/L171.json": "90c4ac95bdd7f489e843874c5d0f265df1c20851a29dea7ce9deb42f4de625dc"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/2/279"
+      ],
+      "structured_proposal": {
+        "scope": "L171 sec[0] بعد الآية الثانية",
+        "action": "ضع حدًا ظاهرًا بعد العزو. اعرض «وَرَسُولِهِۦ» المكررة كإعادة لفظ خارج الاقتباس، ثم ميّز استئناف الشرح «وعرفنا»؛ لا تغيير كلمات ولا حذف."
+      }
+    },
+    {
+      "original_row": 354,
+      "row_id": "batch-031.md:ad38e58dd04a:24",
+      "lesson": "L172",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "الدعاء الرمضاني غير معتمد، وبطاقة «حكمة التقديم في السقيا» مخفية ومادتها لا يوثقها موضع الإيناس الحالي. لا تعتمد البطاقة هنا؛ تظل الإحالة إلى المجلس المطابق مستقلة.",
+      "evidence": {
+        "L172": {
+          "https://drmohamedhamed.com/lesson/L172/": "3c3eb990c6dcd9a6de28f55d61e75e175a2f0349d3c374169af130703c3ed374",
+          "https://drmohamedhamed.com/data/l/L172.json": "12a100f9df4909f4641fdd6767d1338bacf69b8959e0e74e1de0dec258e450e0",
+          "https://drmohamedhamed.com/data/ls/L172.json": "4ba09f7fcaed3cf42a2ab0da35b59359a404223adca329a006544725b0d61f64"
+        },
+        "L173": {
+          "https://drmohamedhamed.com/lesson/L173/": "92173ab48f392ff91949d6afb656f667e4f7d3f6a7c901a3525a67996701117f",
+          "https://drmohamedhamed.com/data/l/L173.json": "28019b208a4ac0bb022b6934517ca1adc8990156d407813b455675af59034356",
+          "https://drmohamedhamed.com/data/ls/L173.json": "d8e1e98d57a643bf957b02d0664faf47fa6e7c6d0079683af08d7a18ba2a49f1"
+        }
+      },
+      "hidden_cards_protected": [
+        "حكمة التقديم في السقيا"
+      ]
+    },
+    {
+      "original_row": 358,
+      "row_id": "batch-032.md:a16d6c06bcfe:1/P3-3",
+      "lesson": "L167",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "blocked_audio",
+      "decision": "مادة ترتيب السور القديمة ليست بطاقة ظاهرة في L167. المراد الأصلي من تتابع «اسم» و«أعجمي» في L168 ظاهر، لكن تحديد الكلمة الساقطة عند إقحام النحل: 103 يحتاج السماع إن أريد تعديل التفريغ. عالج العرض منفصلًا في الصف 372 دون تكرار من الملخص.",
+      "evidence": {
+        "L167": {
+          "https://drmohamedhamed.com/lesson/L167/": "48e60d736f4b17c03bf149739db1aee3ed01ba60e9e1fad816b3b26c2740f46e",
+          "https://drmohamedhamed.com/data/l/L167.json": "699531640e48af0b81db673da2cb09d8c2c25f4b2eea2283a72217b62c66043f",
+          "https://drmohamedhamed.com/data/ls/L167.json": "78c954b104c1264790bfc0d369dba791c80497cba0098eb881cae4020e34d49d"
+        },
+        "L168": {
+          "https://drmohamedhamed.com/lesson/L168/": "bd587d9218c08917f5bdeccfe4ccc7f352c6fe5c97e957644477ab562f33fed3",
+          "https://drmohamedhamed.com/data/l/L168.json": "1d8690a6709490c828f15ec0ad43524bed14e4646707ab76eb9bf63df62cd7da",
+          "https://drmohamedhamed.com/data/ls/L168.json": "d4a6032d475dee62d4c0b878ece37b03ba3b208e9531d9321f4b24550a334e53"
+        }
+      }
+    },
+    {
+      "original_row": 362,
+      "row_id": "batch-032.md:a16d6c06bcfe:9",
+      "lesson": "L165",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة الاستكبار مخفية، ولا يصح نشر المادة التي تخلط بين صدر المؤمنون: 63 ووصف المؤمنين. قرار المراجعة: استبعاد هذه البطاقة وأي فائدة تكرر هذا التركيب من العرض تحت مجلس الفرقان، لا تغيير المتن أو اعتماد ربط مجاور.",
+      "evidence": {
+        "L165": {
+          "https://drmohamedhamed.com/lesson/L165/": "369327b600c26e05e1ffc2b8ea9c875c178b8140e334f75096022a96501bd1ad",
+          "https://drmohamedhamed.com/data/l/L165.json": "c9aa66bf789775b1053299255e9a89a732a03ac59ccbb0333b180edff28eaed2",
+          "https://drmohamedhamed.com/data/ls/L165.json": "2fd18a3411e802f4f49391e1e53b0dc48cd8627e4acfe4d8a19ecfe2a7ed0420"
+        }
+      },
+      "hidden_cards_protected": [
+        "الاستكبار مانع التوفيق"
+      ]
+    },
+    {
+      "original_row": 366,
+      "row_id": "batch-032.md:a16d6c06bcfe:15",
+      "lesson": "L166",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«بلاغة المصدر الميمي» مخفية في L166 عند كلام عام عن حجية القرآن، ونص «منتهى رجوعي» من مادة أوب في L167. لا تُعرض كفائدة لمجلس أمم وألم.",
+      "evidence": {
+        "L166": {
+          "https://drmohamedhamed.com/lesson/L166/": "112e7dec5a8d892d79d83d3e2e1dfe14564d3c6edc731cd5588e62756971094e",
+          "https://drmohamedhamed.com/data/l/L166.json": "557c846cc2bae795cc5906c4b1f0093604291d7574c19f858681c222651bd60f",
+          "https://drmohamedhamed.com/data/ls/L166.json": "4a6d09fff16517cfffb607762acafec252a1be4b6e91a5c0e12ad7a7140ea378"
+        },
+        "L167": {
+          "https://drmohamedhamed.com/lesson/L167/": "48e60d736f4b17c03bf149739db1aee3ed01ba60e9e1fad816b3b26c2740f46e",
+          "https://drmohamedhamed.com/data/l/L167.json": "699531640e48af0b81db673da2cb09d8c2c25f4b2eea2283a72217b62c66043f",
+          "https://drmohamedhamed.com/data/ls/L167.json": "78c954b104c1264790bfc0d369dba791c80497cba0098eb881cae4020e34d49d"
+        }
+      },
+      "hidden_cards_protected": [
+        "بلاغة المصدر الميمي"
+      ]
+    },
+    {
+      "original_row": 370,
+      "row_id": "batch-032.md:a16d6c06bcfe:21",
+      "lesson": "L167",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "البطاقة مقطوعة عند احتمال «أمرته بالإساءة». الجواب من شرح L168: نفس الفعل المذكور ليس المأمور به. اقتراح إتمام نص البطاقة تحريرياً من السياق الثابت فقط، مع بقائها مخفية وعدم اعتمادها تحت L167.",
+      "evidence": {
+        "L167": {
+          "https://drmohamedhamed.com/lesson/L167/": "48e60d736f4b17c03bf149739db1aee3ed01ba60e9e1fad816b3b26c2740f46e",
+          "https://drmohamedhamed.com/data/l/L167.json": "699531640e48af0b81db673da2cb09d8c2c25f4b2eea2283a72217b62c66043f",
+          "https://drmohamedhamed.com/data/ls/L167.json": "78c954b104c1264790bfc0d369dba791c80497cba0098eb881cae4020e34d49d"
+        },
+        "L168": {
+          "https://drmohamedhamed.com/lesson/L168/": "bd587d9218c08917f5bdeccfe4ccc7f352c6fe5c97e957644477ab562f33fed3",
+          "https://drmohamedhamed.com/data/l/L168.json": "1d8690a6709490c828f15ec0ad43524bed14e4646707ab76eb9bf63df62cd7da",
+          "https://drmohamedhamed.com/data/ls/L168.json": "d4a6032d475dee62d4c0b878ece37b03ba3b208e9531d9321f4b24550a334e53"
+        }
+      },
+      "hidden_cards_protected": [
+        "دلالة النقيض على النقيض"
+      ],
+      "proposals": [
+        {
+          "scope": "L167 cards[3][q]",
+          "before": "أي: أمرته بالإساءة فأساء إليه.",
+          "after": "أي: أمرته بالإساءة فأساء إليه؟ والجواب: لا؛ المعنى أمرته بالإحسان فأساء إليه.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        },
+        {
+          "scope": "L167 cards[3][q]",
+          "before": "كدلالة النذير على النذير. وهذه قاعدة نحفظها",
+          "after": "كدلالة النظير على النظير. وهذه قاعدة نحفظها",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 376,
+      "row_id": "batch-033.md:2673eb5252dc:1/P3-3",
+      "lesson": "L163",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "ملخص تابع: القصص: 29 مثبتة في موضعها والمد في القراءة الأخرى في L164. حديث عائشة في L162 ما زال معزوًا لمسلم 1085؛ 484 هو رقم الحديث في الترقيم الشائع، ويحفظ عزو البخاري 817. يطبق الاقتراح على العزو المحدد مرة واحدة مع الصف 381.",
+      "evidence": {
+        "L163": {
+          "https://drmohamedhamed.com/lesson/L163/": "f552292effe8fae28ad00e9eb79f9de89036b19949b897ea2482aa451e6b11dc",
+          "https://drmohamedhamed.com/data/l/L163.json": "fc798568181484ae4897737aad8d48a52aa0eaa472e25eff6ca07f31345d4f17",
+          "https://drmohamedhamed.com/data/ls/L163.json": "8d2fbb46ae2e65607d28c7c74d838c290f00813ecc5ec31db61bd6cc3c0edcc1"
+        },
+        "L164": {
+          "https://drmohamedhamed.com/lesson/L164/": "968facc3bc5b8adb2eabdc77735a7a6c1b1aa934b5da16b5d6e82cabae99c008",
+          "https://drmohamedhamed.com/data/l/L164.json": "73e9734e4007d12f744e35894bd8245d4961acd2090eca2f0e2e6c87982dfa9f",
+          "https://drmohamedhamed.com/data/ls/L164.json": "62134e281f116bcd6cd32fb0829d40d964079a9d18a53cbf0da39b06dbef7202"
+        }
+      },
+      "comparison_refs": [
+        "https://sunnah.com/muslim:484",
+        "https://sunnah.com/bukhari:817"
+      ],
+      "proposals": [
+        {
+          "scope": "L162 sec[1][1]",
+          "before": "(متفق عليه: البخاري 817، مسلم 1085)",
+          "after": "(متفق عليه: البخاري 817، مسلم 484)",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ],
+      "cross_reference_rows": [
+        381
+      ]
+    },
+    {
+      "original_row": 380,
+      "row_id": "batch-033.md:2673eb5252dc:9",
+      "lesson": "L161",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "البطاقتان لم تعودا ضمن L161، وبطاقة «تفسير ألفاظ القرآن» في L162 تصل «بما كان المعنى معهودًا». في متن L162 ما زالت النقطة قاطعة للتركيب؛ تزال النقطة فقط على قرينة البطاقة والنحو.",
+      "evidence": {
+        "L161": {
+          "https://drmohamedhamed.com/lesson/L161/": "099f12f44c331bc39a66ebf2cfb941726612c9dbddfc9a14cd82b1ab2fadf250",
+          "https://drmohamedhamed.com/data/l/L161.json": "233653726e12f45eb18eee8a09f9cebd824ada3fd5c6e9d91378bbd2ba3dcc02",
+          "https://drmohamedhamed.com/data/ls/L161.json": "73ae08b8cd83256cce435101a0f996a12f5f0d3f68a905252cb7d9002b6ee4cc"
+        },
+        "L162": {
+          "https://drmohamedhamed.com/lesson/L162/": "b245bd157c8433401bbc5c85138790fcb0b096c8ab5adea55157ea3a610058bd",
+          "https://drmohamedhamed.com/data/l/L162.json": "5dfed16b1c97d8e76dea94249dbaf54d41774318d207f0a4849839fd04b21a18",
+          "https://drmohamedhamed.com/data/ls/L162.json": "d2ba307b374b2f0767b41a56d53d3b8b856f3d6bad0d1383524a6bc48c133e54"
+        }
+      },
+      "proposals": [
+        {
+          "scope": "L162 sec[2][1]",
+          "before": "إِنَّمَا تفسر بما كان. المعنى معهودًا",
+          "after": "إِنَّمَا تفسر بما كان المعنى معهودًا",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 384,
+      "row_id": "batch-033.md:2673eb5252dc:15",
+      "lesson": "L162",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "بطاقتا الإيتاء والإتيان صارتا خارج قائمة L162، وبطاقة ماء السماء مخفية. أول شاهد فيها نص الأنفال: 11 وعزوه ناقص، بجوار الفرقان: 48 المعزو. اقتراح إضافة العزو للبطاقة فقط، دون إعادة اعتمادها في هذا المجلس.",
+      "evidence": {
+        "L162": {
+          "https://drmohamedhamed.com/lesson/L162/": "b245bd157c8433401bbc5c85138790fcb0b096c8ab5adea55157ea3a610058bd",
+          "https://drmohamedhamed.com/data/l/L162.json": "5dfed16b1c97d8e76dea94249dbaf54d41774318d207f0a4849839fd04b21a18",
+          "https://drmohamedhamed.com/data/ls/L162.json": "d2ba307b374b2f0767b41a56d53d3b8b856f3d6bad0d1383524a6bc48c133e54"
+        },
+        "L163": {
+          "https://drmohamedhamed.com/lesson/L163/": "f552292effe8fae28ad00e9eb79f9de89036b19949b897ea2482aa451e6b11dc",
+          "https://drmohamedhamed.com/data/l/L163.json": "fc798568181484ae4897737aad8d48a52aa0eaa472e25eff6ca07f31345d4f17",
+          "https://drmohamedhamed.com/data/ls/L163.json": "8d2fbb46ae2e65607d28c7c74d838c290f00813ecc5ec31db61bd6cc3c0edcc1"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/8/11"
+      ],
+      "hidden_cards_protected": [
+        "ماء السماء طهور"
+      ],
+      "proposals": [
+        {
+          "scope": "L162 cards[4][q]",
+          "before": "وَيُذْهِبَ عَنكُمْ رِجْزَ ٱلشَّيْطَـٰنِ﴾ هذا فيه",
+          "after": "وَيُذْهِبَ عَنكُمْ رِجْزَ ٱلشَّيْطَـٰنِ﴾ [الأنفال: 11]. هذا فيه",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 389,
+      "row_id": "batch-033.md:2673eb5252dc:22",
+      "lesson": "L163",
+      "previous_batch": "008",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "بطاقة الإذن مخفية في L163 ولا تعاد هنا. في مقتطف L164 يلتقط «وليس برضاه وأمره» وحدها بينما أول الفقرة يصرّح «ليس كلما وقع برضاه وأمره». يضاف القيد في وصف المقتطف على أنه توضيح تحريري لا تبديل لتفريغ الشيخ.",
+      "evidence": {
+        "L163": {
+          "https://drmohamedhamed.com/lesson/L163/": "f552292effe8fae28ad00e9eb79f9de89036b19949b897ea2482aa451e6b11dc",
+          "https://drmohamedhamed.com/data/l/L163.json": "fc798568181484ae4897737aad8d48a52aa0eaa472e25eff6ca07f31345d4f17",
+          "https://drmohamedhamed.com/data/ls/L163.json": "8d2fbb46ae2e65607d28c7c74d838c290f00813ecc5ec31db61bd6cc3c0edcc1"
+        },
+        "L164": {
+          "https://drmohamedhamed.com/lesson/L164/": "968facc3bc5b8adb2eabdc77735a7a6c1b1aa934b5da16b5d6e82cabae99c008",
+          "https://drmohamedhamed.com/data/l/L164.json": "73e9734e4007d12f744e35894bd8245d4961acd2090eca2f0e2e6c87982dfa9f",
+          "https://drmohamedhamed.com/data/ls/L164.json": "62134e281f116bcd6cd32fb0829d40d964079a9d18a53cbf0da39b06dbef7202"
+        }
+      },
+      "hidden_cards_protected": [
+        "حقيقة الإذن الكوني"
+      ],
+      "proposals": [
+        {
+          "scope": "L164 reels[1][1]",
+          "before": "هل رب العباد سبحانه وتعالى، يأذن بالسحر الجواب لا يأذن بذلك إذنا شرعيًا لكنه يأذن بذلك إذنا كونيا قدريا فالسحر لا يقع إلا بإذن الله أي بمشيئته وليس برضاه وأمره فتفسير قوله ﴿وَمَا﴾",
+          "after": "هل رب العباد سبحانه وتعالى، يأذن بالسحر الجواب لا يأذن بذلك إذنا شرعيًا لكنه يأذن بذلك إذنا كونيا قدريا فالسحر لا يقع إلا بإذن الله أي بمشيئته وليس برضاه وأمره\nخلاصة القيد في متن الدرس: ليس كل ما يقع بإذن الله الكوني مما يرضاه أو يأمر به شرعًا.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 392,
+      "row_id": "batch-033.md:2673eb5252dc:27",
+      "lesson": "L164",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الإدّ وأحد مخفيتان في L164، ومرساتهما في شرح لفظ الإذن. لا تعرضا كفوائد لهذا المجلس؛ تبقى المادة منفصلة لحين توثيق إحالتها بدرس الإدّ وأحد.",
+      "evidence": {
+        "L164": {
+          "https://drmohamedhamed.com/lesson/L164/": "968facc3bc5b8adb2eabdc77735a7a6c1b1aa934b5da16b5d6e82cabae99c008",
+          "https://drmohamedhamed.com/data/l/L164.json": "73e9734e4007d12f744e35894bd8245d4961acd2090eca2f0e2e6c87982dfa9f",
+          "https://drmohamedhamed.com/data/ls/L164.json": "62134e281f116bcd6cd32fb0829d40d964079a9d18a53cbf0da39b06dbef7202"
+        },
+        "L165": {
+          "https://drmohamedhamed.com/lesson/L165/": "369327b600c26e05e1ffc2b8ea9c875c178b8140e334f75096022a96501bd1ad",
+          "https://drmohamedhamed.com/data/l/L165.json": "c9aa66bf789775b1053299255e9a89a732a03ac59ccbb0333b180edff28eaed2",
+          "https://drmohamedhamed.com/data/ls/L165.json": "2fd18a3411e802f4f49391e1e53b0dc48cd8627e4acfe4d8a19ecfe2a7ed0420"
+        }
+      },
+      "hidden_cards_protected": [
+        "دلالة لفظ الإد",
+        "دلالة لفظ أحد"
+      ]
+    },
+    {
+      "original_row": 395,
+      "row_id": "batch-034.md:c3334964ed46:6",
+      "lesson": "L157",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_reused",
+      "decision": "الحاشية تثبت أسماء المواد، والافتتاح يذكر أبب ثم أرب ثم أوب ثم أوبا. فصل «أببأ الأب» له اقتراح مضبوط في الدفعة 009. لا تُحذف إعادة أوب/أوبا التي يحتمل أنها من شرح ترتيب صيغ المادة؛ عنوان المادة نفسه واضح.",
+      "evidence": {
+        "L157": {
+          "https://drmohamedhamed.com/lesson/L157/": "cd594d0e2c33cfff4bd6bd9c1ad3cb8e09354d1f8e38d817146d9016de1165f9",
+          "https://drmohamedhamed.com/data/l/L157.json": "59e8de7a5e7a2211ae55cce2366f68c52bd1f9682164921568e09e4fcbb23506",
+          "https://drmohamedhamed.com/data/ls/L157.json": "2d61bbabbde39fb5fab1f60aa7361c05b5c132ea5ff628d04acc7fb4028a78a2"
+        }
+      }
+    },
+    {
+      "original_row": 406,
+      "row_id": "batch-034.md:c3334964ed46:21",
+      "lesson": "L159",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "H1 باق في q للبطاقة المخفية «الدعاء هو العبادة». يستبدل الرمز بعزو أبي داود 1479 فقط؛ لا يعتمد ارتباط البطاقة بمجلس الغضب، وأي تكرار مستقل للرمز خارج البطاقة يحتاج موضعًا مستقلًا.",
+      "evidence": {
+        "L159": {
+          "https://drmohamedhamed.com/lesson/L159/": "16baffec276cf28252fdb8c69182de6406a7fba172e1000a8d4659eb2bdb6c2a",
+          "https://drmohamedhamed.com/data/l/L159.json": "fb20e25291ee11e8aea3854aa0a12b361eced43fb20954d7954e34cc3f27c1c4",
+          "https://drmohamedhamed.com/data/ls/L159.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+        }
+      },
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1479"
+      ],
+      "hidden_cards_protected": [
+        "الدعاء هو العبادة"
+      ],
+      "proposals": [
+        {
+          "scope": "L159 cards[3][q]",
+          "before": "فالدعاء هو العبادة كما جاء H1.",
+          "after": "فالدعاء هو العبادة (رواه أبو داود 1479).",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 407,
+      "row_id": "batch-034.md:c3334964ed46:22",
+      "lesson": "L159",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا القمر والذرية مخفيتان، ومرساتهما داخل درس مختلف عن محتوى العنوان. القرار إبقاؤهما خارج فوائد درس أسف وأفف؛ لا إعادة اعتماد أو تغيير متن.",
+      "evidence": {
+        "L159": {
+          "https://drmohamedhamed.com/lesson/L159/": "16baffec276cf28252fdb8c69182de6406a7fba172e1000a8d4659eb2bdb6c2a",
+          "https://drmohamedhamed.com/data/l/L159.json": "fb20e25291ee11e8aea3854aa0a12b361eced43fb20954d7954e34cc3f27c1c4",
+          "https://drmohamedhamed.com/data/ls/L159.json": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+        }
+      },
+      "hidden_cards_protected": [
+        "معنى أمر الله واحدة",
+        "كلمح البصر في الآية",
+        "حصر النبوة في الذرية"
+      ]
+    },
+    {
+      "original_row": 409,
+      "row_id": "batch-034.md:c3334964ed46:26",
+      "lesson": "L160",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "خرجت «نصفين» من النص المنسوب وفُصل تعقيب أبي هريرة. المروي في الرواية المرجعية «بينكما» بينما المنقول في التفريغ «بينهما». تقييد الحكاية بالنقل بالمعنى هنا يحفظ كلام الشيخ ويعيّن اللفظ المرجعي، فلا يحتاج استبدال الضمير في التفريغ.",
+      "evidence": {
+        "L160": {
+          "https://drmohamedhamed.com/lesson/L160/": "473c0cd0d0b82e52c3b3166d14fbde9fd6e35e8253724010d3a16cc625b0a3b9",
+          "https://drmohamedhamed.com/data/l/L160.json": "f25c7465434415259a85c588e2958088a9d9c481057e64aed343de2abcb96b3e",
+          "https://drmohamedhamed.com/data/ls/L160.json": "a533516266c876beb6ac584de9b3328225b8df1b6f687d77e7584cf79f7dce18"
+        }
+      },
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3427",
+        "https://sunnah.com/muslim:1720"
+      ],
+      "proposals": [
+        {
+          "scope": "L160 sec[0][1]",
+          "before": "«ائتوني بالسِّكِّين أشقُّه بينهما» يقول أبو هريرة",
+          "after": "«ائتوني بالسِّكِّين أشقُّه بينهما» [نقلٌ بالمعنى؛ ولفظ البخاري ومسلم: «أشقُّه بينكما»]. يقول أبو هريرة",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 419,
+      "row_id": "batch-035.md:5ed4574e6009:14",
+      "lesson": "L154",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "البطاقة المخفية تعرض قيد الحجلة بصيغة حصر، بينما شرح المجلس يذكر الإطلاق الآخر. تقدّم الصيغة على أنها أحد التعريفات التي يعرضها الدرس ولا يعمّم الحصر، وتبقى مخفية.",
+      "evidence": {
+        "L154": {
+          "https://drmohamedhamed.com/lesson/L154/": "ee4518704b4dd037557340d73712225dfa7b84928504d7373826805c26c2a014",
+          "https://drmohamedhamed.com/data/l/L154.json": "4fac2536c3d58c522c409f4224d8373984931b197828a601d0c1418f8b069e1c",
+          "https://drmohamedhamed.com/data/ls/L154.json": "af727cc05e353d97eb5fc04ef6b8a55408fb1f160244212636ea01ca838d0e57"
+        }
+      },
+      "hidden_cards_protected": [
+        "معنى الأريكة بلغة العرب"
+      ],
+      "proposals": [
+        {
+          "scope": "L154 cards[0][q]",
+          "before": "الأريكة في لسان العرب لا تُسمى أريكة حتى تكون",
+          "after": "الأريكة، في أحد التعريفات التي يذكرها الدرس، لا تُسمى أريكة حتى تكون",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 420,
+      "row_id": "batch-035.md:5ed4574e6009:15",
+      "lesson": "L154",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "«قرب الموت» و«فقه إباق يونس» مخفيتان في L154، وموضعهما تفسير الآزفة والإباق في L155. لا إظهار تحت L154 ولا اقتطاع لفظ الإباق منفردًا من سياقه.",
+      "evidence": {
+        "L154": {
+          "https://drmohamedhamed.com/lesson/L154/": "ee4518704b4dd037557340d73712225dfa7b84928504d7373826805c26c2a014",
+          "https://drmohamedhamed.com/data/l/L154.json": "4fac2536c3d58c522c409f4224d8373984931b197828a601d0c1418f8b069e1c",
+          "https://drmohamedhamed.com/data/ls/L154.json": "af727cc05e353d97eb5fc04ef6b8a55408fb1f160244212636ea01ca838d0e57"
+        },
+        "L155": {
+          "https://drmohamedhamed.com/lesson/L155/": "70b5791434052461c7bbc18210c1286f51523486d73353bc419b695a32cc5e8d",
+          "https://drmohamedhamed.com/data/l/L155.json": "baa41151f0ccee4109c1178a58e7af178b40fc1d130e9f58a63f904866dec21d",
+          "https://drmohamedhamed.com/data/ls/L155.json": "bee1d80375723a6de327bceccc1c8e215609985115215deeb6ac759a1e64f06a"
+        }
+      },
+      "hidden_cards_protected": [
+        "قرب الموت والدار الآخرة",
+        "فقه إباق يونس شرعا"
+      ]
+    },
+    {
+      "original_row": 424,
+      "row_id": "batch-035.md:5ed4574e6009:21",
+      "lesson": "L155",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "بطاقتا الأمة والأيامى مخفيتان ولا تعتمدان في L155. تُصحّح عبارة البطاقة الأولى التي حصرت المعنى في الناس ثم يُذكر العموم الذي دل عليه شاهد الأنعام: 38، دون تغيير متن L155.",
+      "evidence": {
+        "L155": {
+          "https://drmohamedhamed.com/lesson/L155/": "70b5791434052461c7bbc18210c1286f51523486d73353bc419b695a32cc5e8d",
+          "https://drmohamedhamed.com/data/l/L155.json": "baa41151f0ccee4109c1178a58e7af178b40fc1d130e9f58a63f904866dec21d",
+          "https://drmohamedhamed.com/data/ls/L155.json": "bee1d80375723a6de327bceccc1c8e215609985115215deeb6ac759a1e64f06a"
+        },
+        "L156": {
+          "https://drmohamedhamed.com/lesson/L156/": "a1423238485ae0c0c45b2df29a57b94a8622565fbee5de4e79745387838f7441",
+          "https://drmohamedhamed.com/data/l/L156.json": "ee35fb36f90dd1d21577d43c8506a3829121579a1ad7651878464e22d1bbec53",
+          "https://drmohamedhamed.com/data/ls/L156.json": "c2bf7ad031d3df29aab0f633abba86c5aee5152be370e5b2bfc96cbeb4b77ceb"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/6/38"
+      ],
+      "hidden_cards_protected": [
+        "المعنى الجامع للفظ الأمة",
+        "دلالة لفظ الأيامى بالقرآن"
+      ],
+      "proposals": [
+        {
+          "scope": "L155 cards[1][q]",
+          "before": "الجماعة من الناس التي يؤلف بينها جامع مشترك كالدين أو الزمان أو المكان؛",
+          "after": "الجماعة التي يؤلف بينها جامع مشترك كالدين أو الزمان أو المكان، ويَرِدُ اللفظ في غير الناس أيضًا [الأنعام: 38]؛",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 427,
+      "row_id": "batch-035.md:5ed4574e6009:26",
+      "lesson": "L156",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "blocked_attribution",
+      "decision": "جواب «يبعث يوم القيامة أمة وحده» منفصل في النص الحالي، لكن درجة العزو جاءت عن طريق مجاور. يبقى توثيق سند الطريق المحدد قبل تعيين لفظه بالضبط؛ لا ننقل توثيق طريق آخر إليه.",
+      "evidence": {
+        "L156": {
+          "https://drmohamedhamed.com/lesson/L156/": "a1423238485ae0c0c45b2df29a57b94a8622565fbee5de4e79745387838f7441",
+          "https://drmohamedhamed.com/data/l/L156.json": "ee35fb36f90dd1d21577d43c8506a3829121579a1ad7651878464e22d1bbec53",
+          "https://drmohamedhamed.com/data/ls/L156.json": "c2bf7ad031d3df29aab0f633abba86c5aee5152be370e5b2bfc96cbeb4b77ceb"
+        }
+      }
+    },
+    {
+      "original_row": 428,
+      "row_id": "batch-035.md:5ed4574e6009:27",
+      "lesson": "L156",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_ready",
+      "decision": "البطاقتان مخفيتان فلا تُعتمدان تحت مجلس الأمة. يُوقف شاهد بطاقة يوسف عند تمام كلام النسوة، ولا يجر بدايات قول امرأة العزيز؛ التعديل للبطاقة لا للمتن.",
+      "evidence": {
+        "L156": {
+          "https://drmohamedhamed.com/lesson/L156/": "a1423238485ae0c0c45b2df29a57b94a8622565fbee5de4e79745387838f7441",
+          "https://drmohamedhamed.com/data/l/L156.json": "ee35fb36f90dd1d21577d43c8506a3829121579a1ad7651878464e22d1bbec53",
+          "https://drmohamedhamed.com/data/ls/L156.json": "c2bf7ad031d3df29aab0f633abba86c5aee5152be370e5b2bfc96cbeb4b77ceb"
+        }
+      },
+      "comparison_refs": [
+        "https://quran.com/12/51"
+      ],
+      "hidden_cards_protected": [
+        "نفي السوء عن يوسف",
+        "غلبة الله ورسله"
+      ],
+      "proposals": [
+        {
+          "scope": "L156 cards[3][q]",
+          "before": "﴿قُلْنَ حَـٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ ۚ قَالَتِ ٱمْرَأَتُ ٱلْعَزِيزِ﴾ لهجت ونطقت.",
+          "after": "﴿قُلْنَ حَـٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ﴾ [يوسف: 51].",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 433,
+      "row_id": "batch-036.md:52021b2174b7:9",
+      "lesson": "L149",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقة زيادة الإيمان مخفية تحت مناقشة الريب وعد الآيات. لا اعتماد لها تحت هذا الموضع، وتظل فائدة اختلاف العد المحلية من مصدرها لا من مرساة البطاقة الأخرى.",
+      "evidence": {
+        "L149": {
+          "https://drmohamedhamed.com/lesson/L149/": "9fb6577b00e7c1319abcd0b083948f089e71c72ce653aaba3b2c013d8b7da301",
+          "https://drmohamedhamed.com/data/l/L149.json": "33290edad1b60a64203e739605fbedc50bc111ca8d4ff2c44a4e1b7817a08446",
+          "https://drmohamedhamed.com/data/ls/L149.json": "6d1a836afbdfa40ac9291ffd96096ed91b6b1f8b25ed8f86707c29ab02eab02e"
+        },
+        "L150": {
+          "https://drmohamedhamed.com/lesson/L150/": "ac7f394f5ce2dae84810630ae4cbcfeb91b9e82b320787e90584b2f434a13fa2",
+          "https://drmohamedhamed.com/data/l/L150.json": "325df63299333da385ae9901ed4432a70dbeffd54b1722c321b47d4f3e512a33",
+          "https://drmohamedhamed.com/data/ls/L150.json": "dfbf49964f2d6836a9ef831a4dd800849012b66c9dbe0e91e7efe0f166c35ba6"
+        }
+      },
+      "hidden_cards_protected": [
+        "زيادة الإيمان بتدبر الآيات"
+      ]
+    },
+    {
+      "original_row": 437,
+      "row_id": "batch-036.md:52021b2174b7:15",
+      "lesson": "L150",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا وبال المكر والقراءة سنة مخفيتان في L150، ومرساتهما في شرح مثل الصيب. القرار إبقاؤهما خارج قائمة هذا الدرس؛ موضع فائدتيهما في L151 منفصل.",
+      "evidence": {
+        "L150": {
+          "https://drmohamedhamed.com/lesson/L150/": "ac7f394f5ce2dae84810630ae4cbcfeb91b9e82b320787e90584b2f434a13fa2",
+          "https://drmohamedhamed.com/data/l/L150.json": "325df63299333da385ae9901ed4432a70dbeffd54b1722c321b47d4f3e512a33",
+          "https://drmohamedhamed.com/data/ls/L150.json": "dfbf49964f2d6836a9ef831a4dd800849012b66c9dbe0e91e7efe0f166c35ba6"
+        },
+        "L151": {
+          "https://drmohamedhamed.com/lesson/L151/": "5a84e21bccfb29c54b329676abca87b57092139f7c76d3a40aa39712833ad151",
+          "https://drmohamedhamed.com/data/l/L151.json": "3af400b16087e14b16b240bf3e74cc7c1a4b4f9200e5f8f723a1d43a5571dbcd",
+          "https://drmohamedhamed.com/data/ls/L151.json": "ea1abcc8ba3fa521eec4ed04e070f4d55a6dd2d2895f188e7510b34c0db08d4f"
+        }
+      },
+      "hidden_cards_protected": [
+        "وبال المكر يحيق بأهله",
+        "القراءة سنة متبعة ملزمة"
+      ]
+    },
+    {
+      "original_row": 441,
+      "row_id": "batch-036.md:52021b2174b7:21",
+      "lesson": "L151",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الإنعام بالماء والنهي عن الأنداد مخفيتان في L151، بينما المادة من L152. لا اعتماد لهما تحت مادة الخداع والقراءات، وتبقى فوائد L151 المحلية منفصلة.",
+      "evidence": {
+        "L151": {
+          "https://drmohamedhamed.com/lesson/L151/": "5a84e21bccfb29c54b329676abca87b57092139f7c76d3a40aa39712833ad151",
+          "https://drmohamedhamed.com/data/l/L151.json": "3af400b16087e14b16b240bf3e74cc7c1a4b4f9200e5f8f723a1d43a5571dbcd",
+          "https://drmohamedhamed.com/data/ls/L151.json": "ea1abcc8ba3fa521eec4ed04e070f4d55a6dd2d2895f188e7510b34c0db08d4f"
+        },
+        "L152": {
+          "https://drmohamedhamed.com/lesson/L152/": "c8f0367fb0c67448eee7044a9af064f9cc9ca704b0179b7307e6071ea8d4283b",
+          "https://drmohamedhamed.com/data/l/L152.json": "eeadca285b85b513f8c54674a805e41093de3c12418ecef9336af3c292793183",
+          "https://drmohamedhamed.com/data/ls/L152.json": "dec1b17586de2a7c8988cb9ef9c099ffb3df3bd23314bc6f171f613e51d3cd0c"
+        }
+      },
+      "hidden_cards_protected": [
+        "دلالة الإنعام على التوحيد",
+        "النهي عن اتخاذ الأنداد"
+      ]
+    },
+    {
+      "original_row": 445,
+      "row_id": "batch-036.md:52021b2174b7:27",
+      "lesson": "L152",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "بطاقتا الغريب والسياق مخفيتان في L152؛ مرساتهما في منع الأنداد والتهذيب، لا تعريف مصطلحي L153. لا يُخلط تقييد العرض بإصلاح التبعية أو تغيير متن الدرس.",
+      "evidence": {
+        "L152": {
+          "https://drmohamedhamed.com/lesson/L152/": "c8f0367fb0c67448eee7044a9af064f9cc9ca704b0179b7307e6071ea8d4283b",
+          "https://drmohamedhamed.com/data/l/L152.json": "eeadca285b85b513f8c54674a805e41093de3c12418ecef9336af3c292793183",
+          "https://drmohamedhamed.com/data/ls/L152.json": "dec1b17586de2a7c8988cb9ef9c099ffb3df3bd23314bc6f171f613e51d3cd0c"
+        },
+        "L153": {
+          "https://drmohamedhamed.com/lesson/L153/": "9a50488afb20b96343cf33282327ecd3ab6851272ced9560b273af3d10215979",
+          "https://drmohamedhamed.com/data/l/L153.json": "8b51ddadbdcad24902c03442b41a270ad699dbbdac4d6cd568ca8f75cbb5f0f7",
+          "https://drmohamedhamed.com/data/ls/L153.json": "df6101cb4c6e61c885490402d7e849d52e5ea89a28dd840f7bfde73aa83d12a4"
+        }
+      },
+      "hidden_cards_protected": [
+        "معنى الكلمة الغريبة بالقرآن",
+        "تقييد السياق للمعنى اللغوي"
+      ]
+    },
+    {
+      "original_row": 454,
+      "row_id": "batch-037.md:12c92b5d2aa7:15",
+      "lesson": "L146",
+      "previous_batch": "009",
+      "previous_status": "partial",
+      "status": "resolved_disposition",
+      "decision": "لفظ تعريف الهداية الصحيح «الدلالة التي من شأنها الإيصال إلى البغية» في q المخفية؛ لا يُعاد تصحيحه. البطاقة لا تُعتمد تحت موضع L146 لأن الإحالة المقابلة في سياق L147.",
+      "evidence": {
+        "L146": {
+          "https://drmohamedhamed.com/lesson/L146/": "277835542b9c4ee5c7325fdeb3212c5d346a3a81bf50acd1d1b43bc8980cf20f",
+          "https://drmohamedhamed.com/data/l/L146.json": "25d627e56de7e00464ef2a1ff99f4782f3b0d520bffaeac8ab62278c5f75a1db",
+          "https://drmohamedhamed.com/data/ls/L146.json": "2d10e7a947a3c6b8f10d3b8cc74f47e086e84d7ca5cda9edcd883ff1c21c1774"
+        },
+        "L147": {
+          "https://drmohamedhamed.com/lesson/L147/": "e0d36fe4284cfc95c13c948e28316469d1ce33846d1cc270e735c790b088cead",
+          "https://drmohamedhamed.com/data/l/L147.json": "978c1168e78319073eb6f58d4bfce246022eacc3673c02c8a8fdc1665abee7ef",
+          "https://drmohamedhamed.com/data/ls/L147.json": "859abd7c8fd9b16e10ae000abeac4358978b82f72fff8bcd6fab4c60aa652fdf"
+        }
+      },
+      "hidden_cards_protected": [
+        "أدق تعريف لمعنى الهداية"
+      ]
+    }
+  ]
+}

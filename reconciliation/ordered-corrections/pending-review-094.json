@@ -1,0 +1,498 @@
+{
+  "round": "pending-review",
+  "batch": 94,
+  "base_review_head": "98e8e9753c4486cefde6b9c2db5acd1afd37843c",
+  "observed_utc": "2026-12-17T02:10:26.312092+00:00",
+  "first_original_row": 2933,
+  "last_original_row": 2959,
+  "reviewed": 25,
+  "closed": 19,
+  "partial": 3,
+  "listening": 3,
+  "non_executable_context": 0,
+  "new_occurrences": 3,
+  "site_applied": 0,
+  "next_original_row": 2960,
+  "evidence_by_lesson": {
+    "L443": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L443/",
+        "sha256": "505c14b2319a7559e9a8f82529a2b2c0c7e0b13aa2dc177d65ab2c285ea18531"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L443.json",
+        "sha256": "84d59fdaec42bb6a434e7ef7ca2bb288612d58a1d1d78755620d6f049a7e3e20"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L443.json",
+        "sha256": "dcdbeff6f61815f9885c396e127a81ba1f1569b169c82060136d2f422579b6e0"
+      }
+    },
+    "L444": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L444/",
+        "sha256": "5e495fb599c9da4687182c430cbecb5e8c4fdb3e50af158ca5ba88967bb726d8"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L444.json",
+        "sha256": "bad9e4ede645fd4ffe54ecfba19b0021d6a7ef2c5267ad8aadac7dcdd2c58d55"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L444.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L445": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L445/",
+        "sha256": "0bb6fceb7690b1dd7529f2863e58cd5414ab6b8f6bbb6715b20462a02bc96e48"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L445.json",
+        "sha256": "691cd83bff9e9f72d82c4c94c2eaa95588864abaf9896c0622816d99710189af"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L445.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L446": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L446/",
+        "sha256": "d02da27c54c393a84daf605a0418b773fd42af4d785088709b05ee18d01447a2"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L446.json",
+        "sha256": "3a23895c41b9f28b9ab121d4660ca0a9a3d14ed1037283f19f8caac56a3e06e6"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L446.json",
+        "sha256": "b758cd6ddca26480718b9257535dd6275402ec6179c7e987a9342b6eb9be0e47"
+      }
+    },
+    "L447": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L447/",
+        "sha256": "7677d3c9a722e96d9695fd96af53984f110e57d298938986acd3799e9d1001f0"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L447.json",
+        "sha256": "5e0c142251a1822200ad02714257313efd21b5aef9b5713fc6a28dab7fe0fe8b"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L447.json",
+        "sha256": "8a5bd68a48fd37cebe033886b362472e36a6534aebb1a38600515f0a024bf947"
+      }
+    },
+    "L449": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L449/",
+        "sha256": "6c262896548d319d70081a62ba672ba90fc7c3600fa089e3c6b62ca6be63e6da"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L449.json",
+        "sha256": "a6a94c0a4168802ed207bbd74aff64b726421330686c47bed06a9ef20e305d41"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L449.json",
+        "sha256": "6115fb93770b4bde4bff6d386dd19171b945fe08a74cbdeb8ad63fc1701e5640"
+      }
+    },
+    "L450": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L450/",
+        "sha256": "a9cace2139d19d947f561c9765a3aa541a655b5d14fecdd42f3d9513504be583"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L450.json",
+        "sha256": "e2282da4d1ffc2b62da9f06863ff213d7969fb71477fce57dc1fda5ef6a39ae1"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L450.json",
+        "sha256": "486891f493dd151a0311da3da431cdadb9341210010a07ba2a8a47aa69f9d316"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2933,
+      "row_id": "batch-185.md:449ed319b861:10",
+      "lesson": "L443",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. عنوان «الرزق للكافر والمؤمن» فوق فقرة تتكلم أساسًا عن العلم والصحة والإيمان ورزق الآخرة، بينما المقارنة بين المؤمن والكافر في القسم السابق. «الرزق أوسع من المال» أدق للفقرة.",
+      "status": "structural",
+      "decision": "عنوان القسم الرابع باقٍ، لكن الفقرة تشرح الرزق المعنوي وأوسع من المال والمقارنة في السابق. القرار يخص عنوان القسم ولا يبدل التفريغ.",
+      "evidence_lessons": [
+        "L443"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2934,
+      "row_id": "batch-185.md:449ed319b861:11",
+      "lesson": "L443",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقة «الرزق أوسع من المال» مأخوذة فعلًا من المتن، لكن [مرساتها في البيانات](https://drmohamedhamed.com/data/l/L443.json) تبدأ بـ«فالعجيب إذا كان المشركون يقرون بأن الله»، وهي ليست موضع البطاقة في هذا الدرس.",
+      "status": "structural",
+      "decision": "مرساة بطاقة «الرزق أوسع من المال» غير مطابقة لموضع مادتها في الصفحة أو المتن؛ يُعاد إسناد البطاقة إلى شرح أنواع الرزق، لا تغيير الكلام.",
+      "evidence_lessons": [
+        "L443"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2935,
+      "row_id": "batch-185.md:449ed319b861:14",
+      "lesson": "L444",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد «لما تقرأ» تظهر «وكان الله عليكم رقيب»، بينما نص الشاهد **﴿إِنَّ ٱللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا﴾**. قائمة الشواهد تذكر رقم الآية فقط، فلا تعوّض النص. [النساء: 1](https://quran.com/4/1)",
+      "status": "closed_no_new_edit",
+      "decision": "صدر القسم الأول يعرض «إن الله كان عليكم رقيبًا» صحيحًا، وقائمة الشواهد تضم مرجع النساء. التصحيف السابق غير باق.",
+      "evidence_lessons": [
+        "L444"
+      ],
+      "comparison_refs": [
+        "https://quran.com/4/1"
+      ]
+    },
+    {
+      "original_row": 2936,
+      "row_id": "batch-185.md:449ed319b861:15",
+      "lesson": "L444",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في اقتباس الكهف، «يا» موجودة خارج القوس ثم تتكرر داخل «يا ويلتنا». تُحذف الأولى من العرض أو يُوصل الاقتباس عند «ويقولون يا ويلتنا». [الكهف: 49](https://quran.com/18/49)",
+      "status": "closed_no_new_edit",
+      "decision": "«ويقولون يا ويلتنا» متصل داخل الاقتباس الحالي، ولا يسبقه نداء مكرر خارج القوس.",
+      "evidence_lessons": [
+        "L444"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/49"
+      ]
+    },
+    {
+      "original_row": 2937,
+      "row_id": "batch-185.md:449ed319b861:16",
+      "lesson": "L444",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. «لو أنت حفظت ربنا وراكبته في خواطرك» مطبوعة بـ«راكبته». الجملة السابقة «من راقب الله في خواطره» تسند تصحيحها إلى **«راقبته»**.",
+      "status": "closed_no_new_edit",
+      "decision": "الجملة نفسها تطبع «وراقبته في خواطرك» في القسم الثاني وفي الصفحة. لا إعادة.",
+      "evidence_lessons": [
+        "L444"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2938,
+      "row_id": "batch-185.md:449ed319b861:17",
+      "lesson": "L444",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. آخر اقتباس لتعريف الإحسان يقفل بعد «كأنك تراه»، ثم يترك «فإن لم تكن تراه فإنه يراك» بعد العزو كأنه شرح. دي تتمة الحديث، وهي الشاهد المباشر على المراقبة. [مسلم، حديث جبريل](https://sunnah.com/muslim:8a)",
+      "status": "closed_no_new_edit",
+      "decision": "الاقتباس الأخير يشمل الشرط وجوابه ثم يُغلق قبل عزو مسلم؛ التتمة موجودة في المتن.",
+      "evidence_lessons": [
+        "L444"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:8a"
+      ]
+    },
+    {
+      "original_row": 2939,
+      "row_id": "batch-185.md:449ed319b861:20",
+      "lesson": "L445",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. «كان يكثر أن يقول في ركوعه» موضوعة داخل اقتباس منسوب للنسائي، لكن لفظ الرواية «كان يقول في ركوعه» بلا «يكثر». ورواية مسلم تذكر **الركوع والسجود**؛ ذكر الركوع وحده صحيح عن النسائي، لكنه لا يستوعب رواية مسلم. [النسائي 1048](https://sunnah.com/nasai:1048) · [مسلم 487](https://sunnah.com/muslim:487)",
+      "status": "closed_no_new_edit",
+      "decision": "المتن الآن «كان يقول في ركوعه» في موضع النسائي. لا تُلحق زيادة السجود من طريق مسلم باقتباس النسائي.",
+      "evidence_lessons": [
+        "L445"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/nasai:1048",
+        "https://sunnah.com/muslim:487"
+      ]
+    },
+    {
+      "original_row": 2940,
+      "row_id": "batch-185.md:449ed319b861:21",
+      "lesson": "L445",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. حديث «كلمتان» في المتن فيه «ثقيلتان»، لكن [وصف «كمال الله وتنزيهه»](https://drmohamedhamed.com/data/l/L445.json) يطبع **«فقيلتان»** ويقفل الاقتباس قبل إكمال الذكر الثاني. [البخاري 6406](https://sunnah.com/bukhari:6406)",
+      "status": "structural",
+      "decision": "«ثقيلتان» صارت صحيحة في وصف كمال الله، لكنه ما زال يغلق عند «سبحان» من الذكر الثاني. الاستكمال من لفظ الشاهد في الوصف وحده.",
+      "evidence_lessons": [
+        "L445"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6406"
+      ]
+    },
+    {
+      "original_row": 2941,
+      "row_id": "batch-185.md:449ed319b861:22",
+      "lesson": "L445",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. فقرة الكمال تطبع «هذه على الكمال… فعلَّمه لم يسبق بجهل». الصواب الذي يدل عليه التوازي مع «وحياته لم تسبق بعدم»: **«فعِلْمُه لم يُسبق بجهل»**. أما «هذه» المنقطعة فتحتاج مقابلة التسجيل.",
+      "status": "listening",
+      "decision": "«فعِلْمُه» صحيحة في التفريغ والعرض الآن. يبقى صدر «هذه على الكمال» منقطعًا ولا يُستدرك بنقل الجملة التالية أو افتراض المسموع.",
+      "evidence_lessons": [
+        "L445"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2942,
+      "row_id": "batch-185.md:449ed319b861:23",
+      "lesson": "L445",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «حقيقة بنا أن نردد» لا تستقيم هنا. المقترح **«حقيقٌ بنا أن نردد»**؛ والخطأ انتقل إلى وصف «معنى التسبيح في الركوع والسجود».",
+      "status": "closed_no_new_edit",
+      "decision": "القسم الثالث والوصف يبدآن الموضع بـ«حقيق بنا أيضًا أن نردد» دون التاء الزائدة؛ لا تغيير.",
+      "evidence_lessons": [
+        "L445"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2944,
+      "row_id": "batch-185.md:449ed319b861:27",
+      "lesson": "L446",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. فقرة «دار السلام» تبدأ بـ«هو السلام في كل أفعالك، وفي كل هو السلام». ضمير الخطاب يخلط أفعال المخاطَب بالكلام عن أفعال الله، وبعد «وفي كل» سقط ظاهر. لا يُستكمل اللفظ بالتخمين؛ يُراجع التسجيل.",
+      "status": "listening",
+      "decision": "ضمير الخطاب و«وفي كل» المبتورة باقيان داخل الجملة نفسها في الصفحة والملف؛ سياق اسم السلام لا يكفي لاستعادة العبارة كاملة.",
+      "evidence_lessons": [
+        "L446"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2946,
+      "row_id": "batch-185.md:449ed319b861:29",
+      "lesson": "L446",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «أن يسلمه من **الشرع**» تعكس المقصود في شرح التحية. السياق يتكلم عن السلامة من **الشر** والآفات؛ يُراجع اللفظ على التسجيل قبل اعتماده.",
+      "status": "closed_no_new_edit",
+      "decision": "القسم الثالث يطبع «أن يسلمه من الشر» بالفعل؛ الصيغة القديمة غير باقية.",
+      "evidence_lessons": [
+        "L446"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2947,
+      "row_id": "batch-186.md:0610b37fc0e4:1/P3-3",
+      "lesson": "L448",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "أرشيف للتقرير الأصلي وقت المراجعة. وصف حالة الوصول أدناه تاريخي؛ L448 وL451 مستثنيان من الحصر المعتمد. لا تضاف دروس هذه الدفعة إلى الحصر الحالي مرة أخرى.",
+      "status": "disposition",
+      "decision": "قيد أرشفة لا يضيف درسًا. L448 وL451 مستثنيان من الحصر ولا اقتراح تفريغ لهما.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2948,
+      "row_id": "batch-186.md:0610b37fc0e4:1/P5-5",
+      "lesson": "L447 / L448 / L449",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح: L449 فيه آية كاملة من آل عمران داخلة وسط آية النجوى، واقتباس من يونس سقط منه جزء يربط العمل بشهادة الله عليه.** راجعت L447 وL449 وL450 وL452. تعذّر فتح L448 وL451 وصفحات بياناتهما من الموقع الرسمي، فمش محسوبين في الدفعة، وده مش دليل إنهما غير موجودين.",
+      "status": "closed_no_new_edit",
+      "decision": "ملخص تاريخي، لا يُعد موضعًا ثالثًا؛ نتائج L449 في 2953–2955، والدروسان المستثنيان لا يعاد احتسابهما.",
+      "evidence_lessons": [
+        "L447",
+        "L449"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2949,
+      "row_id": "batch-186.md:0610b37fc0e4:8",
+      "lesson": "L447",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. قصة نزول آية فصلت تبدأ بـ«حديث أبي ذر» ثم «حديث ابن مسعود» من غير فصل. الرواية الموافقة للقصة هنا عن **عبد الله بن مسعود**. وفيها قول ثالث يرد على زعم أن الله يسمع الجهر دون السر، وهو ساقط من السرد. [البخاري 4817](https://sunnah.com/bukhari:4817)",
+      "status": "partial",
+      "decision": "البخاري 4817 يثبت القصة عن ابن مسعود وفيها القول الثالث. الموقع لا يزال يجمع اسمي أبي ذر وابن مسعود؛ لا يحذف الأول ولا يُدخل قولًا في كلام الشيخ من غير سماع، ويمكن فصل تحقيق العزو في الحاشية.",
+      "evidence_lessons": [
+        "L447"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4817"
+      ]
+    },
+    {
+      "original_row": 2950,
+      "row_id": "batch-186.md:0610b37fc0e4:9",
+      "lesson": "L447",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «يقطرن اسمه السميع باسمه القريب» فيها قلب حروف؛ الصواب **«يقترن»**. والمثال المباشر الذي يسند الاقتران: ﴿إِنَّهُۥ سَمِيعٌ قَرِيبٌ﴾. [سبأ: 50](https://quran.com/34/50)",
+      "status": "closed_no_new_edit",
+      "decision": "القسم الأول يطبع «ويقترن اسمه السميع باسمه القريب» فعلًا؛ لا إعادة.",
+      "evidence_lessons": [
+        "L447"
+      ],
+      "comparison_refs": [
+        "https://quran.com/34/50"
+      ]
+    },
+    {
+      "original_row": 2951,
+      "row_id": "batch-186.md:0610b37fc0e4:10",
+      "lesson": "L447",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. «جاءت المرأة المجادلة تشكل الرسول زوجها» تحجب أطراف القصة. قبلها يقول النص بوضوح إنها جاءت تشكو زوجها إلى الرسول ﷺ؛ وده المعنى اللي يلزم إظهاره في الإعادة.",
+      "status": "closed_no_new_edit",
+      "decision": "الإعادة في القسم الثالث صارت «تشكو للرسول زوجها أوس بن الصامت»؛ لا تُستبدل لمجرد تحسين الأسلوب.",
+      "evidence_lessons": [
+        "L447"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2952,
+      "row_id": "batch-186.md:0610b37fc0e4:11",
+      "lesson": "L447",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. «ما لهذا» خرجت من أقواس الاستشهاد في «يا ويلتنا ما لهذا الكتاب»، فبدت كلامًا من الشرح. يُوصل المقطع القرآني بدل تقسيمه حول الكلمتين. [الكهف: 49](https://quran.com/18/49)",
+      "status": "structural",
+      "decision": "«مال هذا الكتاب» داخل الاقتباس كاملًا الآن. علامة الحاشية تظهر وسط الشاهد بعد «يا ويلتنا»؛ المتبقي تقديم أو تأخير العلامة لا تعديل التفريغ.",
+      "evidence_lessons": [
+        "L447"
+      ],
+      "comparison_refs": [
+        "https://quran.com/18/49"
+      ]
+    },
+    {
+      "original_row": 2953,
+      "row_id": "batch-186.md:0610b37fc0e4:14",
+      "lesson": "L449",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. بعد «ولا أدنى من ذلك ولا أكثر» تدخل ﴿شهد الله أنه لا إله إلا هو…﴾ من آل عمران ثم يعود الكلام إلى «معهم أينما كانوا». تُفصل الآية المقحمة ويُستعاد وصل **«إلا هو معهم أين ما كانوا»**. آية آل عمران محفوظة في موضعها الصحيح لاحقًا. [المجادلة: 7](https://quran.com/58/7) · [آل عمران: 18](https://quran.com/3/18)",
+      "status": "closed_new_confirmed",
+      "decision": "لا تزال آل عمران 18 مدخلة في وسط قوس آية المجادلة. المقطع المتصل من المجادلة يحدد محل الإدراج والوصلة المكررة يقينًا؛ يصحح الاقتباس وحده، وتبقى آل عمران في شاهدها المستقل اللاحق.",
+      "evidence_lessons": [
+        "L449"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/7",
+        "https://quran.com/3/18"
+      ],
+      "proposals": [
+        {
+          "scope": "L449 sec[1][1], Quran 58:7 only; retain independent Quran 3:18",
+          "before": "أَيْنَ مَا شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلْمَلَٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ﴾ [آل عمران: 18] مَعَهُمْ أينما ﴿كَانُوا۟ ۖ ثُمَّ يُنَبِّئُهُم",
+          "after": "أَيْنَ مَا كَانُوا۟ ۖ ثُمَّ يُنَبِّئُهُم",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2954,
+      "row_id": "batch-186.md:0610b37fc0e4:15",
+      "lesson": "L449",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. خاتمة آية النجوى معزوّة إلى **البقرة: 231** لتشابه العبارة. في هذا السياق الصواب **المجادلة: 7**، وتبدأ الخاتمة بـ«إنَّ الله» لا «أنَّ الله». [المجادلة: 7](https://quran.com/58/7)",
+      "status": "closed_new_confirmed",
+      "decision": "العزو صار المجادلة 7. بقيت همزة «إَنَّ» بفتح تحت رسم الهمزة المكسورة؛ تضبط «إِنَّ» في خاتمة الشاهد القرآني فقط.",
+      "evidence_lessons": [
+        "L449"
+      ],
+      "comparison_refs": [
+        "https://quran.com/58/7"
+      ],
+      "proposals": [
+        {
+          "scope": "L449 sec[1][1], Quran 58:7 closing line",
+          "before": "﴿إَنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌۭ﴾ [المجادلة: 7]",
+          "after": "﴿إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌۭ﴾ [المجادلة: 7]",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2955,
+      "row_id": "batch-186.md:0610b37fc0e4:16",
+      "lesson": "L449",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في يونس، يسقط **«إلا كنا عليكم»** قبل «شهودًا»، ثم ينقطع الشاهد بعد «من» إلى «مثقأصغر». استعادة **«إلا كنا عليكم شهودًا إذ تفيضون فيه»** تعيد الدليل المباشر على موضوع الدرس، وبقية الموضع تُقابل بالمصحف. [يونس: 61](https://quran.com/10/61)",
+      "status": "partial",
+      "decision": "ألفاظ يونس 61 التي أشير إلى سقوطها عادت. بقي الشاهد بلا قوس إغلاق قبل «فإذا خلوت»، وهو حد مؤكد يُصحح في المتن. الحاشية 5 تبقى مقتصرة على المطلع، فلا يعد اصلاحها جزءًا من الاستبدال النصي.",
+      "evidence_lessons": [
+        "L449"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/61"
+      ],
+      "proposals": [
+        {
+          "scope": "L449 sec[0][1], close Quran 10:61 before explanation",
+          "before": "إِلَّا فِى كِتَٰبٍۢ مُّبِينٍ فإذا خلوت بنفسك فالله شهيد عليك",
+          "after": "إِلَّا فِى كِتَٰبٍۢ مُّبِينٍ﴾ [يونس: 61]. فإذا خلوت بنفسك فالله شهيد عليك",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2956,
+      "row_id": "batch-186.md:0610b37fc0e4:17",
+      "lesson": "L449",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. وصف «شهادة الله لعباده ولوحدانيته» يقف وسط «سبحان»، قبل أن يصل لشهادة التوحيد التي وعد بها العنوان. موضعها موجود بعد ذلك في المتن. [بيانات الوصف](https://drmohamedhamed.com/data/l/L449.json)",
+      "status": "structural",
+      "decision": "الوصف ما زال يصل إلى «سبحان» ولا يبلغ شهادة الوحدانية التي يتم بها عنوانه. يراجع وصف المقطع وحده.",
+      "evidence_lessons": [
+        "L449"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2957,
+      "row_id": "batch-186.md:0610b37fc0e4:20",
+      "lesson": "L450",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. دعاء «أعوذ برضاك من سخطك» يقطعه سؤال الشرح، ثم يعود النص بـ«وبك منك» دون «وأعوذ»، ويتكرر القطع في وصف المقطع. الأفضل جمع الدعاء بلفظه في اقتباس واحد ثم شرحه. [مسلم 486](https://sunnah.com/muslim:486)",
+      "status": "partial",
+      "decision": "عاد «وأعوذ بك منك» في المتن والوصف؛ الشرح المتخلل بين الدعاءين ليس كلمة ساقطة من التفريغ. تحفظ المداخلة ويُعرض الدعاء كاملًا في حاشية إن أريد الاستشهاد بلفظه.",
+      "evidence_lessons": [
+        "L450"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:486"
+      ]
+    },
+    {
+      "original_row": 2958,
+      "row_id": "batch-186.md:0610b37fc0e4:21",
+      "lesson": "L450",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. «نسأل الله العفو عنا **من طاعاتنا**» توهم طلب العفو من نفس الطاعة. الكلام قبلها يحدد المراد: طلب العفو عن **التقصير في الطاعات**.",
+      "status": "listening",
+      "decision": "«العفو عنا من طاعاتنا» محفوظة، والجملة التالية تفسر قصد التقصير في الطاعة. «عن تقصيرنا» تفسير صحيح المعنى لا لفظ مثبت؛ لا يُدخل في التفريغ.",
+      "evidence_lessons": [
+        "L450"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2959,
+      "row_id": "batch-186.md:0610b37fc0e4:22",
+      "lesson": "L450",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. رقما شاهدي فاطر يظهران متلاصقين «34» بعد الاقتباس. القائمة فيها مدخل للآية كاملة وآخر لخاتمتها نفسها. إما الاكتفاء بمدخل واحد هنا أو فصل الرقمين بوضوح؛ مش خطأ في نص الآية.",
+      "status": "structural",
+      "decision": "ظهر الرقمان 3 و4 ملتصقين في العرض بعد فاطر 45، والمدخلان للآية وخاتمتها. القرار فصل العلامتين أو دمج المدخلين في العرض، لا تعديل للمتن.",
+      "evidence_lessons": [
+        "L450"
+      ],
+      "comparison_refs": [
+        "https://quran.com/35/45"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

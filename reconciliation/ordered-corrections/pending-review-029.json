@@ -1,0 +1,278 @@
+{
+  "round": "pending-review",
+  "batch": 29,
+  "base_review_head": "2dc268f4a5c400706b3c975c616e549bce267e42",
+  "observed_utc": "2026-12-15T17:43:18.241822+00:00",
+  "first_original_row": 1369,
+  "last_original_row": 1389,
+  "reviewed": 15,
+  "closed": 10,
+  "partial": 3,
+  "listening": 1,
+  "non_executable_context": 1,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1391,
+  "evidence_by_lesson": {
+    "L74": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L74/",
+        "sha256": "ee98bbc65e19953a58fd2a57980b211fc80dc74668cde8648618e46316faeef4"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L74.json",
+        "sha256": "d3cc8a8e00e5bf6bc7607cf052d389161555211ceccb5cfd500a193e9f73b579"
+      }
+    },
+    "L75": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L75/",
+        "sha256": "01d7fba9de2feb5331216e1225fdc019efbfec86839dd7f027e05ff6cb77b71d"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L75.json",
+        "sha256": "151203b734ec43f44b971b208156f920ec5781b7624dfd3cded836e54eca808e"
+      }
+    },
+    "L76": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L76/",
+        "sha256": "b6044888b1aedf02e859827b499f9aa6686b6a330e9b192bcfbbfde15f81d919"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L76.json",
+        "sha256": "e3dfab66cf96d865cf3ebeeb96fdb209f4072041e32b7c0d1c15fa94b491a420"
+      }
+    },
+    "L77": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L77/",
+        "sha256": "1c734e3a6907bc5be031b147b7cfa2b46b5c1e481430c4ffc7e60980360c5600"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L77.json",
+        "sha256": "deada0d230461ed200d67a52c358dcd828a3558fb7ec41237e00b8c60c30e167"
+      }
+    },
+    "L78": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L78/",
+        "sha256": "7540b9632dfa57c61e589e059fef1c0f2bb0688c206a8abc81e6c55db00fb680"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L78.json",
+        "sha256": "1e6072e6dd9bec3c4851f738826716cfa63f5ce9c9391bccda7a056e58b07a27"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1369,
+      "row_id": "batch-094.md:7301b83a9689:12",
+      "lesson": "L74",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [قبل التصحيح](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L74/index.html#L97) كانت البقرة: 203 مقحمة بعد «فلا» في حكم ترك السحور. [الآن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L74/index.html#L89) رجعت الجملة «فلا إثم عليه» صحيحة، لكن آخرها ما زال بوسم القرآن في HTML. **التصحيح نجح في النص، ولم يكتمل في الوسم.**",
+      "status": "closed_no_new_edit",
+      "decision": "«فلا إثم عليه» جملة متصلة من الشرح بلا وسم قرآني في العرض، وتوافق sec[3]. لا تعديل.",
+      "evidence_lessons": [
+        "L74"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1372,
+      "row_id": "batch-094.md:7301b83a9689:15",
+      "lesson": "L74",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 107](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L74/index.html#L107): اتنقل تخريج «نعم سحور المؤمن التمر» من [داخل المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L74/index.html#L115) إلى الحاشية، لكن «أو كما قال ﷺ:» يفتح اقتباسًا جديدًا يحمل شرح الشارح «فهذا فيه أن التمر…». الإصلاح فصل التخريج، لكنه لم يفصل الشرح عن الحديث. [أبو داود 2345](https://sunnah.com/abudawud:2345)",
+      "status": "structural",
+      "decision": "قول «نعم سحور المؤمن التمر» منتهٍ قبل التخريج. لكن وسم الحديث في العرض يمتد على الشرح بدءًا من «فهذا فيه أن التمر أيضًا يستحسن فيه في السحور». يُرفع وسم الحديث الجامع عن فقرة الشرح، وتُحفظ عبارة «أو كما قال ﷺ» خاتمةً لا افتتاح اقتباس. أي شاهد تالٍ يوسم مستقلًا بعد التحقق، بلا حذف.",
+      "evidence_lessons": [
+        "L74"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:2345"
+      ]
+    },
+    {
+      "original_row": 1373,
+      "row_id": "batch-094.md:7301b83a9689:18",
+      "lesson": "L75",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [معاينة صيام عرفة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L75/index.html#L58) و[المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L75/index.html#L117): «يكفّر عنه الصغائر والكبائر» بلا علامة استفهام بين عبارتين تنسبان للجمهور تكفير الصغائر فقط. المقتطف يكرر الالتباس ويقف قبل اكتمال الشرح. المطلوب تمييز السؤال من الجواب، لا حذف القول الآخر الذي يناقشه الدرس لاحقًا.",
+      "status": "partial",
+      "decision": "علامة الاستفهام ظاهرة الآن في sec[4] ومعاينة الصفحة بعد «الصغائر والكبائر؟». المعاينة لا تزال تنتهي أثناء الاستدلال؛ إذا قُدِّمت بوصفها خلاصة المسألة، تُمد حتى تمام الكلام أو تبقى موسومة مقدمةً لا حكمًا جامعًا. لا رقعة نصية.",
+      "evidence_lessons": [
+        "L75"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1374,
+      "row_id": "batch-094.md:7301b83a9689:19",
+      "lesson": "L75",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [السطران 74–75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L75/index.html#L74): «فإن الصوم لا يصح حينئذ» تبدأ فقرة جديدة، وشرطها في آخر الفقرة السابقة: **استمرار الدم بعد الفجر**. أما تأخر الغسل وحده بعد انقطاع الدم قبل الفجر ف[الدرس يقول بصحة الصوم](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L75/index.html#L76). لازم الشرط والجواب يبقوا مع بعض في العرض أو الاقتباس.",
+      "status": "closed_no_new_edit",
+      "decision": "الشرط «لو استمر بعد الفجر للحظات» والجواب متصلان في الفقرة نفسها في النسخة الحالية، ويسبقهما الحكم بصحة الصوم عند تأخر الغسل فقط. لا تعديل.",
+      "evidence_lessons": [
+        "L75"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1376,
+      "row_id": "batch-094.md:7301b83a9689:21",
+      "lesson": "L75",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 140](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L75/index.html#L140): عنوان «ست من شوال» يبدأ بتتمة كلام عن حكم سابق، ثم يكمل شرح نزول القرآن يوم الاثنين، وبعدها فقط يدخل حديث أبي أيوب. يبدأ القسم عند انتقال الشارح لحديث أبي أيوب، حتى لا يوهم صدره بأن صيام الست واجب.",
+      "status": "closed_no_new_edit",
+      "decision": "sec[7] في الصفحة والبيانات يفتتح بانتقال الشيخ إلى حديث أبي أيوب. لا نقل جديد.",
+      "evidence_lessons": [
+        "L75"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1377,
+      "row_id": "batch-094.md:7301b83a9689:24",
+      "lesson": "L76",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 91](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L76/index.html#L91): اقتباس «هي رخصة من الله» يضم الشرح «يعني: هذا أمر رخّص الله فيه» والعزو بين «أن» و«يصوم». وفي السطر نفسه كلمة «قال» من حكاية الرواية بين أقواس القرآن. الاتنين موجودان في النسخة الأسبق؛ يفصل نص الحديث عن شرحه ويُزال الوسم الدخيل. [مسلم 1121d](https://sunnah.com/muslim:1121d)",
+      "status": "partial",
+      "decision": "في sec[5] الشرح «يعني» خارج القوس والوسم القرآني المبلغ عنه غير مرصود عند هذا الموضع. بقيت حدود الرواية والتكرار في افتتاح sec[3] بحاجة إلى فصل اللفظ المحقق عن تفريغ التكرار؛ لا يُحذف التكرار الشفهي اعتمادًا على المصدر وحده.",
+      "evidence_lessons": [
+        "L76"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1121d",
+        "https://sunnah.com/muslim:1122"
+      ]
+    },
+    {
+      "original_row": 1378,
+      "row_id": "batch-094.md:7301b83a9689:25",
+      "lesson": "L76",
+      "original_location": "الحاشية [4]",
+      "report": "2. [سطر 79](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L76/index.html#L79): الحاشية [4] تقطع «فصام الناس»، ونصها يقف عند كُراع الغميم، قبل شرب النبي ﷺ وقوله «أولئك العصاة». لو الشاهد هيتعرض مستقلًا، فالقطع يسقط الواقعة المقصودة من الحديث. [مسلم 1114a](https://sunnah.com/muslim:1114a)",
+      "status": "closed_no_new_edit",
+      "decision": "العلامة [4] بعد ذكر «أولئك العصاة» لا وسط «فصام الناس»، والحاشية الحالية تشمل الشرب والجواب. لا تعديل.",
+      "evidence_lessons": [
+        "L76"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1114a"
+      ]
+    },
+    {
+      "original_row": 1379,
+      "row_id": "batch-094.md:7301b83a9689:26",
+      "lesson": "L76",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [سطر 79](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L76/index.html#L79) يكتب **حمزة بن عمرو الأسلمي** صح، لكن حاشية [5] تقطع الاسم بين «بن» و«عمرو»، وتكتبه «حمزه بن عمر» في [نص الحاشية](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L76/index.html#L131). الخطأ هنا في التخريج، لا في اسم الراوي في المتن. [صحيح مسلم](https://sunnah.com/muslim:1121d)",
+      "status": "structural",
+      "decision": "الاسم صحيح الآن في حاشية [5]، لكن علامتها ما زالت بين «بن» و«عمرو». يُنقل رقمها بعد تمام السؤال عن الصوم في السفر، لا يُعدّل الاسم.",
+      "evidence_lessons": [
+        "L76"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:1121d"
+      ]
+    },
+    {
+      "original_row": 1380,
+      "row_id": "batch-094.md:7301b83a9689:27",
+      "lesson": "L76",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 115](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L76/index.html#L115): «ليكفّر عن نفسه» مطبوعة داخل القول النبوي، مع إن النص المقابل المدرج في السطر نفسه ينتهي بالأمر بالتصدّق. دي عبارة تشرح وجه استدلال بعض الفقهاء، فلا تظهر كأنها من لفظ البخاري. [البخاري 1936](https://sunnah.com/bukhari:1936)\n\nالعداد ثابت عند **٢٩١ صفحة مختلفة**؛ دي إعادة مراجعة. التالي **L77–L80**. ما عدّلتش، وما اختبرتش، وما دمجتش حاجة.",
+      "status": "closed_no_new_edit",
+      "decision": "قوس الحديث ووسمه يغلقان عند «تصدق بهذا» في العرض والبيانات؛ «ليكفّر عن نفسه» خارج القوس في سياق استدلال بعضهم. لا تعديل.",
+      "evidence_lessons": [
+        "L76"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:1936"
+      ]
+    },
+    {
+      "original_row": 1381,
+      "row_id": "batch-095.md:f430dd9ad0e4:1/P3-3",
+      "lesson": "L79 / L80",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "يا محمود، أوضح نتيجتين: **في L80 متن الدرس يستشهد بالطور: 28 صح، لكن البطاقة المعتمدة والمقتطف يحطّوا آيتي الجن مكان صدر الشاهد.** وفي L79 قصة عمر في محبة النبي ﷺ اختلطت بحديث أنس، والخلط ظاهر في المتن والبطاقة.",
+      "status": "non_executable_context",
+      "decision": "تمهيد يحيل إلى نتائج L79 وL80؛ لا يحسم البنود المفصلة عنهما.",
+      "evidence_lessons": [],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1382,
+      "row_id": "batch-095.md:f430dd9ad0e4:6",
+      "lesson": "L77",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [سطر 88](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L77/index.html#L88): عبارة عائشة مطبوعة «ما أعلمه، أي رسول الله ﷺ، قام ليلة حتى أصبح»، وحدود الشرح غير واضحة. [رواية النسائي](https://sunnah.com/nasai:1641) فيها نفي صريح لقيام ليلة إلى الصباح؛ يُفصل نص الرواية عن تفسير «أحيا ليله» حتى لا يظهر «قام ليلة» كخبر مثبت.",
+      "status": "structural",
+      "decision": "الشرح «أي رسول الله ﷺ» ما زال داخل وسم قول عائشة. يُميَّز بصريًا عن لفظ النقل، مع إبقاء النفي متصلًا بالفعل وعدم استبدال الرواية بصيغة من عند المراجع. يمكن إيراد لفظ النسائي المستقل في الحاشية.",
+      "evidence_lessons": [
+        "L77"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/nasai:1641"
+      ]
+    },
+    {
+      "original_row": 1385,
+      "row_id": "batch-095.md:f430dd9ad0e4:9",
+      "lesson": "L77",
+      "original_location": "الحاشية 6",
+      "report": "4. [سطر 75](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L77/index.html#L75): آيات قيام الليل معزوّة صح إلى الذاريات في المتن، لكن [الحاشية 6](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L77/index.html#L132) تفتح «15-18)» فقط. [بيانات الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/l/L77.json) فيها اسم السورة؛ اللي ضاع هو اسمها من الحاشية المعروضة.",
+      "status": "closed_no_new_edit",
+      "decision": "الحاشية الظاهرة وخريطة فتح [6] تعرضان اسم الذاريات مع 15–18. لا تعديل.",
+      "evidence_lessons": [
+        "L77"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1386,
+      "row_id": "batch-095.md:f430dd9ad0e4:12",
+      "lesson": "L78",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [السطور 100–102](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L78/index.html#L100): الآيات **200–202 كاملة** مطبوعة ثلاث مرات. أوضح موضع بعد «فيكون المعنى»، حيث يفصل المقطع الطويل بين الجملة و«كاملة، وفي الآخرة حسنة كاملة». المشكلة في حدّ الشاهد، مش في صحة الآيات. [الدعاء نفسه في البقرة: 201](<https://quran.com/ar/al-baqarah/201?utm_source=chatgpt.com>)",
+      "status": "partial",
+      "decision": "ما زال شاهد البقرة 200–202 داخل شرح معنى الحسنة قبل «كاملة، وفي الآخرة حسنة كاملة». تُفصل الإحالة المطولة عن الشرح في العرض، لكن لا تُرمّم الألفاظ التي قطعها الوسم دون سماع.",
+      "evidence_lessons": [
+        "L78"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/200-202"
+      ]
+    },
+    {
+      "original_row": 1387,
+      "row_id": "batch-095.md:f430dd9ad0e4:13",
+      "lesson": "L78",
+      "original_location": "الحاشية [18]",
+      "report": "2. [سطر 87](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L78/index.html#L87): بعد شاهد الإفاضة، علامتا الحاشية [18] و[19] تفتحان «198)» و«199)» بلا اسم السورة، رغم إن العزو المتصل «البقرة: 198–199» ظاهر وصحيح. [الحاشيتان كما تظهران في الصفحة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L78/index.html#L113)",
+      "status": "closed_no_new_edit",
+      "decision": "[18] و[19] في خريطة الحواشي الظاهرة يذكران البقرة: 198 والبقرة: 199 كاملتين. لا تعديل.",
+      "evidence_lessons": [
+        "L78"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1389,
+      "row_id": "batch-095.md:f430dd9ad0e4:15",
+      "lesson": "L78",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [سطر 89](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L78/index.html#L89): النص يقول «الكاف بمعنى التعليم» ثم يفسرها فورًا بـ«لأنه هداكم»، أي بالتعليل. «التعليم» موجودة في النسخة السابقة أيضًا. المعنى الذي شرحه واضح، أما لفظه المنطوق فيُحسم بالسماع.",
+      "status": "listening",
+      "decision": "التفريغ ما زال يطبع «الكاف بمعنى التعليم». شرح «لأنه هداكم» يثبت معنى التعليل، لا اللفظ المنطوق في الجملة. لا استبدال قبل السماع.",
+      "evidence_lessons": [
+        "L78"
+      ],
+      "comparison_refs": []
+    }
+  ]
+}

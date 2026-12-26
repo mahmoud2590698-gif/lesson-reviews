@@ -1,0 +1,65 @@
+{
+  "stage": 102,
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage102-part1.json",
+      "commit": "65672fa623506d3edbd70798c4e3c73cfd41415f",
+      "sha": "1b8606440d9caa7754134116cd8bc66c475da5f9",
+      "rows": [
+        21564,
+        25831,
+        13463,
+        13576
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage102-part2.json",
+      "commit": "b7575eeca8f2464b341c49ea7731e60539324b2a",
+      "sha": "8763614f2ab6514216abd1e059d81fec2c04bcf3",
+      "rows": [
+        14472,
+        16491,
+        16982,
+        27234
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage102-part3.json",
+      "commit": "b893ec922e267e047826f43268f48eebf0458404",
+      "sha": "a3c04a61c905aed822ef4b369cb6e9f7503468a9",
+      "rows": [
+        29383,
+        10341,
+        10359,
+        7531
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage102-part4.json",
+      "commit": "972ad1d57a3ab0843b8ea86bc2a78293286d7cf8",
+      "sha": "1dfa26c418263484695869f2629bd7a26fee93fe",
+      "rows": [
+        8822,
+        8840,
+        6199,
+        6404
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage102-part5.json",
+      "commit": "4947a079d39980da720200e394c50dbe7ccef4be",
+      "sha": "ea146371555e99935593793a2c95e19cfd766d6e",
+      "rows": [
+        7292
+      ]
+    }
+  ],
+  "validation": {
+    "rows": 17,
+    "plans": 18,
+    "verified_against_main": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true
+  }
+}

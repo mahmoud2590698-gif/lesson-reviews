@@ -1,0 +1,29 @@
+{
+  "format": "scoped-row-edits-gzip-base64",
+  "stage": 125,
+  "parent": "23c2653b7ea457d4f1e49f0cb0ba26f51ebfc20a",
+  "site_applied": false,
+  "validation": {
+    "rows": 8,
+    "operations": 33,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "stage56_field_overlap_check": true
+  },
+  "part_files": [
+    "structural-stage125-scoped-part-1.json",
+    "structural-stage125-scoped-part-2.json"
+  ],
+  "original_rows": [
+    19840,
+    20451,
+    20615,
+    21766,
+    26501,
+    29158,
+    19750,
+    11767
+  ],
+  "note": "Verified upstream alternatives are separately identified and not reapplied; two historical L1709 field edits obsolete against current main."
+}

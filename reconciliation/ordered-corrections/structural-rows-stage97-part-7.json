@@ -1,0 +1,181 @@
+{
+  "stage": 97,
+  "rows": [
+    {
+      "original_row": 19924,
+      "row_id": "batch-496-live.md:427b429b85f8:463",
+      "lesson": "L1713",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1713",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "a"
+          ],
+          "base_blob_sha": "e54fe0a8b9c0843370b4fcc165a8150d4818b63a",
+          "old": "وهنا احسن مؤلفو المختصر في التفسير الصادر عن مركز تفسير حينما تركوا النص مجملا كما جاء في القران لان الغرض هو العبره والاتعاظ لا استقصاء التواريخ والاسماء",
+          "new": "العلماءُ وأهلُ التفسيرِ لهم في تحديدِ هاتين المرتينِ كلامٌ كثيرٌ",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1713",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "p"
+          ],
+          "base_blob_sha": "e54fe0a8b9c0843370b4fcc165a8150d4818b63a",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1713",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "base_blob_sha": "e54fe0a8b9c0843370b4fcc165a8150d4818b63a",
+          "old": "وهنا أَحْسَنَ مؤلفو «المختصر في التفسير» الصادر عن مركز تفسير حينما تركوا النصَّ مجمَلًا كما جاء في القرآن، لأنَّ الغرضَ هو العِبْرَةُ والاتِّعَاظُ لا استقصاءُ التواريخ والأسماء",
+          "new": "في قوله تعالى: ﴿وَقَضَيْنَآ إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ فِى ٱلْكِتَٰبِ لَتُفْسِدُنَّ فِى ٱلْأَرْضِ مَرَّتَيْنِ وَلَتَعْلُنَّ عُلُوًّۭا كَبِيرًۭا﴾ [الإسراء: 4]؛ العلماءُ وأهلُ التفسيرِ لهم في تحديدِ هاتين المرتينِ كلامٌ كثيرٌ وأقوال عديدة. وهنا أَحْسَنَ مؤلفو «المختصر في التفسير» الصادر عن مركز تفسير حينما تركوا النصَّ مجمَلًا كما جاء في القرآن، لأنَّ الغرضَ هو العِبْرَةُ والاتِّعَاظُ لا استقصاءُ التواريخ والأسماء.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1713",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "t"
+          ],
+          "base_blob_sha": "9c6c936bfbec53b4f8e91db57860bfa2785fc8c3",
+          "old": "وهنا أَحْسَنَ مؤلفو «المختصر في التفسير» الصادر عن مركز تفسير حينما تركوا النصَّ مجمَلًا كما جاء في القرآن، لأنَّ الغرضَ هو العِبْرَةُ والاتِّعَاظُ لا استقصاءُ التواريخ والأسماء",
+          "new": "في قوله تعالى: ﴿وَقَضَيْنَآ إِلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ فِى ٱلْكِتَٰبِ لَتُفْسِدُنَّ فِى ٱلْأَرْضِ مَرَّتَيْنِ وَلَتَعْلُنَّ عُلُوًّۭا كَبِيرًۭا﴾ [الإسراء: 4]؛ العلماءُ وأهلُ التفسيرِ لهم في تحديدِ هاتين المرتينِ كلامٌ كثيرٌ وأقوال عديدة. وهنا أَحْسَنَ مؤلفو «المختصر في التفسير» الصادر عن مركز تفسير حينما تركوا النصَّ مجمَلًا كما جاء في القرآن، لأنَّ الغرضَ هو العِبْرَةُ والاتِّعَاظُ لا استقصاءُ التواريخ والأسماء.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1713",
+          "layer": "ls",
+          "path": [
+            "fw",
+            2,
+            "ty"
+          ],
+          "base_blob_sha": "9c6c936bfbec53b4f8e91db57860bfa2785fc8c3",
+          "old": "h",
+          "new": "f",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-496-live.md",
+      "source_lines": [
+        463,
+        467
+      ],
+      "evidence": "Actual stated verse and disagreement precede explanation; excerpt ends at intended moral lesson, before source intrusion, and related fw is f not h.",
+      "site_applied": false
+    },
+    {
+      "original_row": 24502,
+      "row_id": "batch-559.md:cc6f3aa738cc:334",
+      "lesson": "L1982",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1982",
+          "layer": "l",
+          "path": [
+            "cards",
+            6,
+            "h"
+          ],
+          "base_blob_sha": "202393d231c7ca16ff6fcb32c31b815ee62f5a70",
+          "old": "تحريم الربيبة والزوجة",
+          "new": "الفرق بين تحريم أم الزوجة وتحريم الربيبة",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-559.md",
+      "source_lines": [
+        334,
+        349
+      ],
+      "evidence": "Exact proposed title; card and matching fw already include the stated entry condition; no body/derivative wording change.",
+      "site_applied": false
+    },
+    {
+      "original_row": 15392,
+      "row_id": "batch-445-live.md:60000eee9ded:619",
+      "lesson": "L1509",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1509",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "b5030f32f3721ec3d758bc24892cb13034604574",
+          "old": "ومع ذلك فانه عليه الصلاه والسلام لا يتكلم في شيء من ذلك ناسبا اياه الي الله حتي ياتيه الوحي بفضل من الله سبحانه وتعالي",
+          "new": "ومع ذلك فإنَّه عليه الصلاة والسلام لا يتكلم في شيء من ذلك ناسبا إياه إلى الله",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1509",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "b5030f32f3721ec3d758bc24892cb13034604574",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1509",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "q"
+          ],
+          "base_blob_sha": "b5030f32f3721ec3d758bc24892cb13034604574",
+          "old": "ومع ذلك فإنَّه عليه الصلاة والسلام لا يتكلم في شيء من ذلك ناسبا إياه إلى الله حتى يأتيه الوحي بفضل من الله سبحانه وتعالى.",
+          "new": "السياق (تحريري): انتظار الوحي ببراءة أم المؤمنين عائشة رضي الله عنها في حادثة الإفك.\nومع ذلك فإنَّه عليه الصلاة والسلام لا يتكلم في شيء من ذلك ناسبا إياه إلى الله حتى يأتيه الوحي بفضل من الله سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1509",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "4c0c01b5e1aa89825605336b9aff9c0fd24eded0",
+          "old": "ومع ذلك فإنَّه عليه الصلاة والسلام لا يتكلم في شيء من ذلك ناسبا إياه إلى الله حتى يأتيه الوحي بفضل من الله سبحانه وتعالى.",
+          "new": "السياق (تحريري): انتظار الوحي ببراءة أم المؤمنين عائشة رضي الله عنها في حادثة الإفك.\nومع ذلك فإنَّه عليه الصلاة والسلام لا يتكلم في شيء من ذلك ناسبا إياه إلى الله حتى يأتيه الوحي بفضل من الله سبحانه وتعالى.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-445-live.md",
+      "source_lines": [
+        619,
+        631
+      ],
+      "evidence": "Explicit report allows brief context; clearly marked editorial note from preceding paragraph and actual exact source anchor; unchanged speaker text.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

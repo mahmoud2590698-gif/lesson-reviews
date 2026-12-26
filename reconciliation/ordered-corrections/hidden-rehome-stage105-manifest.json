@@ -1,0 +1,35 @@
+{
+  "stage": 105,
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage105-part1.json",
+      "commit": "38990d7d2490030bd5593e359ba43915ecc4c1a4",
+      "sha": "5abc8f6237836ed9b6d99d2648e3db8294225d57",
+      "rows": [
+        14809,
+        18714,
+        11391,
+        11414
+      ]
+    },
+    {
+      "path": "reconciliation/ordered-corrections/hidden-rehome-stage105-part2.json",
+      "commit": "f89c2b988edb53b91401a0dc28351d7323fab110",
+      "sha": "c4af3888c945bf384ddce86b9de02c2c3a81ad82",
+      "rows": [
+        14468,
+        27208,
+        8839,
+        21164
+      ]
+    }
+  ],
+  "validation": {
+    "rows": 8,
+    "plans": 8,
+    "verified_against_main": true,
+    "approved_cards_unchanged": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true
+  }
+}

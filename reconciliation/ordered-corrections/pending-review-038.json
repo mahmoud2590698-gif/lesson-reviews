@@ -1,0 +1,359 @@
+{
+  "round": "pending-review",
+  "batch": 38,
+  "base_review_head": "d763ba598146108c45918bf3f80af1a20e735f6b",
+  "observed_utc": "2026-12-15T22:12:34.267645+00:00",
+  "first_original_row": 1564,
+  "last_original_row": 1585,
+  "reviewed": 16,
+  "closed": 12,
+  "partial": 1,
+  "listening": 1,
+  "non_executable_context": 2,
+  "new_occurrences": 0,
+  "site_applied": 0,
+  "next_original_row": 1586,
+  "evidence_by_lesson": {
+    "L121": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L121/",
+        "sha256": "c3761a08c03b586e38e609d46d8731b19277b361834ea386243c399304546862"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L121.json",
+        "sha256": "2cdb0b37b666ccd75314620501292ecbec33c5be75bb4ecc5d9e58501f5f464f"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L121.json",
+        "sha256": "a81b26716c763d090dc4fa6eb7e87bd4b946dcf07d2d6cb74248336d49563079"
+      }
+    },
+    "L122": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L122/",
+        "sha256": "4d2587c1ace171d976f48bebbe83c81a214369fb4fcaf7e65ed45008cea34008"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L122.json",
+        "sha256": "70e6fc05749a16bd4db1a287721cc38cfe75522a056900afd24082e075f2943a"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L122.json",
+        "sha256": "6829fdb1ff9bf0f3811b193eacee256c7aeec6d123c9a4a8c7969bbb3d3b5a06"
+      }
+    },
+    "L123": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L123/",
+        "sha256": "472c8552e62861367ce8696fe01cbc58896e10232544c808297c5d00c7ad7864"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L123.json",
+        "sha256": "828640850e8577a8a8e8c7e56f23515065b9a6b5b9f9b8aaf61e0eeca6cbd301"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L123.json",
+        "sha256": "0ab978cbc06ae1dcf16c97d7d0b749d2af1154a972ceda9d04157d7612ad00c1"
+      }
+    },
+    "L124": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L124/",
+        "sha256": "6e7022df1a8079121cc76fc4778b1e1dabcc205c68df3710d88a95991a2373c9"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L124.json",
+        "sha256": "547af4db4fcc4764d09225b25dc6fabd7e20008879f2a4ae7034cfd65b1c9c05"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L124.json",
+        "sha256": "7d66ba3a726c2992d232166f57c8dae5e2f889f63bacc41bb3c19437539e0d6e"
+      }
+    },
+    "L125": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L125/",
+        "sha256": "e9d92a5a947b885a95d0aaa2056279ba814b851f1b384bc0f63f2b627f65c168"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L125.json",
+        "sha256": "031a8341f4717fd1c06e36d0b3cb4918729bb83ff41f711ece9c82e17eb706c1"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L125.json",
+        "sha256": "c046c4ff971943eaad5f72e865fe225e1557c084c158cfb55ba6cdcf95eb25d8"
+      }
+    },
+    "L127": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L127/",
+        "sha256": "6e323603a1b103af144390e57f780facf00769ecb2d9ec49acf7a1543c0bc811"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L127.json",
+        "sha256": "28df0eec835cafe0ffed4ddc7aae806751d41274e13e516c8a0ca96df46af407"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L127.json",
+        "sha256": "f1c8b57c2607f0a10876b24466412692bd8a631bce0908929798f36f88bb7be2"
+      }
+    },
+    "L128": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L128/",
+        "sha256": "c50a305ad00e3f8f18ab046b10d9bef556a54d67d1e2e396612bab5518b7c8f1"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L128.json",
+        "sha256": "69e3481f2519ecb8a5f523d31c76cbc14a5144e051f8e25933d3cb63f69b6873"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L128.json",
+        "sha256": "48c0a9cbecfbf47a0239491fe652c9897d63200d364ae0857a205caf297ae01d"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1564,
+      "row_id": "batch-106.md:c698c0046b6f:1/P3-3",
+      "lesson": "L121 / L123",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر:** في L123، آية البقرة: ١٠٢ دخلت كاملة وسط شرح الحديد: ١٦. وفي L121، سيد الاستغفار يبدأ في المتن بصيغة سقط منها التصريح بالتوحيد، مع تكرار جملة العهد. دي ملاحظات على النص المعروض، مش على التسجيل.",
+      "status": "non_executable_context",
+      "decision": "ملخص يُرجع فيه إلى الصفوف المفردة. الإقحام في L123 قائم كما في 1573. أما بلاغ سقوط التوحيد وتكرار العهد في L121 فلا يطابق أول نقل سيد الاستغفار في sec[5] الآن، إذ يثبت «لا إله إلا أنت» والعهد مرة واحدة.",
+      "evidence_lessons": [
+        "L121",
+        "L123"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6306"
+      ]
+    },
+    {
+      "original_row": 1566,
+      "row_id": "batch-106.md:c698c0046b6f:7",
+      "lesson": "L121",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث فرح الله بالتوبة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L121/index.html#L78): تنبيه «في الأصل» داخل سير القصة، ويعرض الرواية ثم يعيد جزءًا كبيرًا منها قبل أن يستأنفها المتن مرة تانية. يتفصل التخريج عن الرواية، مع إبقاء **«أخطأ من شدة الفرح»** متصلة بالكلام الذي تفسّره. [مسلم ٢٧٤٧](https://sunnah.com/muslim:2747a)",
+      "status": "structural",
+      "decision": "تنبيه «في الأصل» لم يعد داخل المتن في sec[5]، بل في notes[32] للمقابلة. لكن قفل الاقتباس يعزل «أخطأ من شدة الفرح» بعد التخريج، وهي تتمة في مسلم؛ اعرض تتمة طريق مسلم متصلة في الحاشية مع إبقاء تعليق الشيخ متميزًا، بلا حذف تكرار منطوق.",
+      "evidence_lessons": [
+        "L121"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2747a"
+      ]
+    },
+    {
+      "original_row": 1568,
+      "row_id": "batch-106.md:c698c0046b6f:9",
+      "lesson": "L121",
+      "original_location": "المقتطف 430",
+      "report": "4. **اتشال تكرار الآية الدخيل** من [شرح قيد التوبة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L121/index.html#L74) مقارنةً بـ[نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L121/index.html#L83). وفي [المقتطف ٤٣٠](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L121.json) يظل الفرق واضحًا بين سياق التائبين والآية المستشهد بها؛ يُحافَظ على القيد ده عند إعادة القصّ.",
+      "status": "closed_no_new_edit",
+      "decision": "قيد «والآية في حق التائبين» محفوظ في sec[3] والمقتطف 430، والانتقال للاستشهاد بالنساء ظاهر بلا تكرار دخيل في الموضع.",
+      "evidence_lessons": [
+        "L121"
+      ],
+      "comparison_refs": [
+        "https://quran.com/39/53",
+        "https://quran.com/4/48"
+      ]
+    },
+    {
+      "original_row": 1570,
+      "row_id": "batch-106.md:c698c0046b6f:13",
+      "lesson": "L122",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث الطائف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L122/index.html#L74): «وقال له» تأتي بعد عنوان جديد بلا تسمية المتكلم، ثم «ويقول له: إن شئت…». الرواية تفرّق بين إخبار **جبريل** للنبي ﷺ بأن الله سمع قول قومه، وعرض **مَلَك الجبال**. تسمية المتكلم في كل جملة ترفع اللبس. [البخاري ٣٢٣١](https://sunnah.com/bukhari:3231)",
+      "status": "structural",
+      "decision": "في sec[4] والصفحة ما زال المتكلم غير مصرّح به عند الانتقالين. أضف في حاشية العرض تمييز إخبار جبريل من عرض ملك الجبال، بلا زيادة منسوبة للشيخ داخل التفريغ.",
+      "evidence_lessons": [
+        "L122"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:3231"
+      ]
+    },
+    {
+      "original_row": 1572,
+      "row_id": "batch-106.md:c698c0046b6f:15",
+      "lesson": "L122",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في [قصة الأعرابي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L122/index.html#L76): «لا تزرموه» و«فإنما بعثتم ميسرين» متصلتان في السرد وكأنهما رواية واحدة. الهامش فرّق بالفعل بين موضع اللفظ الأول في مسلم والثاني في البخاري؛ المطلوب نقل هذا التمييز لجوار الكلام المنقول. [مسلم ٢٨٥](https://sunnah.com/muslim:285) · [البخاري ٢٢٠](https://sunnah.com/bukhari:220)",
+      "status": "structural",
+      "decision": "المتن في sec[4] يسوق اللفظين متتابعين، والهامش في sec[6] يفرق بينهما. اجعل العزو المحلي يميز «لا تزرموه» لمسلم من «فإنما بعثتم ميسرين» للبخاري، دون جمعهما كلفظ رواية واحدة.",
+      "evidence_lessons": [
+        "L122"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:285",
+        "https://sunnah.com/bukhari:220"
+      ]
+    },
+    {
+      "original_row": 1573,
+      "row_id": "batch-106.md:c698c0046b6f:18",
+      "lesson": "L123",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [شرح «وما نزل من الحق»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L123/index.html#L69): المتن يقول «فالقرآن الذي نزل عليهم في هذه المدة الذي»، ثم يقحم البقرة: ١٠٢ كاملة قبل «رسوله». موضع الآية هنا يقطع الجملة ويبدّل موضوعها. نفس الإقحام في [نسخة ٧ ديسمبر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/174845529f25bbd8804e6f79bd9ca3869aea3ffa/publish/lesson/L123/index.html#L75). تحديد الكلمات اللي كانت في الوصلة يحتاج التسجيل. [البقرة: ١٠٢](https://quran.com/2/102)",
+      "status": "partial",
+      "decision": "البقرة:102 كاملة تقطع جملة sec[1] حرفيًا في HTML وJSON بين «الذي» و«رسوله»، أثناء تفسير الحديد:16. حدّ الإقحام مثبت ويمكن فصله في العرض؛ لا تُملأ وصلة الجملة أو تحذف ألفاظًا محتملة من الشيخ قبل سماع الموضع.",
+      "evidence_lessons": [
+        "L123"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/102"
+      ]
+    },
+    {
+      "original_row": 1574,
+      "row_id": "batch-106.md:c698c0046b6f:19",
+      "lesson": "L123",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [القراءة الأولى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L123/index.html#L70) و[القراءة الأخرى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L123/index.html#L71) تُطبعان بنفس الضبط **«نَزَلَ»**، رغم أن الشرح الثاني يقول «نزّل الله». الفرق اللي لازم يظهر هو **نَزَلَ / نَزَّلَ**. التخفيف ثابت لنافع وحفص؛ ما يتعاملش معاه كخطأ. [تفسير البغوي](<https://quran.ksu.edu.sa/tafseer/baghawy/sura57-aya16.html?utm_source=chatgpt.com>)",
+      "status": "closed_no_new_edit",
+      "decision": "شكل الصفحة والبيانات يميز الآن «نَزَلَ» في sec[1] و«نَزَّلَ» في صدر sec[2] المسمّى القراءة الأخرى؛ كلا الوجهين محفوظ، فلا استبدال عام.",
+      "evidence_lessons": [
+        "L123"
+      ],
+      "comparison_refs": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura57-aya16.html"
+      ]
+    },
+    {
+      "original_row": 1576,
+      "row_id": "batch-106.md:c698c0046b6f:21",
+      "lesson": "L123",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في [الجملة السابقة للمثل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L123/index.html#L81): «يحييها الله بالباب بالغيث» فيها كلمة دخيلة ظاهرة في النص. «بالغيث» تكمل المعنى، لكن يُرجع للتسجيل قبل حذف «بالباب» أو استبدالها بلفظ من عندنا.",
+      "status": "closed_no_new_edit",
+      "decision": "sec[5] والمنشور يثبتان «يحييها الله بالغيث»؛ «بالباب» غير موجودة في هذا الموضع. لا تُحذف إعادة لفظ «يحييها الله» من كلام الشيخ.",
+      "evidence_lessons": [
+        "L123"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1578,
+      "row_id": "batch-106.md:c698c0046b6f:25",
+      "lesson": "L124",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث الخمس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L124/index.html#L75): «من حديث ابن عمرو» لا يطابق اسم الراوي عند ابن ماجه: **عبد الله بن عمر**. والمتن يقتبس أول واحدة من الخمس؛ يُصرّح بالاختصار بدل ما تبدو الرواية منتهية عندها. [ابن ماجه ٤٠١٩](https://sunnah.com/ibnmajah:4019)",
+      "status": "structural",
+      "decision": "اسم الراوي في sec[4] والصفحة ابن عمر بلا واو، كما في أصل ابن ماجه. الباقي وسم أول خصلة من الخمس بوصفها اقتباسًا مختصرًا؛ لا تُدرج الخصال الأربع في التفريغ.",
+      "evidence_lessons": [
+        "L124"
+      ],
+      "comparison_refs": [
+        "https://dorar.net/h/PeNWJ30b/osoul"
+      ]
+    },
+    {
+      "original_row": 1579,
+      "row_id": "batch-106.md:c698c0046b6f:26",
+      "lesson": "L124",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [دعاء المغفرة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L124/index.html#L76): النص المنسوب للبخاري ٦٣٩٨ يقول «اغفر لي ذنبي»، ولفظ هذا الموضع **«اغفر لي خطيئتي»**، ويقول «وإسرافي في أمري كلّه». الفرق في لفظ الرواية، مش في صحة الدعاء بالمعنى. [البخاري ٦٣٩٨](https://sunnah.com/bukhari:6398)",
+      "status": "structural",
+      "decision": "المتن ما زال يضع «ذنبي» ويقف عند «في أمري» مع العزو للبخاري 6398 وغيره. أثبت لفظ البخاري في حاشية قريبة، وميّز أن النص المعروض مختصر أو منقول بالمعنى إلى أن يُثبت اللفظ المنطوق؛ لا تغيّر دعاء الشيخ بالتخمين.",
+      "evidence_lessons": [
+        "L124"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari%3A6398"
+      ]
+    },
+    {
+      "original_row": 1580,
+      "row_id": "batch-106.md:c698c0046b6f:27",
+      "lesson": "L124",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. في [وصية البدء بالنفس والأهل](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L124/index.html#L76) وبعدها [معاينة تعلّم الاستغفار](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L124/index.html#L57): «راكبهم» تجعل الجملة غير مستقيمة. «راقبهم» محتملة من السياق، لكن اللفظ يحتاج مقابلة سمعية قبل تثبيت أي بديل.\n",
+      "status": "listening",
+      "decision": "المعاينة reels[1] تقرأ «راقبهم»، والمتن sec[4] يقرأ «راكبهم». الفرق مثبت في الصفحة والبيانات، لكن المعاينة لا تنوب عن السماع لتعديل المتن.",
+      "evidence_lessons": [
+        "L124"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1581,
+      "row_id": "batch-107.md:cf51b41ce354:1/P3-3",
+      "lesson": "L127 / L128",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**الأولوية قبل النشر: L127 لسه فيه آية النساء: ١٧١ كاملة داخل حديث الشهادة، وL125 يحيل «سبق المفردون» إلى رقم حديث آخر.** وفي L128، اتصلح لفظ آيتين في المتن، لكن أحد التصحيحين ما وصلش للمعاينة.",
+      "status": "non_executable_context",
+      "decision": "ملخص أولويات لا يُسجّل كرقعة. عاد حكم L125 في 1582، وإقحام L127 لا يزال ظاهرًا؛ ستُفحص مواضع L127 وL128 كلٌّ في صفه المفرد.",
+      "evidence_lessons": [
+        "L127",
+        "L128"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1582,
+      "row_id": "batch-107.md:cf51b41ce354:6",
+      "lesson": "L125",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L81) يعزو «سبق المفردون» للترمذي **٣٣٧٧**. الرقم ده يخص حديث **«ألا أنبئكم بخير أعمالكم»** الموجود فعلًا في [آخر الدرس](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L78) من غير عزو بجواره. يُنقل الرقم لموضعه، ويُعزى حديث «سبق المفردون» لمسلم. [الترمذي ٣٣٧٧](https://sunnah.com/tirmidhi:3377) · [مسلم ٢٦٧٦](https://sunnah.com/muslim:2676)",
+      "status": "structural",
+      "decision": "الهامش لم يعد يعزو «سبق المفردون» للترمذي 3377، ويذكر وجه الترمذي 3596 ولفظ مسلم 2676 مستقليْن. في sec[5] لا يزال تخريج «ألا أنبئكم بخير أعمالكم» غير معروض بجواره؛ يُثبت 3377 في هذا الموضع فقط.",
+      "evidence_lessons": [
+        "L125"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:3377",
+        "https://sunnah.com/tirmidhi:3596",
+        "https://sunnah.com/muslim:2676"
+      ]
+    },
+    {
+      "original_row": 1583,
+      "row_id": "batch-107.md:cf51b41ce354:7",
+      "lesson": "L125",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [جواب «من هم المفردون؟»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L71) يقف عند «الذاكرون الله كثيرًا»، ويسقط **«والذاكرات»**. [الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L81) حافظ عليها؛ المطلوب استعادتها في المتن، لا تغيير العزو فقط. [مسلم ٢٦٧٦](https://sunnah.com/muslim:2676)",
+      "status": "closed_no_new_edit",
+      "decision": "sec[2] والصفحة يثبتان الآن «الذاكرون الله كثيرًا والذاكرات» في جواب المفردين، وهو الذي يثبته الهامش عن مسلم.",
+      "evidence_lessons": [
+        "L125"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2676"
+      ]
+    },
+    {
+      "original_row": 1584,
+      "row_id": "batch-107.md:cf51b41ce354:8",
+      "lesson": "L125",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [شاهد إقامة الصلاة للذكر](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L69): «وأقم الصلاة **لذكره**» جاءت وسط الاستشهادات. لفظ الآية **«وأقم الصلاة لذكري»**؛ لو دي إعادة للمعنى، تُفصل عن التلاوة بدل عرض صيغة تجمع الاثنين. [طه: ١٤](https://quran.com/20/14)",
+      "status": "structural",
+      "decision": "«وأقم الصلاة لذكره» موجودة كنثر بلا وسم قرآني في sec[1] والصفحة. لا تُعامل كاقتباس قرآني مغلوط؛ عند عرض الشاهد الحرفي يؤتى بطه:14 مستقلة عن إعادة المعنى.",
+      "evidence_lessons": [
+        "L125"
+      ],
+      "comparison_refs": [
+        "https://quran.com/20/14"
+      ]
+    },
+    {
+      "original_row": 1585,
+      "row_id": "batch-107.md:cf51b41ce354:9",
+      "lesson": "L125",
+      "original_location": "المقتطف 443",
+      "report": "4. [المقتطف ٤٤٣](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L125.json) يترك «كي نسبحك كثيرًا ونذكرك كثيرًا» في سياق الشرح بلا قوس، بينما [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L125/index.html#L69) يميّز الشاهد من الكلام الذي قبله وبعده. الخلل في المقتطف. [طه: ٣٣–٣٤](https://quran.com/20/33-34)",
+      "status": "closed_no_new_edit",
+      "decision": "مقتطف 443 صار يفصل الآيتين بأقواس قرآنية، مطابقًا لحدود الاستشهاد في sec[2]. لا إعادة لبلاغ زوال الأقواس.",
+      "evidence_lessons": [
+        "L125"
+      ],
+      "comparison_refs": [
+        "https://quran.com/20/33",
+        "https://quran.com/20/34"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "stage": 98,
+  "previous_stage": 97,
+  "original_rows": [
+    24743,
+    25966,
+    26204,
+    28191,
+    8841,
+    29834,
+    30435,
+    5682,
+    11008,
+    23239,
+    26431,
+    26484,
+    18852,
+    26364,
+    30292
+  ],
+  "files": [
+    {
+      "file": "structural-rows-stage98-part-1.json",
+      "commit": "e1093e9a9f5173051ad5717bf948bb971d4f8eaa",
+      "blob_sha": "1b940a115465a35ea29477eb783ef95ebfe15e5d"
+    },
+    {
+      "file": "structural-rows-stage98-part-2.json",
+      "commit": "96aca76215658fa6d3caca0d63fb49c7d258bb58",
+      "blob_sha": "6242ae7577626df176bcd3bf8b0f3699a4eb96e4"
+    },
+    {
+      "file": "structural-rows-stage98-part-3.json",
+      "commit": "94cba01b373616aa35f9c4e0709d2fcb827dc364",
+      "blob_sha": "d09ea4842a3b46e35c2d28e1833f07e8051ba76a"
+    }
+  ],
+  "validation": {
+    "rows": 15,
+    "operations": 48,
+    "exact_main_guards": true,
+    "body_notes_unchanged": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "site_applied": false
+}

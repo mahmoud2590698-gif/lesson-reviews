@@ -1,0 +1,513 @@
+{
+  "round": "pending-review",
+  "batch": 90,
+  "base_review_head": "1c257e6779793e2f08e3b45bbef1bd1c9a6345a6",
+  "observed_utc": "2026-12-17T00:13:10.861356+00:00",
+  "first_original_row": 2827,
+  "last_original_row": 2853,
+  "reviewed": 25,
+  "closed": 19,
+  "partial": 3,
+  "listening": 1,
+  "non_executable_context": 2,
+  "new_occurrences": 2,
+  "site_applied": 0,
+  "next_original_row": 2854,
+  "evidence_by_lesson": {
+    "L417": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L417/",
+        "sha256": "f7363d40440e7a0b34d6a69bba1cc35bbbf6aaf4e2b928c7aab8e873def47b2b"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L417.json",
+        "sha256": "bbdf9895c13e014f260dacb43058fe2b68e3ba7f3d4296889c927b584d9d9a7c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L417.json",
+        "sha256": "b868e2f7a145a47fd6002da2099256acc949f96387a26508335a0b63d0f45e25"
+      }
+    },
+    "L418": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L418/",
+        "sha256": "4f350b18b41046fb1bd8d14e553826293e58d3d1e813bd000e6a71bc94df6ee3"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L418.json",
+        "sha256": "45c62f4a4d3d7fc1141c6056c577f56d7c758bd2c9c9c51073fd2077d169a99c"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L418.json",
+        "sha256": "7e68d17bdfa2be71517113ed783133376d8488929d10c259b3f649254bb3b9af"
+      }
+    },
+    "L419": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L419/",
+        "sha256": "0d19068aff290442db25f29818db55b73c8ee3023b4b4c216b3a1691e066584c"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L419.json",
+        "sha256": "3167399fa65dacb57b9214080deaccf9d5203af311da6b3249cbaf916ec2ebee"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L419.json",
+        "sha256": "d782486e8c8863021636b66ad51410fe8d3f16b1e22bd6e2c12c5d305ae997af"
+      }
+    },
+    "L420": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L420/",
+        "sha256": "a802512408bd1c3655fbf0408bbbdc4e5ab3a4346e44fef8621faacf044efb39"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L420.json",
+        "sha256": "b5e465ef0d924586d1aa5b6f684b8cbe7589b972d2df6de4ff8b613218ab6665"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L420.json",
+        "sha256": "4253ecd52d7a92ef4c94c0aa2dbdc140c46548a4c0bb86b6b27f93a1e4d66ca2"
+      }
+    },
+    "L421": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L421/",
+        "sha256": "67367bc1a2109e3c28057011e267093430389661ca85c50ec07bb8435e8bf966"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L421.json",
+        "sha256": "30ce7417fb8e5a4cbc4efa5fb6fad46c69e8b2a26a2522479c102251f1191048"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L421.json",
+        "sha256": "adfa53de4e9517cc1618321e7934549433f4ca61c5f26e083f2a276ee1288525"
+      }
+    },
+    "L423": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L423/",
+        "sha256": "5b117d11328303689b0d93db0eaabe2e4499f33dedf826efa949d43630475808"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L423.json",
+        "sha256": "83bdb072c5279ff2686245d300c88b2b4a8346e82003d2d633ae030db1562495"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L423.json",
+        "sha256": "782d8f7db27684bf8974cfc613d66e13906d0e6335c811e26ee3e8c72f7b6027"
+      }
+    },
+    "L424": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L424/",
+        "sha256": "0e6d3f44e1b8aa62ec9b4d3cd3b69f62f6d4dc3196819544642f077bba877065"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L424.json",
+        "sha256": "ea36a09b9d7c5af5be1ea89b7239431b76b22acc7881432842f8da701cd70538"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L424.json",
+        "sha256": "930d69bd398c5ba4e7145996181272c3698e4da429ab03643bafcec9f272e87f"
+      }
+    },
+    "L425": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L425/",
+        "sha256": "f5827ce4611281b74faa97287d18c00a66ca3adc6fbbcb997bdf9026bfee2221"
+      },
+      "data": {
+        "url": "https://drmohamedhamed.com/data/l/L425.json",
+        "sha256": "172dabf140dcbc41647bf4481221c4cf967928a09abb9d01a6d8d1309ddbf36f"
+      },
+      "excerpts": {
+        "url": "https://drmohamedhamed.com/data/ls/L425.json",
+        "sha256": "e4eaadfa5e278f25a5cbf6cdd265575e06cc857a36084735886a8e7a14aacba9"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 2827,
+      "row_id": "batch-179.md:8bd10f906681:9",
+      "lesson": "L417",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في ملف الدرس نفسه، دخلت [النمل: 39](https://quran.com/27/39) مرتين في شرح الاستعاذة **قبل القراءة**: قبل «تقرأ القرآن» وقبل «يقرأ القرآن» في الموضع الثاني. العبارة الأولى سليمة في الصفحة المستقلة؛ الفرق بين المصدرين ثابت.",
+      "status": "closed_no_new_edit",
+      "decision": "عبارتا تقرأ ويقرأ متصلتان في التفريغ المنشور والبيانات؛ لا إقحام للنمل 39 في موضعي الاستعاذة قبل القراءة.",
+      "evidence_lessons": [
+        "L417"
+      ],
+      "comparison_refs": [
+        "https://quran.com/27/39"
+      ]
+    },
+    {
+      "original_row": 2829,
+      "row_id": "batch-179.md:8bd10f906681:11",
+      "lesson": "L417",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقة «سورة الحجرات سورة الأخلاق» معتمدة تحت درس الاستعاذة، وفوق اختلاف الموضوع دخل فيها شاهد «قلنا يا نار…». تُراجع **نسبة البطاقة ونصها**، مش عنوانها بس. [بيانات البطاقة](https://drmohamedhamed.com/data/l/L417.json) · [الأنبياء: 69](https://quran.com/21/69)",
+      "status": "disposition",
+      "decision": "البطاقة المسماة سورة الحجرات سورة الأخلاق ليست في قائمة البطاقات الحالية للدرس. لا إعادة اعتماد ولا تعديل للتفريغ.",
+      "evidence_lessons": [
+        "L417"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2830,
+      "row_id": "batch-179.md:8bd10f906681:14",
+      "lesson": "L418",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. **الشاهد متصل في الصفحة المستقلة**: «قبل أن تخرج من المسجد». لكن [بيانات المتن](https://drmohamedhamed.com/data/l/L418.json) تحشر آية العفريت قبل «تخرج من المسجد» داخل حديث أعظم سورة. [البخاري: 4474](https://sunnah.com/bukhari:4474)",
+      "status": "closed_no_new_edit",
+      "decision": "قبل أن تخرج من المسجد مكتملة في المتن والبيانات، دون آية العفريت.",
+      "evidence_lessons": [
+        "L418"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4474"
+      ]
+    },
+    {
+      "original_row": 2831,
+      "row_id": "batch-179.md:8bd10f906681:15",
+      "lesson": "L418",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في الصفحة نفسها بقيت علامة الحاشية **[7]** وسط «فلما أراد أن يخرج»، وعزو البخاري مكرر بعد «أوتيته». تُنقل العلامة إلى نهاية الشاهد ويُكتفى بعزو واحد واضح.",
+      "status": "structural",
+      "decision": "علامة 7 ما زالت بعد أراد، وسط العبارة في HTML؛ تُنقل إلى نهايتها، وعزو 4474 واحد ظاهر بعد أوتيته خلافًا للوصف القديم. لا استبدال في التفريغ.",
+      "evidence_lessons": [
+        "L418"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:4474"
+      ]
+    },
+    {
+      "original_row": 2832,
+      "row_id": "batch-179.md:8bd10f906681:16",
+      "lesson": "L418",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في فقرة «خداج غير تمام»، يجي شرح «يعني: الصلاة منقوصة لا تصلح» ثم يدخل في «قسمت الصلاة…» بلا فصل واضح. يُفصل شرح «خداج» عن بداية الحديث القدسي، حتى ما يتقروش كأنهم كلام واحد. [مسلم: 395](https://sunnah.com/muslim:395a)",
+      "status": "closed_new_confirmed",
+      "decision": "تثبت نقطة بين تفسير الشيخ لخداج وبداية الاستشهاد بالحديث القدسي؛ لا تدخل في الحكم الفقهي ولا يضاف كلام إلى الشيخ.",
+      "evidence_lessons": [
+        "L418"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:395a"
+      ],
+      "proposals": [
+        {
+          "scope": "L418 sec[6][1], punctuation between explanation and hadith",
+          "before": "يعني: الصلاة منقوصة لا تصلح قسمت الصلاة بيني وبين عبدي نصفين",
+          "after": "يعني: الصلاة منقوصة لا تصلح. قسمت الصلاة بيني وبين عبدي نصفين:",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2833,
+      "row_id": "batch-179.md:8bd10f906681:17",
+      "lesson": "L418",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. بطاقتا «تعليم الأدب بسورة الحجرات» و«معاني الحروف المقطعة» معتمدتان تحت هذا الدرس، بينما فصوله في الاستعاذة وفضل الفاتحة. تُراجع نسبتهما بدل إدراجهما ضمن فوائد هذا المتن. [بيانات البطاقات](https://drmohamedhamed.com/data/l/L418.json)",
+      "status": "disposition",
+      "decision": "بطاقة تعليم الأدب بالحجرات مخفية، وبطاقة معاني الحروف المقطعة ليست في البيانات الحالية. لا تنسب الفائدتان لمتن هذا الدرس.",
+      "evidence_lessons": [
+        "L418"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2834,
+      "row_id": "batch-179.md:8bd10f906681:20",
+      "lesson": "L419",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. آية [البقرة: 102](https://quran.com/2/102) كاملة بين «فأول ما» و«الراجح اقرأ باسم ربك». سياق الفقرة هو ترجيح صدر العلق بعد حديث بدء الوحي، لا الكلام عن السحر. [العلق: 1](https://quran.com/96/1) · [البخاري: 3](https://sunnah.com/bukhari:3)",
+      "status": "partial",
+      "decision": "إقحام البقرة 102 لا يزال منصوصًا في المتن والبيانات بين «فأول ما» و«الراجح». الشاهد قبله وبعده العلق 1، ففصل الإقحام محقق، لكن وصل العبارة يتطلب سماع اللفظ في موضع القطع قبل إصدار زوج استبدال.",
+      "evidence_lessons": [
+        "L419"
+      ],
+      "comparison_refs": [
+        "https://quran.com/2/102",
+        "https://quran.com/96/1",
+        "https://sunnah.com/bukhari:3"
+      ]
+    },
+    {
+      "original_row": 2835,
+      "row_id": "batch-179.md:8bd10f906681:21",
+      "lesson": "L419",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [بيانات المتن](https://drmohamedhamed.com/data/l/L419.json) فيها إقحامان من النمل: قبل «يقرأ غيرها»، وقبل «تأتي كنت في رحم أمك»، في شرح تسمية الفاتحة أمّ القرآن. الموضعان متصلان بلا إقحام في الصفحة المستقلة.",
+      "status": "closed_no_new_edit",
+      "decision": "يقرأ غيرها، وقبل أن تأتي كنت في رحم أمك، متصلتان في بيانات القسم وفي نصه المعروض.",
+      "evidence_lessons": [
+        "L419"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2836,
+      "row_id": "batch-179.md:8bd10f906681:22",
+      "lesson": "L419",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في فقرة مكيّة الفاتحة، الصفحة تميّز بين تعريفي «ما نزل قبل الهجرة» و«ما نزل بمكة». البيانات تقطع جملة المقارنة بإقحام آية «قلنا يا نار» مرتين في موضعي «قلنا»، فتضيع صيغة الترجيح.",
+      "status": "closed_no_new_edit",
+      "decision": "المقابلة بين الحد الزمني والحد المكاني ظاهرة في المتن والبيانات دون الآية الدخيلة.",
+      "evidence_lessons": [
+        "L419"
+      ],
+      "comparison_refs": [
+        "https://quran.com/21/69"
+      ]
+    },
+    {
+      "original_row": 2837,
+      "row_id": "batch-179.md:8bd10f906681:23",
+      "lesson": "L419",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [بطاقة «فضل سورة الفتح ومكانتها»](https://drmohamedhamed.com/data/l/L419.json) ليست عن فضل الفاتحة، رغم التشابه في الاسم. وكمان بطاقة «حكم الجهر بالبسملة» تدخل في مسألة غير مشروحة في متن هذا المجلس؛ تُراجع نسبتهما على حدة.",
+      "status": "disposition",
+      "decision": "بطاقة فضل سورة الفتح غير موجودة في القائمة الحالية، والجهر بالبسملة مخفية؛ لا ينقل مضمونها إلى شرح المجلس.",
+      "evidence_lessons": [
+        "L419"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2838,
+      "row_id": "batch-179.md:8bd10f906681:26",
+      "lesson": "L420",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. داخل حديث «قسمت الصلاة»، بعد «أثنى عليّ عبدي»، تظهر ملاحظة «في الأصل — ابن حبان 776» ثم رواية ثانية وعبارة «ولفظ الرواية في الدرس». يُنقل التحقيق لحاشية مستقلة، ويُترك في المتن اقتباس واحد متصل. [مسلم: 395](https://sunnah.com/muslim:395a)",
+      "status": "closed_no_new_edit",
+      "decision": "التحقيق الخاص بابن حبان 776 صار في شواهد أخرى، خارج الاقتباس وبعد متن الدرس، والاقتباس نفسه ينتهي عند أثنى علي عبدي.",
+      "evidence_lessons": [
+        "L420"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:395a"
+      ]
+    },
+    {
+      "original_row": 2839,
+      "row_id": "batch-179.md:8bd10f906681:27",
+      "lesson": "L420",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. الخلط نفسه في حديث سورة الملك: الملاحظة تدخل **بين علامتي اقتباس الحديث**. ولفظ ابن ماجه المثبت فيها «حتى غُفر له»، بينما المتن يقول «حتى نجا من النار». يُفصل النص المنقول عن اللفظ الذي يحتاج توثيقًا. [ابن ماجه: 3786](https://sunnah.com/ibnmajah:3786)",
+      "status": "partial",
+      "decision": "تخريج ابن ماجه مفصول في الشواهد الأخرى ويصرح بفرق اللفظ؛ لا يستبدل لفظ الشيخ بلفظ ابن ماجه. التصحيح المؤكد رسم الفعل نجا بالألف القائمة في التفريغ، لا في نص المرجع.",
+      "evidence_lessons": [
+        "L420"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/ibnmajah:3786"
+      ],
+      "proposals": [
+        {
+          "scope": "L420 sec[1][1], orthography only",
+          "before": "شفعت لصاحبها حتى نجى من النار",
+          "after": "شفعت لصاحبها حتى نجا من النار",
+          "occurrences": 1,
+          "classification": "NEW_TRANSCRIPT_ONLY"
+        }
+      ]
+    },
+    {
+      "original_row": 2840,
+      "row_id": "batch-179.md:8bd10f906681:28",
+      "lesson": "L420",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في أثر ابن عباس عن **الفصل بين السور**، تحوّلت «إذا» في «إذا نزلت» إلى اقتباس معزو للواقعة: 1. «إذا» هنا من جملة الشرح. وفي حديث أنس، عُزيت البسملة إلى الفاتحة: 1 مع أن المثال هو **افتتاح الكوثر**؛ وده مهم لأن الدرس نفسه يناقش هل تُعدّ البسملة آية من السورة. [أبو داود: 788](https://sunnah.com/abudawud:788) · [مسلم: 400](https://sunnah.com/muslim:400a)",
+      "status": "closed_no_new_edit",
+      "decision": "إذا نزلت خارج قوسي الآية، وبسملة حديث أنس تتقدم شاهد الكوثر المعزو إلى 1–3. لا تستبدل ببسملة الفاتحة أو تُعد من ترقيم الكوثر.",
+      "evidence_lessons": [
+        "L420"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:788",
+        "https://sunnah.com/muslim:400a"
+      ]
+    },
+    {
+      "original_row": 2841,
+      "row_id": "batch-179.md:8bd10f906681:29",
+      "lesson": "L420",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [بيانات المتن](https://drmohamedhamed.com/data/l/L420.json) تُدخل [يونس: 104](https://quran.com/10/104) مرتين في شرح **النطق** بالبسملة، بين «يعني» و«سبحان ربي الأعلى»، ثم بين «يعني» و«بسم الله». دي مواضع مستقلة عن خلط الحواشي في صفحة الدرس.\n\n**مراجعة فقط، بلا تعديل أو اختبار أو دمج.** المقارنة تحدد أين الخطأ ظاهر، مش وقت ظهوره أو مين سبّبه.",
+      "status": "closed_no_new_edit",
+      "decision": "يعني: قل سبحان ربي الأعلى، ويعني: قل بسم الله، متصلتان في تفريغ القسم دون يونس 104.",
+      "evidence_lessons": [
+        "L420"
+      ],
+      "comparison_refs": [
+        "https://quran.com/10/104"
+      ]
+    },
+    {
+      "original_row": 2842,
+      "row_id": "batch-180.md:4dab755cd4d9:1/P3-3",
+      "lesson": "L422",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "تصحيح: العنوان الأول خلط بين نطاق مشروع Cloudflare ورابط نشر إصدار محدد. قوبلت صفحات الدروس الأربع وبياناتها بالموقع الرسمي `drmohamedhamed.com` في إعادة التحقق يوم 2026-12-09، وسُجِّل تطابق النص المسترجع في النطاق المفحوص فقط. لهذا تشير روابط المواضع أدناه إلى الموقع الرسمي. لم تُحسب L422. هذه نسخة أرشيفية من التقرير، لا مراجعة جديدة ولا زيادة في الحصر الحالي. الحصر التاريخي 420 مستعاد من حصر الدفعة 181 (424) بطرح دروسها الأربعة.",
+      "status": "non_executable_context",
+      "decision": "إثبات تصحيح رابط قديم فقط. L422 مستبعد من المكتبة؛ لا يحسب درسًا ولا تُنشأ له مراجعة.",
+      "evidence_lessons": [
+        "L422"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2843,
+      "row_id": "batch-180.md:4dab755cd4d9:1/P5-5",
+      "lesson": "L423 / L425",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية التصحيح:** في L423 دخلت آية من الزمر داخل دعاء الاستفتاح، وفي L425 صياغة الانتقال بين الاستعانة بالله والاستعانة بالمخلوق بتوهم عكس التفريق اللي يقصده الدرس.",
+      "status": "non_executable_context",
+      "decision": "فهرس موجز. دعاء L423 صار مستقلًا، وأمر L425 يوضع في صفه التفصيلي ولا يحسم من عنوان الأولوية.",
+      "evidence_lessons": [
+        "L423",
+        "L425"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2844,
+      "row_id": "batch-180.md:4dab755cd4d9:8",
+      "lesson": "L421",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. دعاء معاذ معروض بلفظ «رحمن الدنيا ورحيمهما تعطيه تعطيهما…»، فعبارة **«والآخرة»** ساقطة، و«تعطيه» زائدة. ويعرض التفريغ لخاتمة الدعاء بديلين؛ لو النص اقتباس من رواية الطبراني، يُستعاد لفظها وتبقى درجة الحديث مسألة منفصلة. [نص الرواية](<https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=25&amp;mainId=47971>)",
+      "status": "partial",
+      "decision": "والآخرة ثابتة والتكرار تعطيه غير موجود في الاقتباس الأول؛ خاتمة الدعاء معروضة ببديلين خارج قوس ذلك الشطر، فلا يُجعل البديلان لفظ رواية واحدة. يبقى العزو التفصيلي في الحاشية أو السماع إن أريد إثبات المنطوق.",
+      "evidence_lessons": [
+        "L421"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2845,
+      "row_id": "batch-180.md:4dab755cd4d9:9",
+      "lesson": "L421",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. في حديث عائشة عن افتتاح الصلاة، دخل التكرار «ويفتح افتتحوا القراءة» داخل الاقتباس. لفظ الرواية: **«ويستفتح القراءة بالحمد لله رب العالمين»**. [أبو داود: 783](https://sunnah.com/abudawud:783)",
+      "status": "closed_no_new_edit",
+      "decision": "النص الحالي يورد «كان يفتتح الصلاة بالتكبير والقراءة بالحمد لله رب العالمين» موافقًا لأبي داود 783، فلا يُستبدل بالاقتراح القديم ويستفتح؛ ذلك ليس لفظ المصدر المعزو.",
+      "evidence_lessons": [
+        "L421"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:783"
+      ]
+    },
+    {
+      "original_row": 2846,
+      "row_id": "batch-180.md:4dab755cd4d9:10",
+      "lesson": "L421",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في شرح الالتفات، يُغلق الاقتباس بعد «مالك يوم الدين **إياك**»، ثم يعاد «إياك نعبد» كاملًا. لازم القوس الأول يقفل عند «الدين»، عشان الانتقال من الثناء إلى الخطاب يظهر من أول الآية التالية. [الفاتحة: 4–5](https://quran.com/1/4-5)",
+      "status": "closed_no_new_edit",
+      "decision": "الاقتباس في فقرة الالتفات ينتهي عند الدين، ثم إياك نعبد وإياك نستعين اقتباس مستقل بآية 5. لا تعمم على توظيف الآية في مواضع أخرى.",
+      "evidence_lessons": [
+        "L421"
+      ],
+      "comparison_refs": [
+        "https://quran.com/1/4-5"
+      ]
+    },
+    {
+      "original_row": 2847,
+      "row_id": "batch-180.md:4dab755cd4d9:11",
+      "lesson": "L421",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «الحب والرجاء والخوف والهداية»](https://drmohamedhamed.com/data/l/L421.json) يتوقف عند «بأسلوب الالت…» قبل عرض الأركان أو طلب الهداية. هو يبدأ بفكرة الالتفات؛ إما يكتمل بما يسند عنوانه أو يتسمّى بما يعرضه فعلًا.",
+      "status": "structural",
+      "decision": "وصف reels[2] يبلغ ذكر الحب والرجاء والخوف والالتفات، لكنه لا يصل إلى طلب الهداية الموجود في المتن؛ يكمل من النص أو يقتصر عنوانه على ما يعرض. لا تعديل تفريغ.",
+      "evidence_lessons": [
+        "L421"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2848,
+      "row_id": "batch-180.md:4dab755cd4d9:14",
+      "lesson": "L423",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. أُدرجت [الزمر: 46](https://quran.com/39/46) كاملة بعد ذكر الملائكة داخل دعاء الاستفتاح. الآية والدعاء يشتركان في بعض الألفاظ، لكن الدعاء هنا **بلا «قُل»**، وفيه «ما اختلف فيه»، لا «ما كانوا فيه يختلفون». يُنقل الدعاء من [مسلم: 770](https://sunnah.com/muslim:770a)، وتوضع الآية كشاهد مستقل إن كانت مقصودة.",
+      "status": "closed_no_new_edit",
+      "decision": "الدعاء المعروض بلا الزمر المقحمة. «فيما كانوا فيه يختلفون» ثابتة في صحيح مسلم في صدر الدعاء، و«لما اختلف فيه» ثابتة في الطلب التالي؛ لا يُسوّى الموضعان.",
+      "evidence_lessons": [
+        "L423"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:770",
+        "https://quran.com/39/46"
+      ]
+    },
+    {
+      "original_row": 2849,
+      "row_id": "batch-180.md:4dab755cd4d9:15",
+      "lesson": "L423",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. خاتمة الدعاء نفسها «باذنك أنك تهدي…»؛ الرواية **«بإذنك إنك تهدي»**. ده موضع تاني يحتاج مقابلة في نفس الحديث، بعد فصل الآية.",
+      "status": "closed_no_new_edit",
+      "decision": "بإذنك إنك تهدي مستقيمة بالفعل، وكلا الحرفين مطابق للفظ الرواية.",
+      "evidence_lessons": [
+        "L423"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:770"
+      ]
+    },
+    {
+      "original_row": 2850,
+      "row_id": "batch-180.md:4dab755cd4d9:16",
+      "lesson": "L423",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. في شواهد «العالمين»، يرد سؤال فرعون كاملًا أولًا، ثم «رب العالمين» مفردة خارج الشاهد، ثم يُعاد السؤال مع جواب موسى. للفصل الواضح بين المتكلمين: يُعرض السؤال مرة، ويليه «قال رب السماوات والأرض وما بينهما». [الشعراء: 23–24](https://quran.com/26/23-24)",
+      "status": "closed_no_new_edit",
+      "decision": "في قسم وجوه العالمين يقترن السؤال بجواب موسى في شاهد الشعراء 23–24 دون تكرار السؤال داخله.",
+      "evidence_lessons": [
+        "L423"
+      ],
+      "comparison_refs": [
+        "https://quran.com/26/23-24"
+      ]
+    },
+    {
+      "original_row": 2851,
+      "row_id": "batch-180.md:4dab755cd4d9:17",
+      "lesson": "L423",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [وصف «وجوه معنى العالمين»](https://drmohamedhamed.com/data/l/L423.json) ينتهي عند «ما هو أعم بأن…»، قبل ذكر الوجه الأول أو تمييزه من غيره. المتن فيه الشواهد؛ الوصف المقطوع لا يصلح وحده لبيان الفائدة.",
+      "status": "structural",
+      "decision": "الوصف نفسه ينتهي قبل مثال دخول الخلق جميعًا، لا مجرد تقصير المعاينة. يبقى تعديل الوصف فقط دون تفريغ الدرس.",
+      "evidence_lessons": [
+        "L423"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 2853,
+      "row_id": "batch-180.md:4dab755cd4d9:21",
+      "lesson": "L424",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. المتن وبطاقة «الجزاء الأوفى يوم الدين» يكرران «ما الفرق بين الجزاء والجزاء؟». السياق يبيّن أن المقابلة بين **جزاء الدنيا وجزاء الآخرة**. تُستعاد في المتن والبطاقة. [بيانات البطاقة](https://drmohamedhamed.com/data/l/L424.json)",
+      "status": "listening",
+      "decision": "المقابلة بين مجازاة الناس في الدنيا والجزاء الأوفى في الآخرة بينة، لكن «الجزاء والجزاء» لا يثبت الصياغة الناقصة ولا كونها سقطًا أو اختصارًا في النطق. تُحفظ البطاقة دون اقتراح استبدال من الذاكرة.",
+      "evidence_lessons": [
+        "L424"
+      ],
+      "comparison_refs": [
+        "https://quran.com/53/41"
+      ]
+    }
+  ],
+  "delivery_scope": "Exact original lesson transcript only; non-transcript decisions are tracked but never sent as rules for applying to the transcript."
+}

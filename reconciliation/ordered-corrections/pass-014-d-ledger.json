@@ -1,0 +1,368 @@
+{
+  "pass_no": 14,
+  "part": "d",
+  "status": "partial",
+  "first_row": 4961,
+  "last_screened_row": 4992,
+  "next_row": 4993,
+  "pair_count": 4,
+  "cumulative_pair_count": 20,
+  "applied": false,
+  "rows": [
+    {
+      "row": 4961,
+      "id": "pending-297.md:65b4738eb02b:3/P3-5",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L3-L5",
+      "lesson": "L910",
+      "state": "تاريخي",
+      "evidence": "إقرار فحص سابق؛ نتائج العمليات في 4963.",
+      "proposals": []
+    },
+    {
+      "row": 4962,
+      "id": "pending-297.md:65b4738eb02b:6/P6-7",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L6-L7",
+      "lesson": "",
+      "state": "تاريخي",
+      "evidence": "إثبات اختبار مرساة سابق، لا زوج نصي.",
+      "proposals": []
+    },
+    {
+      "row": 4963,
+      "id": "pending-297.md:65b4738eb02b:9/P9-17",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L9-L17",
+      "lesson": "L908 / L910 / L911",
+      "state": "صُحح بالفعل",
+      "evidence": "إخراج التعليق في L908، وضبط مرساة L910، والترقيم ووسم الشاهد في L911 ظاهرة في النشر.",
+      "proposals": []
+    },
+    {
+      "row": 4964,
+      "id": "pending-297.md:65b4738eb02b:19/P19-22",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L19-L22",
+      "lesson": "L908",
+      "state": "صُحح بالفعل",
+      "evidence": "حاشية الترمذي 3462 تميّز اللفظ وتربطه بكلام الشيخ.",
+      "proposals": []
+    },
+    {
+      "row": 4965,
+      "id": "pending-297.md:65b4738eb02b:24",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L24-L32",
+      "lesson": "L908 / L909 / L911",
+      "state": "سماع",
+      "evidence": "لا تبديل لألفاظ L908 وL909 وL911. تشابه التفريغ لا يثبت تطابق التسجيلين.",
+      "proposals": []
+    },
+    {
+      "row": 4966,
+      "id": "pending-297.md:65b4738eb02b:33/P33-43",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L33-L43",
+      "lesson": "L908 / L909 / L910 / L911",
+      "state": "مكرر / معلّق",
+      "evidence": "عناوين L909/L910 سُجلت؛ بقية المراسي والبطاقات المخفية تحتاج حسمًا مستقلًا.",
+      "proposals": []
+    },
+    {
+      "row": 4967,
+      "id": "pending-297.md:65b4738eb02b:45/P45-46",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L45-L46",
+      "lesson": "L908",
+      "state": "مكرر",
+      "evidence": "نقل تعليق الترمذي 3462 سبق في 4963.",
+      "proposals": []
+    },
+    {
+      "row": 4968,
+      "id": "pending-297.md:65b4738eb02b:47",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L47-L48",
+      "lesson": "L800 / L904",
+      "state": "معلّق سابق",
+      "evidence": "إحالتان إلى L904 لا تنتجان زوجًا آمنًا من الملخص.",
+      "proposals": []
+    },
+    {
+      "row": 4969,
+      "id": "pending-297.md:65b4738eb02b:49/P49-51",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L49-L51",
+      "lesson": "",
+      "state": "تاريخي / سماع",
+      "evidence": "فرق لفظ رواية البخاري لا يحسم لفظ الشيخ.",
+      "proposals": []
+    },
+    {
+      "row": 4970,
+      "id": "pending-297.md:65b4738eb02b:54/P54-54",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L54-L54",
+      "lesson": "",
+      "state": "تاريخي",
+      "evidence": "فروق عدادات سابقة ليست خطأ نصيًا.",
+      "proposals": []
+    },
+    {
+      "row": 4971,
+      "id": "pending-297.md:65b4738eb02b:57",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L57-L57",
+      "lesson": "L909 / L910",
+      "state": "عدم استبدال",
+      "evidence": "L909 يعرض العلامة 2 فعلًا عند الشاهد؛ اختلاف المرساة الخام لا يثبت عطلًا ظاهرًا؛ لم يُختبر التنقل.",
+      "proposals": []
+    },
+    {
+      "row": 4972,
+      "id": "pending-297.md:65b4738eb02b:58",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L58-L60",
+      "lesson": "L908 / L909 / L910",
+      "state": "مقترح موثق",
+      "evidence": "عزوان تحريريان مقيدان بالفرق اللفظي. تشابه L909/L910 لا يولّد استبدالًا.",
+      "proposals": [
+        {
+          "row": 4972,
+          "lesson": "L908",
+          "layer": "إضافة عزو تحريري خارج الاقتباس",
+          "old": "«أحب الكلام إلى الله سبحان الله والحمد لله وَلاَ إِلَهَ إِلاَّ اللَّهُ والله أكبر لا يضرك بأيهن بدأت»",
+          "new": "«أحب الكلام إلى الله سبحان الله والحمد لله وَلاَ إِلَهَ إِلاَّ اللَّهُ والله أكبر لا يضرك بأيهن بدأت» (انظر مسلم 2137 أ، وفي لفظه «أربع»)",
+          "ref": "https://sunnah.com/muslim:2137a"
+        },
+        {
+          "row": 4972,
+          "lesson": "L908",
+          "layer": "إضافة عزو تحريري خارج الاقتباس",
+          "old": "«من قال سبحان الله العظيم وبحمده غرست له نخلة من الجنة»",
+          "new": "«من قال سبحان الله العظيم وبحمده غرست له نخلة من الجنة» (انظر الترمذي 3464، بلفظ «في الجنة»)",
+          "ref": "https://sunnah.com/tirmidhi:3464"
+        }
+      ]
+    },
+    {
+      "row": 4973,
+      "id": "pending-297.md:65b4738eb02b:61/P61-70",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L61-L70",
+      "lesson": "L908 / L909 / L910 / L911",
+      "state": "تاريخي",
+      "evidence": "جدول مفاتيح، لا قرار نصي.",
+      "proposals": []
+    },
+    {
+      "row": 4974,
+      "id": "pending-297.md:65b4738eb02b:71/P71-73",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L71-L73",
+      "lesson": "",
+      "state": "تاريخي",
+      "evidence": "إحصاءات سابقة.",
+      "proposals": []
+    },
+    {
+      "row": 4975,
+      "id": "pending-297.md:65b4738eb02b:76",
+      "report": "pending-297.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-297.md#L76-L76",
+      "lesson": "",
+      "state": "تاريخي",
+      "evidence": "طريقة طي الحروف للتدقيق لا للاستبدال.",
+      "proposals": []
+    },
+    {
+      "row": 4976,
+      "id": "batch-298.md:d916025012b9:1/P3-3",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L3-L3",
+      "lesson": "",
+      "state": "تاريخي",
+      "evidence": "مقدمة وحصر الدفعة 298.",
+      "proposals": []
+    },
+    {
+      "row": 4977,
+      "id": "batch-298.md:d916025012b9:9",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L9-L15",
+      "lesson": "L912",
+      "state": "صُحح بالفعل",
+      "evidence": "وجها الخطاب والغيبة مع النار منشوران.",
+      "proposals": []
+    },
+    {
+      "row": 4978,
+      "id": "batch-298.md:d916025012b9:16",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L16-L23",
+      "lesson": "L912",
+      "state": "سماع",
+      "evidence": "مرجع الضميرين ملتبس، والصياغة المقترحة إعادة كتابة لكلام الشيخ.",
+      "proposals": []
+    },
+    {
+      "row": 4979,
+      "id": "batch-298.md:d916025012b9:24",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L24-L31",
+      "lesson": "L912",
+      "state": "صُحح بالفعل / سماع",
+      "evidence": "الاستفهامان والنقطة مثبتة؛ تكرار «وأما» لا يحذف بلا سماع.",
+      "proposals": []
+    },
+    {
+      "row": 4980,
+      "id": "batch-298.md:d916025012b9:32",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L32-L39",
+      "lesson": "L912",
+      "state": "معلّق",
+      "evidence": "بطاقة مخفية لا تطابق درس الزبد؛ لا نقل بلا مصدر.",
+      "proposals": []
+    },
+    {
+      "row": 4981,
+      "id": "batch-298.md:d916025012b9:44",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L44-L50",
+      "lesson": "L913",
+      "state": "سماع",
+      "evidence": "التثنية باقية، لا تستبدل بلفظ رواية أخرى في التفريغ.",
+      "proposals": []
+    },
+    {
+      "row": 4982,
+      "id": "batch-298.md:d916025012b9:51",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L51-L58",
+      "lesson": "L913",
+      "state": "مقترح موثق",
+      "evidence": "استعادة جواب الشرط من المتن في البطاقة فقط.",
+      "proposals": [
+        {
+          "row": 4982,
+          "lesson": "L913",
+          "layer": "نهاية نص البطاقة المعتمدة فقط",
+          "old": "وإذا دعا لك أحد الصالحين.",
+          "new": "وإذا دعا لك أحد الصالحين فهذا خير إلى خير كما لا يخفى.",
+          "ref": "https://drmohamedhamed.com/data/l/L913.json"
+        }
+      ]
+    },
+    {
+      "row": 4983,
+      "id": "batch-298.md:d916025012b9:59",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L59-L65",
+      "lesson": "L913",
+      "state": "صُحح بالفعل",
+      "evidence": "حاشية ابن ماجه 3509 موجودة عند «فلتبرك عليه» والتنبيه للفرق اللفظي مثبت.",
+      "proposals": []
+    },
+    {
+      "row": 4984,
+      "id": "batch-298.md:d916025012b9:66",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L66-L73",
+      "lesson": "L913",
+      "state": "معلّق",
+      "evidence": "البطاقة مخفية ونقلها يحتاج مصدرًا.",
+      "proposals": []
+    },
+    {
+      "row": 4985,
+      "id": "batch-298.md:d916025012b9:78",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L78-L84",
+      "lesson": "L914",
+      "state": "صُحح بالفعل / سماع",
+      "evidence": "«وقيل» ليست داخل وسم الآية؛ ضبط صلتها بالسياق يتطلب سماعًا.",
+      "proposals": []
+    },
+    {
+      "row": 4986,
+      "id": "batch-298.md:d916025012b9:85",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L85-L91",
+      "lesson": "L914",
+      "state": "صُحح جزئيًا / معلّق",
+      "evidence": "عزو الترمذي نُقل للدعاء؛ البخاري 7152 يورد كلام البطن عن جندب، ولا يحسم طريق البيهقي.",
+      "proposals": []
+    },
+    {
+      "row": 4987,
+      "id": "batch-298.md:d916025012b9:92",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L92-L100",
+      "lesson": "L914",
+      "state": "فصل ظاهر / سماع",
+      "evidence": "نهاية الأثر مفصولة عن الشرح بفقرة؛ افتتاح القسم التالي لا يستكمل بالتخمين.",
+      "proposals": []
+    },
+    {
+      "row": 4988,
+      "id": "batch-298.md:d916025012b9:101",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L101-L108",
+      "lesson": "L914",
+      "state": "سماع",
+      "evidence": "الشرط مبتور قبل افتتاح سؤال الثبات؛ لا يُستكمل ولا يُحذف بلا تسجيل.",
+      "proposals": []
+    },
+    {
+      "row": 4989,
+      "id": "batch-298.md:d916025012b9:113",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L113-L119",
+      "lesson": "L915",
+      "state": "صُحح بالفعل",
+      "evidence": "الاستشهاد الأول موسوم بالحجر 85، والإعادة التالية في الشرح.",
+      "proposals": []
+    },
+    {
+      "row": 4990,
+      "id": "batch-298.md:d916025012b9:120",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L120-L126",
+      "lesson": "L915",
+      "state": "صُحح بالفعل / سماع",
+      "evidence": "فقرة الهجر مستقلة؛ لا نحذف التكرار أو نضيف تلاوة لم تثبت.",
+      "proposals": []
+    },
+    {
+      "row": 4991,
+      "id": "batch-298.md:d916025012b9:127",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L127-L134",
+      "lesson": "L915",
+      "state": "مقترح موثق",
+      "evidence": "العنوان يطابق نص المقتطف بلا تعديل لفظه.",
+      "proposals": [
+        {
+          "row": 4991,
+          "lesson": "L915",
+          "layer": "عنوان البطاقة المعتمدة فقط",
+          "old": "حقيقة الصفح الجميل",
+          "new": "الهجر الجميل وترك الفجور في الخصومة",
+          "ref": "https://drmohamedhamed.com/data/l/L915.json"
+        }
+      ]
+    },
+    {
+      "row": 4992,
+      "id": "batch-298.md:d916025012b9:135",
+      "report": "batch-298.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-298.md#L135-L142",
+      "lesson": "L915",
+      "state": "معلّق",
+      "evidence": "بطاقة مخفية ودعوى التفضيل تحتاج دليلًا مستقلًا.",
+      "proposals": []
+    }
+  ]
+}

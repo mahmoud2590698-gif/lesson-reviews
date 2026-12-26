@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "round": "pending-review",
+  "batch": "001",
+  "source_report": "pending-review-001.md",
+  "first_pass_closeout_ref": "61e3bda08cdbd30a8876978a221600430e437339",
+  "export_rule": "تُوسم التصحيحات التي حُسمت لأول مرة أثناء مراجعة المعلّقات NEW_FROM_PENDING. لا يُنقل أي تصحيح من تصدير المرور الأول. عند الإغلاق يُصدَّر أحدث قرار مؤكد غير مسحوب فقط؛ تُفحص المطابقة في الصف والموضع والنص، وتُحفظ المواضع المختلفة منفصلة. السماع والتعليق لا يدخلان في ملف الخطأ ← الصواب. تُحفظ هذه البنية في الدفعات التالية.",
+  "new_occurrences": 7,
+  "rows": [
+    {
+      "row": 6899,
+      "lesson": "L1005",
+      "status": "محسوم: حد الاقتباس والرسم",
+      "corrections": [
+        {
+          "scope": "sec[5][1]",
+          "occurrences": 1,
+          "before": "مَا يُوحَىٰٓ﴾ [الأنعام: 50] إليه",
+          "after": "مَا يُوحَىٰٓ إِلَيَّ﴾ [الأنعام: 50]",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 33649,
+      "lesson": "L2651",
+      "status": "محسوم جزئيًا: لفظ الاقتباسين",
+      "corrections": [
+        {
+          "scope": "sec[1][1]",
+          "occurrences": 2,
+          "before": "ولا متعمتًا",
+          "after": "ولا متعنِّتًا",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 33899,
+      "lesson": "L2661",
+      "status": "محسوم: نص البطاقة والمقتطف فقط",
+      "corrections": [
+        {
+          "scope": "cards[0].q (بطاقة معتمدة)",
+          "occurrences": 1,
+          "before": "﴿وُجُوهٌۭ يَوْمَئِذٍۢ نَّاضِرَةٌ﴾ إلى ربها ناضرة.",
+          "after": "﴿وُجُوهٌۭ يَوْمَئِذٍۢ نَّاضِرَةٌ إِلَىٰ رَبِّهَا نَاظِرَةٌۭ﴾ [القيامة: 22–23].",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        },
+        {
+          "scope": "ls.fw[i=11276].t",
+          "occurrences": 1,
+          "before": "﴿وُجُوهٌۭ يَوْمَئِذٍۢ نَّاضِرَةٌ﴾ إلى ربها ناضرة.",
+          "after": "﴿وُجُوهٌۭ يَوْمَئِذٍۢ نَّاضِرَةٌ إِلَىٰ رَبِّهَا نَاظِرَةٌۭ﴾ [القيامة: 22–23].",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 34098,
+      "lesson": "L2664",
+      "status": "سماع وتعيين لفظ الرواية؛ لا بديل تنفيذي",
+      "corrections": []
+    },
+    {
+      "row": 34159,
+      "lesson": "L2665",
+      "status": "محسوم جزئيًا: البقرة؛ شاهد الحج للمراجعة التحريرية",
+      "corrections": [
+        {
+          "scope": "sec[2][1]",
+          "occurrences": 1,
+          "before": "وَلَا يُرِيدُ بِكُمُ﴾ [البقرة: 185] العزّ",
+          "after": "وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ﴾ [البقرة: 185]",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 34674,
+      "lesson": "L2676",
+      "status": "سماع أولوية؛ لا بديل تنفيذي",
+      "corrections": []
+    },
+    {
+      "row": 35018,
+      "lesson": "L2694",
+      "status": "محسوم: رد النفي في التكرار المحدد",
+      "corrections": [
+        {
+          "scope": "sec[9][1]",
+          "occurrences": 1,
+          "before": "وفي صدر الآية قال: ﴿يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ وَاخْشَوْا يَوْمًا﴾\n﴿يَجْزِى وَالِدٌ عَن وَلَدِهِۦ",
+          "after": "وفي صدر الآية قال: ﴿يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمْ وَاخْشَوْا يَوْمًا﴾\n﴿لَّا يَجْزِى وَالِدٌ عَن وَلَدِهِۦ",
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    }
+  ]
+}

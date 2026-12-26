@@ -1,0 +1,461 @@
+{
+  "stage": 61,
+  "rows": [
+    {
+      "original_row": 2359,
+      "row_id": "batch-152.md:e20c95742281:20",
+      "lesson": "L311",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Card and corresponding independent fw 11194 now include the complete quoted predicate.",
+      "source_report": "batch-152.md",
+      "source_lines": [
+        20,
+        20
+      ],
+      "source_blob_sha": "b1221a3636504c5202dff33c8fa9b4428cc036b4",
+      "site_applied": false
+    },
+    {
+      "original_row": 2362,
+      "row_id": "batch-152.md:e20c95742281:25",
+      "lesson": "L312",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L312",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "21d81abc0e57c64bee091dd1a587cadb86e4de39",
+          "old": "المعنى افمن يعلم وهو مبصر كمن لا يعلم وهو اعمى",
+          "new": "المعنى: أفمن يعلم وهو مبصر كمن لا يعلم وهو أعمى؟",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L312",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "f3feec265a764ab02ed14a39efbfca28fd3c71e0",
+          "old": "وهو أعمى؟ أَنَّمَا يتذكر",
+          "new": "وهو أعمى؟ إِنَّمَا يتذكر",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "First quotation restored in both derivatives; remaining orthography and sentence-boundary fixes checked against current body.",
+      "source_report": "batch-152.md",
+      "source_lines": [
+        25,
+        25
+      ],
+      "source_blob_sha": "b1221a3636504c5202dff33c8fa9b4428cc036b4",
+      "site_applied": false
+    },
+    {
+      "original_row": 2394,
+      "row_id": "batch-154.md:e78dd03d7fe7:21",
+      "lesson": "L319",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Reel begins with the correct passive form; original report defect absent.",
+      "source_report": "batch-154.md",
+      "source_lines": [
+        21,
+        23
+      ],
+      "source_blob_sha": "68e2d3b614a502b1f783408ccb8512ea8b9bcc51",
+      "site_applied": false
+    },
+    {
+      "original_row": 3390,
+      "row_id": "batch-212.md:3bd0732cb545:100",
+      "lesson": "L560",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L560",
+          "layer": "l",
+          "path": [
+            "reels",
+            1,
+            1
+          ],
+          "base_blob_sha": "f6e7d054cd2423d089c9822188eb7fcc72724c9c",
+          "old": "وقد يكتب لك الرضا إذا تكلمت بالكلام الحسن، أيها الإخوة الكرام، قد يسأل سائل ويقول كيف أضبط كلامي كيف يكون يكون كلامي موافقا لشرع الله كيف أضبط كلامي وأكون بذلك قد سلمت من الخطأ والخلل والخطل؟",
+          "new": "بل وقبل أن تتكلم فسل نفسك هل هناك حاجة داعية لذلك الكلام؟ فإنَّ كانت هناك حاجة تدعوك لهذا الكلام فتكلم به بأن تكون هناك منفعة ستحصل أو هناك مضرَّة ستُتجنَّب فالإنسان قد يقع له ضر. وقد يحرم من خير فأنت إذا أردت بكلامك الوصول إلى النفع أو دفع الضر فتكلم فأنت على خير إن شاء الله.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Reel description now quotes complete first condition from body, not merely the question. Timing/audio not altered.",
+      "source_report": "batch-212.md",
+      "source_lines": [
+        100,
+        105
+      ],
+      "source_blob_sha": "519df6a9f199c48e335804da9feb9eceb1c0702d",
+      "site_applied": false
+    },
+    {
+      "original_row": 3406,
+      "row_id": "batch-213.md:efcac9a0d5d5:99",
+      "lesson": "L565",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L565",
+          "layer": "l",
+          "path": [
+            "reels",
+            0,
+            1
+          ],
+          "base_blob_sha": "34174c2b9e86504c259932b9c0e0435f84c6ba29",
+          "old": "قال نعم كنت من مراد ثم من قرن قال نعم كان بك برص فبرأت منه، يعني عوفيت منه إلا موضع درهم فأراه إياه وكنت لك أم قال أجل قال له استغفر لي يطلب عمر بن الخطاب فاروق الأمة يطلب من أويس رضي الله عنه، أن يستغفر له أويس.",
+          "new": "ثم قال له أين تريد أنت بعد ما تنتهي من الحج أين تريد قال أريد الكوفة أنا راجع إلى الكوفة إلى العراق قال: أَلَا أكتب إلى عاملها؟ اسمع، ألا تريد أن أكتب إلى العامل إلى الوالي هناك على الكوفة حتى يستقبلك، رجل يطلب رسول الله ﷺ ممن لقيه أن يستغفر له هذا الرجل بالله عليكم ماذا نصنع بهذا الرجل؟ نرفعه فوق رؤوسنا أَلَا أكتب إلى عاملها؟ فرد أويس قال لا بل أريد أو أحب أن أكون في غبراء الناس أنا أريد أن أكون في وسط الناس لا يشعر بي أحد ولا أُخص بشيء إِنَّمَا أسير حيث سار الناس.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Literal source segment contains the decision to remain among ordinary people, matching heading; spelling in prior excerpt already corrected.",
+      "source_report": "batch-213.md",
+      "source_lines": [
+        99,
+        104
+      ],
+      "source_blob_sha": "23006981b6ade395efcfa1a401cb797250aaf418",
+      "site_applied": false
+    },
+    {
+      "original_row": 3409,
+      "row_id": "batch-214.md:ccbafd80d904:13",
+      "lesson": "L566",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L566",
+          "layer": "l",
+          "path": [
+            "reels",
+            0,
+            1
+          ],
+          "base_blob_sha": "8c55e63e7dd80589c149c53630ba880a192f3352",
+          "old": "انظر إلى هممهم يجيء أحدهم إلى رسول الله ﷺ كما في حديث ابن عمر رضي الله عنهما فيقول يا رسول الله. إن المؤذنين يفضلوننا المؤذن ينال أجرًا عظيما ويأخذ أجرًا على من سمع بفضل الله سبحان",
+          "new": "انظر إلى هممهم يجيء أحدهم إلى رسول الله ﷺ كما في حديث عبد الله بن عمرو رضي الله عنهما فيقول: يا رسول الله، إن المؤذنين يفضلوننا المؤذن ينال أجرًا عظيمًا ويأخذ أجرًا على من سمع بفضل الله سبحانه ولبى نداءه والمؤذنون أطول الناس أعناقا يوم القيامة. إن المؤذنين يفضلوننا. فقال الرسول عليه الصلاة والسلام: قل كما يقولون ثم سل تعطه إذا أردت أن تنال أجرًا فردد إذا قال المؤذن ردد وراءه فقل كما يقولون ثم سل تعطه أي: دعاؤك يكون مستجابًا بفضل الله عز وجل.",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Full passage directly from current body identifies Abdullah ibn Amr and the answer. No extra hadith text inferred.",
+      "source_report": "batch-214.md",
+      "source_lines": [
+        13,
+        18
+      ],
+      "source_blob_sha": "efbe70379ffe52bfd6a567e2ee2b89a81335c79f",
+      "site_applied": false
+    },
+    {
+      "original_row": 3812,
+      "row_id": "batch-238.md:6cf77ad031cc:49",
+      "lesson": "L665",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Correct spelling present in body, card and fw.",
+      "source_report": "batch-238.md",
+      "source_lines": [
+        49,
+        55
+      ],
+      "source_blob_sha": "0deee48539824e3d5c498ce2aa40a3fe0409712a",
+      "site_applied": false
+    },
+    {
+      "original_row": 4031,
+      "row_id": "batch-251.md:fb2363380c2f:64",
+      "lesson": "L720",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L720",
+          "layer": "l",
+          "path": [
+            "cards",
+            3,
+            "q"
+          ],
+          "base_blob_sha": "2690724093ad6e0d742300cb99a26d5f731f372d",
+          "old": "«إنما الصبر عند الصدمة الأولى»",
+          "new": "«إنما الصبر عند الصدمة الأولى» (رواه البخاري 1283).",
+          "precondition": "current_or_rebased_exact_substring"
+        },
+        {
+          "lesson": "L720",
+          "layer": "ls",
+          "path": [
+            "fw",
+            1,
+            "t"
+          ],
+          "base_blob_sha": "8884cfcc12be313c5140c090ee3a9b100fb5dcfe",
+          "old": "«إنما الصبر عند الصدمة الأولى»",
+          "new": "«إنما الصبر عند الصدمة الأولى» (رواه البخاري 1283).",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Correct إنما is already present; add source attested in original report, identical in card and fw, preserving body citation.",
+      "source_report": "batch-251.md",
+      "source_lines": [
+        64,
+        72
+      ],
+      "source_blob_sha": "b57c832ed06e6e959fb2756786577c9e83187901",
+      "site_applied": false
+    },
+    {
+      "original_row": 4086,
+      "row_id": "batch-254.md:5e6746161e72:102",
+      "lesson": "L733",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "All three affected layers already show فيهما, not في الشتاء; historical defect resolved.",
+      "source_report": "batch-254.md",
+      "source_lines": [
+        102,
+        111
+      ],
+      "source_blob_sha": "6d81e081a3d023da33276a92da18620a0b7899ee",
+      "site_applied": false
+    },
+    {
+      "original_row": 4196,
+      "row_id": "batch-261.md:775cac783e6d:20",
+      "lesson": "L762",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L762",
+          "layer": "l",
+          "path": [
+            "notes",
+            9,
+            1
+          ],
+          "base_blob_sha": "c9ea380c008e56db9c1acbaef91dc5b5495aeaf7",
+          "old": "قال كما في صحيح مسلم «لا تغلبنكم الأعراب على اسم صلاتكم العشاء وهي في كتاب الله العشا",
+          "new": "قال كما في صحيح مسلم «لا تغلبنكم الأعراب على اسم صلاتكم العشاء وهي في كتاب الله العشاء»",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Restored exact contiguous anchor from body, including final hamza and closing quote; no change to wording.",
+      "source_report": "batch-261.md",
+      "source_lines": [
+        20,
+        30
+      ],
+      "source_blob_sha": "eb1752f20a63615327db556521aa50113bb256a5",
+      "site_applied": false
+    },
+    {
+      "original_row": 4275,
+      "row_id": "batch-265.md:2f18698ec446:167",
+      "lesson": "L781",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L781",
+          "layer": "l",
+          "path": [
+            "notes",
+            7,
+            1
+          ],
+          "base_blob_sha": "393d2f2f14b55a60c78a191d9a05763efde3b76a",
+          "old": "﴿وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَـٰنَ عِلْمًا ۖ وَقَالَا ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ",
+          "new": "﴿وَلَقَدْ ءَاتَيْنَا دَاوُۥدَ وَسُلَيْمَٰنَ عِلْمًۭا ۖ وَقَالَا ٱلْحَمْدُ لِلَّهِ ٱلَّذِى فَضَّلَنَا عَلَىٰ كَثِيرٍۢ مِّنْ عِبَادِهِ ٱلْمُؤْمِنِينَ وَوَرِثَ سُلَيْمَٰنُ دَاوُۥدَ﴾",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Use exact complete body quotation spanning 15 and beginning of 16. Original reference description unchanged.",
+      "source_report": "batch-265.md",
+      "source_lines": [
+        167,
+        177
+      ],
+      "source_blob_sha": "e54a62ea2106dad55f5fb476de97f82c01b3b230",
+      "site_applied": false
+    },
+    {
+      "original_row": 4359,
+      "row_id": "batch-270.md:e386477a842a:140",
+      "lesson": "L801",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L801",
+          "layer": "l",
+          "path": [
+            "sec",
+            0,
+            0
+          ],
+          "base_blob_sha": "818d26f5475313597842cc7047f00d70c4b94029",
+          "old": "",
+          "new": "الخشونة واللين في معاملة الناس",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L801",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "t"
+          ],
+          "base_blob_sha": "818d26f5475313597842cc7047f00d70c4b94029",
+          "old": "الناس كالارض ومنها همُ",
+          "new": "الناس كالأرض ومنها همُ",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Section title identifies actual content; card's lesson label corrected with no change to its hidden status.",
+      "source_report": "batch-270.md",
+      "source_lines": [
+        140,
+        148
+      ],
+      "source_blob_sha": "cc96b66c6f12d6e6415dee949baab7441528b1c0",
+      "site_applied": false
+    },
+    {
+      "original_row": 4398,
+      "row_id": "batch-273.md:ad73ecb21c13:14",
+      "lesson": "L810",
+      "status": "already_correct_verified",
+      "operations": [],
+      "evidence": "Card sec=0,p=1 now points to the second newline paragraph of the sole section, which contains the anchor.",
+      "source_report": "batch-273.md",
+      "source_lines": [
+        14,
+        24
+      ],
+      "source_blob_sha": "520c31a6e1f3a07efd696dd6f5c3fc30d3f06c17",
+      "site_applied": false
+    },
+    {
+      "original_row": 4399,
+      "row_id": "batch-273.md:ad73ecb21c13:25",
+      "lesson": "L810",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L810",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "q"
+          ],
+          "base_blob_sha": "91b24c38f4f82ba774a61a3aef0f4f51941dce61",
+          "old": "فمن لم يزرع، ولم يسق ماذا ينتظر من الحصاد. وقالوا إن «شهر رجب بمثابة الرياح وأن شهر شعبان بمثابة الغيم والسحاب وأن شهر رمضان بمثابة المطر والغيث»",
+          "new": "وقد قالوا إن «شهر رجب هو شهر الزرع وأن شهر شعبان هو شهر السقي وأن شهر رمضان هو شهر الحصاد» فمن لم يزرع، ولم يسق ماذا ينتظر من الحصاد. وقالوا إن «شهر رجب بمثابة الرياح وأن شهر شعبان بمثابة الغيم والسحاب وأن شهر رمضان بمثابة المطر والغيث»",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Restore complete opening metaphor from literal body before the existing second metaphor; anchor remains present.",
+      "source_report": "batch-273.md",
+      "source_lines": [
+        25,
+        33
+      ],
+      "source_blob_sha": "520c31a6e1f3a07efd696dd6f5c3fc30d3f06c17",
+      "site_applied": false
+    },
+    {
+      "original_row": 4578,
+      "row_id": "batch-283.md:8fbeaac54578:28",
+      "lesson": "L850",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L850",
+          "layer": "l",
+          "path": [
+            "cards",
+            2,
+            "q"
+          ],
+          "old": "وتدرك ما يُرِيدُ ٱللَّهُ» منك، أن تفعله فإذا بك تهرول إلى ما يُرِيدُ ٱللَّهُ» منك فتقبل على طاعته وتجتنب معصيته",
+          "new": "وتدرك ما يريد الله منك أن تفعله، فإذا بك تهرول إلى ما يريد الله منك، فتقبل على طاعته وتجتنب معصيته",
+          "base_blob_sha": "bd3053e243517f3ab273d699a380abef420dbb86",
+          "precondition": "current_or_rebased_exact_substring"
+        }
+      ],
+      "evidence": "Current lesson already has corrected prose; exact card excerpt aligned with it; no matching damaged ls text.",
+      "source_report": "batch-283.md",
+      "source_lines": [
+        28,
+        37
+      ],
+      "source_blob_sha": "76fba4ed564fc2e679d8e26dd2b515d195d78647",
+      "site_applied": false
+    }
+  ],
+  "partial": [
+    {
+      "original_row": 4387,
+      "row_id": "batch-272.md:c4d9fb10a161:60",
+      "lesson": "L807",
+      "status": "partial_heading_prepared_attribution_pending",
+      "operations": [
+        {
+          "lesson": "L807",
+          "layer": "l",
+          "path": [
+            "sec",
+            5,
+            0
+          ],
+          "base_blob_sha": "85732be034e534ee647a4d67b63740ffdba49824",
+          "old": "ثبات الصحابة واليقين",
+          "new": "تتمة الدعاء",
+          "precondition": "exact_field_value"
+        }
+      ],
+      "evidence": "Last section only continues prayer; isolated attribution kept intact for separate verification rather than assigned to a quote.",
+      "source_report": "batch-272.md",
+      "source_lines": [
+        60,
+        69
+      ],
+      "source_blob_sha": "4fb8c0319c9ac46da0b8156c1e8959c1203b3f5a",
+      "site_applied": false
+    }
+  ],
+  "independent_text_repair": [
+    {
+      "lesson": "L850",
+      "layer": "l",
+      "path": [
+        "sec",
+        2,
+        1
+      ],
+      "old": "ولا فيما يُرِيدُ ٱللَّهُ» منا أن نفهمه وأن نعمل به",
+      "new": "ولا فيما يريد الله منا أن نفهمه وأن نعمل به",
+      "base_blob_sha": "bd3053e243517f3ab273d699a380abef420dbb86",
+      "precondition": "current_or_rebased_exact_substring"
+    }
+  ],
+  "validation": {
+    "exact_scoped_operations_checked": 15,
+    "source_file_readback": true,
+    "release_gate": "Rebase against previously prepared field changes and verify notes/card navigation in rendered preview; no audio timings modified or inferred."
+  },
+  "site_applied": false
+}

@@ -1,0 +1,323 @@
+{
+  "stage": 93,
+  "parts": [
+    {
+      "file": "structural-sections-stage93-part01.json",
+      "rows": [
+        12581,
+        5844,
+        6993,
+        8238
+      ],
+      "commit": "174f66771a2b2eed42df5facf0c799051277dd8f",
+      "blob_sha": "159c01c64d1f7c1534ca221f01226c71405c5131"
+    },
+    {
+      "file": "structural-sections-stage93-part02.json",
+      "rows": [
+        7974,
+        33504,
+        13631,
+        13780
+      ],
+      "commit": "da52611b7664bcebbd7c0895c5d7445ef39ef39d",
+      "blob_sha": "2c16af766b74f3cfa76e5244bb255991dfaebd4a"
+    },
+    {
+      "file": "structural-sections-stage93-part03.json",
+      "rows": [
+        5111,
+        7467,
+        19673,
+        20455
+      ],
+      "commit": "38694077a253594bcf964c40e544769bf7290348",
+      "blob_sha": "656c9d36f1e0e5b2e48f2f3493c71fef583ab0c7"
+    },
+    {
+      "file": "structural-sections-stage93-part04.json",
+      "rows": [
+        20138,
+        18407,
+        17423,
+        8773
+      ],
+      "commit": "5b7a21154fc4903d1795a1bf7f5f62364a93429b",
+      "blob_sha": "3c26f483deb58036f399386d2d8c1dd54e50c25f"
+    },
+    {
+      "file": "structural-sections-stage93-part05.json",
+      "rows": [
+        30385,
+        13788
+      ],
+      "commit": "5bc5f0be0ff2fcb642992edce49e53bbbd41eaa4",
+      "blob_sha": "80da6c83b700d8cbd5d33835f341b886dc6f869f"
+    }
+  ],
+  "validation": {
+    "rows": 18,
+    "operations": 36,
+    "exact_main_guards": true,
+    "unchanged_word_stream": true,
+    "simulation_passed": true,
+    "site_applied": false,
+    "cross_stage_composition_verified": true
+  },
+  "rows": [
+    {
+      "original_row": 12581,
+      "row_id": "batch-418-live.md:0d8d24b0f578:160",
+      "lesson": "L1401",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-418-live.md",
+      "source_lines": [
+        160,
+        168
+      ],
+      "source_blob_sha": "9d9342ff72e4eccc4db1451a6347bba919200657",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 5844,
+      "row_id": "batch-311.md:233a34a21f34:86",
+      "lesson": "L965",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-311.md",
+      "source_lines": [
+        86,
+        93
+      ],
+      "source_blob_sha": "998101e4c2c8b39e16567e57fb3aec93eafafec2",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 6993,
+      "row_id": "batch-322.md:ff80e8f93926:151",
+      "lesson": "L1008",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-322.md",
+      "source_lines": [
+        151,
+        158
+      ],
+      "source_blob_sha": "2668147239142ef600ec8be6d6e2955e6d9affc5",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 8238,
+      "row_id": "batch-334.md:f5e570e86dc6:725",
+      "lesson": "L1060",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-334.md",
+      "source_lines": [
+        725,
+        731
+      ],
+      "source_blob_sha": "8d9acf3fdaaccdded7dc1ae6ea6103a4e9f6d2c1",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 7974,
+      "row_id": "batch-332.md:f86b0d277f0e:198",
+      "lesson": "L1049",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-332.md",
+      "source_lines": [
+        198,
+        204
+      ],
+      "source_blob_sha": "504b39c1710289fb10805008a5589fd2176ddef4",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 33504,
+      "row_id": "batch-664.md:d6c12d84d12d:630",
+      "lesson": "L2646",
+      "status": "prepared_verified_data",
+      "operations": 3,
+      "source_report": "batch-664.md",
+      "source_lines": [
+        630,
+        633
+      ],
+      "source_blob_sha": "1323cbd89ca4b5b16f87d46073cbf739806b0098",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 13631,
+      "row_id": "batch-431.md:fb969b8c2745:11",
+      "lesson": "L1449",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-431.md",
+      "source_lines": [
+        11,
+        15
+      ],
+      "source_blob_sha": "2af9bdff2f390ae7dc7d8977519d221d15cb211c",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven. Cross-stage composition tested after footer move row 13469; no reference reintroduced."
+    },
+    {
+      "original_row": 13780,
+      "row_id": "batch-432.md:a7f599708fda:31",
+      "lesson": "L1453",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-432.md",
+      "source_lines": [
+        31,
+        35
+      ],
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 5111,
+      "row_id": "batch-301.md:53c3a1598fcf:144",
+      "lesson": "L925",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-301.md",
+      "source_lines": [
+        144,
+        151
+      ],
+      "source_blob_sha": "693aa6e9c3990ef22753377b00c5140aa314209d",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 7467,
+      "row_id": "batch-326.md:76049c39384a:365",
+      "lesson": "L1025",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-326.md",
+      "source_lines": [
+        365,
+        372
+      ],
+      "source_blob_sha": "bf05308057d7d533540994597a335544c2c779c2",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 19673,
+      "row_id": "batch-493-live.md:d6d6530d84c3:270",
+      "lesson": "L1700",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-493-live.md",
+      "source_lines": [
+        270,
+        274
+      ],
+      "source_blob_sha": "37260f3fd018e28b0aeeb6152b326043d757661e",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 20455,
+      "row_id": "batch-503.md:0f61217ea8cf:388",
+      "lesson": "L1742",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-503.md",
+      "source_lines": [
+        388,
+        392
+      ],
+      "source_blob_sha": "39ea2450528416cd736a297615dae853cc184b5f",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 20138,
+      "row_id": "batch-499.md:fa36a93232a6:476",
+      "lesson": "L1726",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-499.md",
+      "source_lines": [
+        476,
+        480
+      ],
+      "source_blob_sha": "59d84c1e2f11a747df7f8e22c473fb19844a40ad",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 18407,
+      "row_id": "batch-480-live.md:ac9e9b039a35:482",
+      "lesson": "L1648",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-480-live.md",
+      "source_lines": [
+        482,
+        492
+      ],
+      "source_blob_sha": "5ce7f57bcd147d4d55b13fbe7c332878484b8263",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 17423,
+      "row_id": "batch-465-live.md:d66f6fa6b337:469",
+      "lesson": "L1590",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-465-live.md",
+      "source_lines": [
+        469,
+        479
+      ],
+      "source_blob_sha": "856bf0c59125983ff2940feb6f1db03fcbc31d52",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 8773,
+      "row_id": "batch-342.md:1d4e7f021112:19",
+      "lesson": "L1089",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-342.md",
+      "source_lines": [
+        19,
+        25
+      ],
+      "source_blob_sha": "127c698bcb462d955ce3d2f17a4e00978c8d9ac3",
+      "evidence": "Exact boundary reposition in two neighboring sections, same complete word stream, no speech removed, no section count change. Verified existing note and card anchors remain resolvable; rebase affected card coordinates when uniquely proven."
+    },
+    {
+      "original_row": 30385,
+      "row_id": "batch-646.md:63db0f90818a:187",
+      "lesson": "L2574",
+      "status": "prepared_verified_data",
+      "operations": 1,
+      "source_report": "batch-646.md",
+      "source_lines": [
+        187,
+        204
+      ],
+      "source_blob_sha": "2552fc26d71f078c6d4459806352f3e009c4134f",
+      "evidence": "Both exact broken paragraph pairs merged, words unchanged; affected literal/normalized anchors rechecked and unique locations rebased."
+    },
+    {
+      "original_row": 13788,
+      "row_id": "batch-432.md:a7f599708fda:71",
+      "lesson": "L1453",
+      "status": "prepared_verified_data",
+      "operations": 2,
+      "source_report": "batch-432.md",
+      "source_lines": [
+        71,
+        75
+      ],
+      "source_blob_sha": "4d1cfaa2271c92e59f8d8d4a25fc33a8b5c996ff",
+      "evidence": "Move the entire conclusion sentence to the current corrected conclusion heading. Tested after the earlier boundary repair row 13780; all original words in order, no valid anchor loss."
+    }
+  ],
+  "integration_policy": "Respect dependency rows indicated in guarded fields; tested composing with stage92 row13469 and earlier stage93 row13780. Preserve exact word stream, notes and unrelated card status. No production.",
+  "site_applied": false
+}

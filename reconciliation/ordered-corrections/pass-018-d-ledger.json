@@ -1,0 +1,1401 @@
+{
+  "pass_no": 18,
+  "status": "partial_not_delivered",
+  "first_row": 6971,
+  "last_screened_row": 7091,
+  "next_row": 7092,
+  "pair_count": 13,
+  "delivery_ready": false,
+  "applied": false,
+  "previous_ledger": "pass-018-c-ledger.json",
+  "previous_part_pair_count": 19,
+  "rows": [
+    {
+      "row": 6971,
+      "id": "batch-322.md:ff80e8f93926:1/P3-3",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6972,
+      "id": "batch-322.md:ff80e8f93926:1/P5-5",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 6973,
+      "id": "batch-322.md:ff80e8f93926:11",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L11-L17",
+      "lesson": "L1008",
+      "topic": "الفقرة 2",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 6974,
+      "id": "batch-322.md:ff80e8f93926:18",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L18-L24",
+      "lesson": "L1008",
+      "topic": "الفقرة 3",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 6975,
+      "id": "batch-322.md:ff80e8f93926:25",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L25-L31",
+      "lesson": "L1008",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6975,
+          "lesson": "L1008",
+          "old": "ومع ذلك، أن ديننا لم ينهنا عن العهود والمواثيق",
+          "new": "ومع ذلك فإن ديننا لم ينهنا عن العهود والمواثيق",
+          "layer": "متن",
+          "location": "أخبار بني إسرائيل ونقض العهود، الفقرة 5 (sec[0])",
+          "live": "https://drmohamedhamed.com/lesson/L1008/",
+          "data": "https://drmohamedhamed.com/data/l/L1008.json",
+          "refs": [],
+          "why": "إصلاح رابط الاستدراك دون تغيير الشرح"
+        }
+      ]
+    },
+    {
+      "row": 6976,
+      "id": "batch-322.md:ff80e8f93926:32",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L32-L38",
+      "lesson": "L1008",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6977,
+      "id": "batch-322.md:ff80e8f93926:39",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L39-L45",
+      "lesson": "L1008",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 6978,
+      "id": "batch-322.md:ff80e8f93926:46",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L46-L52",
+      "lesson": "L1008",
+      "topic": "الفقرة 5",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 6979,
+      "id": "batch-322.md:ff80e8f93926:53",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L53-L59",
+      "lesson": "L1008",
+      "topic": "الفقرة 6",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6980,
+      "id": "batch-322.md:ff80e8f93926:60",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L60-L66",
+      "lesson": "L1008",
+      "topic": "الفقرة 1",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 6981,
+      "id": "batch-322.md:ff80e8f93926:67",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L67-L73",
+      "lesson": "L1008",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6981,
+          "lesson": "L1008",
+          "old": ": ﴿قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌۭ وَنَحْنُ أَغْنِيَآءُ﴾",
+          "new": "﴿قَالُوٓا۟ إِنَّ ٱللَّهَ فَقِيرٌۭ وَنَحْنُ أَغْنِيَآءُ﴾",
+          "layer": "متن",
+          "location": "سوء أدبهم وحرصهم على الحياة، الفقرة 3 (sec[2])",
+          "live": "https://drmohamedhamed.com/lesson/L1008/",
+          "data": "https://drmohamedhamed.com/data/l/L1008.json",
+          "refs": [
+            "https://quran.com/3/181"
+          ],
+          "why": "رفع النقطتين المتروكتين في مطلع الفقرة دون إضافة تقديم غير ملفوظ"
+        }
+      ]
+    },
+    {
+      "row": 6982,
+      "id": "batch-322.md:ff80e8f93926:74",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L74-L80",
+      "lesson": "L1008",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 6983,
+      "id": "batch-322.md:ff80e8f93926:81",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L81-L87",
+      "lesson": "L1008",
+      "topic": "الفقرة 5",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 6984,
+      "id": "batch-322.md:ff80e8f93926:88",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L88-L94",
+      "lesson": "L1008",
+      "topic": "الفقرة 1",
+      "state": "معلّق: عزو الآية محررًا دون الجزم بلفظ التقديم المنطوق؛ الحزمة اللاحقة لم تعتمد استبدال التقديم",
+      "proposals": []
+    },
+    {
+      "row": 6985,
+      "id": "batch-322.md:ff80e8f93926:95",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L95-L101",
+      "lesson": "L1008",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 6985,
+          "lesson": "L1008",
+          "old": "أقول ما تسمعون وأستغفر الله لي ولكم. الحمد لله رب العالمين،",
+          "new": "أقول ما تسمعون وأستغفر الله لي ولكم.\nالحمد لله رب العالمين،",
+          "layer": "متن",
+          "location": "الإفساد وإشعال الحروب والجبن، الفقرة 2 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L1008/",
+          "data": "https://drmohamedhamed.com/data/l/L1008.json",
+          "refs": [],
+          "why": "فصل افتتاح الخطبة الثانية بصريًا؛ يحتفظ السجل بكسر السطر"
+        }
+      ]
+    },
+    {
+      "row": 6986,
+      "id": "batch-322.md:ff80e8f93926:102",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L102-L108",
+      "lesson": "L1008",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6987,
+      "id": "batch-322.md:ff80e8f93926:109",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L109-L115",
+      "lesson": "L1008",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6988,
+      "id": "batch-322.md:ff80e8f93926:116",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L116-L122",
+      "lesson": "L1008",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6989,
+      "id": "batch-322.md:ff80e8f93926:123",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L123-L129",
+      "lesson": "L1008",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6990,
+      "id": "batch-322.md:ff80e8f93926:130",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L130-L136",
+      "lesson": "L1008",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 6991,
+      "id": "batch-322.md:ff80e8f93926:137",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L137-L143",
+      "lesson": "L1008",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 6992,
+      "id": "batch-322.md:ff80e8f93926:144",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L144-L150",
+      "lesson": "L1008",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6993,
+      "id": "batch-322.md:ff80e8f93926:151",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L151-L158",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 6994,
+      "id": "batch-322.md:ff80e8f93926:159",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L159-L167",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 6995,
+      "id": "batch-322.md:ff80e8f93926:168",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L168-L176",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 6996,
+      "id": "batch-322.md:ff80e8f93926:177",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L177-L185",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 6997,
+      "id": "batch-322.md:ff80e8f93926:186",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L186-L194",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 6998,
+      "id": "batch-322.md:ff80e8f93926:195",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L195-L203",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 6999,
+      "id": "batch-322.md:ff80e8f93926:204",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L204-L210",
+      "lesson": "L1008",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7000,
+      "id": "batch-322.md:ff80e8f93926:215",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L215-L221",
+      "lesson": "L1009",
+      "topic": "الفقرة 2",
+      "state": "الجزء المحدد من العزو أو فصل الشاهد موجود في المتن؛ باقي حدود القول لا تُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 7001,
+      "id": "batch-322.md:ff80e8f93926:222",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L222-L228",
+      "lesson": "L1009",
+      "topic": "الفقرة 2",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 7002,
+      "id": "batch-322.md:ff80e8f93926:229",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L229-L235",
+      "lesson": "L1009",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7003,
+      "id": "batch-322.md:ff80e8f93926:236",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L236-L242",
+      "lesson": "L1009",
+      "topic": "",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7003,
+          "lesson": "L1009",
+          "old": "من صنع اليكم معروفا فكافئوه",
+          "new": "من صنع إليكم معروفًا فكافئوه",
+          "layer": "عنوان صفحة",
+          "location": "عنوان صفحة الدرس",
+          "live": "https://drmohamedhamed.com/lesson/L1009/",
+          "data": "https://drmohamedhamed.com/data/l/L1009.json",
+          "refs": [
+            "https://sunnah.com/abudawud:1672"
+          ],
+          "why": "ضبط عنوان الدرس الموافق للشاهد"
+        }
+      ]
+    },
+    {
+      "row": 7004,
+      "id": "batch-322.md:ff80e8f93926:243",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L243-L251",
+      "lesson": "L1009",
+      "topic": "",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7005,
+      "id": "batch-322.md:ff80e8f93926:256",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L256-L262",
+      "lesson": "L1010",
+      "topic": "الفقرة 2",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 7006,
+      "id": "batch-322.md:ff80e8f93926:263",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L263-L269",
+      "lesson": "L1010",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7007,
+      "id": "batch-322.md:ff80e8f93926:270",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L270-L276",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7008,
+      "id": "batch-322.md:ff80e8f93926:277",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L277-L283",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7009,
+      "id": "batch-322.md:ff80e8f93926:284",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L284-L290",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7010,
+      "id": "batch-322.md:ff80e8f93926:291",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L291-L297",
+      "lesson": "L1010",
+      "topic": "الفقرة 2",
+      "state": "الجزء المحدد من العزو أو فصل الشاهد موجود في المتن؛ باقي حدود القول لا تُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 7011,
+      "id": "batch-322.md:ff80e8f93926:298",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L298-L304",
+      "lesson": "L1010",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7011,
+          "lesson": "L1010",
+          "old": "ألَا فليتقي الله الناس وليعلموا",
+          "new": "ألا فليتقِ اللهَ الناسُ وليعلموا",
+          "layer": "متن",
+          "location": "كفر السحرة وتكذيب الكهان، الفقرة 2 (sec[1])",
+          "live": "https://drmohamedhamed.com/lesson/L1010/",
+          "data": "https://drmohamedhamed.com/data/l/L1010.json",
+          "refs": [],
+          "why": "جزم المضارع بلام الأمر ورفع الفاعل. الشاهد السابق مضبوط بالفعل"
+        }
+      ]
+    },
+    {
+      "row": 7012,
+      "id": "batch-322.md:ff80e8f93926:305",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L305-L311",
+      "lesson": "L1010",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7013,
+      "id": "batch-322.md:ff80e8f93926:312",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L312-L318",
+      "lesson": "L1010",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7014,
+      "id": "batch-322.md:ff80e8f93926:319",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L319-L325",
+      "lesson": "L1010",
+      "topic": "الفقرة 5",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7015,
+      "id": "batch-322.md:ff80e8f93926:326",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L326-L332",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7016,
+      "id": "batch-322.md:ff80e8f93926:333",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L333-L339",
+      "lesson": "L1010",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7017,
+      "id": "batch-322.md:ff80e8f93926:340",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L340-L346",
+      "lesson": "L1010",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7018,
+      "id": "batch-322.md:ff80e8f93926:347",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L347-L353",
+      "lesson": "L1010",
+      "topic": "الفقرة 5",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7018,
+          "lesson": "L1010",
+          "old": "فقال أعفو عني يا أمير المؤمنين ووالله لا أعود لذلك أبدًا",
+          "new": "فقال: اعفُ عني يا أمير المؤمنين، ووالله لا أعود لذلك أبدًا",
+          "layer": "متن",
+          "location": "شؤم النميمة وعذاب القبر، الفقرة 5 (sec[2])",
+          "live": "https://drmohamedhamed.com/lesson/L1010/",
+          "data": "https://drmohamedhamed.com/data/l/L1010.json",
+          "refs": [],
+          "why": "ضبط فعل الطلب من سياق خطاب أمير المؤمنين، دون استكمال التعليل المبتور"
+        }
+      ]
+    },
+    {
+      "row": 7019,
+      "id": "batch-322.md:ff80e8f93926:354",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L354-L360",
+      "lesson": "L1010",
+      "topic": "الفقرة 6",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7020,
+      "id": "batch-322.md:ff80e8f93926:361",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L361-L367",
+      "lesson": "L1010",
+      "topic": "الفقرة 6",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7021,
+      "id": "batch-322.md:ff80e8f93926:368",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L368-L374",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7022,
+      "id": "batch-322.md:ff80e8f93926:375",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L375-L381",
+      "lesson": "L1010",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7023,
+      "id": "batch-322.md:ff80e8f93926:382",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L382-L388",
+      "lesson": "L1010",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7024,
+      "id": "batch-322.md:ff80e8f93926:389",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L389-L395",
+      "lesson": "L1010",
+      "topic": "الفقرة 5",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7025,
+      "id": "batch-322.md:ff80e8f93926:396",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L396-L402",
+      "lesson": "L1010",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7026,
+      "id": "batch-322.md:ff80e8f93926:403",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L403-L409",
+      "lesson": "L1010",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7026,
+          "lesson": "L1010",
+          "old": "بزوج قبيح يعص الله فيها",
+          "new": "بزوج قبيح يعصي الله فيها",
+          "layer": "متن",
+          "location": "تخبيب المرأة وصيانة العرض، الفقرة 3 (sec[4])",
+          "live": "https://drmohamedhamed.com/lesson/L1010/",
+          "data": "https://drmohamedhamed.com/data/l/L1010.json",
+          "refs": [],
+          "why": "إثبات ياء الفعل المرفوع في الشرح، لا تغيير الاقتباس الحديثي"
+        }
+      ]
+    },
+    {
+      "row": 7027,
+      "id": "batch-322.md:ff80e8f93926:410",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L410-L416",
+      "lesson": "L1010",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7028,
+      "id": "batch-322.md:ff80e8f93926:417",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L417-L423",
+      "lesson": "L1010",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7029,
+      "id": "batch-322.md:ff80e8f93926:424",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L424-L432",
+      "lesson": "L1010",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7030,
+      "id": "batch-322.md:ff80e8f93926:433",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L433-L441",
+      "lesson": "L1010",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7031,
+      "id": "batch-322.md:ff80e8f93926:442",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L442-L455",
+      "lesson": "L1010",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7032,
+      "id": "batch-322.md:ff80e8f93926:460",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L460-L466",
+      "lesson": "L1011",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7033,
+      "id": "batch-322.md:ff80e8f93926:467",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L467-L473",
+      "lesson": "L1011",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7034,
+      "id": "batch-322.md:ff80e8f93926:474",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L474-L480",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7035,
+      "id": "batch-322.md:ff80e8f93926:481",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L481-L487",
+      "lesson": "L1011",
+      "topic": "الفقرة 2",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7035,
+          "lesson": "L1011",
+          "old": "قال نعم إذًا كثر الخبث.",
+          "new": "قال: «نعم، إذا كثر الخبث».",
+          "layer": "متن",
+          "location": "الفرق بين الصالح والمصلح، الفقرة 2 (sec[1])",
+          "live": "https://drmohamedhamed.com/lesson/L1011/",
+          "data": "https://drmohamedhamed.com/data/l/L1011.json",
+          "refs": [
+            "https://sunnah.com/muslim:2880a"
+          ],
+          "why": "إثبات صيغة جواب الشرط في الرواية"
+        }
+      ]
+    },
+    {
+      "row": 7036,
+      "id": "batch-322.md:ff80e8f93926:488",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L488-L494",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7036,
+          "lesson": "L1011",
+          "old": "فقال: جل ذكره ﴿",
+          "new": "فقال جل ذكره: ﴿",
+          "layer": "متن",
+          "location": "الفرق بين الصالح والمصلح، الفقرة 3 (sec[1])",
+          "live": "https://drmohamedhamed.com/lesson/L1011/",
+          "data": "https://drmohamedhamed.com/data/l/L1011.json",
+          "refs": [],
+          "why": "إخراج الثناء من صيغة بداية القول، بلا استبدال لفظ"
+        }
+      ]
+    },
+    {
+      "row": 7037,
+      "id": "batch-322.md:ff80e8f93926:495",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L495-L501",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7038,
+      "id": "batch-322.md:ff80e8f93926:502",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L502-L508",
+      "lesson": "L1011",
+      "topic": "الفقرة 4",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7039,
+      "id": "batch-322.md:ff80e8f93926:509",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L509-L515",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7039,
+          "lesson": "L1011",
+          "old": "«لو أنَّا خرقنا في نصيبنا خرقًا» (رواه البخاري 2493)، ولا نؤذي من فوقنا",
+          "new": "«لو أنَّا خرقنا في نصيبنا خرقًا ولم نؤذِ من فوقنا» (رواه البخاري 2493)،",
+          "layer": "متن",
+          "location": "مثل السفينة والأخذ على المفسد، الفقرة 1 (sec[2])",
+          "live": "https://drmohamedhamed.com/lesson/L1011/",
+          "data": "https://drmohamedhamed.com/data/l/L1011.json",
+          "refs": [
+            "https://sunnah.com/bukhari:2493"
+          ],
+          "why": "وصل بقية الاقتباس من الطبعة المعزوة، دون إدخال الشرح اللاحق فيه"
+        }
+      ]
+    },
+    {
+      "row": 7040,
+      "id": "batch-322.md:ff80e8f93926:516",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L516-L522",
+      "lesson": "L1011",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7041,
+      "id": "batch-322.md:ff80e8f93926:523",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L523-L529",
+      "lesson": "L1011",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7042,
+      "id": "batch-322.md:ff80e8f93926:530",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L530-L536",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7043,
+      "id": "batch-322.md:ff80e8f93926:537",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L537-L543",
+      "lesson": "L1011",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7044,
+      "id": "batch-322.md:ff80e8f93926:544",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L544-L550",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7045,
+      "id": "batch-322.md:ff80e8f93926:551",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L551-L557",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7045,
+          "lesson": "L1011",
+          "old": "وكل ذلك من الفساد المحرمات شرعًا.",
+          "new": "وكل ذلك من الفساد المحرَّم شرعًا.",
+          "layer": "متن",
+          "location": "فساد اقتصادي: الغش وهدايا العمال، الفقرة 1 (sec[4])",
+          "live": "https://drmohamedhamed.com/lesson/L1011/",
+          "data": "https://drmohamedhamed.com/data/l/L1011.json",
+          "refs": [],
+          "why": "مطابقة نعت الفساد في كلام الشرح"
+        }
+      ]
+    },
+    {
+      "row": 7046,
+      "id": "batch-322.md:ff80e8f93926:558",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L558-L564",
+      "lesson": "L1011",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7047,
+      "id": "batch-322.md:ff80e8f93926:565",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L565-L571",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7048,
+      "id": "batch-322.md:ff80e8f93926:572",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L572-L578",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "الجزء المحدد من العزو أو فصل الشاهد موجود في المتن؛ باقي حدود القول لا تُحسم بالتبعية",
+      "proposals": []
+    },
+    {
+      "row": 7049,
+      "id": "batch-322.md:ff80e8f93926:579",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L579-L585",
+      "lesson": "L1011",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7050,
+      "id": "batch-322.md:ff80e8f93926:586",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L586-L592",
+      "lesson": "L1011",
+      "topic": "الفقرة 4",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7050,
+          "lesson": "L1011",
+          "old": "وأما. الأمر الآخر فأن نكون مصلحين لغيرنا",
+          "new": "وأما الأمر الآخر فأن نكون مصلحين لغيرنا",
+          "layer": "متن",
+          "location": "فساد اقتصادي: الغش وهدايا العمال، الفقرة 4 (sec[4])",
+          "live": "https://drmohamedhamed.com/lesson/L1011/",
+          "data": "https://drmohamedhamed.com/data/l/L1011.json",
+          "refs": [],
+          "why": "وصل أداة التفصيل بالاسم المتعلق بها"
+        }
+      ]
+    },
+    {
+      "row": 7051,
+      "id": "batch-322.md:ff80e8f93926:593",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L593-L599",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7052,
+      "id": "batch-322.md:ff80e8f93926:600",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L600-L606",
+      "lesson": "L1011",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7053,
+      "id": "batch-322.md:ff80e8f93926:607",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L607-L614",
+      "lesson": "L1011",
+      "topic": "الحاشية 9 | الحاشية 10",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7054,
+      "id": "batch-322.md:ff80e8f93926:615",
+      "report": "batch-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-322.md#L615-L623",
+      "lesson": "L1011",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7055,
+      "id": "pending-322.md:6ce39f9120d0:1/P3-3",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L3-L3",
+      "lesson": "L1012",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7056,
+      "id": "pending-322.md:6ce39f9120d0:1/P5-5",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7057,
+      "id": "pending-322.md:6ce39f9120d0:7",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L7-L9",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7058,
+      "id": "pending-322.md:6ce39f9120d0:10",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L10-L12",
+      "lesson": "L1008 / L1009",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7059,
+      "id": "pending-322.md:6ce39f9120d0:13",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L13-L13",
+      "lesson": "L1010",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7060,
+      "id": "pending-322.md:6ce39f9120d0:14",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L14-L15",
+      "lesson": "L1011",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7061,
+      "id": "pending-322.md:6ce39f9120d0:16",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L16-L17",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7062,
+      "id": "pending-322.md:6ce39f9120d0:18",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L18-L21",
+      "lesson": "L1008 / L1011",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7063,
+      "id": "pending-322.md:6ce39f9120d0:22/P24-24",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L24-L24",
+      "lesson": "L1008 / L1010 / L1011",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7064,
+      "id": "pending-322.md:6ce39f9120d0:25",
+      "report": "pending-322.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/pending-322.md#L25-L25",
+      "lesson": "L1008",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7065,
+      "id": "batch-323.md:a8eacdef8721:1/P3-3",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L3-L3",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7066,
+      "id": "batch-323.md:a8eacdef8721:1/P5-5",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L5-L5",
+      "lesson": "",
+      "topic": "",
+      "state": "سياق أو حصر أو تلخيص؛ ليس قاعدة مستقلة",
+      "proposals": []
+    },
+    {
+      "row": 7067,
+      "id": "batch-323.md:a8eacdef8721:11",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L11-L17",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7068,
+      "id": "batch-323.md:a8eacdef8721:18",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L18-L24",
+      "lesson": "L1012",
+      "topic": "الفقرة 4",
+      "state": "التعديل المحدد موجود في المتن الحي؛ فحص المرساة أو بقية القرار مستقل",
+      "proposals": []
+    },
+    {
+      "row": 7069,
+      "id": "batch-323.md:a8eacdef8721:25",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L25-L31",
+      "lesson": "L1012",
+      "topic": "الفقرة 5",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7070,
+      "id": "batch-323.md:a8eacdef8721:32",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L32-L38",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7071,
+      "id": "batch-323.md:a8eacdef8721:39",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L39-L45",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7072,
+      "id": "batch-323.md:a8eacdef8721:46",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L46-L52",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7073,
+      "id": "batch-323.md:a8eacdef8721:53",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L53-L59",
+      "lesson": "L1012",
+      "topic": "الفقرة 3",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7074,
+      "id": "batch-323.md:a8eacdef8721:60",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L60-L66",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7075,
+      "id": "batch-323.md:a8eacdef8721:67",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L67-L73",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7076,
+      "id": "batch-323.md:a8eacdef8721:74",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L74-L80",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7077,
+      "id": "batch-323.md:a8eacdef8721:81",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L81-L87",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7078,
+      "id": "batch-323.md:a8eacdef8721:88",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L88-L94",
+      "lesson": "L1012",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7079,
+      "id": "batch-323.md:a8eacdef8721:95",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L95-L101",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7080,
+      "id": "batch-323.md:a8eacdef8721:102",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L102-L108",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7081,
+      "id": "batch-323.md:a8eacdef8721:109",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L109-L115",
+      "lesson": "L1012",
+      "topic": "الفقرة 3",
+      "state": "معلّق: موضع التقرير ثابت؛ لا بد من تحقق إضافي من العزو أو حد الاقتباس",
+      "proposals": []
+    },
+    {
+      "row": 7082,
+      "id": "batch-323.md:a8eacdef8721:116",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L116-L122",
+      "lesson": "L1012",
+      "topic": "الفقرة 3",
+      "state": "مقترح موثق",
+      "proposals": [
+        {
+          "row": 7082,
+          "lesson": "L1012",
+          "old": "وإذا لم تقوَ عزيمتك بالتوبة إلى الله",
+          "new": "وإذا لم تَقْوَ عزيمتك بالتوبة إلى الله",
+          "layer": "متن",
+          "location": "تمام الأجر ورد المظالم، الفقرة 3 (sec[3])",
+          "live": "https://drmohamedhamed.com/lesson/L1012/",
+          "data": "https://drmohamedhamed.com/data/l/L1012.json",
+          "refs": [],
+          "why": "ضبط الفعل من «قوي يقوى» بعد الجازم؛ دون تغيير الأسلوب"
+        }
+      ]
+    },
+    {
+      "row": 7083,
+      "id": "batch-323.md:a8eacdef8721:123",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L123-L129",
+      "lesson": "L1012",
+      "topic": "الفقرة 4",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7084,
+      "id": "batch-323.md:a8eacdef8721:130",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L130-L136",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7085,
+      "id": "batch-323.md:a8eacdef8721:137",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L137-L143",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: نص التقرير لا يطابق الموضع الحالي بالكامل، يحتاج تعيينًا",
+      "proposals": []
+    },
+    {
+      "row": 7086,
+      "id": "batch-323.md:a8eacdef8721:144",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L144-L150",
+      "lesson": "L1012",
+      "topic": "الفقرة 1",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7087,
+      "id": "batch-323.md:a8eacdef8721:151",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L151-L157",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7088,
+      "id": "batch-323.md:a8eacdef8721:158",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L158-L164",
+      "lesson": "L1012",
+      "topic": "الفقرة 2",
+      "state": "معلّق: يحتاج سماعًا أو تعيين حد المنطوق",
+      "proposals": []
+    },
+    {
+      "row": 7089,
+      "id": "batch-323.md:a8eacdef8721:165",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L165-L173",
+      "lesson": "L1012",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7090,
+      "id": "batch-323.md:a8eacdef8721:174",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L174-L182",
+      "lesson": "L1012",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    },
+    {
+      "row": 7091,
+      "id": "batch-323.md:a8eacdef8721:183",
+      "report": "batch-323.md",
+      "url": "https://github.com/mahmoud2590698-gif/lesson-reviews/blob/3b805d320671d37509c59e859387eb86ad6dd8b0/batch-323.md#L183-L191",
+      "lesson": "L1012",
+      "topic": "",
+      "state": "معلّق: البطاقة لا تعتمد قبل إثبات النص والدرس المصدري",
+      "proposals": []
+    }
+  ]
+}

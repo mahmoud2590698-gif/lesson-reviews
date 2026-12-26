@@ -1,0 +1,80 @@
+--- a/publish/assets/js/features.js
++++ b/publish/assets/js/features.js
+@@ -48,9 +48,37 @@
+     for (var a = 0; a < Ls.length; a++) { var L = Ls[a], sts = L === n ? [0] : [n - L, 0]; for (var b = 0; b < sts.length; b++) { var s = ws.slice(sts[b], sts[b] + L).join(" "), j = tn.indexOf(s, frm); if (j < 0) j = tn.indexOf(s); if (j >= 0) return [j, j + s.length]; } }
+     return null;
+   }
++  // Prefer explicit, unique, complete-word stored anchors. The citation text stays independent.
++  function exactStored(secs, nt) {
++    var a = String(nt[1] || ""), parsed = parse(nt), q = normMap(parsed.anchor || "")[0].trim(), aq = normMap(a)[0].trim();
++    if (!a || !aq || aq.split(" ").length < 2) return null;
++    // Do not trust a stored anchor if its words don't belong to the cited material.
++    if ((" " + q + " ").indexOf(" " + aq + " ") < 0 && (" " + aq + " ").indexOf(" " + q + " ") < 0) return null;
++    var hits = [], letter = /[\u0621-\u063A\u0641-\u064A0-9a-zA-Z]/;
++    for (var si = 0; si < secs.length; si++) {
++      var t = secs[si][1] || "", from = 0, at;
++      while ((at = t.indexOf(a, from)) >= 0) {
++        var end = at + a.length;
++        from = at + Math.max(a.length, 1);
++        if (letter.test(a.charAt(0)) && at > 0 && (letter.test(t.charAt(at - 1)) || DROP(t.charCodeAt(at - 1)))) continue;
++        if (letter.test(a.charAt(a.length - 1)) && end < t.length && letter.test(t.charAt(end))) continue;
++        while (end < t.length && DROP(t.charCodeAt(end))) end++;
++        // If the literal ends immediately before its closing delimiter, keep the number outside it.
++        if (end < t.length && /[﴾»]/.test(t[end])) end++;
++        hits.push([si, end]);
++      }
++    }
++    return hits.length === 1 ? hits[0] : null;
++  }
+   function match(secs, notes) {
+     var N = secs.map(function (s) { return normMap(s[1] || ""); }), res = [], cur = [0, 0];
+     notes.forEach(function (nt, ni) {
++      var direct = exactStored(secs, nt);
++      if (direct) {
++        var di = N[direct[0]][1], lo = 0, hi = di.length;
++        while (lo < hi) { var mid = (lo + hi) >> 1; if (di[mid] < direct[1]) lo = mid + 1; else hi = mid; }
++        res.push([ni, direct[0], direct[1]]); cur = [direct[0], lo]; return;
++      }
+       var ws = normMap(parse(nt).anchor)[0].split(" ").filter(Boolean); if (ws.length < 2) return;
+       var hit = null, order = []; for (var i = cur[0]; i < N.length; i++) order.push(i); for (i = 0; i < cur[0]; i++) order.push(i);
+       for (var o = 0; o < order.length; o++) { var si = order[o], r = find(N[si][0], ws, si === cur[0] ? cur[1] : 0); if (r) { hit = [si, r]; break; } }
+--- a/publish/nimda/modules/seq-fn.js
++++ b/publish/nimda/modules/seq-fn.js
+@@ -21,9 +21,37 @@
+     for (var a = 0; a < Ls.length; a++) { var L = Ls[a], sts = L === n ? [0] : [n - L, 0]; for (var b = 0; b < sts.length; b++) { var s = ws.slice(sts[b], sts[b] + L).join(" "), j = tn.indexOf(s, frm); if (j < 0) j = tn.indexOf(s); if (j >= 0) return [j, j + s.length]; } }
+     return null;
+   }
++  // Prefer explicit, unique, complete-word stored anchors. The citation text stays independent.
++  function exactStored(secs, nt) {
++    var a = String(nt[1] || ""), parsed = parse(nt), q = normMap(parsed.anchor || "")[0].trim(), aq = normMap(a)[0].trim();
++    if (!a || !aq || aq.split(" ").length < 2) return null;
++    // Do not trust a stored anchor if its words don't belong to the cited material.
++    if ((" " + q + " ").indexOf(" " + aq + " ") < 0 && (" " + aq + " ").indexOf(" " + q + " ") < 0) return null;
++    var hits = [], letter = /[\u0621-\u063A\u0641-\u064A0-9a-zA-Z]/;
++    for (var si = 0; si < secs.length; si++) {
++      var t = secs[si][1] || "", from = 0, at;
++      while ((at = t.indexOf(a, from)) >= 0) {
++        var end = at + a.length;
++        from = at + Math.max(a.length, 1);
++        if (letter.test(a.charAt(0)) && at > 0 && (letter.test(t.charAt(at - 1)) || DROP(t.charCodeAt(at - 1)))) continue;
++        if (letter.test(a.charAt(a.length - 1)) && end < t.length && letter.test(t.charAt(end))) continue;
++        while (end < t.length && DROP(t.charCodeAt(end))) end++;
++        // If the literal ends immediately before its closing delimiter, keep the number outside it.
++        if (end < t.length && /[﴾»]/.test(t[end])) end++;
++        hits.push([si, end]);
++      }
++    }
++    return hits.length === 1 ? hits[0] : null;
++  }
+   function match(secs, notes) {
+     var N = secs.map(function (s) { return normMap(s[1] || ""); }), res = [], cur = [0, 0];
+     notes.forEach(function (nt, ni) {
++      var direct = exactStored(secs, nt);
++      if (direct) {
++        var di = N[direct[0]][1], lo = 0, hi = di.length;
++        while (lo < hi) { var mid = (lo + hi) >> 1; if (di[mid] < direct[1]) lo = mid + 1; else hi = mid; }
++        res.push([ni, direct[0], direct[1]]); cur = [direct[0], lo]; return;
++      }
+       var ws = normMap(parse(nt).anchor)[0].split(" ").filter(Boolean); if (ws.length < 2) return;
+       var hit = null, order = []; for (var i = cur[0]; i < N.length; i++) order.push(i); for (i = 0; i < cur[0]; i++) order.push(i);
+       for (var o = 0; o < order.length; o++) { var si = order[o], r = find(N[si][0], ws, si === cur[0] ? cur[1] : 0); if (r) { hit = [si, r]; break; } }

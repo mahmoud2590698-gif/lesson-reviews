@@ -1,0 +1,43 @@
+{
+  "stage": 119,
+  "base": "375239562b4196b8347524e99e05437f210374f4",
+  "codec": "per-row base64 gzip JSON with sha256 of uncompressed bytes",
+  "parts": [
+    {
+      "path": "reconciliation/ordered-corrections/structural-stage119-scoped-part-1.json",
+      "rows": [
+        30372,
+        29826,
+        27402,
+        19461,
+        30427,
+        24817,
+        30424
+      ]
+    }
+  ],
+  "rows": [
+    30372,
+    29826,
+    27402,
+    19461,
+    30427,
+    24817,
+    30424
+  ],
+  "validation": {
+    "rows": 7,
+    "operations": 28,
+    "exact_main_guards": true,
+    "simulation_passed": true,
+    "site_applied": false
+  },
+  "shared_operations": {
+    "30424": 30427
+  },
+  "queue_delta": {
+    "closed": 7,
+    "open": 5108
+  },
+  "site_applied": false
+}

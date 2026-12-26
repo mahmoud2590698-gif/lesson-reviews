@@ -1,0 +1,6 @@
+# Stage 160 — review only
+100 distinct original active rows; review queue after this commit: 5,577 resolved or excluded, 2,699 active of original 8,276. No site changes, hidden activation, or merge.
+
+Current standalone exact c0c26d raw baseline: execute the guarded L2365 text-first phase before the dependent row35087 recut; 1,743 fields, three hidden moves, 39 static replacements, 214 exact source pins. If independent text proposal was applied, reassess the complete current guards before applying. Historical layer is separate (not sequential with current): 1,756 fields, three hidden moves, 49 static replacements, 426 verified target object groups; unrelated historical prior local diagnostic holds remain untouched. Prior historical derived eight mirror composition exact and inverted. Both layers verified in whole forward/reverse. 4,077 actual browser anchor observations and nine separation checks passed; no arbitrary long excerpt fallback guarantee. Review-only V2 renderer is not deployed.
+
+Payload slices are concatenated in listed order, base64-decoded and gunzipped. All source/payload and file SHA-256 values are in the scoped manifest. Large exact audit witnesses are separate audit slices. All prior review files are unchanged.

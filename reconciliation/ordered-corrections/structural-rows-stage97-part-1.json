@@ -1,0 +1,196 @@
+{
+  "stage": 97,
+  "rows": [
+    {
+      "original_row": 21039,
+      "row_id": "batch-510.md:a89ad5b3d292:508",
+      "lesson": "L1773",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1773",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "a"
+          ],
+          "base_blob_sha": "1d908a134ca3b705aef18c8c910b55e6ba85a730",
+          "old": "وانت جرب نفسك جرب نفسك علي سبيل التحقيق لا علي سبيل التجربه لكن انظر الي حالك تجد انك في الايام التي تقرا فيها القران بثبات وتقراه بتدبر تري من البركه ما لا تعلم قدره بفضل الله سبحانه وتعالي",
+          "new": "وأنت جرّب نفسك، جرّب نفسك على سبيل التحقيق",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1773",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "sec"
+          ],
+          "base_blob_sha": "1d908a134ca3b705aef18c8c910b55e6ba85a730",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1773",
+          "layer": "l",
+          "path": [
+            "cards",
+            1,
+            "p"
+          ],
+          "base_blob_sha": "1d908a134ca3b705aef18c8c910b55e6ba85a730",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-510.md",
+      "source_lines": [
+        508,
+        513
+      ],
+      "evidence": "Exact named source paragraph and unique literal anchor; card and auxiliary content preserved for this navigation-only row.",
+      "site_applied": false
+    },
+    {
+      "original_row": 30330,
+      "row_id": "batch-643.md:c7a149ce030f:293",
+      "lesson": "L2563",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2563",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "c861f637445ba26ff406e3240207b600290ce281",
+          "old": "انظروا ما الذي غيره ما الذي حوله راي رحمه رسول الله صلي الله عليه وسلم وشاهدها بعيانه شاهدها مجسده ليست كلاما يردد وانما هي افعال حقيقيه في واقع الناس وصدق الله اذ قال وما ارسلناك الا رحمه للعالمين",
+          "new": "انظروا ما الذي غيّره؟ ما الذي حوّله؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2563",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "c861f637445ba26ff406e3240207b600290ce281",
+          "old": 0,
+          "new": 1,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-643.md",
+      "source_lines": [
+        293,
+        310
+      ],
+      "evidence": "Exact named source paragraph and unique literal anchor; card and auxiliary content preserved for this navigation-only row.",
+      "site_applied": false
+    },
+    {
+      "original_row": 34003,
+      "row_id": "batch-668.md:599f26f6b567:570",
+      "lesson": "L2663",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L2663",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "a"
+          ],
+          "base_blob_sha": "15adb07092038ebfd3d9de7b3e33efb9ab25caaf",
+          "old": "الست مامورا بذلك في دهرك كله الست مامورا بان تتقي الله في كلامك الست مامورا بالصلوات الخمس في رمضان وفي غيره الم يقول الله ان الصلاه كانت علي المؤمنين كتابا موقوتا",
+          "new": "ألست مأمورًا بذلك في دهرك كله؟ ألست مأمورًا بأن تتقي الله في كلامك؟",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2663",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "sec"
+          ],
+          "base_blob_sha": "15adb07092038ebfd3d9de7b3e33efb9ab25caaf",
+          "old": 0,
+          "new": 3,
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L2663",
+          "layer": "l",
+          "path": [
+            "cards",
+            0,
+            "p"
+          ],
+          "base_blob_sha": "15adb07092038ebfd3d9de7b3e33efb9ab25caaf",
+          "old": 0,
+          "new": 9,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-668.md",
+      "source_lines": [
+        570,
+        574
+      ],
+      "evidence": "Exact named source paragraph and unique literal anchor; card and auxiliary content preserved for this navigation-only row.",
+      "site_applied": false
+    },
+    {
+      "original_row": 22331,
+      "row_id": "batch-529.md:167e37f70e91:1089",
+      "lesson": "L1853",
+      "status": "prepared_verified_data",
+      "operations": [
+        {
+          "lesson": "L1853",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "a"
+          ],
+          "base_blob_sha": "fb41dac75c7d2f93b6573f24b260ff6a4ca901f3",
+          "old": "النبي صلي الله عليه وسلم كان يتفقد اصحاب",
+          "new": "النبي ﷺ كان يتفقد أصحابه رضي الله عنهم ويسأل عنهم إذا غابوا",
+          "precondition": "exact_field_value"
+        },
+        {
+          "lesson": "L1853",
+          "layer": "l",
+          "path": [
+            "cards",
+            4,
+            "p"
+          ],
+          "base_blob_sha": "fb41dac75c7d2f93b6573f24b260ff6a4ca901f3",
+          "old": 0,
+          "new": 4,
+          "precondition": "exact_field_value"
+        }
+      ],
+      "source_report": "batch-529.md",
+      "source_lines": [
+        1089,
+        1106
+      ],
+      "evidence": "Exact named source paragraph and unique literal anchor; card and auxiliary content preserved for this navigation-only row.",
+      "site_applied": false
+    }
+  ],
+  "site_applied": false
+}

@@ -1,0 +1,4 @@
+# Stage 154 — review only
+100 previously active original structural rows: 99 guarded edits, one covered by specifically verified committed row 13694 in stage 153. Queue: 4,977 resolved or excluded, 3,299 active.
+Historical ordered operations (271 fields, 70 derived LP replacements) follow stages 148–153. Current 564fad has a separately tested exact rebase (271 fields and 70 LP replacements), including all 14 exact ancillary mirrors. It is not a second sequential stage. Both overlays were composed forward and inverse. Three renderer modes passed for every original row and 14 move destinations on each tested snapshot. The intermediate 21fe checks are included as additional evidence. Existing visibility, unrelated cards and correct independent mirror owners are preserved.
+No merge or website deployment; no global substitution. 

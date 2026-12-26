@@ -1,0 +1,275 @@
+{
+  "round": "pending-review",
+  "batch": 37,
+  "base_review_head": "5d58e0d5f9ee6c49b89db020b3167844c92c8dfb",
+  "observed_utc": "2026-12-15T21:41:03.714025+00:00",
+  "first_original_row": 1547,
+  "last_original_row": 1563,
+  "reviewed": 13,
+  "closed": 11,
+  "partial": 1,
+  "listening": 0,
+  "non_executable_context": 1,
+  "new_occurrences": 1,
+  "site_applied": 0,
+  "next_original_row": 1564,
+  "evidence_by_lesson": {
+    "L117": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L117/",
+        "sha256": "7c30bfbee52502aa97b2e6b22a947394e86cbf40e35159909d47c5f046b104cd"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L117.json",
+        "sha256": "64a5810f56df696606f1fe861cb58ecd44dc7d660a6f8a85f770a0766000d326"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L117.json",
+        "sha256": "ae2b9b5baa572ebb3b00ce2c197255fce9611c1f892408b718d07c0301c1db27"
+      }
+    },
+    "L118": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L118/",
+        "sha256": "e4a831ba902b2bbb939ccdcbaf134749279cb4c38150c82a5cd829d4e43fb51d"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L118.json",
+        "sha256": "23959b27c50def1949f726c9a67f22489bc5041e03f53f7d6d39dba16e16c4be"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L118.json",
+        "sha256": "8cf91e509d2b0aa5511cf3e78df68f304ac3b717781a7037ab6a3ca4133f66fb"
+      }
+    },
+    "L119": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L119/",
+        "sha256": "969bd052c8c99d78c39d21cfa5f715eb6cf5ef11b46caf0b962ee673aa81ce15"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L119.json",
+        "sha256": "4af84a110dba58c02c1b84ff99db1a9289b17dd602c01dac96bb96b07003c235"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L119.json",
+        "sha256": "622703d2616462964256a1b8f9c950c87511269056c73729dbaa8ab151ead578"
+      }
+    },
+    "L120": {
+      "html": {
+        "url": "https://drmohamedhamed.com/lesson/L120/",
+        "sha256": "0da407738178343bd9cb43d949a45062786e06abf7cc8b552e91622ef2fdaf67"
+      },
+      "json": {
+        "url": "https://drmohamedhamed.com/data/l/L120.json",
+        "sha256": "c1ee41881bf12dbeb8fbc8f60ca50112c5442fe8d10b0ac755ac9341171079db"
+      },
+      "ls": {
+        "url": "https://drmohamedhamed.com/data/ls/L120.json",
+        "sha256": "08a262f78f9ae64f6c989caca02ecb556af0a54d17884bf792035e43058d6fdc"
+      }
+    }
+  },
+  "rows": [
+    {
+      "original_row": 1547,
+      "row_id": "batch-105.md:24fa93f604e2:1/P3-3",
+      "lesson": "L119",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "**أولوية النشر في L119:** الصفحة تعزو ذكر «رضيت بالله ربًّا…» للبخاري ومسلم بصيغة «متفق عليه»، لكن المواضع المذكورة تروي كلامًا مختلفًا. وفي نفس الدرس نُسب حديث رضا الوالد لعبد الله بن **عمر** بدل ابن **عمرو**. الخطآن موجودان في نسخة ٧ ديسمبر.",
+      "status": "non_executable_context",
+      "decision": "ملخص أولويات. العزو في sec[4] الآن لأبي داود 1529، واسم ابن عمرو في sec[5] كما في القيد 1557؛ لا تُنشأ رقعة مكررة.",
+      "evidence_lessons": [
+        "L119"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/abudawud:1529",
+        "https://sunnah.com/tirmidhi:1899"
+      ]
+    },
+    {
+      "original_row": 1549,
+      "row_id": "batch-105.md:24fa93f604e2:7",
+      "lesson": "L117",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [حديث القتّات والنمّام](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L117/index.html#L89): عُزي لفظ **«قتّات»** للكتابين، ثم ذُكر «النمّام» بلا بيان مصدره. البخاري هنا يقول «قتّات»، ومسلم في الرواية المقابلة يقول «نمّام». اللفظان ثابتان؛ المطلوب فصل العزو. [البخاري ٦٠٥٦](https://sunnah.com/bukhari:6056) · [مسلم](https://sunnah.com/muslim:105a)",
+      "status": "closed_no_new_edit",
+      "decision": "التقرير يحتاج تصحيحًا: لفظ «قتّات» ثابت في البخاري وفي الطريق 105b من مسلم، فليس إسناده إلى الكتابين خطأ. طريق مسلم 105a يثبت «نمّام»، وهامش sec[5] يعيّن طريق النمام بترقيمه. لا تبديل للفظ ولا نفي لرواية مسلم الأخرى.",
+      "evidence_lessons": [
+        "L117"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:6056",
+        "https://sunnah.com/muslim:105a",
+        "https://sunnah.com/muslim/1/197"
+      ]
+    },
+    {
+      "original_row": 1550,
+      "row_id": "batch-105.md:24fa93f604e2:8",
+      "lesson": "L117",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [شرح أجر الدعوة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L117/index.html#L85) يقول «مثل أجر من دعاهم»، بينما [البطاقة المعتمدة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L117/index.html#L56) تحفظ «مثل أجور من **تبعه**». الفرق بين كل من وصلته الدعوة ومن اتّبع الهدى؛ لو المقصود شرح، يظلّ الشرط ظاهرًا. [مسلم ٢٦٧٤](https://sunnah.com/muslim:2674)",
+      "status": "partial",
+      "decision": "sec[3] يقول «مثل أجر من دعاهم» في الشرح، والبطاقة والهامش يثبتان لفظ مسلم «من تبعه». أظهر قيد الاتباع قرب الشرح حتى لا يُفهم مجرد بلوغ الدعوة، ولا تنسب تعديل لفظ الشيخ إلى التسجيل دون سماع.",
+      "evidence_lessons": [
+        "L117"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/muslim:2674"
+      ]
+    },
+    {
+      "original_row": 1551,
+      "row_id": "batch-105.md:24fa93f604e2:9",
+      "lesson": "L117",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "4. [معاينة أصل النجوى](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L117/index.html#L62) تتكرر في السطر التالي، والمعاينة الثانية تكرر صدرها داخلها أيضًا. [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L117/index.html#L77) يعرض الفقرة مرة واحدة؛ التكرار في المعاينة، مش في نص الدرس.",
+      "status": "closed_new_confirmed",
+      "decision": "معاينتا reels[2] وreels[3] ما زالتا تتشاركان العنوان وبداية النص في HTML؛ الأولى تبدأ ببقايا قوس والثانية تنتهي عند «وبم…». اعرض نصًا واحدًا مكتملًا من sec[1] بدل المعاينتين الظاهرتين مع حفظ أي مقطع مستقل وراءهما. التصحيح النصي مخصص لـreels[3][1]، ولا يشمل حذف أصل الفيديو أو تحرير متن الشيخ.",
+      "evidence_lessons": [
+        "L117"
+      ],
+      "comparison_refs": [],
+      "proposals": [
+        {
+          "scope": "L117 reels[3][1] فقط: معاينة أصل النجوى الثانية",
+          "before": "وقد ذكروا أن أصل النجوى المكان الذي يستتر فيه الإنسان لينجو ممن يطلبه فقيل نجوى للإسرار الذي يكون منها ربنا يعلمنا إذا تحدثنا كيف نتحدث إذا تكلمنا كيف نتكلم وبم…",
+          "after": "وقد ذكروا أنَّ أصل النجوى المكان الذي يستتر فيه الإنسان لينجو ممن يطلبه، فقيل نجوى للإسرار الذي يكون منه ربنا يعلمنا إذا تحدثنا كيف نتحدث إذا تكلمنا كيف نتكلم وبمَ نتكلم.",
+          "occurrences": 1,
+          "classification": "NEW_FROM_PENDING"
+        }
+      ]
+    },
+    {
+      "original_row": 1553,
+      "row_id": "batch-105.md:24fa93f604e2:13",
+      "lesson": "L118",
+      "original_location": "المقتطف 9814",
+      "report": "2. في [بطاقة «سلامة القلوب من الفتن»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L118/index.html#L55) و[المقتطف ٩٨١٤](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L118.json) ينتهي العرض عند «حينما يسمع صوت امرأة بطريقة معينة». [أول السطر التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L118/index.html#L77) يبيّن وجه المثال: تليين الصوت ثم **ظنّ السامع** أنها تريده. الوقف المبكر يضيّع الفرق بين سماع الصوت وبين الوصف المقصود في الشرح. [الأحزاب: ٣٢](https://quran.com/33/32)",
+      "status": "closed_no_new_edit",
+      "decision": "بطاقة «سلامة القلوب من الفتن» في cards[6] والمقتطف 9814 يضمان الآن تليين الصوت وظنّ السامع في سياق شرح sec[3]؛ لا إعادة للرقعة.",
+      "evidence_lessons": [
+        "L118"
+      ],
+      "comparison_refs": [
+        "https://quran.com/33/32"
+      ]
+    },
+    {
+      "original_row": 1554,
+      "row_id": "batch-105.md:24fa93f604e2:14",
+      "lesson": "L118",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. حاشيتا [٩] و[١٣] عند [شاهد الدخان الأول](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L118/index.html#L72) و[الشاهد التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L118/index.html#L76) تعرضان «9)» فقط في النافذة، بينما عزو **الدخان: ٩** ظاهر في المتن. الخلل في عرض الحاشية، مش في رقم الآية.",
+      "status": "closed_no_new_edit",
+      "decision": "رقما الحاشيتين 9 و13 مثبتان على شاهدي الدخان في الصفحة. محتوى خريطة النوافذ المضمَّن وتخزين الحاشيتين في JSON يعرضان اسم الدخان مع 9، لا الرقم وحده؛ لم يُختبر النقر تفاعليًا.",
+      "evidence_lessons": [
+        "L118"
+      ],
+      "comparison_refs": [
+        "https://quran.com/44/9"
+      ]
+    },
+    {
+      "original_row": 1555,
+      "row_id": "batch-105.md:24fa93f604e2:15",
+      "lesson": "L118",
+      "original_location": "المقتطف 419",
+      "report": "4. [المقتطف ٤١٩](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L118.json) يترك «وهذا.» معلّقة بعد تقرير التوحيد. الجملة تكتمل في [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L118/index.html#L79): «وهذا أول ما يعتقده العبد ويأتي بعد ذلك كل عمل صالح». دي تتمة تربط شقّي عنوان الفائدة: العلم والعمل.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 419 يكمل جملة الاعتقاد والعمل الصالح حتى نهايتها المطابقة لمعنى sec[4]، ولم يعد آخره «وهذا» المعلقة.",
+      "evidence_lessons": [
+        "L118"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1557,
+      "row_id": "batch-105.md:24fa93f604e2:19",
+      "lesson": "L119",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "2. [رضا الرب ورضا الوالد](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L119/index.html#L87): الراوي **عبد الله بن عمرو** بالواو، لا ابن عمر. والترمذي رجّح الرواية الموقوفة عليه؛ الملحوظة عن الوقف موجودة في الدرس لكن اسم الراوي غلط. [الترمذي ١٨٩٩](https://sunnah.com/tirmidhi:1899)",
+      "status": "closed_no_new_edit",
+      "decision": "الرواية في sec[5] والصفحة منسوبة الآن إلى عبد الله بن عمرو، وذكر الوقف على الصحابي قائم. لا تغيير لاسم الراوي.",
+      "evidence_lessons": [
+        "L119"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/tirmidhi:1899"
+      ]
+    },
+    {
+      "original_row": 1558,
+      "row_id": "batch-105.md:24fa93f604e2:20",
+      "lesson": "L119",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [حوار أهل الجنة](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L119/index.html#L82) ينتهي بـ«هل رضيتم؟»، ثم [القسم التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L119/index.html#L83) يبدأ بالسؤال نفسه داخل الاقتباس. يُجمع الحوار أو يُقسم بين السؤال والجواب من غير تكرار يوهم بتكرار السؤال في الرواية. [البخاري ٧٥١٨](https://sunnah.com/bukhari:7518)",
+      "status": "structural",
+      "decision": "السؤال يرد في ختام sec[3] ثم في استئناف sec[4]؛ حاشية النص المصدر تعرضه سؤالًا واحدًا. اربط الجزأين في عرض الرواية أو ميّز استئناف التفريغ، بلا حذف نطق من متن الشيخ.",
+      "evidence_lessons": [
+        "L119"
+      ],
+      "comparison_refs": [
+        "https://sunnah.com/bukhari:7518"
+      ]
+    },
+    {
+      "original_row": 1559,
+      "row_id": "batch-105.md:24fa93f604e2:21",
+      "lesson": "L119",
+      "original_location": "المقتطف 422",
+      "report": "4. [المقتطف ٤٢٢](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/data/ls/L119.json) يبدأ بآخر كلمة مبتورة: «يا والآخرة». [المتن](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L119/index.html#L80) يحفظ «خاسر في الدنيا والآخرة». البداية تتصلح في المقتطف لا في المتن.",
+      "status": "closed_no_new_edit",
+      "decision": "المقتطف 422 يبدأ الآن «فإذا به خاسر في الدنيا والآخرة»؛ المتن في sec[3] يطابق بداية المقتطف.",
+      "evidence_lessons": [
+        "L119"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1560,
+      "row_id": "batch-105.md:24fa93f604e2:24",
+      "lesson": "L120",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "1. [شاهد الزخرف](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L70) ينتهي عند «وزخرفًا»، ثم [السطر التالي](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L74) يكمل «وإن كل ذلك لما متاع الحياة الدنيا» بعد شرح طويل. الوقف جائز في الاقتباس المختصر، لكن الأفضل بيان أن «وزخرفًا» **أول الآية ٣٥** وأن بقيتها هي موضع الاستدلال بالمقابلة بين الدنيا والآخرة. [الزخرف: ٣٥](https://quran.com/43/35)",
+      "status": "structural",
+      "decision": "الاقتباس في sec[1] يقف عند «وزخرفًا» بعزو 33–35، وبقية 35 في سياق الشرح التالي. هي بداية الآية 35 لا خاتمتها؛ أبرز حدّ الاستشهاد أو ضع نصها كاملًا في حاشية، دون نقل الشرح أو إلزام الشيخ بتلاوتها متصلة.",
+      "evidence_lessons": [
+        "L120"
+      ],
+      "comparison_refs": [
+        "https://quran.com/43/35"
+      ]
+    },
+    {
+      "original_row": 1562,
+      "row_id": "batch-105.md:24fa93f604e2:26",
+      "lesson": "L120",
+      "original_location": "موقع في التقرير فقط؛ موضع الدرس غير مثبت هنا",
+      "report": "3. [«نعم المال الصالح للعبد الصالح»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L76) تأتي وسط الشرح بلا علامة نقل، بينما [التخريج](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L82) يحفظ صيغة أحمد بـ**«للرجل الصالح»**. لو المقصود لفظ الحديث، يُستعمل اللفظ المعزوّ؛ ولو شرح، يبقى منفصلًا عنه.",
+      "status": "closed_no_new_edit",
+      "decision": "«للعبد الصالح» موجودة كنثر في سياق الشرح في sec[3]، بينما الحاشية الختامية تميز لفظ مسند أحمد «للرجل الصالح»؛ لا توحِّد لفظ الشرح ولفظ الرواية.",
+      "evidence_lessons": [
+        "L120"
+      ],
+      "comparison_refs": []
+    },
+    {
+      "original_row": 1563,
+      "row_id": "batch-105.md:24fa93f604e2:27",
+      "lesson": "L120",
+      "original_location": "الحاشية [16]",
+      "report": "4. [قراءة «تجحدون»](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L81) مذكورة على إنها وجه آخر، و[الهامش](https://github.com/mahmoud2590698-gif/drmohamedhamed-site/blob/main/publish/lesson/L120/index.html#L82) يعيّنها لشعبة عن عاصم. **ما تتصححش إلى «يجحدون».** الخلل الباقي هنا أن نافذة الحاشية [١٦] تعرض «71)» وحدها، بدل **النحل: ٧١** الظاهر في المتن. [النحل: ٧١](https://quran.com/16/71)\n",
+      "status": "closed_no_new_edit",
+      "decision": "علامة 16 في HTML تتبع شاهد «يجحدون» ومحتواها المضمّن «(النحل: 71)» كاملًا مثل البيانات. الوجه الآخر «تجحدون» محفوظ في النص ومبيّن في الهامش؛ لا استبدال بين القراءتين.",
+      "evidence_lessons": [
+        "L120"
+      ],
+      "comparison_refs": [
+        "https://quran.com/16/71"
+      ]
+    }
+  ]
+}

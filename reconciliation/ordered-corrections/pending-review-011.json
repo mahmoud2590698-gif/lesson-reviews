@@ -1,0 +1,940 @@
+{
+  "round": "pending-review",
+  "batch": "011",
+  "scope": "50 صفًا من قائمة المعلّقات المرتبة كالملف الأصلي",
+  "reviewed": 50,
+  "closed": 14,
+  "partial": 21,
+  "still_open": 15,
+  "listening": 4,
+  "new_occurrences": 5,
+  "next_original_row": 586,
+  "evidence_by_lesson": {
+    "L129": {
+      "https://drmohamedhamed.com/lesson/L129/": "250cfb1eefcfe9af0395da29b703e457262b8408675fcd13acb3131825fbe2bd",
+      "https://drmohamedhamed.com/data/l/L129.json": "9b9f6d7226593419f13123ea6b7a3c38645aa68e483feed15b7547e7eee04f1e",
+      "https://drmohamedhamed.com/data/ls/L129.json": "6f88f0e9d6919471a791dffb279fd5bf7a872f1575bcaba9a95141f2ac0f620f"
+    },
+    "L130": {
+      "https://drmohamedhamed.com/lesson/L130/": "6e34cfb0af54534755375c3fdb334b8427a84df12533b84c44d2345851654bae",
+      "https://drmohamedhamed.com/data/l/L130.json": "74f1a0ebe84898634236097d1ad49f396b3573b04bd649f033a4d61bede11f22",
+      "https://drmohamedhamed.com/data/ls/L130.json": "71ea605b2f2616e647b268a31298e9c28da5ee05cbb44c1afc09f5c0d670af26"
+    },
+    "L131": {
+      "https://drmohamedhamed.com/lesson/L131/": "70970e9b1afe648af39c12155f9ac50e5955f7f3f15a256a088475cf45bab280",
+      "https://drmohamedhamed.com/data/l/L131.json": "ccebbf2f815adca9a7e434e335d42aaa5c3285f542b849b5cc929b91fdcb9af9",
+      "https://drmohamedhamed.com/data/ls/L131.json": "c388f9f325977d2ee2ec03ce83b313d1d53472bf73a0cd8278f95b1b43d4af67"
+    },
+    "L132": {
+      "https://drmohamedhamed.com/lesson/L132/": "89a9b9544e81e79587f510a6841b7033aff484a7bc24c3430e631bb82e733b0a",
+      "https://drmohamedhamed.com/data/l/L132.json": "845b24b5432297a881ce4a2caed0595212356fb25bf3d537a6e4ea314eed9b3d",
+      "https://drmohamedhamed.com/data/ls/L132.json": "aa453dc543a7d9947a928782fea50576e2858b5e86a8c709c903520eca011a76"
+    },
+    "L125": {
+      "https://drmohamedhamed.com/lesson/L125/": "d92d5d1870373b9a66ace425e65468600be05d8126de1eae7c745c9e4c2703a4",
+      "https://drmohamedhamed.com/data/l/L125.json": "6d7529e0366c6fcb862502cd0ebd97897c50097f6200549fe406ff33e787ec98",
+      "https://drmohamedhamed.com/data/ls/L125.json": "c046c4ff971943eaad5f72e865fe225e1557c084c158cfb55ba6cdcf95eb25d8"
+    },
+    "L127": {
+      "https://drmohamedhamed.com/lesson/L127/": "f4a76aa6a3a9fa53e318293e0dace5519c6e6ab465291675590e7064707575f2",
+      "https://drmohamedhamed.com/data/l/L127.json": "28df0eec835cafe0ffed4ddc7aae806751d41274e13e516c8a0ca96df46af407",
+      "https://drmohamedhamed.com/data/ls/L127.json": "f1c8b57c2607f0a10876b24466412692bd8a631bce0908929798f36f88bb7be2"
+    },
+    "L128": {
+      "https://drmohamedhamed.com/lesson/L128/": "a10a6a3a6cccfc193f6d447d570bf9100828b4e49d0fde0245c667dc8087afad",
+      "https://drmohamedhamed.com/data/l/L128.json": "d36c69e570c88b3c3a7340ec47b08deb996e41de354ff1bd1edfa237052d80c6",
+      "https://drmohamedhamed.com/data/ls/L128.json": "48c0a9cbecfbf47a0239491fe652c9897d63200d364ae0857a205caf297ae01d"
+    },
+    "L126": {
+      "https://drmohamedhamed.com/lesson/L126/": "bb86fcbfc12fcf84dd604a73d6f6bc3e2114d1af6a7efe027f1fadd4d33f52c5",
+      "https://drmohamedhamed.com/data/l/L126.json": "869371a354f957aac6ddd06d5044248c281ba820e9f260c20c0112cae65debc8",
+      "https://drmohamedhamed.com/data/ls/L126.json": "bb97b2e2165f6fc2e5eb9a5622fc619a9f3fbf5a928d6de7e4c9b4f561091ae9"
+    },
+    "L121": {
+      "https://drmohamedhamed.com/lesson/L121/": "abd0b455ad874ccf6cb13b1b87a0b9fed55083d2a0526e2b34c7f4427c404d00",
+      "https://drmohamedhamed.com/data/l/L121.json": "5aabd7766233873608d01a366ed57cc43feeae1938b567344077d769ade02e8f",
+      "https://drmohamedhamed.com/data/ls/L121.json": "a81b26716c763d090dc4fa6eb7e87bd4b946dcf07d2d6cb74248336d49563079"
+    },
+    "L123": {
+      "https://drmohamedhamed.com/lesson/L123/": "2841d67e0d9863f50ee178133e018fac18bb218ec5cccb8e9f3cb95625ce6c58",
+      "https://drmohamedhamed.com/data/l/L123.json": "828640850e8577a8a8e8c7e56f23515065b9a6b5b9f9b8aaf61e0eeca6cbd301",
+      "https://drmohamedhamed.com/data/ls/L123.json": "0ab978cbc06ae1dcf16c97d7d0b749d2af1154a972ceda9d04157d7612ad00c1"
+    },
+    "L122": {
+      "https://drmohamedhamed.com/lesson/L122/": "cca0132cae520bb080786bd0e698210542912543dfeb1aafa4416fdb6147ddce",
+      "https://drmohamedhamed.com/data/l/L122.json": "70e6fc05749a16bd4db1a287721cc38cfe75522a056900afd24082e075f2943a",
+      "https://drmohamedhamed.com/data/ls/L122.json": "6829fdb1ff9bf0f3811b193eacee256c7aeec6d123c9a4a8c7969bbb3d3b5a06"
+    },
+    "L124": {
+      "https://drmohamedhamed.com/lesson/L124/": "b772689161e37ed95fb0ee86140af259660c2dda40b0c79fd2ebc23ae323bb6b",
+      "https://drmohamedhamed.com/data/l/L124.json": "547af4db4fcc4764d09225b25dc6fabd7e20008879f2a4ae7034cfd65b1c9c05",
+      "https://drmohamedhamed.com/data/ls/L124.json": "7d66ba3a726c2992d232166f57c8dae5e2f889f63bacc41bb3c19437539e0d6e"
+    },
+    "L117": {
+      "https://drmohamedhamed.com/lesson/L117/": "46cab74d371bf511a8de439b4b8e2e92fd00063551e8228054432ff904b7e194",
+      "https://drmohamedhamed.com/data/l/L117.json": "64a5810f56df696606f1fe861cb58ecd44dc7d660a6f8a85f770a0766000d326",
+      "https://drmohamedhamed.com/data/ls/L117.json": "ae2b9b5baa572ebb3b00ce2c197255fce9611c1f892408b718d07c0301c1db27"
+    },
+    "L119": {
+      "https://drmohamedhamed.com/lesson/L119/": "162e343fc8b004606ffcc3db0b5d1f6f8ec8954616d95e6ef36f6a961fe5b623",
+      "https://drmohamedhamed.com/data/l/L119.json": "4af84a110dba58c02c1b84ff99db1a9289b17dd602c01dac96bb96b07003c235",
+      "https://drmohamedhamed.com/data/ls/L119.json": "622703d2616462964256a1b8f9c950c87511269056c73729dbaa8ab151ead578"
+    },
+    "L118": {
+      "https://drmohamedhamed.com/lesson/L118/": "958fc9e2cd61d374d2e6c4c78479904426e789f921f8703370a0e259dbd96659",
+      "https://drmohamedhamed.com/data/l/L118.json": "3a3e86d23213faa26fbde589f7eb9ebb50360cec39edde5744ffd058db5cbc4c",
+      "https://drmohamedhamed.com/data/ls/L118.json": "8cf91e509d2b0aa5511cf3e78df68f304ac3b717781a7037ab6a3ca4133f66fb"
+    },
+    "L120": {
+      "https://drmohamedhamed.com/lesson/L120/": "056a3dacf9b13e0b40d52fde6008af14b29f38b476e0efa80bba4e2e7edd18d4",
+      "https://drmohamedhamed.com/data/l/L120.json": "c1ee41881bf12dbeb8fbc8f60ca50112c5442fe8d10b0ac755ac9341171079db",
+      "https://drmohamedhamed.com/data/ls/L120.json": "08a262f78f9ae64f6c989caca02ecb556af0a54d17884bf792035e43058d6fdc"
+    },
+    "L114": {
+      "https://drmohamedhamed.com/lesson/L114/": "6f50ff170d29331dbb53c483c2612e95d441267cec15589a77959d1a1f255710",
+      "https://drmohamedhamed.com/data/l/L114.json": "08118549a76f621952d6ebefbc9e367ad25a4e7beaf36973b758c94e4bd71d44",
+      "https://drmohamedhamed.com/data/ls/L114.json": "dc134fd695f3aa0d0ff9fdf491ecffd8a9bee99e6013f9f08ea37052399d3282"
+    },
+    "L115": {
+      "https://drmohamedhamed.com/lesson/L115/": "f7ab19a262d0b79b3acc2857faf8a490cbcdf73490cd71b98650cd50822de4fd",
+      "https://drmohamedhamed.com/data/l/L115.json": "55399db9f40130052a14b824bafa7077adebc2e2a4532b8bbde17db6a9fc6263",
+      "https://drmohamedhamed.com/data/ls/L115.json": "42e3eba45e4b57d8fd93558747ff55ebb801d18fec7c6c1f85f35b050814713a"
+    },
+    "L113": {
+      "https://drmohamedhamed.com/lesson/L113/": "b361bf00a5cf618dbf5068eb1d77879df7a71d351caed76db3d9b7e39d22a634",
+      "https://drmohamedhamed.com/data/l/L113.json": "f8eac4cf9acb06a589fb385098340186e8aedb3d93877782eb52c882269c5044",
+      "https://drmohamedhamed.com/data/ls/L113.json": "cd850c52b2bebb9e166c9e6966c76f073ac9962b52b50114fcf4702600509720"
+    }
+  },
+  "rows": [
+    {
+      "row": 517,
+      "row_id": "batch-041.md:cb0cdec0ffef:8",
+      "lesson": "L129",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 8–8",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الدعاء في sec.5 وفي الصفحة يُستأنف بعد الآيات: «اللهم بلغنا ليلة القدر وأعنا على حسن قيامها»؛ لا إقحام في الدعاء الآن.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L129/",
+        "https://drmohamedhamed.com/data/l/L129.json",
+        "https://drmohamedhamed.com/data/ls/L129.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 518,
+      "row_id": "batch-041.md:cb0cdec0ffef:9",
+      "lesson": "L129",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 9–10",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا التواضع باقيتان في بيانات L129 مخفيتين، وتقابلان فوائد L130 المخصصة لخفض الجناح والعزة؛ التبعية القديمة لم تُحل بالإخفاء.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L129/",
+        "https://drmohamedhamed.com/data/l/L129.json",
+        "https://drmohamedhamed.com/data/ls/L129.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 519,
+      "row_id": "batch-041.md:cb0cdec0ffef:12",
+      "lesson": "L130",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 12–12",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "رقم الترمذي 1900 لا يزال مباشرة بعد «رغم أنف امرئ…» مع سقوط قيد «عند الكبر» بالنسبة لرواية مسلم. نفصل العزو واللفظ قبل اعتماد رقعة؛ لا تغيير في المنطوق.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L130/",
+        "https://drmohamedhamed.com/data/l/L130.json",
+        "https://drmohamedhamed.com/data/ls/L130.json",
+        "https://sunnah.com/tirmidhi:1900",
+        "https://sunnah.com/muslim:2551b"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 520,
+      "row_id": "batch-041.md:cb0cdec0ffef:13",
+      "lesson": "L130",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 13–13",
+      "status": "سماع",
+      "decision": "إقحام المنافقون 8 ثابت في sec.1 قبل «من بعده»، ثم يرد الحجر 88 والشعراء 215. لا تُخمّن عبارة الوصل التي أحاطت بالإقحام.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L130/",
+        "https://drmohamedhamed.com/data/l/L130.json",
+        "https://drmohamedhamed.com/data/ls/L130.json",
+        "https://quran.com/15/88",
+        "https://quran.com/26/215"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 521,
+      "row_id": "batch-041.md:cb0cdec0ffef:14",
+      "lesson": "L130",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 14–14",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "البطاقة المخفية تحذف قيد «غالبًا» المثبت في sec.6. استعادته لا تُغيّر التفريغ ولا تُظهر البطاقة.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L130/",
+        "https://drmohamedhamed.com/data/l/L130.json",
+        "https://drmohamedhamed.com/data/ls/L130.json"
+      ],
+      "corrections": [
+        {
+          "scope": "L130 cards[0].q، مخفية، لا تعديل في المتن",
+          "before": "فمن فرط في رعاية أولاده صغاراً حُرم من برهم كباراً",
+          "after": "فمن فرط في رعاية أولاده صغاراً حُرم غالبًا من برهم كباراً",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 522,
+      "row_id": "batch-041.md:cb0cdec0ffef:15",
+      "lesson": "L130",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 15–16",
+      "status": "اتحسم جزئيًا",
+      "decision": "الكلمة «المحلس» في عنوان الصفحة وعناوين البطاقات المخفية؛ تصحيحها مثبت. بقية الصف غير محسومة: ثلاث بطاقات مخفية، وإحداها ما زالت تبدأ من وسط «عليه».",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L130/",
+        "https://drmohamedhamed.com/data/l/L130.json",
+        "https://drmohamedhamed.com/data/ls/L130.json",
+        "https://quran.com/22/4"
+      ],
+      "corrections": [
+        {
+          "scope": "L130 اسم الدرس؛ يشمل انعكاسه المطابق في عناوين البطاقات الست، ولا يفتح البطاقات",
+          "before": "المحلس الخامس عشر - في رحاب آية",
+          "after": "المجلس الخامس عشر - في رحاب آية",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 523,
+      "row_id": "batch-041.md:cb0cdec0ffef:18",
+      "lesson": "L131",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 18–18",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة «منهج اختصار تفسير الجلالين» ما زالت في بيانات L131 مخفية؛ المتن عن التدبر، وعرض البطاقة متوقف دون تصحيح نسبتها.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L131/",
+        "https://drmohamedhamed.com/data/l/L131.json",
+        "https://drmohamedhamed.com/data/ls/L131.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 525,
+      "row_id": "batch-041.md:cb0cdec0ffef:20",
+      "lesson": "L131",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 20–20",
+      "status": "اتحسم • تصحيح جديد",
+      "decision": "نص بطاقة النعيم المخفية يصل الأكواب بـ«مبثوثة». يُستعاد نص الآيات في الاقتباس المبتور؛ لا تعديل في المتن أو النشر.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L131/",
+        "https://drmohamedhamed.com/data/l/L131.json",
+        "https://drmohamedhamed.com/data/ls/L131.json",
+        "https://quran.com/88/13",
+        "https://quran.com/88/14",
+        "https://quran.com/88/15",
+        "https://quran.com/88/16"
+      ],
+      "corrections": [
+        {
+          "scope": "L131 cards[2].q، مخفية، الاقتباس المبتور وحده",
+          "before": "( فيها سرر مرفوعة وأكواب.....مبثوثة)",
+          "after": "﴿فِيهَا سُرُرٌ مَرْفُوعَةٌ ۝ وَأَكْوَابٌ مَوْضُوعَةٌ ۝ وَنَمَارِقُ مَصْفُوفَةٌ ۝ وَزَرَابِيُّ مَبْثُوثَةٌ﴾ [الغاشية: 13–16]",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 526,
+      "row_id": "batch-041.md:cb0cdec0ffef:21",
+      "lesson": "L131",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 21–22",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "«صحيح» باقية بعد كلام ابن مسعود في المتن وfw. يلزم تمييز حكم التحرير من تعليق الشيخ؛ لا ننقل كلمة أو نغير نسبة الأثر بلا دليل.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L131/",
+        "https://drmohamedhamed.com/data/l/L131.json",
+        "https://drmohamedhamed.com/data/ls/L131.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 527,
+      "row_id": "batch-041.md:cb0cdec0ffef:24",
+      "lesson": "L132",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 24–24",
+      "status": "اتحسم جزئيًا",
+      "decision": "اسم المحقق في sec.4 مخالف لفهرس الناشر. الاسم صُحح في المقترح، لكن تكرار سنة الوفاة إلى أن يستقر في 680 محفوظ ولا يُحذف بلا سماع.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L132/",
+        "https://drmohamedhamed.com/data/l/L132.json",
+        "https://drmohamedhamed.com/data/ls/L132.json",
+        "https://daribnhazm.com/Arabic/Books/ShowBook.aspx?bookid=3912"
+      ],
+      "corrections": [
+        {
+          "scope": "L132 sec[4][1]، اسم المحقق كما في فهرس الناشر",
+          "before": "تحقيق الدكتور عماد قدور بياطة",
+          "after": "تحقيق الدكتور عماد قدري العياضي",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 528,
+      "row_id": "batch-041.md:cb0cdec0ffef:25",
+      "lesson": "L132",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 25–25",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "«وقد أفرغت لمكمل» باقية مرتين. توجد طبعة إلكترونية تطبعها كذلك وأخرى تسوق قراءة أطول؛ تُعين طبعة الشاهد قبل أي إحلال، ولا يُلغى تكرار الشيخ بالتخمين.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L132/",
+        "https://drmohamedhamed.com/data/l/L132.json",
+        "https://drmohamedhamed.com/data/ls/L132.json",
+        "https://ablibrary.net/book_content/b/6036/398?lang=ar",
+        "https://islamport.com/l/tfs/769/10.htm"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 529,
+      "row_id": "batch-041.md:cb0cdec0ffef:26",
+      "lesson": "L132",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 26–26",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "العبارة ما زالت عن موضع المقدمة بين البقرة والفاتحة. اقتراح توصيف المقدمة ملاحظة تحريرية لا نص بديل عن كلام الشيخ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L132/",
+        "https://drmohamedhamed.com/data/l/L132.json",
+        "https://drmohamedhamed.com/data/ls/L132.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 530,
+      "row_id": "batch-041.md:cb0cdec0ffef:27",
+      "lesson": "L132",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-041.md، أسطر 27–29",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا القراءات والبلاغ باقيتان مخفيتين في L132، وبطاقة الصلاح والفساد غير موجودة ضمن cards الحالية.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L132/",
+        "https://drmohamedhamed.com/data/l/L132.json",
+        "https://drmohamedhamed.com/data/ls/L132.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 531,
+      "row_id": "batch-042.md:fe12f2492c98:1/P1-2",
+      "lesson": "L125 / L127 / L128",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 1–2",
+      "status": "اتحسم • لا تعديل",
+      "decision": "افتتاح تلخيصي للدفعة، لا استبدال مستقل. قضية الشهادة من L127 تبقى مرتبطة بصفها الأصلي.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L125/",
+        "https://drmohamedhamed.com/data/l/L125.json",
+        "https://drmohamedhamed.com/data/ls/L125.json",
+        "https://drmohamedhamed.com/lesson/L127/",
+        "https://drmohamedhamed.com/data/l/L127.json",
+        "https://drmohamedhamed.com/data/ls/L127.json",
+        "https://drmohamedhamed.com/lesson/L128/",
+        "https://drmohamedhamed.com/data/l/L128.json",
+        "https://drmohamedhamed.com/data/ls/L128.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 532,
+      "row_id": "batch-042.md:fe12f2492c98:5",
+      "lesson": "L125",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 5–5",
+      "status": "اتحسم جزئيًا",
+      "decision": "لفظ «الذاكرات» استُعيد في المتن، و3377 لم يعد يُسند للمفردين في الموضع. الهامش الآن يعزو الترمذي 3596 إضافة إلى مسلم 6808؛ يلزم تحقيق العزو الزائد أمام صحيح مسلم 2676.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L125/",
+        "https://drmohamedhamed.com/data/l/L125.json",
+        "https://drmohamedhamed.com/data/ls/L125.json",
+        "https://sunnah.com/muslim:2676"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 534,
+      "row_id": "batch-042.md:fe12f2492c98:7",
+      "lesson": "L125",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 7–7",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "الفرق بين روايتي أبي داود 1888 والترمذي 902 مذكور في هامش آخر الدرس؛ لم يُربط به شاهد المناسك في sec.1. لا تُبدَّل الرواية بنص موحّد.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L125/",
+        "https://drmohamedhamed.com/data/l/L125.json",
+        "https://drmohamedhamed.com/data/ls/L125.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 535,
+      "row_id": "batch-042.md:fe12f2492c98:8",
+      "lesson": "L125",
+      "position": "البطاقة الأول | البطاقة الثاني",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 8–9",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقة الحطمة ما زالت مخفية تحت L125، وفائدة الذكر والخشية المحلية موجودة. لا ظهور خاطئ الآن؛ إسناد المخزون باقٍ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L125/",
+        "https://drmohamedhamed.com/data/l/L125.json",
+        "https://drmohamedhamed.com/data/ls/L125.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 537,
+      "row_id": "batch-042.md:fe12f2492c98:12",
+      "lesson": "L126",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 12–12",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "حديث سهل في القسم الخامس لا يزال مسبوقًا بقوله «وذكر البخاري روايةً أخرى له من حديث سهل»؛ الحاشية تعرفه من البخاري. يلزم فصل استقلال الحديثين في العرض من غير تغيير الروايتين أو حذف كلام الشيخ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L126/",
+        "https://drmohamedhamed.com/data/l/L126.json",
+        "https://drmohamedhamed.com/data/ls/L126.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 538,
+      "row_id": "batch-042.md:fe12f2492c98:13",
+      "lesson": "L126",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 13–13",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«الله مراقب لك» ثابتة في sec.3 وfw.1، ولا يظهر التصحيف في الفائدة المقصودة.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L126/",
+        "https://drmohamedhamed.com/data/l/L126.json",
+        "https://drmohamedhamed.com/data/ls/L126.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 539,
+      "row_id": "batch-042.md:fe12f2492c98:14",
+      "lesson": "L126",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 14–15",
+      "status": "اتحسم • لا تعديل",
+      "decision": "البطاقات الثلاث الغريبة المسماة في التقرير غير موجودة في cards وHTML الحاليين لدرس L126.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L126/",
+        "https://drmohamedhamed.com/data/l/L126.json",
+        "https://drmohamedhamed.com/data/ls/L126.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 542,
+      "row_id": "batch-042.md:fe12f2492c98:19",
+      "lesson": "L127",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 19–19",
+      "status": "سماع",
+      "decision": "«إلا من ظلم معاهدًا» باقية في المتن، ولفظ المصدر «ألا» والجواب في أبي داود 3052. لا اختيار لعبارة جديدة قبل تحديد المنطوق والتمييز بين الشاهد والشرح.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L127/",
+        "https://drmohamedhamed.com/data/l/L127.json",
+        "https://drmohamedhamed.com/data/ls/L127.json",
+        "https://sunnah.com/abudawud:3052"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 543,
+      "row_id": "batch-042.md:fe12f2492c98:20",
+      "lesson": "L127",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 20–21",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا النصيحة والشكر موجودتان مخفيتين في L127. «الهداية بإذن الله» من الوصف التاريخي لم تعد بطاقة قائمة بهذا الاسم.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L127/",
+        "https://drmohamedhamed.com/data/l/L127.json",
+        "https://drmohamedhamed.com/data/ls/L127.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 544,
+      "row_id": "batch-042.md:fe12f2492c98:23",
+      "lesson": "L128",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 23–23",
+      "status": "اتحسم جزئيًا",
+      "decision": "المتن سليم الآن؛ وصف «بكاء الصادقين» ما زال يفصل «إلّا يجد ما ينفقون» عن الاقتباس. ثبت مقترح للوصف وحده، لا للمتن السليم.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L128/",
+        "https://drmohamedhamed.com/data/l/L128.json",
+        "https://drmohamedhamed.com/data/ls/L128.json",
+        "https://quran.com/9/92"
+      ],
+      "corrections": [
+        {
+          "scope": "L128 reels[3][1] «بكاء الصادقين»، الوصف فقط",
+          "before": "﴿تَوَلَّوا۟ وَّأَعْيُنُهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ حَزَنًا﴾ (التوبة: 92) إِلَّا يجد ما ينفقون",
+          "after": "﴿تَوَلَّوا۟ وَّأَعْيُنُهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ حَزَنًا أَلَّا يَجِدُوا۟ مَا يُنفِقُونَ﴾ [التوبة: 92]",
+          "occurrences": 1,
+          "tag": "NEW_FROM_PENDING",
+          "include_in_new_only_export": true
+        }
+      ]
+    },
+    {
+      "row": 545,
+      "row_id": "batch-042.md:fe12f2492c98:24",
+      "lesson": "L128",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 24–24",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الشاهد في sec.5 يختم بـ«والله غفور رحيم» من التوبة 91، والجملة التالية «لأن الله غفور رحيم» شرح بلا وسم لآية 5.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L128/",
+        "https://drmohamedhamed.com/data/l/L128.json",
+        "https://drmohamedhamed.com/data/ls/L128.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 547,
+      "row_id": "batch-042.md:fe12f2492c98:26",
+      "lesson": "L128",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-042.md، أسطر 26–28",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا التواضع وترك العلو مخفيتان تحت L128، والوفاء المحلي محفوظ. لم تُصحح التبعية.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L128/",
+        "https://drmohamedhamed.com/data/l/L128.json",
+        "https://drmohamedhamed.com/data/ls/L128.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 548,
+      "row_id": "batch-043.md:04bb6924fc6d:1/P3-3",
+      "lesson": "L121 / L123",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 3–3",
+      "status": "اتحسم • لا تعديل",
+      "decision": "سطر تلخيص لا استبدال مستقل؛ الإقحام موثق في 557 والمقابلة بين الآيتين لها أصلها.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L121/",
+        "https://drmohamedhamed.com/data/l/L121.json",
+        "https://drmohamedhamed.com/data/ls/L121.json",
+        "https://drmohamedhamed.com/lesson/L123/",
+        "https://drmohamedhamed.com/data/l/L123.json",
+        "https://drmohamedhamed.com/data/ls/L123.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 550,
+      "row_id": "batch-043.md:04bb6924fc6d:7",
+      "lesson": "L121",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 7–7",
+      "status": "اتحسم جزئيًا",
+      "decision": "زال نص الحاشية التحريري الطويل من داخل الحديث، لكن العزو لرقم 6960 باقٍ داخل قوله «بأرض فلاة في … صحراء»؛ مطلوب فصل العزو ومقابلة الرواية، لا تغيير الشرح.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L121/",
+        "https://drmohamedhamed.com/data/l/L121.json",
+        "https://drmohamedhamed.com/data/ls/L121.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 551,
+      "row_id": "batch-043.md:04bb6924fc6d:8",
+      "lesson": "L121",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 8–8",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "«على عهدك» في الاقتباس مرة الآن، لكن «أبوء لك» يظهر قبل شرح «أي أعترف» وبعده، وهو تكرار أثناء التفسير لا تكرار في أصل البخاري. لا يُحذف من كلام الشيخ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L121/",
+        "https://drmohamedhamed.com/data/l/L121.json",
+        "https://drmohamedhamed.com/data/ls/L121.json",
+        "https://sunnah.com/bukhari:6306"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 552,
+      "row_id": "batch-043.md:04bb6924fc6d:9",
+      "lesson": "L121",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 9–10",
+      "status": "اتحسم جزئيًا",
+      "decision": "البطاقتان تحت L121 مخفيتان؛ موضوعاهما ما زالا في بيانات المجلس الخطأ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L121/",
+        "https://drmohamedhamed.com/data/l/L121.json",
+        "https://drmohamedhamed.com/data/ls/L121.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 553,
+      "row_id": "batch-043.md:04bb6924fc6d:12",
+      "lesson": "L122",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 12–12",
+      "status": "اتحسم جزئيًا",
+      "decision": "ضُبط «المُرسَل» للنبي ﷺ في sec.3، لكن الإقحام بين «من الحكمة» و«جوامع الكلم» ما زال ظاهرًا. لا حذف مع جهل المنطوق.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L122/",
+        "https://drmohamedhamed.com/data/l/L122.json",
+        "https://drmohamedhamed.com/data/ls/L122.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 554,
+      "row_id": "batch-043.md:04bb6924fc6d:13",
+      "lesson": "L122",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 13–13",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "الانتقال إلى «ويقول له» غير مسمّى، ولفظ البخاري 3231 يبين تعاقب جبريل وملك الجبال. ملاحظة الفصل باقية دون فرض إعادة حوار.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L122/",
+        "https://drmohamedhamed.com/data/l/L122.json",
+        "https://drmohamedhamed.com/data/ls/L122.json",
+        "https://sunnah.com/bukhari:3231"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 555,
+      "row_id": "batch-043.md:04bb6924fc6d:14",
+      "lesson": "L122",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 14–14",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "المتن يبقي طلب صاحب الجمل في صورة تلخيص؛ في رواية أبي داود 2549 يأتي فتى ويجيب. يلزم فصل العرض عن نص الرواية قبل فرض بديل.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L122/",
+        "https://drmohamedhamed.com/data/l/L122.json",
+        "https://drmohamedhamed.com/data/ls/L122.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 556,
+      "row_id": "batch-043.md:04bb6924fc6d:15",
+      "lesson": "L122",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 15–16",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا الخشوع مخفيتان في L122، وفكرتاهما في فوائد L123؛ الأثر على المخزون لا على عرض الصفحة الحالي.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L122/",
+        "https://drmohamedhamed.com/data/l/L122.json",
+        "https://drmohamedhamed.com/data/ls/L122.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 557,
+      "row_id": "batch-043.md:04bb6924fc6d:18",
+      "lesson": "L123",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 18–18",
+      "status": "سماع",
+      "decision": "البقرة 102 لا تزال كاملة بين «الذي» و«رسوله». يُثبت الإقحام المكتوب؛ يُترك المنطوق للسماع قبل حذف أو وصل.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L123/",
+        "https://drmohamedhamed.com/data/l/L123.json",
+        "https://drmohamedhamed.com/data/ls/L123.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 560,
+      "row_id": "batch-043.md:04bb6924fc6d:21",
+      "lesson": "L123",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 21–22",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا الشكر وزوال النعم باقيتان في L123 مخفيتين، ونظيرهما في فوائد L124.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L123/",
+        "https://drmohamedhamed.com/data/l/L123.json",
+        "https://drmohamedhamed.com/data/ls/L123.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 563,
+      "row_id": "batch-043.md:04bb6924fc6d:26",
+      "lesson": "L124",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 26–26",
+      "status": "سماع",
+      "decision": "«راكبهم» في المتن و«راقبهم» في الوصف؛ «والنقل عن ذنوبنا» باقية. الاختلاف دليل موضعٍ لا إثبات للفظ الشيخ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L124/",
+        "https://drmohamedhamed.com/data/l/L124.json",
+        "https://drmohamedhamed.com/data/ls/L124.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 564,
+      "row_id": "batch-043.md:04bb6924fc6d:27",
+      "lesson": "L124",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-043.md، أسطر 27–29",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الفائدة المذكورة بعنوان النكرة لا تظهر في البطاقات الحالية لدرس L124؛ الملف المنشور يحفظ فائدتي الشكر والمعاصي لا النص الموصوف عن سكرة الموت.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L124/",
+        "https://drmohamedhamed.com/data/l/L124.json",
+        "https://drmohamedhamed.com/data/ls/L124.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 565,
+      "row_id": "batch-044.md:480b4ca784a3:1/P3-3",
+      "lesson": "L117 / L119",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 3–3",
+      "status": "اتحسم • لا تعديل",
+      "decision": "ملخص لقضيتين بلا موضع استبدال مستقل. قيد النجوى وعزو حديث الرضا يحسمان عند صفَّيهما الأصليين.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L117/",
+        "https://drmohamedhamed.com/data/l/L117.json",
+        "https://drmohamedhamed.com/data/ls/L117.json",
+        "https://drmohamedhamed.com/lesson/L119/",
+        "https://drmohamedhamed.com/data/l/L119.json",
+        "https://drmohamedhamed.com/data/ls/L119.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 568,
+      "row_id": "batch-044.md:480b4ca784a3:8",
+      "lesson": "L117",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 8–8",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "الوصفان متبقيان في reels.2 و3 بنفس العنوان وعبارة الاستفتاح مع فروق في الأطراف. يلزم إصلاح الازدواج في المقطع، لا حذف فقرة من التفريغ.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L117/",
+        "https://drmohamedhamed.com/data/l/L117.json",
+        "https://drmohamedhamed.com/data/ls/L117.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 569,
+      "row_id": "batch-044.md:480b4ca784a3:9",
+      "lesson": "L117",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 9–10",
+      "status": "اتحسم جزئيًا",
+      "decision": "البطاقتان باقيتان مخفيتين. النص المخزن يتناول القول والطلاق، في حين يبقى تعيين المرساة وإسنادهما L117 مفتوحًا.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L117/",
+        "https://drmohamedhamed.com/data/l/L117.json",
+        "https://drmohamedhamed.com/data/ls/L117.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 571,
+      "row_id": "batch-044.md:480b4ca784a3:13",
+      "lesson": "L118",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 13–13",
+      "status": "اتحسم • لا تعديل",
+      "decision": "وصف «خطر لهو القلب» يحمل «محدثٍ إلا استمعوه وهم يلعبون لاهيةً قلوبهم»، لا ينقطع عند «من ربهم».",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L118/",
+        "https://drmohamedhamed.com/data/l/L118.json",
+        "https://drmohamedhamed.com/data/ls/L118.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 572,
+      "row_id": "batch-044.md:480b4ca784a3:14",
+      "lesson": "L118",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 14–14",
+      "status": "اتحسم • لا تعديل",
+      "decision": "الفائدة الحية تطبع «الشك واللعب» موافقة للمتن، والتصحيف «واللعبد» غير موجود فيها.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L118/",
+        "https://drmohamedhamed.com/data/l/L118.json",
+        "https://drmohamedhamed.com/data/ls/L118.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 573,
+      "row_id": "batch-044.md:480b4ca784a3:15",
+      "lesson": "L118",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 15–16",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا «لزوم اتباع رضوان الله» و«أعبد الناس بإرضاء الله» مخفيتان في L118. التبعية لصفحة درس الدخان لم تُحل.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L118/",
+        "https://drmohamedhamed.com/data/l/L118.json",
+        "https://drmohamedhamed.com/data/ls/L118.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 577,
+      "row_id": "batch-044.md:480b4ca784a3:21",
+      "lesson": "L119",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 21–22",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا تقدير الرزق والمنع مخفيتان في L119؛ بطاقة الصلب والترائب غير موجودة في قائمة cards الحالية.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L119/",
+        "https://drmohamedhamed.com/data/l/L119.json",
+        "https://drmohamedhamed.com/data/ls/L119.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 578,
+      "row_id": "batch-044.md:480b4ca784a3:24",
+      "lesson": "L120",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 24–24",
+      "status": "اتحسم • لا تعديل",
+      "decision": "«ويفقر بقدر» مثبتة نصًا في sec.0 وfw.0؛ لا أثر لـ«ويفكر» في الموضع.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L120/",
+        "https://drmohamedhamed.com/data/l/L120.json",
+        "https://drmohamedhamed.com/data/ls/L120.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 579,
+      "row_id": "batch-044.md:480b4ca784a3:25",
+      "lesson": "L120",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 25–25",
+      "status": "اتحسم جزئيًا",
+      "decision": "الوصف يطبع «يدي الحلق» موافقًا للمتن الآن؛ لا يزال ينتهي عند «وهذا خطأ» دون نقل وجه الاستدلال.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L120/",
+        "https://drmohamedhamed.com/data/l/L120.json",
+        "https://drmohamedhamed.com/data/ls/L120.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 581,
+      "row_id": "batch-044.md:480b4ca784a3:27",
+      "lesson": "L120",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-044.md، أسطر 27–29",
+      "status": "اتحسم جزئيًا",
+      "decision": "بطاقتا التوبة مخفيتان في L120 ولا تنتميان لمتن النحل 71. لا نص بديل مقترح.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L120/",
+        "https://drmohamedhamed.com/data/l/L120.json",
+        "https://drmohamedhamed.com/data/ls/L120.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 582,
+      "row_id": "batch-045.md:9b64899fce6b:1/P3-3",
+      "lesson": "L114 / L115",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-045.md، أسطر 3–3",
+      "status": "اتحسم • لا تعديل",
+      "decision": "سطر تجميعي عن مواضع في ثلاثة دروس، لا يحمل استبدالًا مستقلًا ولا يغير أحكام الوقائع المفردة.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L114/",
+        "https://drmohamedhamed.com/data/l/L114.json",
+        "https://drmohamedhamed.com/data/ls/L114.json",
+        "https://drmohamedhamed.com/lesson/L115/",
+        "https://drmohamedhamed.com/data/l/L115.json",
+        "https://drmohamedhamed.com/data/ls/L115.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 584,
+      "row_id": "batch-045.md:9b64899fce6b:7",
+      "lesson": "L113",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-045.md، أسطر 7–7",
+      "status": "مفتوح • تحقق أو تحرير",
+      "decision": "المتن يخلط ضمير «وعدهن» مع نص آية التطهير بضمائرها، في كلام متصل. المطلوب الفصل الطباعي دون تأنيث ضمائر الآية أو افتراض لفظ بديل.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L113/",
+        "https://drmohamedhamed.com/data/l/L113.json",
+        "https://drmohamedhamed.com/data/ls/L113.json"
+      ],
+      "corrections": []
+    },
+    {
+      "row": 585,
+      "row_id": "batch-045.md:9b64899fce6b:8",
+      "lesson": "L113",
+      "position": "",
+      "report_ref": "الأصول-الخاصة/batch-045.md، أسطر 8–8",
+      "status": "اتحسم جزئيًا",
+      "decision": "الملاحظة آخر الدرس تميز لفظ البخاري من لفظ مسلم، لكن العزو المشترك في sec.1 لا يزال بعد لفظ البخاري. يبقى فصل الإحالتين في العرض.",
+      "sources": [
+        "https://drmohamedhamed.com/lesson/L113/",
+        "https://drmohamedhamed.com/data/l/L113.json",
+        "https://drmohamedhamed.com/data/ls/L113.json",
+        "https://sunnah.com/bukhari:3369",
+        "https://sunnah.com/muslim:407"
+      ],
+      "corrections": []
+    }
+  ]
+}
